@@ -65,7 +65,7 @@ trivia duels across 19 categories and 4,000+ questions, with leaderboards,
 ## URLs
 - Support: https://wemiller.com/apps/zap/
 - Marketing: https://wemiller.com/apps/zap/
-- Privacy: https://wemiller.com/apps/zap/#privacy
+- Privacy: https://wemiller.com/privacy/
 
 ## Game Center configuration (App Store Connect → Features)
 Leaderboards (IDs must match GameCenterManager):

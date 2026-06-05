@@ -42,4 +42,4 @@ https://wemiller.com/apps/zap/
 https://wemiller.com/apps/zap/
 
 ## privacy_policy_url
-https://wemiller.com/apps/zap/#privacy
+https://wemiller.com/privacy/
