@@ -117,13 +117,17 @@ struct CardDrawView: View {
                 .allowsHitTesting(false)
         )
         .onTapGesture { flip(slot) }
-        .disabled(isUp || done)
-        .allowsHitTesting(!isUp && !done)
+        .disabled(isUp || locked)
+        .allowsHitTesting(!isUp && !locked)
     }
+
+    /// No more flips once the round is over OR a Zap has busted it (the bust
+    /// has a ~1s dramatic beat before `done`; input must lock immediately).
+    private var locked: Bool { done || busted }
 
     private var controls: some View {
         HStack(spacing: 14) {
-            if !done {
+            if !locked {
                 Button {
                     sound.tap()
                     finish(busted: false)
@@ -142,7 +146,9 @@ struct CardDrawView: View {
     // MARK: - Flip logic
 
     private func flip(_ slot: Int) {
-        guard !revealed.contains(slot), !done else { return }
+        // Once busted (or finished), the round is over — ignore any further taps,
+        // even rapid ones queued before the Zap's reveal animation settles.
+        guard !revealed.contains(slot), !locked else { return }
         let card = grid.card(at: slot)
         sound.play(.click); sound.tap()
         onFlip?(slot)   // broadcast the pick so a live opponent can watch
