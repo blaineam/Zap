@@ -1,6 +1,31 @@
 import SwiftUI
 import GameKit
+import UIKit
 import ZapCore
+
+/// Approximate display corner radius, aligned to the device. App-Store-safe
+/// (no private API) — keyed off the idiom; `.continuous` gives the squircle that
+/// matches Apple hardware.
+enum ScreenCorner {
+    static var radius: CGFloat { UIDevice.current.userInterfaceIdiom == .pad ? 18 : 55 }
+}
+
+/// A glowing border that hugs the screen edges with rounded corners matching the
+/// device — signals "you're watching your opponent's draw" (and bust).
+struct DeviceEdgeBorder: View {
+    let color: Color
+    var lineWidth: CGFloat = 6
+    @State private var pulse = false
+    var body: some View {
+        RoundedRectangle(cornerRadius: ScreenCorner.radius, style: .continuous)
+            .strokeBorder(color, lineWidth: lineWidth)
+            .shadow(color: color.opacity(0.8), radius: 14)
+            .opacity(pulse ? 1 : 0.5)
+            .ignoresSafeArea()
+            .allowsHitTesting(false)
+            .onAppear { withAnimation(.easeInOut(duration: 0.9).repeatForever(autoreverses: true)) { pulse = true } }
+    }
+}
 
 /// Presents the real-time matchmaker (GKMatchmakerViewController) and returns a
 /// connected `GKMatch`.
@@ -54,6 +79,10 @@ struct RealtimeGameView: View {
             case .drawing(let grid): drawing(grid)
             case .watchingDraw: watching
             default: play
+            }
+            // Device-aligned glowing border while you watch the opponent draw.
+            if case .watchingDraw = vm.phase {
+                DeviceEdgeBorder(color: vm.opponentColor)
             }
             ZapEffectsView(controller: vm.effects)
         }
