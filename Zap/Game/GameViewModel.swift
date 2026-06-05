@@ -97,9 +97,6 @@ final class GameViewModel: ObservableObject {
         let pts = Scoring.points(correct: correct, difficulty: q.difficulty, secondsTaken: elapsed)
         let answer = AnsweredQuestion(questionID: q.id, roundIndex: activeIndex, chosenIndex: index,
                                       correct: correct, secondsTaken: elapsed, pointsAwarded: pts)
-        // Record for the ACTIVE slot. (Match.advanceTurn flips currentResponder
-        // as a side effect; we ignore it for local play and drive turns here.)
-        match.recordAnswer(answer, by: activeSlot)
 
         if correct {
             sound.play(.correct); sound.haptic(success: true)
@@ -109,9 +106,15 @@ final class GameViewModel: ObservableObject {
             effects.wrong()
         }
 
+        // Show the reveal on the QUESTION JUST ANSWERED. We do NOT record into
+        // the match yet — recording advances `answersGiven`, which `currentQuestion`
+        // is derived from, and would flip the tiles to the next question mid-reveal.
+        // Record only after the reveal window, then move on.
         phase = .revealing(answer)
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.6) { [weak self] in
-            self?.advanceAfterReveal()
+            guard let self else { return }
+            self.match.recordAnswer(answer, by: self.activeSlot)
+            self.advanceAfterReveal()
         }
     }
 

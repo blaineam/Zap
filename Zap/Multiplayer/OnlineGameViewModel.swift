@@ -86,15 +86,16 @@ final class OnlineGameViewModel: ObservableObject {
         let pts = Scoring.points(correct: correct, difficulty: q.difficulty, secondsTaken: elapsed)
         let answer = AnsweredQuestion(questionID: q.id, roundIndex: localRound, chosenIndex: index,
                                       correct: correct, secondsTaken: elapsed, pointsAwarded: pts)
-        // Record explicitly for the local slot (online turns don't alternate
-        // per question — we answer all our rounds, then pass).
-        match.recordAnswer(answer, by: localSlot)
         if correct { sound.play(.correct); sound.haptic(success: true); effects.correct(color: localColor) }
         else { sound.play(.wrong); sound.haptic(success: false); effects.wrong() }
 
+        // Record AFTER the reveal — recording advances `localRound`, which
+        // `currentQuestion` derives from, so recording now would flip the tiles
+        // to the next question mid-reveal and mis-highlight it.
         phase = .revealing(answer)
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) { [weak self] in
             guard let self else { return }
+            self.match.recordAnswer(answer, by: self.localSlot)
             if self.match.answersGiven(by: self.localSlot) >= self.match.totalRounds {
                 self.endLocalTurn()
             } else {

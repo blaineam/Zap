@@ -41,11 +41,14 @@ final class InMessageTurnModel: ObservableObject {
         let elapsed = Date().timeIntervalSince(start)
         let correct = index == q.correctIndex
         let pts = Scoring.points(correct: correct, difficulty: q.difficulty, secondsTaken: elapsed)
-        match.recordAnswer(AnsweredQuestion(questionID: q.id, roundIndex: round, chosenIndex: index,
-                                            correct: correct, secondsTaken: elapsed, pointsAwarded: pts), by: localSlot)
+        let recorded = AnsweredQuestion(questionID: q.id, roundIndex: round, chosenIndex: index,
+                                        correct: correct, secondsTaken: elapsed, pointsAwarded: pts)
+        // Reveal first on the answered question; record (which advances `round`,
+        // and thus `currentQuestion`) only after, so the tiles don't flip mid-reveal.
         phase = .revealing(correct)
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.1) { [weak self] in
             guard let self else { return }
+            self.match.recordAnswer(recorded, by: self.localSlot)
             self.phase = .done
             self.onComplete(self.match)
         }
