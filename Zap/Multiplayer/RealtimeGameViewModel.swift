@@ -45,6 +45,9 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     private(set) var isHost = false
     private var didHandshake = false
     private var gameBegun = false
+    private let chose: Bool                 // did the local player pick the category?
+    private var remoteCategory: String?     // opponent's preferred category (from .hello)
+    private var remoteChose = false
 
     private var categoryID: String
     private var seed: UInt64 = 0
@@ -63,11 +66,15 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     private var ticker: AnyCancellable?
     private var questionStart = Date()
 
-    init(match: GKMatch, bank: QuestionBank, localPlayerId: String, preferredCategory: String) {
+    /// `chose` is true when the local player actively picked `preferredCategory`
+    /// (started the match); false when they joined an invite and are deferring to
+    /// the inviter's pick.
+    init(match: GKMatch, bank: QuestionBank, localPlayerId: String, preferredCategory: String, chose: Bool) {
         self.gkMatch = match
         self.bank = bank
         self.localPlayerId = localPlayerId
         self.categoryID = preferredCategory
+        self.chose = chose
         super.init()
         gkMatch.delegate = self
         maybeStart()
@@ -87,13 +94,28 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         opponentId = opp?.gamePlayerID ?? "opponent"
         let allIds = gkMatch.players.map(\.gamePlayerID) + [localPlayerId]
         isHost = (localPlayerId == allIds.min())
-        send(.hello(name: GKLocalPlayer.local.displayName))
-        if isHost {
-            seed = UInt64.random(in: .min ... .max)
-            sendConfig()
-            beginGame()
-        }
+        send(.hello(name: GKLocalPlayer.local.displayName, category: categoryID, chose: chose))
+        // The host finalizes category + seed once it has the opponent's hello.
+        if isHost { tryStartHost() }
         // Guest stays on .connecting until it receives .config.
+    }
+
+    /// Host-only: once we know the opponent's category preference, agree on the
+    /// category (the chooser wins — so an inviter's pick beats a joiner's
+    /// default), pick the seed, broadcast config, and begin.
+    private func tryStartHost() {
+        guard isHost, didHandshake, !gameBegun, remoteCategory != nil else { return }
+        categoryID = agreedCategory()
+        seed = UInt64.random(in: .min ... .max)
+        sendConfig()
+        beginGame()
+    }
+
+    private func agreedCategory() -> String {
+        let remoteCat = remoteCategory ?? categoryID
+        if chose && !remoteChose { return categoryID }   // I picked, they didn't
+        if !chose && remoteChose { return remoteCat }    // they picked, I didn't
+        return categoryID                                // both/neither → host's
     }
 
     private func sendConfig() {
@@ -321,10 +343,15 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
                     self.goReveal()
                 }
             }
-        case .hello:
-            // The opponent just checked in — if we're the host, (re)send config
-            // in case our first one raced ahead of their connection.
-            if isHost, didHandshake { sendConfig() }
+        case .hello(_, let category, let choseFlag):
+            // Record the opponent's category preference; the host now has what it
+            // needs to agree on the category and start (or re-send config if its
+            // first one raced ahead of the connection).
+            remoteCategory = category
+            remoteChose = choseFlag
+            if isHost, didHandshake {
+                if gameBegun { sendConfig() } else { tryStartHost() }
+            }
         case .rematch:
             break
         }

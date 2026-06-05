@@ -23,8 +23,10 @@ public enum RealtimeMessage: Codable, Sendable, Equatable {
     case draw(round: Int, slots: [Int], busted: Bool, pot: Int)
     /// Sent to request a rematch with the same opponent.
     case rematch
-    /// Heartbeat / presence (sent once on connect).
-    case hello(name: String)
+    /// Presence + this player's category preference. `chose` is true if they
+    /// actively picked it (started the match) vs. just joined an invite — the
+    /// chooser's category wins, regardless of who ends up host.
+    case hello(name: String, category: String, chose: Bool)
 
     public func encoded() -> Data {
         (try? JSONEncoder().encode(self)) ?? Data()

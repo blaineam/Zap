@@ -28,12 +28,13 @@ struct GameCenterLobbyView: View {
                 lobby
             }
         }
-        // An accepted invite resolved into a live match — start it.
+        // An accepted invite resolved into a live match — start it. We're the
+        // JOINER, so defer the category to the inviter (chose: false).
         .onReceive(model.gameCenter.$pendingRealtimeMatch.compactMap { $0 }) { gkMatch in
             guard realtime == nil, let local = model.gameCenter.localPlayer else { return }
             let category = selectedCategory ?? model.bank.categories.first?.id ?? "general"
             realtime = RealtimeGameViewModel(match: gkMatch, bank: model.bank,
-                                             localPlayerId: local.id, preferredCategory: category)
+                                             localPlayerId: local.id, preferredCategory: category, chose: false)
             model.gameCenter.pendingRealtimeMatch = nil
         }
     }
@@ -134,8 +135,9 @@ struct GameCenterLobbyView: View {
     private func handleRealtimeMatch(_ gkMatch: GKMatch) {
         showRealtimeMatchmaker = false
         guard let category = selectedCategory, let local = model.gameCenter.localPlayer else { return }
+        // We started this match and picked the category (chose: true).
         realtime = RealtimeGameViewModel(match: gkMatch, bank: model.bank,
-                                         localPlayerId: local.id, preferredCategory: category)
+                                         localPlayerId: local.id, preferredCategory: category, chose: true)
     }
 
     private func handleMatch(_ gkMatch: GKTurnBasedMatch) {

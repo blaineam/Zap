@@ -310,7 +310,7 @@ final class ZapCoreTests: XCTestCase {
         let msgs: [RealtimeMessage] = [
             .config(categoryID: "music", seed: 0xABCDEF, totalRounds: 7),
             .answer(round: 3, correct: true, points: 180, seconds: 2.4),
-            .rematch, .hello(name: "Zoe"),
+            .rematch, .hello(name: "Zoe", category: "music", chose: true),
         ]
         for m in msgs {
             XCTAssertEqual(RealtimeMessage.decode(m.encoded()), m)
