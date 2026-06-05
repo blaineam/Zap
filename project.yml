@@ -70,6 +70,17 @@ targets:
       # Pull in the App Group bridge + payload codec so the extension can
       # read/write match state shared with the host app.
       - path: Shared
+      # Share the app's juice into the in-bubble game: procedural lightning +
+      # spark effects, the ambient particle field, and the original SFX so the
+      # iMessage turn feels exactly like the main app.
+      - path: Zap/Game/ZapEffectsScene.swift
+      - path: Zap/Game/ZapEffectsView.swift
+      - path: Zap/Game/MenuAmbianceScene.swift
+      - path: Zap/Audio/SoundManager.swift
+      - path: Zap/Audio/Zapzap.wav
+      - path: Zap/Audio/ZapCorrectAnswer.wav
+      - path: Zap/Audio/ZapWrongAnswer.wav
+      - path: Zap/Audio/ZapButtonClick.wav
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap.messages

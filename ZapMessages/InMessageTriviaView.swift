@@ -1,10 +1,11 @@
 import SwiftUI
+import SpriteKit
 import ZapCore
 
-/// Plays one player's full turn inside the iMessage bubble: answer all of the
-/// local slot's rounds, then hand the updated match back via `onComplete`. Uses
-/// ZapCore's bundled question bank so both participants draw the same seeded
-/// questions without shipping the list across the wire.
+/// Plays one player's turn inside the iMessage bubble: answer one question, then
+/// hand the updated match back via `onComplete`. Styled to match the main app —
+/// ambient electric field, procedural lightning + sparks on each answer, the
+/// original SFX, and glossy answer tiles.
 @MainActor
 final class InMessageTurnModel: ObservableObject {
     enum Phase: Equatable { case answering, revealing(Bool), done }
@@ -15,6 +16,8 @@ final class InMessageTurnModel: ObservableObject {
 
     let questions: [Question]
     let localSlot: PlayerSlot
+    let effects = ZapEffectsController()
+    private let sound = SoundManager.shared
     private let onComplete: (Match) -> Void
     private var start = Date()
 
@@ -33,8 +36,7 @@ final class InMessageTurnModel: ObservableObject {
     var accent: Color { Color(hex: match.player(at: localSlot).colorHex) }
 
     /// Answer THIS one question, then hand the match back — one question per
-    /// bubble. `Match.recordAnswer` advances `currentResponder` to the opponent
-    /// (or resolves the match), so the next bubble is the opponent's turn.
+    /// bubble. Fires the same juice the main app uses.
     func answer(_ index: Int) {
         guard case .answering = phase, let q = currentQuestion else { return }
         selectedIndex = index
@@ -43,10 +45,15 @@ final class InMessageTurnModel: ObservableObject {
         let pts = Scoring.points(correct: correct, difficulty: q.difficulty, secondsTaken: elapsed)
         let recorded = AnsweredQuestion(questionID: q.id, roundIndex: round, chosenIndex: index,
                                         correct: correct, secondsTaken: elapsed, pointsAwarded: pts)
+        if correct {
+            sound.play(.correct); sound.haptic(success: true); effects.correct(color: accent)
+        } else {
+            sound.play(.wrong); sound.haptic(success: false); effects.wrong()
+        }
         // Reveal first on the answered question; record (which advances `round`,
         // and thus `currentQuestion`) only after, so the tiles don't flip mid-reveal.
         phase = .revealing(correct)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.1) { [weak self] in
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.3) { [weak self] in
             guard let self else { return }
             self.match.recordAnswer(recorded, by: self.localSlot)
             self.phase = .done
@@ -57,6 +64,7 @@ final class InMessageTurnModel: ObservableObject {
 
 struct InMessageTriviaView: View {
     @StateObject private var model: InMessageTurnModel
+    private let ambiance = MenuAmbianceScene(size: CGSize(width: 360, height: 760))
 
     init(match: Match, bank: QuestionBank, localSlot: PlayerSlot, onComplete: @escaping (Match) -> Void) {
         _model = StateObject(wrappedValue: InMessageTurnModel(match: match, bank: bank, localSlot: localSlot, onComplete: onComplete))
@@ -65,28 +73,60 @@ struct InMessageTriviaView: View {
     var body: some View {
         ZStack {
             ZapTheme.background.ignoresSafeArea()
-            VStack(spacing: 14) {
-                HStack {
-                    Label("Question \(min(model.round + 1, model.match.totalRounds))/\(model.match.totalRounds)",
-                          systemImage: "bolt.fill")
-                        .font(.caption.weight(.bold)).foregroundStyle(ZapTheme.voltYellow)
-                    Spacer()
-                    Text("You: \(model.localScore)").font(.caption.weight(.heavy)).foregroundStyle(model.accent)
-                }.padding(.horizontal, 16).padding(.top, 12)
+            SpriteView(scene: ambiance, options: [.allowsTransparency])
+                .ignoresSafeArea().allowsHitTesting(false)
 
-                Spacer()
-                Text(model.currentQuestion?.prompt ?? "")
-                    .font(.system(size: 19, weight: .heavy, design: .rounded))
-                    .foregroundStyle(ZapTheme.ink).multilineTextAlignment(.center)
-                    .padding(16)
-                Spacer()
-                VStack(spacing: 10) {
-                    ForEach(Array((model.currentQuestion?.answers ?? []).enumerated()), id: \.offset) { i, text in
-                        tile(i, text)
-                    }
-                }.padding(.horizontal, 16).padding(.bottom, 16)
+            VStack(spacing: 12) {
+                header
+                Spacer(minLength: 0)
+                questionCard
+                Spacer(minLength: 0)
+                tiles
+            }
+            .padding(.horizontal, 16).padding(.vertical, 12)
+
+            ZapEffectsView(controller: model.effects)
+        }
+    }
+
+    private var header: some View {
+        HStack {
+            Label("Question \(min(model.round + 1, model.match.totalRounds))/\(model.match.totalRounds)",
+                  systemImage: "bolt.fill")
+                .font(.caption.weight(.bold)).foregroundStyle(ZapTheme.voltYellow)
+            Spacer()
+            HStack(spacing: 5) {
+                Image(systemName: "person.crop.circle.fill").foregroundStyle(model.accent)
+                Text("\(model.localScore)").font(.system(size: 15, weight: .heavy, design: .rounded))
+                    .foregroundStyle(model.accent)
+            }
+            .padding(.horizontal, 10).padding(.vertical, 5)
+            .background(Capsule().fill(Color.white.opacity(0.08)))
+        }
+        .padding(.top, 6)
+    }
+
+    private var questionCard: some View {
+        Text(model.currentQuestion?.prompt ?? "")
+            .font(.system(size: 19, weight: .heavy, design: .rounded))
+            .foregroundStyle(ZapTheme.ink).multilineTextAlignment(.center)
+            .minimumScaleFactor(0.6)
+            .padding(18)
+            .frame(maxWidth: .infinity)
+            .background(
+                RoundedRectangle(cornerRadius: 20, style: .continuous)
+                    .fill(Color.white.opacity(0.06))
+                    .overlay(RoundedRectangle(cornerRadius: 20).strokeBorder(ZapTheme.voltBlue.opacity(0.35), lineWidth: 1.5))
+            )
+    }
+
+    private var tiles: some View {
+        VStack(spacing: 10) {
+            ForEach(Array((model.currentQuestion?.answers ?? []).enumerated()), id: \.offset) { i, text in
+                tile(i, text)
             }
         }
+        .padding(.bottom, 6)
     }
 
     private func tile(_ index: Int, _ text: String) -> some View {
@@ -94,11 +134,33 @@ struct InMessageTriviaView: View {
         let correctIndex = model.currentQuestion?.correctIndex
         let isCorrect = revealing && index == correctIndex
         let isWrong = revealing && index == model.selectedIndex && index != correctIndex
-        let fill: Color = isCorrect ? ZapTheme.correct.opacity(0.85) : isWrong ? ZapTheme.wrong.opacity(0.85) : Color.white.opacity(0.08)
+        let fill: Color = isCorrect ? ZapTheme.correct : isWrong ? ZapTheme.wrong : Color.white.opacity(0.07)
         return Button { model.answer(index) } label: {
-            HStack { Text(text).font(.system(size: 15, weight: .semibold, design: .rounded)).foregroundStyle(ZapTheme.ink); Spacer() }
-                .padding(.horizontal, 14).padding(.vertical, 13).frame(maxWidth: .infinity)
-                .background(RoundedRectangle(cornerRadius: 14).fill(fill))
-        }.buttonStyle(.plain).disabled(revealing)
+            HStack(spacing: 8) {
+                Text(text).font(.system(size: 15, weight: .semibold, design: .rounded))
+                    .foregroundStyle(ZapTheme.ink).multilineTextAlignment(.leading)
+                Spacer(minLength: 4)
+                if isCorrect { Image(systemName: "bolt.fill").foregroundStyle(.white) }
+                if isWrong { Image(systemName: "xmark").foregroundStyle(.white) }
+            }
+            .padding(.horizontal, 14).padding(.vertical, 13)
+            .frame(maxWidth: .infinity)
+            .background(
+                ZStack {
+                    RoundedRectangle(cornerRadius: 14, style: .continuous)
+                        .fill(isCorrect || isWrong
+                              ? AnyShapeStyle(LinearGradient(colors: [fill.adjusted(brightness: 1.15), fill.adjusted(brightness: 0.85)],
+                                                             startPoint: .top, endPoint: .bottom))
+                              : AnyShapeStyle(fill))
+                    RoundedRectangle(cornerRadius: 14).strokeBorder(Color.white.opacity(0.12), lineWidth: 1)
+                }
+                .shadow(color: (isCorrect ? ZapTheme.correct : isWrong ? ZapTheme.wrong : .clear).opacity(0.5),
+                        radius: (isCorrect || isWrong) ? 10 : 0)
+            )
+            .scaleEffect(isCorrect ? 1.03 : 1)
+            .animation(.spring(response: 0.3, dampingFraction: 0.6), value: revealing)
+        }
+        .buttonStyle(.plain)
+        .disabled(revealing)
     }
 }

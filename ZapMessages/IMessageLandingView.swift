@@ -1,4 +1,5 @@
 import SwiftUI
+import SpriteKit
 import ZapCore
 
 /// The landing UI shown in the iMessage drawer. Pure SwiftUI; the controller
@@ -17,9 +18,13 @@ struct IMessageLandingView: View {
     let onTakeTurn: (Match, PlayerSlot) -> Void
     let onRematch: (Match) -> Void
 
+    private let ambiance = MenuAmbianceScene(size: CGSize(width: 360, height: 760))
+
     var body: some View {
         ZStack {
             ZapTheme.background.ignoresSafeArea()
+            SpriteView(scene: ambiance, options: [.allowsTransparency])
+                .ignoresSafeArea().allowsHitTesting(false)
             switch state {
             case .newChallenge: newChallenge
             case .takeTurn(let m, let slot): takeTurn(m, slot)
