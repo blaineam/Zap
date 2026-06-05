@@ -50,11 +50,18 @@ public struct QuestionBank: Sendable, Equatable {
     public func matchQuestions(categoryID: String, seed: UInt64, count: Int) -> [Question] {
         let ordered = questionOrder(categoryID: categoryID, seed: seed)
         guard !ordered.isEmpty else { return [] }
-        if ordered.count >= count { return Array(ordered.prefix(count)) }
+        // Shuffle each question's ANSWERS deterministically too, so the correct
+        // option isn't stuck in a predictable slot (some packs were authored
+        // correct-answer-first). The per-question seed mixes the match seed with
+        // the question id, so both players in a match agree on the order.
+        func withShuffledAnswers(_ q: Question) -> Question {
+            q.shufflingAnswers(seed: seed ^ q.id.stableSeed64)
+        }
+        if ordered.count >= count { return ordered.prefix(count).map(withShuffledAnswers) }
         var result: [Question] = []
         var i = 0
         while result.count < count {
-            result.append(ordered[i % ordered.count])
+            result.append(withShuffledAnswers(ordered[i % ordered.count]))
             i += 1
         }
         return result

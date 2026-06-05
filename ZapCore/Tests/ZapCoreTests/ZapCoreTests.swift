@@ -242,6 +242,21 @@ final class ZapCoreTests: XCTestCase {
         XCTAssertEqual(stats.matchesPlayed, 1)
     }
 
+    func testAnswerShuffleIsDeterministicAndVaried() {
+        let q = Question(id: UUID(uuidString: "11111111-1111-1111-1111-111111111111")!,
+                         categoryID: "bible", prompt: "?", answers: ["A", "B", "C", "D"], correctIndex: 0)
+        // Deterministic: same seed → same result.
+        XCTAssertEqual(q.shufflingAnswers(seed: 0xABC).answers, q.shufflingAnswers(seed: 0xABC).answers)
+        // The correct answer is preserved (just relocated).
+        let s = q.shufflingAnswers(seed: 0xABC)
+        XCTAssertEqual(s.answers[s.correctIndex], "A")
+        XCTAssertEqual(Set(s.answers), Set(["A", "B", "C", "D"]))
+        // Across many seeds the correct answer lands in varied slots (not always 0).
+        var slots = Set<Int>()
+        for seed in UInt64(1)...60 { slots.insert(q.shufflingAnswers(seed: seed).correctIndex) }
+        XCTAssertGreaterThan(slots.count, 1, "correct answer should not be stuck in one slot")
+    }
+
     func testIncrementalPercent() {
         var stats = StatsSnapshot()
         stats.wins = 5

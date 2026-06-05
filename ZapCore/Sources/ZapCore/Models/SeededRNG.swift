@@ -16,6 +16,19 @@ public struct SeededRNG: RandomNumberGenerator {
     }
 }
 
+public extension UUID {
+    /// A deterministic 64-bit value derived from the UUID's bytes (FNV-1a).
+    /// Unlike `hashValue` (randomized per process), this is stable across
+    /// devices, so two clients can derive the same per-question randomness.
+    var stableSeed64: UInt64 {
+        let b = uuid
+        let bytes = [b.0, b.1, b.2, b.3, b.4, b.5, b.6, b.7, b.8, b.9, b.10, b.11, b.12, b.13, b.14, b.15]
+        var h: UInt64 = 0xcbf2_9ce4_8422_2325            // FNV-1a 64-bit offset basis
+        for byte in bytes { h = (h ^ UInt64(byte)) &* 0x0000_0100_0000_01b3 }
+        return h
+    }
+}
+
 public extension Array {
     /// Deterministic Fisher–Yates shuffle driven by a `SeededRNG`. Same seed
     /// + same input order → same output order, on any device. Used to order

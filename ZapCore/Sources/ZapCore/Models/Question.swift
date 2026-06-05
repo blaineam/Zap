@@ -39,6 +39,22 @@ public struct Question: Codable, Sendable, Equatable, Identifiable, Hashable {
     }
 
     public var correctAnswer: String { answers[correctIndex] }
+
+    /// A copy with the answers shuffled deterministically by `seed`, with
+    /// `correctIndex` remapped to the correct answer's new slot. Same seed →
+    /// same order on every device (fair in versus play), but the correct answer
+    /// no longer sits in a predictable position regardless of how the pack was
+    /// authored (e.g. correct-answer-first). Shuffles index positions so
+    /// duplicate answer strings can't be mis-mapped.
+    public func shufflingAnswers(seed: UInt64) -> Question {
+        guard answers.count > 1 else { return self }
+        var rng = SeededRNG(seed: seed)
+        let order = Array(answers.indices).seededShuffled(using: &rng)   // permutation
+        let newAnswers = order.map { answers[$0] }
+        let newCorrect = order.firstIndex(of: correctIndex) ?? 0
+        return Question(id: id, categoryID: categoryID, prompt: prompt,
+                        answers: newAnswers, correctIndex: newCorrect, difficulty: difficulty)
+    }
 }
 
 /// One category's worth of questions plus its pack version. The version is
