@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "questions": [
+    { "prompt": "How many rings are on the Olympic flag?", "answers": ["Five", "Four", "Six", "Three"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What color is vermilion a shade of?", "answers": ["Red", "Blue", "Green", "Yellow"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Where in your body is your patella?", "answers": ["Knee", "Elbow", "Shoulder", "Wrist"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What would you do with a yashmak?", "answers": ["Wear it", "Eat it", "Play it", "Drive it"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "How many sides does a heptagon have?", "answers": ["Seven", "Six", "Eight", "Nine"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What is the most abundant gas in Earth's atmosphere?", "answers": ["Nitrogen", "Oxygen", "Carbon dioxide", "Argon"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which language has the most native speakers worldwide?", "answers": ["Mandarin Chinese", "English", "Spanish", "Hindi"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "What is the standard unit of electrical resistance?", "answers": ["Ohm", "Volt", "Watt", "Ampere"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "How many minutes are in a full day?", "answers": ["1440", "1240", "960", "2400"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "What is the largest internal organ in the human body?", "answers": ["Liver", "Brain", "Lungs", "Stomach"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which metal is liquid at room temperature?", "answers": ["Mercury", "Lead", "Tin", "Zinc"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What is the only letter not in any U.S. state name?", "answers": ["Q", "Z", "X", "J"], "correct": 0, "difficulty": "hard" }
+  ]
+}

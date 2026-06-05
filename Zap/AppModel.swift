@@ -1,0 +1,75 @@
+import SwiftUI
+import ZapCore
+
+/// Root app state: the question bank (bundled + OTA), Game Center, and the
+/// current navigation route. Held as a `@StateObject` at the app root and
+/// passed down via `.environmentObject`.
+@MainActor
+final class AppModel: ObservableObject {
+    @Published var bank = QuestionBank(packs: [])
+    @Published var contentReady = false
+    @Published var route: Route = .menu
+
+    let store: ContentStore
+    let gameCenter = GameCenterManager()
+
+    enum Route: Equatable {
+        case menu
+        case category(GameMode)
+        case game(GameConfig)
+        case online
+    }
+
+    init() {
+        // App-bundle fallback packs live alongside the executable (the build
+        // flattens Zap/Resources/content/*.json into the bundle). ContentStore
+        // skips any non-pack JSON, so scanning the bundle root is safe.
+        let bundled = Bundle.main.resourceURL
+        let manifest = URL(string: "https://wemiller.com/zap-content/manifest.json")
+        store = ContentStore(config: .init(manifestURL: manifest, bundledPacksDirectory: bundled))
+    }
+
+    /// Load offline immediately so the user can play within a frame, then kick
+    /// off the OTA refresh in the background and swap the bank in when newer
+    /// content arrives.
+    func bootstrap() async {
+        bank = await store.loadOfflineBank()
+        contentReady = !bank.isEmpty
+        applyLaunchSceneIfNeeded()
+        let refreshed = await store.refresh()
+        if refreshed.categories.count >= bank.categories.count {
+            bank = refreshed
+        }
+    }
+
+    /// Capture-script hook: `-zapScene <name>` deep-links into a fixed screen
+    /// with deterministic content for App Store screenshots. Called AFTER the
+    /// bank loads so the game scene has categories to work with.
+    func applyLaunchSceneIfNeeded() {
+        guard let scene = UserDefaults.standard.string(forKey: "zapScene") else { return }
+        switch scene {
+        case "menu": route = .menu
+        case "category": route = .category(.solo)
+        case "game":
+            if let first = bank.categories.first {
+                route = .game(GameConfig(categoryID: first.id, mode: .solo, seed: 0xCAFE))
+            }
+        case "online": route = .online
+        default: break
+        }
+    }
+}
+
+/// How a local match is played. Online + iMessage are handled separately.
+enum GameMode: String, Equatable {
+    case solo
+    case passAndPlay
+}
+
+/// Everything needed to start a local match.
+struct GameConfig: Equatable {
+    var categoryID: String
+    var mode: GameMode
+    var totalRounds: Int = 7
+    var seed: UInt64 = .random(in: .min ... .max)
+}

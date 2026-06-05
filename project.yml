@@ -1,0 +1,123 @@
+name: Zap
+options:
+  bundleIdPrefix: com.blainemiller
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+  xcodeVersion: "17.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: "8ZVSPZYSVF"
+    CODE_SIGN_STYLE: Automatic
+    # Treat warnings as errors so they don't slip back in. Covers Swift
+    # warnings, Clang warnings, and the strict-concurrency analysis.
+    SWIFT_TREAT_WARNINGS_AS_ERRORS: YES
+    GCC_TREAT_WARNINGS_AS_ERRORS: YES
+
+packages:
+  ZapCore:
+    path: ZapCore
+
+targets:
+  Zap:
+    type: application
+    platform: iOS
+    sources:
+      - path: Zap
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap
+        INFOPLIST_FILE: Zap/Info.plist
+        # Game Center capability — without an entitlements file the auth
+        # handler silently never prompts the user.
+        CODE_SIGN_ENTITLEMENTS: Zap/Zap.entitlements
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ENABLE_PREVIEWS: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: NO
+    dependencies:
+      - package: ZapCore
+        product: ZapCore
+      - target: ZapMessages
+    # Strip Finder xattrs (com.apple.provenance) from the built .app right
+    # before codesign. iCloud / Documents tag every file with provenance
+    # which codesign refuses to sign. This phase runs as the last build step
+    # before the implicit CodeSign step.
+    postCompileScripts:
+      - name: Strip xattrs (codesign workaround)
+        outputFiles:
+          - $(DERIVED_FILE_DIR)/strip-xattrs.stamp
+        script: |
+          find "$CODESIGNING_FOLDER_PATH" -exec xattr -c {} + 2>/dev/null
+          mkdir -p "$DERIVED_FILE_DIR"
+          touch "$DERIVED_FILE_DIR/strip-xattrs.stamp"
+          true
+
+  ZapMessages:
+    type: app-extension.messages
+    platform: iOS
+    sources:
+      - path: ZapMessages
+      # Pull in the App Group bridge + payload codec so the extension can
+      # read/write match state shared with the host app.
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap.messages
+        INFOPLIST_FILE: ZapMessages/Info.plist
+        CODE_SIGN_ENTITLEMENTS: ZapMessages/ZapMessages.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: iMessage App Icon
+    dependencies:
+      - package: ZapCore
+        product: ZapCore
+    postCompileScripts:
+      - name: Strip xattrs (codesign workaround)
+        outputFiles:
+          - $(DERIVED_FILE_DIR)/strip-xattrs.stamp
+        script: |
+          find "$CODESIGNING_FOLDER_PATH" -exec xattr -c {} + 2>/dev/null
+          mkdir -p "$DERIVED_FILE_DIR"
+          touch "$DERIVED_FILE_DIR/strip-xattrs.stamp"
+          true
+
+  # UI test target that drives the app (and the Messages app) to capture
+  # App Store screenshots. Each scene is selected by a launch argument /
+  # default the capture script sets per run.
+  ZapScreenshotUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: ZapScreenshotUITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap.ScreenshotUITests
+        TEST_TARGET_NAME: Zap
+    dependencies:
+      - target: Zap
+
+schemes:
+  Zap:
+    build:
+      targets:
+        Zap: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - ZapScreenshotUITests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

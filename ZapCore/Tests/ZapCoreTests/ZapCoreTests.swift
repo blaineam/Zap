@@ -1,0 +1,172 @@
+import XCTest
+@testable import ZapCore
+
+final class ZapCoreTests: XCTestCase {
+
+    // MARK: - Seed determinism
+
+    func testSeededShuffleIsDeterministic() {
+        let input = Array(0..<50)
+        var a = SeededRNG(seed: 0xDA9_CAFE)
+        var b = SeededRNG(seed: 0xDA9_CAFE)
+        XCTAssertEqual(input.seededShuffled(using: &a), input.seededShuffled(using: &b))
+    }
+
+    func testDifferentSeedsDiverge() {
+        let input = Array(0..<50)
+        var a = SeededRNG(seed: 1)
+        var b = SeededRNG(seed: 2)
+        XCTAssertNotEqual(input.seededShuffled(using: &a), input.seededShuffled(using: &b))
+    }
+
+    func testQuestionOrderIsIdenticalForSameSeed() {
+        let bank = makeBank()
+        let cat = bank.categories.first!.id
+        let seed: UInt64 = 0xC0FFEE
+        let orderA = bank.questionOrder(categoryID: cat, seed: seed).map(\.id)
+        let orderB = bank.questionOrder(categoryID: cat, seed: seed).map(\.id)
+        XCTAssertEqual(orderA, orderB, "Same category + seed must yield identical order on both clients")
+        XCTAssertFalse(orderA.isEmpty)
+    }
+
+    func testMatchQuestionsWrapWhenPackTooSmall() {
+        let bank = makeBank()
+        let cat = bank.categories.first!.id
+        let qs = bank.matchQuestions(categoryID: cat, seed: 7, count: 100)
+        XCTAssertEqual(qs.count, 100, "Should wrap to fill the requested count even from a small pack")
+    }
+
+    // MARK: - Scoring
+
+    func testCorrectInstantAnswerGetsFullBonus() {
+        let pts = Scoring.points(correct: true, difficulty: .easy, secondsTaken: 0)
+        XCTAssertEqual(pts, Difficulty.easy.basePoints + Scoring.maxSpeedBonus)
+    }
+
+    func testCorrectAtBuzzerGetsNoBonus() {
+        let pts = Scoring.points(correct: true, difficulty: .hard, secondsTaken: Scoring.answerWindowSeconds)
+        XCTAssertEqual(pts, Difficulty.hard.basePoints)
+    }
+
+    func testWrongAnswerScoresZero() {
+        XCTAssertEqual(Scoring.points(correct: false, difficulty: .hard, secondsTaken: 0), 0)
+    }
+
+    // MARK: - Match flow
+
+    func testMatchAlternatesAndResolvesWinner() {
+        var match = Match(
+            categoryID: "general",
+            totalRounds: 2,
+            player1: Player(id: "p1", displayName: "P1"),
+            player2: Player(id: "p2", displayName: "P2"),
+            rangeSeed: 42
+        )
+        XCTAssertEqual(match.currentResponder, .one)
+        // P1 answers both correct fast, P2 answers both wrong.
+        match.recordAnswer(answer(correct: true, pts: 200), by: .one)
+        XCTAssertEqual(match.currentResponder, .two)
+        match.recordAnswer(answer(correct: false, pts: 0), by: .two)
+        XCTAssertEqual(match.currentResponder, .one)
+        match.recordAnswer(answer(correct: true, pts: 180), by: .one)
+        XCTAssertEqual(match.currentResponder, .two)
+        XCTAssertFalse(match.isComplete)
+        match.recordAnswer(answer(correct: false, pts: 0), by: .two)
+        XCTAssertTrue(match.isComplete)
+        XCTAssertEqual(match.outcome, .player1Won)
+        XCTAssertEqual(match.score(for: .one), 380)
+        XCTAssertEqual(match.score(for: .two), 0)
+    }
+
+    func testTieResolves() {
+        var match = Match(categoryID: "general", totalRounds: 1,
+                          player1: Player(id: "p1", displayName: "P1"),
+                          player2: Player(id: "p2", displayName: "P2"))
+        match.recordAnswer(answer(correct: true, pts: 100), by: .one)
+        match.recordAnswer(answer(correct: true, pts: 100), by: .two)
+        XCTAssertEqual(match.outcome, .tied)
+    }
+
+    func testLocalTurnOwnership() {
+        let match = Match(categoryID: "general", totalRounds: 3,
+                          player1: Player(id: "alice", displayName: "Alice"),
+                          player2: Player(id: "bob", displayName: "Bob"))
+        XCTAssertTrue(match.isLocalTurn(localPlayerId: "alice"))
+        XCTAssertFalse(match.isLocalTurn(localPlayerId: "bob"))
+        // Pass-and-play (unknown id) always controls locally.
+        XCTAssertTrue(match.isLocalTurn(localPlayerId: "someone-else"))
+    }
+
+    func testTotalAnswersCounter() {
+        var match = Match(categoryID: "general", totalRounds: 3,
+                          player1: Player(id: "p1", displayName: "P1"),
+                          player2: Player(id: "p2", displayName: "P2"))
+        XCTAssertEqual(match.totalAnswers, 0)
+        match.recordAnswer(answer(correct: true, pts: 100), by: .one)
+        XCTAssertEqual(match.totalAnswers, 1)
+    }
+
+    // MARK: - Codable round-trips
+
+    func testMatchRoundTrips() throws {
+        var match = Match(categoryID: "science", totalRounds: 5,
+                          player1: Player(id: "p1", displayName: "P1"),
+                          player2: Player(id: "p2", displayName: "P2"),
+                          rangeSeed: 99, iMessageOriginatorId: "origin-uuid")
+        match.recordAnswer(answer(correct: true, pts: 150), by: .one)
+        let data = try JSONEncoder().encode(match)
+        let decoded = try JSONDecoder().decode(Match.self, from: data)
+        XCTAssertEqual(match, decoded)
+        XCTAssertEqual(decoded.iMessageOriginatorId, "origin-uuid")
+    }
+
+    func testManifestDecodes() throws {
+        let json = """
+        {"version":3,"generatedAt":"2026-06-04T00:00:00Z","packs":[
+          {"categoryID":"general","version":2,"url":"general.pack.json","sha256":"abc","questionCount":12}
+        ]}
+        """.data(using: .utf8)!
+        let manifest = try JSONDecoder().decode(ContentManifest.self, from: json)
+        XCTAssertEqual(manifest.version, 3)
+        XCTAssertEqual(manifest.packs.first?.categoryID, "general")
+        XCTAssertEqual(manifest.packs.first?.version, 2)
+    }
+
+    // MARK: - Bundled content
+
+    func testBundledPacksLoad() async {
+        let store = ContentStore(config: .init(manifestURL: nil, bundledPacksDirectory: nil))
+        let bank = await store.loadOfflineBank()
+        XCTAssertFalse(bank.isEmpty, "ZapCore should ship a bundled content snapshot")
+        XCTAssertGreaterThanOrEqual(bank.categories.count, 1)
+        for cat in bank.categories {
+            XCTAssertFalse(bank.questions(in: cat.id).isEmpty, "\(cat.id) should have questions")
+        }
+    }
+
+    func testHigherVersionPackWinsOnMerge() {
+        let cat = TriviaCategory(id: "x", title: "X", symbol: "star", accentHex: "FFF")
+        let q1 = Question(categoryID: "x", prompt: "old", answers: ["a", "b"], correctIndex: 0)
+        let q2 = Question(categoryID: "x", prompt: "new", answers: ["a", "b"], correctIndex: 0)
+        let bank = QuestionBank(packs: [
+            QuestionPack(category: cat, version: 1, questions: [q1]),
+            QuestionPack(category: cat, version: 2, questions: [q2]),
+        ])
+        XCTAssertEqual(bank.questions(in: "x").first?.prompt, "new")
+    }
+
+    // MARK: - Helpers
+
+    private func answer(correct: Bool, pts: Int) -> AnsweredQuestion {
+        AnsweredQuestion(questionID: UUID(), roundIndex: 0, chosenIndex: correct ? 0 : 1,
+                         correct: correct, secondsTaken: 1.0, pointsAwarded: pts)
+    }
+
+    private func makeBank() -> QuestionBank {
+        let cat = TriviaCategory(id: "general", title: "General", symbol: "lightbulb", accentHex: "FFD400")
+        let qs = (0..<8).map {
+            Question(categoryID: "general", prompt: "Q\($0)", answers: ["a", "b", "c", "d"], correctIndex: 0)
+        }
+        return QuestionBank(packs: [QuestionPack(category: cat, version: 1, questions: qs)])
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "questions": [
+    { "prompt": "Who was the first man in space?", "answers": ["Yuri Gagarin", "Neil Armstrong", "Buzz Aldrin", "John Glenn"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "King Zog ruled which country?", "answers": ["Albania", "Bulgaria", "Romania", "Serbia"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "In which year did World War II end?", "answers": ["1945", "1939", "1918", "1950"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Who was the first President of the United States?", "answers": ["George Washington", "Thomas Jefferson", "John Adams", "Abraham Lincoln"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "The ancient city of Rome was built on how many hills?", "answers": ["Seven", "Five", "Three", "Nine"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which empire was ruled by Genghis Khan?", "answers": ["Mongol Empire", "Ottoman Empire", "Roman Empire", "Persian Empire"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What wall fell in 1989?", "answers": ["Berlin Wall", "Great Wall", "Hadrian's Wall", "Western Wall"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Who wrote the Declaration of Independence's first draft?", "answers": ["Thomas Jefferson", "Benjamin Franklin", "John Hancock", "James Madison"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which ship sank on its maiden voyage in 1912?", "answers": ["Titanic", "Lusitania", "Britannic", "Queen Mary"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "The Hundred Years' War was fought between England and which country?", "answers": ["France", "Spain", "Germany", "Italy"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Who was the Egyptian queen famously linked to Caesar and Antony?", "answers": ["Cleopatra", "Nefertiti", "Hatshepsut", "Isis"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "In what year did the Apollo 11 Moon landing occur?", "answers": ["1969", "1972", "1965", "1971"], "correct": 0, "difficulty": "easy" }
+  ]
+}

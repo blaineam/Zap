@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "questions": [
+    { "prompt": "What is the capital of Australia?", "answers": ["Canberra", "Sydney", "Melbourne", "Perth"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which is the longest river in the world?", "answers": ["Nile", "Amazon", "Yangtze", "Mississippi"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Mount Everest sits on the border of Nepal and which country?", "answers": ["China", "India", "Bhutan", "Pakistan"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "What is the largest country by land area?", "answers": ["Russia", "Canada", "China", "United States"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which desert is the largest hot desert on Earth?", "answers": ["Sahara", "Gobi", "Kalahari", "Mojave"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "The Great Barrier Reef lies off the coast of which country?", "answers": ["Australia", "Brazil", "Mexico", "Indonesia"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What is the smallest country in the world?", "answers": ["Vatican City", "Monaco", "Nauru", "San Marino"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which continent is the driest on Earth?", "answers": ["Antarctica", "Africa", "Australia", "Asia"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "Where can you find the London Bridge built in 1831 today?", "answers": ["Arizona, USA", "London, England", "Sydney, Australia", "Paris, France"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "Which country has the most natural lakes?", "answers": ["Canada", "Russia", "Finland", "United States"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "What line divides Earth into Northern and Southern hemispheres?", "answers": ["Equator", "Prime Meridian", "Tropic of Cancer", "Arctic Circle"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which ocean is the largest?", "answers": ["Pacific", "Atlantic", "Indian", "Arctic"], "correct": 0, "difficulty": "easy" }
+  ]
+}

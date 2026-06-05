@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "questions": [
+    { "prompt": "Which was the most successful Grand National racehorse?", "answers": ["Red Rum", "Seabiscuit", "Secretariat", "Aldaniti"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "How many players are on a soccer team on the field?", "answers": ["Eleven", "Ten", "Nine", "Twelve"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "In which sport would you perform a slam dunk?", "answers": ["Basketball", "Volleyball", "Tennis", "Hockey"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "How often are the Summer Olympic Games held?", "answers": ["Every 4 years", "Every 2 years", "Every 3 years", "Every 5 years"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What sport is associated with Wimbledon?", "answers": ["Tennis", "Golf", "Cricket", "Rugby"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "How many points is a touchdown worth in American football?", "answers": ["Six", "Seven", "Three", "Five"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which country has won the most FIFA World Cups?", "answers": ["Brazil", "Germany", "Italy", "Argentina"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "In golf, what is one stroke under par called?", "answers": ["Birdie", "Eagle", "Bogey", "Par"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "How many rings are used in Olympic boxing scoring? (number of judges)", "answers": ["Five", "Three", "Seven", "Two"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "What is the maximum break in snooker?", "answers": ["147", "155", "100", "180"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "Which sport uses a shuttlecock?", "answers": ["Badminton", "Squash", "Table tennis", "Lacrosse"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "How many bases are there on a baseball diamond?", "answers": ["Four", "Three", "Five", "Two"], "correct": 0, "difficulty": "easy" }
+  ]
+}

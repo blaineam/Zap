@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Game Center turn-based multiplayer + leaderboards. -->
+    <key>com.apple.developer.game-center</key>
+    <true/>
+    <!-- App Group lets the host app and the ZapMessages extension share the
+         pending-turn payload + anti-tamper match snapshots via a common
+         UserDefaults suite. Register group.com.blainemiller.zap on
+         developer.apple.com and re-issue the provisioning profiles before
+         the first signed build, or temporarily remove this block to sign
+         with cached development profiles. -->
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>group.com.blainemiller.zap</string>
+    </array>
+</dict>
+</plist>

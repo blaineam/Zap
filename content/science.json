@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "questions": [
+    { "prompt": "What is the chemical symbol for gold?", "answers": ["Au", "Ag", "Gd", "Go"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "How many bones are in the adult human body?", "answers": ["206", "201", "230", "187"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "What planet is known as the Red Planet?", "answers": ["Mars", "Venus", "Jupiter", "Mercury"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What gas do plants primarily absorb for photosynthesis?", "answers": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What is the powerhouse of the cell?", "answers": ["Mitochondria", "Nucleus", "Ribosome", "Golgi body"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What is the speed of light in a vacuum, approximately?", "answers": ["300,000 km/s", "150,000 km/s", "1,080 km/s", "30,000 km/s"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which element has the atomic number 1?", "answers": ["Hydrogen", "Helium", "Oxygen", "Carbon"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What force keeps planets in orbit around the Sun?", "answers": ["Gravity", "Magnetism", "Friction", "Tension"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What is the hardest known natural material?", "answers": ["Diamond", "Quartz", "Titanium", "Granite"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "What blood type is the universal donor?", "answers": ["O negative", "AB positive", "A positive", "B negative"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which scientist proposed the three laws of motion?", "answers": ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Nikola Tesla"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What part of the atom carries a negative charge?", "answers": ["Electron", "Proton", "Neutron", "Nucleus"], "correct": 0, "difficulty": "easy" }
+  ]
+}

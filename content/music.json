@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "questions": [
+    { "prompt": "Carl and the Passions changed their band name to what?", "answers": ["Beach Boys", "Beatles", "Rolling Stones", "The Who"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "Whose band was The Quarrymen?", "answers": ["John Lennon", "Mick Jagger", "Elvis Presley", "Bob Dylan"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "How many strings does a standard guitar have?", "answers": ["Six", "Four", "Five", "Seven"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which artist is known as the 'King of Pop'?", "answers": ["Michael Jackson", "Elvis Presley", "Prince", "Freddie Mercury"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What instrument did Louis Armstrong famously play?", "answers": ["Trumpet", "Saxophone", "Piano", "Clarinet"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which band released the album 'The Dark Side of the Moon'?", "answers": ["Pink Floyd", "Led Zeppelin", "The Doors", "Queen"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "How many keys are on a standard full-size piano?", "answers": ["88", "76", "61", "92"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Who is the lead singer of the band Queen?", "answers": ["Freddie Mercury", "Brian May", "Roger Taylor", "John Deacon"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which classical composer became deaf later in life?", "answers": ["Ludwig van Beethoven", "Wolfgang Mozart", "Johann Bach", "Frederic Chopin"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "What does the musical term 'forte' mean?", "answers": ["Loud", "Soft", "Fast", "Slow"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which singer released the album '21' in 2011?", "answers": ["Adele", "Taylor Swift", "Beyoncé", "Lady Gaga"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "How many lines are in a musical staff?", "answers": ["Five", "Four", "Six", "Seven"], "correct": 0, "difficulty": "medium" }
+  ]
+}

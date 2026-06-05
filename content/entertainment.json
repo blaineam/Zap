@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "questions": [
+    { "prompt": "On television, what kind of animal was Flipper?", "answers": ["Dolphin", "Whale", "Shark", "Seal"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which film features a character named Forrest Gump?", "answers": ["Forrest Gump", "Cast Away", "The Green Mile", "Big"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Who directed the movie 'Jaws'?", "answers": ["Steven Spielberg", "George Lucas", "Martin Scorsese", "Ridley Scott"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "What is the highest-grossing film franchise of all time?", "answers": ["Marvel Cinematic Universe", "Star Wars", "Harry Potter", "James Bond"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "In 'The Wizard of Oz', what color is the brick road?", "answers": ["Yellow", "Red", "Green", "Gold"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which TV series is set in the fictional town of Hawkins, Indiana?", "answers": ["Stranger Things", "Riverdale", "Twin Peaks", "Dark"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Who played the character Jack Sparrow?", "answers": ["Johnny Depp", "Orlando Bloom", "Brad Pitt", "Russell Crowe"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What animated studio created 'Toy Story'?", "answers": ["Pixar", "DreamWorks", "Studio Ghibli", "Blue Sky"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which actor starred as the Six Million Dollar Man?", "answers": ["Lee Majors", "David Hasselhoff", "Burt Reynolds", "Tom Selleck"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "What is the name of the coffee shop in the sitcom 'Friends'?", "answers": ["Central Perk", "The Grind", "Cafe Nervosa", "Luke's Diner"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which movie won the first Academy Award for Best Picture?", "answers": ["Wings", "Gone with the Wind", "Ben-Hur", "Casablanca"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "What superhero is also known as the Caped Crusader?", "answers": ["Batman", "Superman", "Spider-Man", "Iron Man"], "correct": 0, "difficulty": "easy" }
+  ]
+}

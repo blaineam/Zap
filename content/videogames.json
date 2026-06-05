@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "questions": [
+    { "prompt": "What is the name of the plumber in Nintendo's most famous franchise?", "answers": ["Mario", "Luigi", "Wario", "Toad"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "In which game series would you collect Pokémon?", "answers": ["Pokémon", "Digimon", "Yo-kai Watch", "Monster Rancher"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What block-building sandbox game was created by Markus Persson?", "answers": ["Minecraft", "Terraria", "Roblox", "Lego Worlds"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "What is the best-selling video game console of all time?", "answers": ["PlayStation 2", "Nintendo Switch", "Game Boy", "Xbox 360"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "Which company developed the game 'Halo'?", "answers": ["Bungie", "Infinity Ward", "Valve", "Epic Games"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "What is the name of the hero in 'The Legend of Zelda'?", "answers": ["Link", "Zelda", "Ganon", "Navi"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "In 'Pac-Man', what do the ghosts turn into when you eat a power pellet?", "answers": ["Vulnerable blue ghosts", "Cherries", "Walls", "Extra lives"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "Which game popularized the battle royale genre in 2017?", "answers": ["PUBG", "Fortnite", "Apex Legends", "Call of Duty"], "correct": 0, "difficulty": "medium" },
+    { "prompt": "What is the highest rank in the original 'Tetris'?", "answers": ["Level reached by clearing lines", "King", "Grandmaster", "Champion"], "correct": 0, "difficulty": "hard" },
+    { "prompt": "What does 'RPG' stand for in gaming?", "answers": ["Role-Playing Game", "Rapid Play Gaming", "Random Player Generator", "Real Player Group"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "Which blue hedgehog is a SEGA mascot?", "answers": ["Sonic", "Knuckles", "Tails", "Shadow"], "correct": 0, "difficulty": "easy" },
+    { "prompt": "In 'Among Us', what is the antagonist role called?", "answers": ["Impostor", "Traitor", "Saboteur", "Ghost"], "correct": 0, "difficulty": "easy" }
+  ]
+}

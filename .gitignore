@@ -1,0 +1,29 @@
+## XcodeGen output (source of truth is project.yml)
+*.xcodeproj/
+*.xcworkspace/
+
+## Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+## Swift
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+## macOS
+.DS_Store
+
+## CI artifacts
+*.ipa
+*.xcarchive
+.build-screenshots-*/
+
+## Content drafts (raw OpenTDB pulls — only curated packs are committed)
+content/_drafts/
+
+## Node
+node_modules/

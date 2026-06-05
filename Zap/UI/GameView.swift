@@ -1,0 +1,209 @@
+import SwiftUI
+import ZapCore
+
+struct GameView: View {
+    @EnvironmentObject private var model: AppModel
+    @EnvironmentObject private var sound: SoundManager
+    @StateObject private var vm: GameViewModel
+
+    init(config: GameConfig, bank: QuestionBank) {
+        // Build the session synchronously from the bank RootView passes in
+        // (we can't read @EnvironmentObject in init).
+        _vm = StateObject(wrappedValue: GameViewModel(config: config, bank: bank))
+    }
+
+    var body: some View {
+        ZStack {
+            content
+            ZapEffectsView(controller: vm.effects)
+        }
+        .navigationBarBackButtonHidden(true)
+    }
+
+    @ViewBuilder private var content: some View {
+        switch vm.phase {
+        case .finished:
+            ResultsView(match: vm.match, category: model.bank.category(vm.config.categoryID),
+                        onAgain: { restart() }, onMenu: { model.route = .menu })
+        case .handoff(let nextName):
+            HandoffView(nextName: nextName, color: vm.responderColor) { vm.continueAfterHandoff() }
+        default:
+            playfield
+        }
+    }
+
+    private var playfield: some View {
+        VStack(spacing: 18) {
+            topBar
+            scoreboard
+            Spacer(minLength: 0)
+            questionCard
+            Spacer(minLength: 0)
+            answers
+        }
+        .padding(.horizontal, 20)
+        .padding(.vertical, 12)
+    }
+
+    // MARK: - Top bar (round + timer ring + quit)
+
+    private var topBar: some View {
+        HStack {
+            Button { sound.tap(); model.route = .menu } label: {
+                Image(systemName: "xmark").font(.headline.weight(.bold))
+                    .foregroundStyle(ZapTheme.inkDim).padding(8)
+            }
+            Spacer()
+            Text("Round \(vm.roundNumber) / \(vm.config.totalRounds)")
+                .font(.system(size: 15, weight: .bold, design: .rounded))
+                .foregroundStyle(ZapTheme.ink)
+            Spacer()
+            timerRing
+        }
+    }
+
+    private var timerRing: some View {
+        let frac = vm.timeRemaining / Scoring.answerWindowSeconds
+        let urgent = vm.timeRemaining <= 4
+        return ZStack {
+            Circle().stroke(Color.white.opacity(0.12), lineWidth: 4)
+            Circle()
+                .trim(from: 0, to: frac)
+                .stroke(urgent ? ZapTheme.wrong : ZapTheme.voltYellow,
+                        style: StrokeStyle(lineWidth: 4, lineCap: .round))
+                .rotationEffect(.degrees(-90))
+                .animation(.linear(duration: 0.05), value: vm.timeRemaining)
+            Text("\(Int(ceil(vm.timeRemaining)))")
+                .font(.system(size: 14, weight: .heavy, design: .rounded))
+                .foregroundStyle(urgent ? ZapTheme.wrong : ZapTheme.ink)
+        }
+        .frame(width: 38, height: 38)
+    }
+
+    // MARK: - Scoreboard
+
+    private var scoreboard: some View {
+        HStack(spacing: 12) {
+            scoreChip(slot: .one)
+            if vm.config.mode == .passAndPlay { scoreChip(slot: .two) }
+        }
+    }
+
+    private func scoreChip(slot: PlayerSlot) -> some View {
+        let player = vm.match.player(at: slot)
+        let active = vm.responderSlot == slot
+        let color = Color(hex: player.colorHex)
+        return HStack(spacing: 8) {
+            Image(systemName: player.avatarSymbol).foregroundStyle(color)
+            VStack(alignment: .leading, spacing: 0) {
+                Text(player.displayName).font(.caption.weight(.bold)).foregroundStyle(ZapTheme.ink)
+                Text("\(vm.match.score(for: slot))").font(.system(size: 17, weight: .heavy, design: .rounded))
+                    .foregroundStyle(color)
+            }
+        }
+        .padding(.horizontal, 14).padding(.vertical, 8)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(
+            RoundedRectangle(cornerRadius: 14, style: .continuous)
+                .fill(Color.white.opacity(active ? 0.12 : 0.05))
+                .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(color.opacity(active ? 0.8 : 0), lineWidth: 2))
+        )
+    }
+
+    // MARK: - Question
+
+    private var questionCard: some View {
+        Text(vm.currentQuestion?.prompt ?? "")
+            .font(.system(size: 24, weight: .heavy, design: .rounded))
+            .foregroundStyle(ZapTheme.ink)
+            .multilineTextAlignment(.center)
+            .minimumScaleFactor(0.6)
+            .padding(22)
+            .frame(maxWidth: .infinity)
+            .background(
+                RoundedRectangle(cornerRadius: 24, style: .continuous)
+                    .fill(Color.white.opacity(0.06))
+                    .overlay(RoundedRectangle(cornerRadius: 24).strokeBorder(ZapTheme.voltBlue.opacity(0.35), lineWidth: 1.5))
+            )
+    }
+
+    // MARK: - Answers
+
+    private var answers: some View {
+        VStack(spacing: 12) {
+            ForEach(Array((vm.currentQuestion?.answers ?? []).enumerated()), id: \.offset) { index, text in
+                answerTile(index: index, text: text)
+            }
+        }
+    }
+
+    private func answerTile(index: Int, text: String) -> some View {
+        let revealing = isRevealing
+        let correctIndex = vm.currentQuestion?.correctIndex
+        let isCorrect = revealing && index == correctIndex
+        let isWrongPick = revealing && index == vm.selectedIndex && index != correctIndex
+        let fill: Color = isCorrect ? ZapTheme.correct.opacity(0.85)
+            : isWrongPick ? ZapTheme.wrong.opacity(0.85)
+            : Color.white.opacity(0.07)
+        return Button {
+            vm.answer(index: index)
+        } label: {
+            HStack {
+                Text(text)
+                    .font(.system(size: 17, weight: .semibold, design: .rounded))
+                    .foregroundStyle(ZapTheme.ink)
+                    .multilineTextAlignment(.leading)
+                Spacer()
+                if isCorrect { Image(systemName: "bolt.fill").foregroundStyle(.white) }
+                if isWrongPick { Image(systemName: "xmark").foregroundStyle(.white) }
+            }
+            .padding(.horizontal, 18).padding(.vertical, 16)
+            .frame(maxWidth: .infinity)
+            .background(
+                RoundedRectangle(cornerRadius: 16, style: .continuous)
+                    .fill(fill)
+                    .overlay(RoundedRectangle(cornerRadius: 16).strokeBorder(Color.white.opacity(0.12), lineWidth: 1))
+            )
+        }
+        .buttonStyle(.plain)
+        .disabled(revealing)
+        .scaleEffect(isCorrect ? 1.03 : 1)
+        .animation(.spring(response: 0.3, dampingFraction: 0.6), value: revealing)
+    }
+
+    private var isRevealing: Bool {
+        if case .revealing = vm.phase { return true }
+        return false
+    }
+
+    // MARK: - Actions
+
+    private func restart() {
+        model.route = .game(GameConfig(categoryID: vm.config.categoryID, mode: vm.config.mode))
+    }
+}
+
+/// Pass-and-play privacy screen between turns.
+struct HandoffView: View {
+    let nextName: String
+    let color: Color
+    let onReady: () -> Void
+
+    var body: some View {
+        VStack(spacing: 24) {
+            Image(systemName: "hand.raised.fill")
+                .font(.system(size: 64, weight: .bold))
+                .foregroundStyle(color)
+            Text("Pass to \(nextName)")
+                .font(.system(size: 28, weight: .heavy, design: .rounded))
+                .foregroundStyle(ZapTheme.ink)
+            Text("No peeking! Tap when \(nextName) is ready.")
+                .font(.subheadline)
+                .foregroundStyle(ZapTheme.inkDim)
+            Button("I'm Ready", action: onReady)
+                .buttonStyle(ZapButtonStyle(tint: color))
+                .padding(.horizontal, 40)
+        }
+        .padding()
+    }
+}
