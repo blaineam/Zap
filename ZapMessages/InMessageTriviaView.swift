@@ -45,19 +45,27 @@ final class InMessageTurnModel: ObservableObject {
         let pts = Scoring.points(correct: correct, difficulty: q.difficulty, secondsTaken: elapsed)
         let recorded = AnsweredQuestion(questionID: q.id, roundIndex: round, chosenIndex: index,
                                         correct: correct, secondsTaken: elapsed, pointsAwarded: pts)
+
+        // Compute the advanced match now and LOCK it immediately via the
+        // anti-tamper bridge. This is the moment the turn is committed — if the
+        // player re-opens the extension before sending the bubble, the lock
+        // prevents re-answering (and re-rolling a wrong answer). The DISPLAY
+        // advances only after the reveal so the tiles don't flip mid-animation.
+        var advanced = match
+        advanced.recordAnswer(recorded, by: localSlot)
+        IMessageMatchBridge.recordMatchProgress(advanced)
+
         if correct {
             sound.play(.correct); sound.haptic(success: true); effects.correct(color: accent)
         } else {
             sound.play(.wrong); sound.haptic(success: false); effects.wrong()
         }
-        // Reveal first on the answered question; record (which advances `round`,
-        // and thus `currentQuestion`) only after, so the tiles don't flip mid-reveal.
         phase = .revealing(correct)
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.3) { [weak self] in
             guard let self else { return }
-            self.match.recordAnswer(recorded, by: self.localSlot)
+            self.match = advanced
             self.phase = .done
-            self.onComplete(self.match)
+            self.onComplete(advanced)
         }
     }
 }

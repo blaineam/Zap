@@ -47,7 +47,14 @@ final class MessagesViewController: MSMessagesAppViewController {
               let comps = URLComponents(url: url, resolvingAgainstBaseURL: false),
               let raw = comps.queryItems?.first(where: { $0.name == "zap_match" })?.value,
               let decoded = MatchPayloadCodec.decode(raw) else { return }
-        currentMatch = IMessageMatchBridge.resolveIncomingMatch(decoded)
+        // Anti-tamper (persisted) + in-memory guard: never step backward to an
+        // older state for the same match. Re-opening the bubble you just played
+        // (before sending) must NOT revert to "your turn".
+        var resolved = IMessageMatchBridge.resolveIncomingMatch(decoded)
+        if let cur = currentMatch, cur.id == resolved.id, cur.totalAnswers > resolved.totalAnswers {
+            resolved = cur
+        }
+        currentMatch = resolved
     }
 
     // MARK: - Landing
