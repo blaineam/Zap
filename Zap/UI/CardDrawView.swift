@@ -17,6 +17,21 @@ struct CardDrawView: View {
     var effects: ZapEffectsController? = nil
     var headline: String = "Press your luck"
 
+    init(grid: CardGrid, accent: Color,
+         onComplete: @escaping (_ slots: [Int], _ busted: Bool, _ pot: Int) -> Void,
+         effects: ZapEffectsController? = nil, headline: String = "Press your luck",
+         preview: [Int]? = nil) {
+        self.grid = grid; self.accent = accent; self.onComplete = onComplete
+        self.effects = effects; self.headline = headline
+        // Screenshot/preview: start with some safe cards already flipped.
+        if let preview {
+            let safe = preview.filter { !grid.card(at: $0).isZap }
+            _order = State(initialValue: safe)
+            _revealed = State(initialValue: Set(safe))
+            _pot = State(initialValue: safe.reduce(0) { $0 + grid.card(at: $1).value })
+        }
+    }
+
     @State private var order: [Int] = []        // slots flipped, in order
     @State private var revealed: Set<Int> = []
     @State private var pot = 0

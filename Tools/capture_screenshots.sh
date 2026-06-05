@@ -56,7 +56,8 @@ for entry in "${DEVICES[@]}"; do
     launch "menu";     shot "01-menu"
     launch "category"; shot "02-categories"
     launch "game";     shot "03-question"
-    launch "online";   shot "04-online"
+    launch "draw";     shot "04-draw"
+    launch "results";  shot "05-results"
 
     cap_teardown "$UDID" "$BUNDLE_ID"
 done

@@ -54,6 +54,8 @@ struct RootView: View {
                     .id(config.seed)
             case .online:
                 GameCenterLobbyView()
+            case .cardDraw:
+                CardDrawShowcase()
             case .results(let match):
                 ResultsView(match: match, category: model.bank.category(match.categoryID),
                             onAgain: { model.route = .menu }, onMenu: { model.route = .menu })
