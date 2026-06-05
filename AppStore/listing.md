@@ -58,8 +58,9 @@ trivia,quiz,game center,imessage,multiplayer,friends,questions,duel,brain,party
 - `ITSAppUsesNonExemptEncryption` = NO.
 
 ## What's New (1.0.0)
-First spark! Solo, Pass N' Play, Game Center, and iMessage trivia duels across
-eight categories, with over-the-air question updates.
+First spark! Solo, Pass N' Play, real-time + turn-based Game Center, and iMessage
+trivia duels across 19 categories and 4,000+ questions, with leaderboards,
+12 achievements, and over-the-air question updates.
 
 ## URLs
 - Support: https://wemiller.com/apps/zap/
@@ -108,3 +109,6 @@ description footer:
 - App: `com.blainemiller.zap`
 - iMessage extension: `com.blainemiller.zap.messages`
 - App Group: `group.com.blainemiller.zap`
+
+## App Store
+- Live: https://apps.apple.com/us/app/zap-trivia/id6776907420 (App ID 6776907420, "Zap Trivia")
