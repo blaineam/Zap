@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "The LS3 engine is how many cubic inches?",
@@ -549,6 +549,195 @@
         "Previously independent automobile manufacturers"
       ],
       "correct": "Previously independent automobile manufacturers",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In 1991, Mazda became the first Japanese car manufacturer to win Le Mans.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The full English name of the car manufacturer BMW is Bavarian Motor Works",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Mitsubishi Motors has had a 30-year partnership with Jackie Chan, whose movies have prominently featured their vehicles.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What part of an automobile engine uses lobes to open and close intake and exhaust valves, and allows an air/fuel mixture into the engine?",
+      "answers": [
+        "Piston",
+        "Drive shaft",
+        "Crankshaft",
+        "Camshaft"
+      ],
+      "correct": "Camshaft",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Arriva is owned by the Deutsche Bahn.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Honda Motor Corporation originates in Japan",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these companies does NOT manufacture motorcycles?",
+      "answers": [
+        "Yamaha",
+        "Kawasaki",
+        "Honda",
+        "Toyota"
+      ],
+      "correct": "Toyota",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Japanese Shinkansen beat the French TGV's speed record for fastest electric rail train.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The LS1 engine is how many cubic inches?",
+      "answers": [
+        "360",
+        "346",
+        "355",
+        "350"
+      ],
+      "correct": "346",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In 1993 Swedish car manufacturer Saab experimented with replacing the steering wheel with a joystick in a Saab 9000.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the fastest road legal car in the world?",
+      "answers": [
+        "Koenigsegg Agera RS",
+        "Hennessy Venom GT",
+        "Pagani Huayra BC",
+        "Bugatti Veyron Super Sport"
+      ],
+      "correct": "Koenigsegg Agera RS",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following Union Pacific 'Big Boy' locomotives was restored to working order in 2019?",
+      "answers": [
+        "4004",
+        "4012",
+        "4000",
+        "4014"
+      ],
+      "correct": "4014",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Automobiles produced by Tesla Motors operate on which form of energy?",
+      "answers": [
+        "Nuclear",
+        "Gasoline",
+        "Electricity",
+        "Diesel"
+      ],
+      "correct": "Electricity",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Chevrolet Corvette has always been made exclusively with V8 engines only.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Bugatti was an Italian car manufacturer.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Where are the cars of the brand \"Ferrari\" manufactured?",
+      "answers": [
+        "Romania",
+        "Germany",
+        "Russia",
+        "Italy"
+      ],
+      "correct": "Italy",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The first true automobile ever made was the 1886 Benz Patent-Motorwagen.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following car manufacturers had a war named after it?",
+      "answers": [
+        "Ford",
+        "Honda",
+        "Toyota",
+        "Volkswagen"
+      ],
+      "correct": "Toyota",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is NOT a Russian car manufacturer?",
+      "answers": [
+        "BYD",
+        "Silant",
+        "Dragon",
+        "GAZ"
+      ],
+      "correct": "BYD",
       "difficulty": "medium"
     }
   ]

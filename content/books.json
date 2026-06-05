@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "What's Harry Potter's dad's name?",
@@ -1100,6 +1100,155 @@
       ],
       "correct": "George Eliot",
       "difficulty": "medium"
+    },
+    {
+      "prompt": "In Harry Potter and the Deathly Hallows, Hermione destroyed the fourth Horcrux by stabbing it with the Sword of Gryffindor.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following is not a work authored by Fyodor Dostoevsky?",
+      "answers": [
+        "Anna Karenina",
+        "Crime and Punishment",
+        "Notes from the Underground",
+        "The Brothers Karamazov"
+      ],
+      "correct": "Anna Karenina",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Originally, the character Charlie from Charlie and the Chocolate Factory was going to be black.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the \"Harry Potter\" novels, what must a Hogwarts student do to enter the Ravenclaw Common Room?",
+      "answers": [
+        "Speak a password",
+        "Answer a riddle",
+        "Rhythmically tap barrels with a wand",
+        "Knock in sequence"
+      ],
+      "correct": "Answer a riddle",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The book 1984 was published in 1949.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Stephen Chbosky wrote the book 'The Perks of Being A Wallflower'.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is the world's best-selling book?",
+      "answers": [
+        "Harry Potter and the Philosopher's Stone",
+        "The Lord of the Rings",
+        "The Da Vinci Code",
+        "The Little Prince"
+      ],
+      "correct": "The Lord of the Rings",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In The Lies Of Locke Lamora, what does \"Lamora\" mean in Throne Therin?",
+      "answers": [
+        "Justice",
+        "Chaos",
+        "Shadow",
+        "Thievery"
+      ],
+      "correct": "Shadow",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1990)?",
+      "answers": [
+        "Mercedes M-Class",
+        "1989 Ford Explorer XLT",
+        "1989 Jeep Wrangler YJ Sahar",
+        "1989 Toyota Land Cruiser"
+      ],
+      "correct": "1989 Toyota Land Cruiser",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Shub-Niggurath is a creature that was created by J. R. R. Tolkien in his novel \"The Lord of The Rings\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "\"Green Eggs and Ham\" consists of only 50 different words.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Dracula is destroyed by contact with sunlight",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which fictional English county was the setting for Thomas Hardy's novels?",
+      "answers": [
+        "Fulchester",
+        "Wessex",
+        "Ambridge",
+        "Barsetshire"
+      ],
+      "correct": "Wessex",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What position does Harry Potter play in Quidditch?",
+      "answers": [
+        "Seeker",
+        "Beater",
+        "Chaser",
+        "Keeper"
+      ],
+      "correct": "Seeker",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Harry Potter series of books, combined, are over 1,000,000 words in length.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
     }
   ]
 }

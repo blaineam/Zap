@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "What is the collective noun for bears?",
@@ -549,6 +549,278 @@
         "German Shepard"
       ],
       "correct": "Dalmatians",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Hyenas are more closely related to cats than to dogs.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these animals are not real?",
+      "answers": [
+        "Tasmanian Devil",
+        "Sea Dragon",
+        "Nemean Lion",
+        "Giant Squid"
+      ],
+      "correct": "Nemean Lion",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Snakes and lizards are known to flick their tongue, this behavior is to?",
+      "answers": [
+        "Taste the sweet air",
+        "Capture scent particles",
+        "Attract female mates",
+        "Threaten other species"
+      ],
+      "correct": "Capture scent particles",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Axolotl is an amphibian that can spend its whole life in a larval state.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which dog breed is named after a region in Croatia",
+      "answers": [
+        "Chihuahua ",
+        "Pekingnese",
+        "Pomeranian",
+        "Dalmatian"
+      ],
+      "correct": "Dalmatian",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the fastest animal?",
+      "answers": [
+        "Cheetah",
+        "Golden Eagle",
+        "Peregrine Falcon",
+        "Horsefly"
+      ],
+      "correct": "Peregrine Falcon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Otters have pockets under their arms for carrying their favourite snacks and rocks.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "A caterpillar has more muscles than humans do.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The \"mountain chicken\" is a chicken.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Rabbits can't vomit.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Killer Whale is considered a type of dolphin.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which species of Brown Bear is not extinct?",
+      "answers": [
+        "Mexican Grizzly Bear",
+        "Atlas Bear",
+        "Syrian Brown Bear",
+        "California Grizzly Bear"
+      ],
+      "correct": "Syrian Brown Bear",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "A bear does NOT defecate during hibernation. ",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Rabbits are carnivores.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Finnish Lapphund dogs were used for herding reindeer.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the average lifespan of a domestic rabbit?",
+      "answers": [
+        "4-7 years",
+        "8-12 years",
+        "1-2 years",
+        "14-20 years"
+      ],
+      "correct": "8-12 years",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The freshwater amphibian, the Axolotl, can regrow it's limbs.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "You can tell the age of a ladybird by counting the spots on his back.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "A carnivorous animal eats flesh, what does a nucivorous animal eat?",
+      "answers": [
+        "Seaweed",
+        "Fruit",
+        "Nothing",
+        "Nuts"
+      ],
+      "correct": "Nuts",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Rabbits are rodents.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Tigers have one colour of skin despite the stripey fur.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the scientific name of the Common Chimpanzee?",
+      "answers": [
+        "Gorilla gorilla",
+        "Pan paniscus",
+        "Pan troglodytes",
+        "Panthera leo"
+      ],
+      "correct": "Pan troglodytes",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Unlike on most salamanders, this part of a newt is flat?",
+      "answers": [
+        "Tail",
+        "Head",
+        "Feet",
+        "Teeth"
+      ],
+      "correct": "Tail",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In 2016, the IUCN reclassified the status of Giant Pandas from endangered to vulnerable.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Sea sponges can have hearts.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many legs do butterflies have?",
+      "answers": [
+        "4",
+        "0",
+        "6",
+        "2"
+      ],
+      "correct": "6",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Ceratosaurus, a dinosaur known for having a horn on the top of its nose, is also known to be a decendent of the Tyrannosaurus Rex.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Elephants are physically unable to jump.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
       "difficulty": "easy"
     }
   ]

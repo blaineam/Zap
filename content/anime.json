@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "What year did \"Bishoujo Senshi Sailor Moon\" air in Japan?",
@@ -1650,6 +1650,546 @@
       ],
       "correct": " Tracker",
       "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the horror manga artist who made Uzumaki?",
+      "answers": [
+        "Junji Ito",
+        "Sui Ishida",
+        "Shintaro Kago",
+        "Kazuo Umezu"
+      ],
+      "correct": "Junji Ito",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Chobits, Hideki found Chii in his apartment.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "No Game No Life first aired in 2014.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following manga have the most tankouban volumes?",
+      "answers": [
+        "Golgo 13",
+        "One Piece",
+        "JoJo's Bizarre Adventure",
+        "Detective Conan"
+      ],
+      "correct": "Golgo 13",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the stuffed lion in Bleach?",
+      "answers": [
+        "Chad",
+        "Jo",
+        "Kon",
+        "Urdiu"
+      ],
+      "correct": "Kon",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What song plays in the ending credits of the anime \"Ergo Proxy\"?",
+      "answers": [
+        "Bittersweet Symphony",
+        "Sadistic Summer",
+        "Mad World",
+        "Paranoid Android"
+      ],
+      "correct": "Paranoid Android",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Druid is a mage class in \"Log Horizon\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the series JoJo's Bizarre Adventure, which main character makes the greatest number of recurring appearances?",
+      "answers": [
+        "Giorno Giovanna",
+        "Jotaro Kujo",
+        "Josuke Higashikata",
+        "Joseph Joestar"
+      ],
+      "correct": "Jotaro Kujo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which anime heavily features music from the genre \"Eurobeat\"?",
+      "answers": [
+        "Initial D",
+        "Kino no Tabi",
+        "Cowboy Bebop",
+        "Wangan Midnight"
+      ],
+      "correct": "Initial D",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Studio Ghibli is a Japanese animation studio responsible for the films \"Wolf Children\" and \"The Boy and the Beast\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the 2012 animated film \"Wolf Children\", what are the names of the wolf children?",
+      "answers": [
+        "Hana & Yuki",
+        "Ame & Yuki",
+        "Ame & Hana",
+        "Chuck & Anna"
+      ],
+      "correct": "Ame & Yuki",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the anime \"Naruto\", the main character is a female.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The animated film \"Spirited Away\" won the Academy Award for Best Animated Feature at the 75th Academy Awards in 2003.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which person from \"JoJo's Bizarre Adventure\" does NOT house a reference to a band, artist, or song earlier than 1980?",
+      "answers": [
+        "Josuke Higashikata",
+        "Giorno Giovanna",
+        "Johnny Joestar",
+        "Jolyne Cujoh"
+      ],
+      "correct": "Giorno Giovanna",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the \"Kagerou Daze\" series, Shintaro Kisaragi is prominently shown with the color red.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who voices \"Shou Suzuki\" in the English dub of \"Mob Psycho 100\"?",
+      "answers": [
+        "David Naughton",
+        "Chris Niosi",
+        "Ben Diskin",
+        "Casey Mongillo"
+      ],
+      "correct": "Casey Mongillo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"JoJo's Bizarre Adventure\", Father Enrico Pucchi uses a total of 3 stands in Part 6: Stone Ocean.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The protagonist in \"Humanity Has Declined\" has no discernable name and is simply referred to as 'I' for most of the series.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Miss Kobayashi's Dragon Maid, Tohru is a member of the harmony faction.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which animation studio produced \"Log Horizon\"?",
+      "answers": [
+        "Satelite",
+        "Sunrise",
+        "Xebec",
+        "Production I.G"
+      ],
+      "correct": "Satelite",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the \"To Love-Ru\" series, Peke is considered a female robot.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the 2011 TV anime series, \"THE iDOLM@STER\", what was the name of Iori's stuffed toy bunny?",
+      "answers": [
+        "Usagi",
+        "Charles",
+        "Kero",
+        "Bubsy"
+      ],
+      "correct": "Charles",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the author of the manga series \"Astro Boy\"?",
+      "answers": [
+        "Osamu Tezuka",
+        "Mitsuteri Yokoyama",
+        "Yoshihiro Tatsumi",
+        "Takao Saito"
+      ],
+      "correct": "Osamu Tezuka",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these names are not a character of JoJo's Bizarre Adventure?",
+      "answers": [
+        "Jean-Pierre Polnareff",
+        "JoJo Kikasu",
+        "George Joestar",
+        "Risotto Nero"
+      ],
+      "correct": "JoJo Kikasu",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The anime Attack on Titan was directed by Tetsurō Araki, the same person who directed the anime Highschool of the Dead.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Kill La Kill, the weapon of the main protagonist is a katana. ",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the main character with yellow hair in the anime Naruto?",
+      "answers": [
+        "Kakashi",
+        "Naruto",
+        "Ten Ten",
+        "Sasuke"
+      ],
+      "correct": "Naruto",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is One Punch Man voiced by in the Japanese version.",
+      "answers": [
+        "Zach Aguilar",
+        "Makoto Furukawa",
+        "Kaito Ishikawa",
+        "Max Mittelman "
+      ],
+      "correct": "Makoto Furukawa",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the school in the anime and manga \"Gosick\"?",
+      "answers": [
+        "St. Augustine",
+        "St. Marguerite",
+        "St. Bernadette",
+        "St. Mary"
+      ],
+      "correct": "St. Marguerite",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The name of the attack \"Kamehameha\" in Dragon Ball Z was named after a famous king of Hawaii.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The anime \"Lucky Star\" follows the story of one girl who is unaware she is God.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "On what date did the original \"Fruits Basket\" anime air in Japan?",
+      "answers": [
+        "December 27th, 2001",
+        "July 5th, 2001",
+        "November 1st, 2006",
+        "October 11th, 2001"
+      ],
+      "correct": "July 5th, 2001",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the \"Re:Zero\" manga series, which of the following Sin Archbishops eats Rem's existence?",
+      "answers": [
+        "Roy Alphard",
+        "Ley Batenkaitos",
+        "Petelgeuse Romanee-Conti",
+        "Louis Arneb"
+      ],
+      "correct": "Ley Batenkaitos",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the anime Black Butler, who is betrothed to be married to Ciel Phantomhive?",
+      "answers": [
+        "Elizabeth Midford",
+        "Rachel Phantomhive",
+        "Angelina Dalles",
+        "Alexis Leon Midford"
+      ],
+      "correct": "Elizabeth Midford",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the \"To Love-Ru\" series, Golden Darkness is sent to kill Lala Deviluke.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the anime, \"Hunter X Hunter\", what is the main protagonist's name?",
+      "answers": [
+        "Gon",
+        "Gen",
+        "Gin",
+        "Gan"
+      ],
+      "correct": "Gon",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the \"Toaru Kagaku no Railgun\" anime,  espers can only reach a maximum of level 6 in their abilities.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What name is the main character Chihiro given in the 2001 movie \"Spirited Away\"?",
+      "answers": [
+        "Ichiman (Ten thousand)",
+        "Sen (Thousand)",
+        "Juu (Ten)",
+        "Hyaku (Hundred)"
+      ],
+      "correct": "Sen (Thousand)",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The character Plum from \"No Game No Life\" is a girl.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Clefairy was intended to be Ash's starting Pokémon in the pilot episode of the cartoon.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Pokémon, Ash's Pikachu refuses to go into a pokeball.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Gosho Aoyama Made This Series: (Detective Conan / Case Closed!)",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Highschool DxD\", Koneko Toujou is from what race?",
+      "answers": [
+        "Kappa",
+        "Nekomata",
+        "Human",
+        "Kitsune"
+      ],
+      "correct": "Nekomata",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Kiznaiver is an adaptation of a manga.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the \"Melancholy of Haruhi Suzumiya\" series, the narrator goes by the nickname Kyon.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"To Love-Ru: Darkness\", Yami reveals her real name is Eve.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many \"JoJos\" that are protagonists are there in the series \"Jojo's Bizarre Adventure\"?",
+      "answers": [
+        "4+",
+        "5+",
+        "8+",
+        "6+"
+      ],
+      "correct": "8+",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The main antagonist of the second part of JoJo's Bizarre Adventure is which of the following?",
+      "answers": [
+        "Kars",
+        "Wired Beck",
+        "Santana",
+        "Erina Joestar"
+      ],
+      "correct": "Kars",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the anime, Full Metal Panic!, who is Kaname's best friend?",
+      "answers": [
+        "Kyoko Tokiwa",
+        "Ren Mikihara",
+        "Teletha \"Tessa\" Testarossa",
+        "Melissa Mao"
+      ],
+      "correct": "Kyoko Tokiwa",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the 1988 film \"Akira\", Tetsuo ends up destroying Tokyo.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Throughout the entirety of \"Dragon Ball Z\", Goku only kills two characters: a miniboss named Yakon and Kid Buu.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The characters of \"Log Horizon\" are trapped in what game?",
+      "answers": [
+        "Yggdrasil",
+        "Elder Tale",
+        "Tower Unite",
+        "Sword Art Online"
+      ],
+      "correct": "Elder Tale",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Full Metal Panic!, Whispered are those who are capable of creating Black Technology.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following films was NOT directed by Hayao Miyazaki?",
+      "answers": [
+        "Kiki's Delivery Service",
+        "Spirited Away",
+        "Wolf Children",
+        "Princess Mononoke"
+      ],
+      "correct": "Wolf Children",
+      "difficulty": "medium"
     }
   ]
 }

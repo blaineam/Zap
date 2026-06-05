@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "In \"Star Trek\", what is the Klingon delicacy of \"gagh\" made from?",
@@ -1650,6 +1650,359 @@
       ],
       "correct": "Guy Fieri",
       "difficulty": "easy"
+    },
+    {
+      "prompt": "The White Ranger was the leader of the Power Rangers.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The author behind the acclaimed novel \"Leaving Las Vegas\" also wrote an episode of Rugrats.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The show \"Gilligan's Island\" was cancelled because of low ratings.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "An episode of \"The Simpsons\" is dedicated to Moe Szyslak's bar rag.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Star Trek\", Klingons are commonly referred to as \"Black Elves\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Netflix show, Stranger Things, what song would Will sing to himself as he was missing?",
+      "answers": [
+        "Should I Stay or Should I Go?",
+        "Africa",
+        "Love Will Tear Us Apart",
+        "This Charming Man"
+      ],
+      "correct": "Should I Stay or Should I Go?",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "British actor David Morrissey stars as which role in \"The Walking Dead\"?",
+      "answers": [
+        "Daryl Dixon",
+        "The Governor",
+        "Rick Grimes",
+        "Negan"
+      ],
+      "correct": "The Governor",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Star Trek\", what sauce is commonly used by Klingons on bregit lung?",
+      "answers": [
+        "Gazorpazorp pudding",
+        "Sweet chili sauce",
+        "Grapork sauce",
+        "Grapok sauce"
+      ],
+      "correct": "Grapok sauce",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In AMC's \"The Walking Dead,\" the characters Rick, Carl, Daryl, Morgan, Carol and Maggie were introduced in Season 1.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In which British seaside town was the BBC sitcom \"Fawlty Towers\" set?",
+      "answers": [
+        "Torquay",
+        "Blackpool",
+        "Great Yarmouth",
+        "Bournemouth"
+      ],
+      "correct": "Torquay",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who won the 10th season of Big Brother in the United States?",
+      "answers": [
+        "Dick Donato",
+        "Hayden Moss",
+        "Dan Gheesling",
+        "Adam Jasinski"
+      ],
+      "correct": "Dan Gheesling",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the main character in \"The Flash\" TV series?",
+      "answers": [
+        "Barry Allen",
+        "Oliver Queen",
+        "Bruce Wayne",
+        "Bart Allen"
+      ],
+      "correct": "Barry Allen",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Like his character in \"Parks and Recreation\", Aziz Ansari was born in South Carolina.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The HBO series \"Game of Thrones\" is based on which series of books?",
+      "answers": [
+        "The Wheel of Time",
+        "The Notebook",
+        "A Song of Ice and Fire",
+        "Harry Potter"
+      ],
+      "correct": "A Song of Ice and Fire",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Klingon home planet is Qo'noS.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What Nickelodeon game show featured a house on the set that the contestants would ransack to find hidden objects?",
+      "answers": [
+        "Nickelodeon Guts",
+        "Double Dare",
+        "Nick Arcade",
+        "Finders Keepers"
+      ],
+      "correct": "Finders Keepers",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Star Trek\", Klingons respect William Shakespeare, they even suspect him having a Klingon lineage.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Game of Thrones what is the name of Jon Snow's sword?",
+      "answers": [
+        "Widow's Wail",
+        "Needle",
+        "Longclaw",
+        "Oathkeeper"
+      ],
+      "correct": "Longclaw",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Season 1 SpongeBob Squarepants episode, \"Help Wanted,\" the song \"Living in the Sunlight\" by Tiny Tim can be heard.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Star Trek\", Klingons are aliens.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Klingons once had a period of Democracy in their history, they referred to it as the \"Dark Times\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the TV series Red Dwarf, Kryten's full name is Kryten 2X4B-523P.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the original Star Trek TV series, what was Captain James T. Kirk's middle name?",
+      "answers": [
+        "Trevor",
+        "Tyrone",
+        "Travis",
+        "Tiberius"
+      ],
+      "correct": "Tiberius",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Star Trek\", Klaang is a typical Klingon male.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "From what show is the character \"James Doakes\"? ",
+      "answers": [
+        "Dexter",
+        "The Walking Dead",
+        "Boardwalk Empire",
+        "Marvel's Daredevil"
+      ],
+      "correct": "Dexter",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the episode of SpongeBob SquarePants, \"Survival of the Idiots\", Spongebob called Patrick which nickname?",
+      "answers": [
+        "Starfish",
+        "Dirty Dan",
+        "Pinhead",
+        "Larry"
+      ],
+      "correct": "Pinhead",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In what year did \"The Big Bang Theory\" debut on CBS?",
+      "answers": [
+        "2009",
+        "2008",
+        "2007",
+        "2006"
+      ],
+      "correct": "2007",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Klingons express emotion in art through opera and poetry.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The 1985 Toyota Corolla \"AE86\" was the hero car for what anime? ",
+      "answers": [
+        "Initial D",
+        "Ex Driver",
+        "Ghost MF",
+        "Wangan Midnight"
+      ],
+      "correct": "Initial D",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was Firestorm's rival during the original run of UK Robot Wars?",
+      "answers": [
+        "Razer",
+        "Panic Attack",
+        "Hypno Disc",
+        "Chaos 2"
+      ],
+      "correct": "Panic Attack",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"The Simpsons\" family is named after creator Matt Groening's real family.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "On the show \"Rick and Morty\", in episode \"Total Rickall\", who was a parasite?",
+      "answers": [
+        "Beth Smith",
+        "Summer Smith",
+        "Pencilvester",
+        "Mr. Poopy Butthole"
+      ],
+      "correct": "Pencilvester",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who won Big Brother 2014 UK?",
+      "answers": [
+        "Helen Wood",
+        "Pavandeep \"Pav\" Paul",
+        "Christopher Hall",
+        "Pauline Bennett"
+      ],
+      "correct": "Helen Wood",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Two and a Half Men, what is Alan Harper's son's name?",
+      "answers": [
+        "John",
+        "James",
+        "Jake",
+        "Jeremy"
+      ],
+      "correct": "Jake",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"The Simpsons\", what is the real name of \"Comic Book Guy\"?",
+      "answers": [
+        "Edward Stone",
+        "Comic Book Guy",
+        "Jack Richardson",
+        "Jeff Albertson"
+      ],
+      "correct": "Jeff Albertson",
+      "difficulty": "medium"
     }
   ]
 }

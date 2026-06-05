@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "prompt": "How many rings are on the Olympic flag?",
@@ -4465,6 +4465,627 @@
       ],
       "correct": "False",
       "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the destination of the missing flight MH370?",
+      "answers": [
+        "Tokyo",
+        "Singapore",
+        "Kuala Lumpur",
+        "Beijing"
+      ],
+      "correct": "Beijing",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Instant mashed potatoes were invented by Canadian Edward Asselbergs in 1962.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which restaurant's mascot is a clown?",
+      "answers": [
+        "Whataburger",
+        "Burger King",
+        "McDonald's",
+        "Sonic"
+      ],
+      "correct": "McDonald's",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What organ of the body produces bile?",
+      "answers": [
+        "Gallbladder",
+        "Liver",
+        "Stomach",
+        "Pancreas"
+      ],
+      "correct": "Liver",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Dihydrogen Monoxide was banned due to health risks after being discovered in 1983 inside swimming pools and drinking water.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "A scientific study on peanuts in bars found traces of over 100 unique specimens of urine.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "It is automatically considered entrapment in the United States if the police sell you illegal substances without revealing themselves.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Canadian $1 coin is colloquially known as a what?",
+      "answers": [
+        "Boolie",
+        "Loonie",
+        "Moodie",
+        "Foolie"
+      ],
+      "correct": "Loonie",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these anatomical terms refers to the tail end of the creature?",
+      "answers": [
+        "Coronal",
+        "Ventral",
+        "Proximal",
+        "Caudal"
+      ],
+      "correct": "Caudal",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Roughly how many ingested apple seeds would it take to receive a fatal dose of cyanide?",
+      "answers": [
+        "200",
+        "20,000",
+        "2,000",
+        "20"
+      ],
+      "correct": "200",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"Resident Evil 3\", how many inventory slots does Jill have at the start of the game?",
+      "answers": [
+        "10",
+        "8",
+        "12",
+        "6"
+      ],
+      "correct": "8",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "King Gizzard & The Lizard Wizard's album \"Nonagon Infinity\" can be looped seamlessly.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Adolf Hitler was born in Australia. ",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "On a dartboard, what number is directly opposite No. 1?",
+      "answers": [
+        "15",
+        "19",
+        "20",
+        "12"
+      ],
+      "correct": "19",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Nutella is produced by the German company Ferrero.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The pickled gherkin was first added to hamburgers because a US health law required all fast-food to include a source of Vitamin C.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What machine element is located in the center of fidget spinners?",
+      "answers": [
+        "Bearings",
+        "Gears",
+        "Axles",
+        "Belts"
+      ],
+      "correct": "Bearings",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The CEO of tech company Apple following Steve Jobs is named Tim Apple.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Francis Bacon died from a fatal case of pneumonia while he was attempting to preserve meat by stuffing a chicken with snow.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which essential condiment is also known as Japanese horseradish?",
+      "answers": [
+        "Mentsuyu",
+        "Ponzu",
+        "Karashi",
+        "Wasabi "
+      ],
+      "correct": "Wasabi ",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What country does sushi & karaoke come from?",
+      "answers": [
+        "Japan",
+        "South Korea",
+        "China",
+        "Vietnam"
+      ],
+      "correct": "Japan",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "\"Ananas\" is mostly used as the word for Pineapple in other languages.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Gumbo is a stew that originated in Louisiana.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these cities does NOT have a United States Minting location?",
+      "answers": [
+        "San Fransisco, CA",
+        "Philidelphia, PA",
+        "West Point, NY",
+        "St. Louis, MO"
+      ],
+      "correct": "St. Louis, MO",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Apple co-founder Steve Jobs died from complications of which form of cancer?",
+      "answers": [
+        "Pancreatic",
+        "Bone",
+        "Liver",
+        "Stomach"
+      ],
+      "correct": "Pancreatic",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following chemicals are found in eggplant seeds?",
+      "answers": [
+        "Mescaline",
+        "Psilocybin",
+        "Cyanide",
+        "Nicotine"
+      ],
+      "correct": "Nicotine",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the world's most expensive spice by weight?",
+      "answers": [
+        "Saffron",
+        "Cinnamon",
+        "Cardamom",
+        "Vanilla"
+      ],
+      "correct": "Saffron",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many calories are in a 355 ml can of Pepsi Cola?",
+      "answers": [
+        "100",
+        "155",
+        "200",
+        "150"
+      ],
+      "correct": "150",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Pluto is a planet.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The vapor produced by e-cigarettes is actually water.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Happy Face was created by commercial artist Harvey Ball.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The US emergency hotline is 911 because of the September 11th terrorist attacks.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The scientific name for the Southern Lights is Aurora Australis?",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Only 9% of US Households owned a television in ",
+      "answers": [
+        "1965",
+        "1969",
+        "1950",
+        "1913"
+      ],
+      "correct": "1950",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The commercial UK channel ITV stands for \"International Television\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "French is an official language in Canada.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "There are 86400 seconds in a day.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo.\" is a grammatically correct sentence.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "A pencil's lead is typically made from graphite, not lead",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Studies suggest that approximately 40% of the world population is left-handed.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Stagecoach owned \"South West Trains\" before losing the rights to FirstGroup and MTR in March of 2017.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"Number 16 Bus Shelter\" was a child's name that was approved by the New Zealand government.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "All Souls and Merton are constituent colleges of what university?",
+      "answers": [
+        "Manchester",
+        "Cambridge",
+        "Leeds",
+        "Oxford"
+      ],
+      "correct": "Oxford",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Don Cheto is the host of the radio station \"East Los FM\" in GTA V.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Is Luxembourgish a real language?",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"Santa Claus\" is a variety of melon.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Kissing someone for one minute burns about 2 calories.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country has the Union Jack in its flag?",
+      "answers": [
+        "Canada",
+        "Hong Kong",
+        "New Zealand",
+        "South Africa"
+      ],
+      "correct": "New Zealand",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "According to the nursery rhyme, what fruit did Little Jack Horner pull out of his Christmas pie?",
+      "answers": [
+        "Plum",
+        "Apple",
+        "Peach",
+        "Pear"
+      ],
+      "correct": "Plum",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The word \"news\" originates from the first letters of the 4 main directions on a compass (North, East, West, South).",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following presidents is not on Mount Rushmore?",
+      "answers": [
+        "Theodore Roosevelt",
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "John F. Kennedy"
+      ],
+      "correct": "John F. Kennedy",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Did Michael Jackson invent the moonwalk?",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Jingle Bells was originally meant for Thanksgiving",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Sitting for more than three hours a day can cut two years off a person's life expectancy.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many syllables make up a haiku?",
+      "answers": [
+        "15",
+        "10",
+        "17",
+        "21"
+      ],
+      "correct": "17",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When you cry in space, your tears stick to your face.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the Portuguese word for \"Brazil\"?",
+      "answers": [
+        "Brasilia",
+        "Brasil",
+        "Brasíl",
+        "Brazil"
+      ],
+      "correct": "Brasil",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the origin of the quote \"What doesn't kill you makes you stronger\"?",
+      "answers": [
+        " G. Gordon Liddy",
+        "Kelly Clarkson",
+        "Friedrich Nietzsche",
+        "Christopher Hitchens"
+      ],
+      "correct": "Friedrich Nietzsche",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the currency used in Ethiopia?",
+      "answers": [
+        "Birr",
+        "Rand",
+        "U.S. Dollar",
+        "Dirham"
+      ],
+      "correct": "Birr",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The National Animal of Scotland is the Unicorn.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "You are allowed to sell your soul on eBay.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The lesser-known continuation of the saying \"Curiosity killed the cat...\" is:",
+      "answers": [
+        "\"...but satisfaction brought it back.\"",
+        "\"...and the silent mouse remained thereat.\"",
+        "\"...but death by the truth is better than ignorance.\"",
+        "\"...which taught it not to do that.\""
+      ],
+      "correct": "\"...but satisfaction brought it back.\"",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What type of dog is 'Handsome Dan', the mascot of Yale University?",
+      "answers": [
+        "Boxer",
+        "Pug",
+        "Yorkshire Terrier",
+        "Bulldog"
+      ],
+      "correct": "Bulldog",
+      "difficulty": "hard"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "Who was the first official world chess champion?",
@@ -550,6 +550,201 @@
       ],
       "correct": "Wyvern",
       "difficulty": "hard"
+    },
+    {
+      "prompt": "In Magic: The Gathering, what card's flavor text is \"Catch!\"?",
+      "answers": [
+        "Stone-Throwing Devils",
+        "Ember Shot",
+        "Throwing Knife",
+        "Lava Axe"
+      ],
+      "correct": "Lava Axe",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Carcassonne is based on which French town?",
+      "answers": [
+        "Marseille",
+        "Paris",
+        "Clermont-Ferrand",
+        "Carcassonne"
+      ],
+      "correct": "Carcassonne",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Wooden molding scraps were used to make the original Monopoly houses and hotels.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is not a color of mana in Magic: The Gathering?",
+      "answers": [
+        "Green",
+        "Blue",
+        "Yellow",
+        "White"
+      ],
+      "correct": "Yellow",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many rooms are there, not including the hallways and the set of stairs, in the board game \"Clue\"?",
+      "answers": [
+        "6",
+        "1",
+        "9",
+        "10"
+      ],
+      "correct": "9",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Snakes and Ladders was originally created in India?",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Dice Tower network of board game podcasts and videos is run by which individual?",
+      "answers": [
+        "Tom Vasel",
+        "Jason LeVine",
+        "Uncle Pennybags",
+        "Borth Sampson"
+      ],
+      "correct": "Tom Vasel",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In board games, an additional or ammended rule that applies to a certain group or place is informally known as a \"what\" rule?",
+      "answers": [
+        "Extra",
+        "House",
+        "Change",
+        "Custom"
+      ],
+      "correct": "House",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Europa Universalis is a strategy video game based on which French board game?",
+      "answers": [
+        "Europa Universalis",
+        "Europe and the Universe",
+        "Power in Europe",
+        "Europa!"
+      ],
+      "correct": "Europa Universalis",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The board game Go has more possible legal positions than the number of atoms in the visible universe.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Angry Video Game Nerd's alter ego is \"Board James\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the game \"Racko\" you may pick up ANY card from the discard pile.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The board game \"Monopoly\" is a variation of what board game?",
+      "answers": [
+        "Territorial Dispute",
+        "The Landlord's Game",
+        "Property Feud",
+        "The Monopolist's Game"
+      ],
+      "correct": "The Landlord's Game",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which character class in Dungeons and Dragons 5th edition gains it's powers from making a pact with a being of higher power?",
+      "answers": [
+        "Warlock",
+        "Sorceror",
+        "Wizard",
+        "Cleric"
+      ],
+      "correct": "Warlock",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The top human players can easily beat the top computers at chess",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When Magic: The Gathering was first solicited, which of the following was it originally titled?",
+      "answers": [
+        "Magic Clash",
+        "Mana Duels",
+        "Mana Clash",
+        "Magic"
+      ],
+      "correct": "Mana Clash",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Magic: The Gathering, which of the following was the first publicly released foil card?",
+      "answers": [
+        "Lightning Dragon",
+        "Revenant",
+        "Beast of Burden",
+        "Dirtcowl Wurm"
+      ],
+      "correct": "Lightning Dragon",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "About how many Slinkys were sold in their first 60 years (from 1945 to 2005)?",
+      "answers": [
+        "450 Million",
+        "1 Billion",
+        "100 Million",
+        "300 Million"
+      ],
+      "correct": "300 Million",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When setting up a chess board, the king is placed on a square of his own color.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
     }
   ]
 }

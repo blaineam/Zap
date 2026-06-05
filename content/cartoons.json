@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "Who is the \"dumb blonde\" character in Nickelodeon's \"The Loud House\"?",
@@ -549,6 +549,578 @@
         "Jack Black"
       ],
       "correct": "Cedric the Entertainer",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the web-comic Homestuck, what is the name of the game the 4 kids play?",
+      "answers": [
+        "Homesick",
+        "Sburb",
+        "Hiveswap",
+        "Husslie"
+      ],
+      "correct": "Sburb",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which 'Family Guy' character got his own spin-off show in 2009?",
+      "answers": [
+        "Joe Swanson",
+        "The Greased-up Deaf Guy",
+        "Cleveland Brown",
+        "Glenn Quagmire"
+      ],
+      "correct": "Cleveland Brown",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the Pixar film, \"Toy Story\" what was the name of the child who owned the toys?",
+      "answers": [
+        "Andy",
+        "Edward",
+        "Matt",
+        "Danny"
+      ],
+      "correct": "Andy",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Avatar: The Last Airbender\", which element does Aang begin to learn after being defrosted?",
+      "answers": [
+        "Air",
+        "Water",
+        "Earth",
+        "Fire"
+      ],
+      "correct": "Water",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is Everest's favorite food in the Nickelodeon/Nick Jr. series \"PAW Patrol\"?",
+      "answers": [
+        "Steak",
+        "Caribou",
+        "Liver",
+        "Chicken"
+      ],
+      "correct": "Liver",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What town was \"Springfield\" from \"The Simpsons\" originally named after?",
+      "answers": [
+        "Springfield, Oregon",
+        "Springfield, Illinois",
+        "Springfield, Missouri",
+        "Springfield, Massachusetts"
+      ],
+      "correct": "Springfield, Oregon",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who voiced the Genie in Disney's \"Aladdin\"?",
+      "answers": [
+        "Robin Williams",
+        "Jim Carrey",
+        "Adam Sandler",
+        "Billy Crystal"
+      ],
+      "correct": "Robin Williams",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Wendy O. Koopa appeared in the Super Mario DIC Cartoons, but what was she known as?",
+      "answers": [
+        "Sweetie Pie",
+        "Kootie Pie",
+        "Wendy Pie",
+        "Honey Pie"
+      ],
+      "correct": "Kootie Pie",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Night on Bald Mountain was one of the musical pieces featured in Disney's 1940's film Fantasia.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year was the Disney film \"A Goofy Movie\" released?",
+      "answers": [
+        "1999",
+        "1995",
+        "2001",
+        "1997"
+      ],
+      "correct": "1995",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Hanna-Barbera cartoon character travelled with a canine companion named Beegle Beagle?",
+      "answers": [
+        "Yogi Bear",
+        "Wally Gator",
+        "Boss Gator",
+        "Grape Ape"
+      ],
+      "correct": "Grape Ape",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The song 'Little April Shower' features in which Disney cartoon film?",
+      "answers": [
+        "The Jungle Book",
+        "Pinocchio",
+        "Bambi",
+        "Cinderella"
+      ],
+      "correct": "Bambi",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Nutcracker Suite was one of the musical pieces featured in Disney's 1940's film Fantasia.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did the last episode of \"Futurama\" air before returning in 2023?",
+      "answers": [
+        "November 4, 2021",
+        "December 25, 2010",
+        "September 4, 2013",
+        "March 28, 1999"
+      ],
+      "correct": "September 4, 2013",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which \"Toy Story\" character was voiced by Don Rickles?",
+      "answers": [
+        "Slinky Dog",
+        "Rex",
+        "Mr. Potato Head",
+        "Hamm"
+      ],
+      "correct": "Mr. Potato Head",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of Jonny's pet dog in The Adventures of Jonny Quest?",
+      "answers": [
+        "Lucky",
+        "Rocky",
+        "Max",
+        "Bandit"
+      ],
+      "correct": "Bandit",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the city that The Flintstones is based in?",
+      "answers": [
+        "Bedrock",
+        "Stoneville",
+        "Boulder City",
+        "Rockhampton"
+      ],
+      "correct": "Bedrock",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which cartoon family lives in 31 Spooner Street, Quahog, Rhode Island USA?",
+      "answers": [
+        "The Griffins",
+        "The Hills",
+        "The Simpsons",
+        "The Jetsons"
+      ],
+      "correct": "The Griffins",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the show \"Steven Universe\", who are the main two employees of The Big Donut?",
+      "answers": [
+        "Bob and May",
+        "Sadie and Lars",
+        "Erik and Julie",
+        "Steven and James"
+      ],
+      "correct": "Sadie and Lars",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who voiced Finn in Adventure Time?",
+      "answers": [
+        "Tom Kenny",
+        "John DiMaggio",
+        "Jeremy Shada",
+        "Nolan North"
+      ],
+      "correct": "Jeremy Shada",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the release date of the first episode of \"The Powerpuff Girls\"?",
+      "answers": [
+        "July 28, 2000",
+        "June 25, 1999",
+        "April 14, 2001",
+        "November 18, 1998"
+      ],
+      "correct": "November 18, 1998",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"SpongeBob SquarePants\", what is the name of Sandy Cheek's place of residence?",
+      "answers": [
+        "Sandy's Treedome",
+        "Sandy's Bubble",
+        "\"The Dome\"",
+        "Auquatic Reseach Centre"
+      ],
+      "correct": "Sandy's Treedome",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the show \"Fat Albert and the Cosby Kids\", what is the name of the characters' fictional gang?",
+      "answers": [
+        "The Trash Troupe",
+        "The Rotten Posse",
+        "The Junkyard Gang",
+        "The Scrapyard Seven"
+      ],
+      "correct": "The Junkyard Gang",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is not a real character in the cartoon series My Little Pony: Friendship is Magic?",
+      "answers": [
+        "Pinkie Pie",
+        "Rose Marene",
+        "Rainbow Dash",
+        "Maud Pie"
+      ],
+      "correct": "Rose Marene",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the only voice actor to have a speaking part in all of the Disney Pixar feature films? ",
+      "answers": [
+        "Geoffrey Rush",
+        "Tom Hanks",
+        "John Ratzenberger",
+        "Dave Foley"
+      ],
+      "correct": "John Ratzenberger",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In South Park, what is Stan's surname?",
+      "answers": [
+        "Stotch",
+        "Tweak",
+        "Broflovski",
+        "Marsh"
+      ],
+      "correct": "Marsh",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the creatures that the protagonists of the webshow RWBY fight against?",
+      "answers": [
+        "Grimm",
+        "Heartless",
+        "Dark Ones",
+        "Reavers"
+      ],
+      "correct": "Grimm",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Waylon Smithers from \"The Simpsons\" was originally black when he first appeared in the series.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The first ever episode of Family Guy, \"Death Has A Shadow,\" aired on January 1st, 2002.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"The Amazing World of Gumball\", who is the principal of Elmore Junior High?",
+      "answers": [
+        "Principal Simeon",
+        "Principal Brawn",
+        "Principal Small",
+        "Principal Brown"
+      ],
+      "correct": "Principal Brown",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Gravity Falls\", what does Quentin Trembley do when he is driven out from the White House?",
+      "answers": [
+        "Leave in peace.",
+        "Eat a salamander and jump out the window.",
+        "Jump out the window.",
+        "Release 1,000 captive salamanders into the white house."
+      ],
+      "correct": "Eat a salamander and jump out the window.",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Snagglepuss was part of the Yogi Yahooies in the 1977 show Scooby's All-Star Laff-a-Lympics.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the 1968 Cartoon Show \"Wacky Races\" what was the name of cavemen duo who rode in The Boulder Mobile?",
+      "answers": [
+        "The Stone Brothers",
+        "The Rock Brothers",
+        "The Slag Brothers",
+        "The Slate Brothers"
+      ],
+      "correct": "The Slag Brothers",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which Teenage Mutant Ninja Turtle traditionally wears an orange bandana?",
+      "answers": [
+        "Michelangelo",
+        "Raphael",
+        "Leonardo",
+        "Donatello"
+      ],
+      "correct": "Michelangelo",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Nickelodeon rejected the pilot to Adventure Time.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who created the Cartoon Network series \"Adventure Time\"?",
+      "answers": [
+        "J. G. Quintel",
+        "Pendleton Ward",
+        "Ben Bocquelet",
+        "Rebecca Sugar"
+      ],
+      "correct": "Pendleton Ward",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Bill Cipher in the show \"Gravity Falls\" is the good guy.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Townsend Coleman provided the voice for which turtle in the original 1987 series of \"Teenage Mutant Ninja Turtles\"?",
+      "answers": [
+        "Michelangelo",
+        "Leonardo",
+        "Donatello",
+        "Raphael"
+      ],
+      "correct": "Michelangelo",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is Dipper's real name from \"Gravity Falls\"?",
+      "answers": [
+        "Mason Pines",
+        "Mark Pines",
+        "Mable Pines",
+        "Jason Pines"
+      ],
+      "correct": "Mason Pines",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these cartoons had a character named Heinz Doofenshmirtz?",
+      "answers": [
+        "Batman: The Animated Series",
+        "Phineas & Ferb",
+        "Ren & Stimpy",
+        "Ben 10"
+      ],
+      "correct": "Phineas & Ferb",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the 1969 Cartoon show \"Dastardly and Muttley in Their Flying Machines\", which were NOT one of the lyrics in the opening theme?",
+      "answers": [
+        "Jab him",
+        "Stab him",
+        "Nab him",
+        "Tab him"
+      ],
+      "correct": "Stab him",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many episodes were in season five of Samurai Jack?",
+      "answers": [
+        "13",
+        "12",
+        "11",
+        "10"
+      ],
+      "correct": "10",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the cartoon character, Andy Capp, known as in Germany?",
+      "answers": [
+        "Dick Tingeler",
+        "Helmut Schmacker",
+        "Willi Wakker",
+        "Rod Tapper"
+      ],
+      "correct": "Willi Wakker",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Avatar: The Last Airbender\" and \"The Legend of Korra\", Lavabending is a specialized bending technique of Firebending.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the \"Shrek\" film franchise, Donkey is played by Eddie Murphy.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which cartoon family lives in 742 Evergreen Terrace, Springfield USA?",
+      "answers": [
+        "The Flintstones",
+        "The Griffins",
+        "The Hills",
+        "The Simpsons"
+      ],
+      "correct": "The Simpsons",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who created \"RWBY\"?",
+      "answers": [
+        "Monty Oum",
+        "Miles Luna",
+        "Kerry Shawcross",
+        "Shane Newville"
+      ],
+      "correct": "Monty Oum",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Blue Danube was one of the musical pieces featured in Disney's 1940's film Fantasia.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The character White Diamond from Steven Universe, is voiced by who?",
+      "answers": [
+        "Ellen McLain",
+        "Christine Ebersole",
+        "Aly Michalka",
+        "Rihanna"
+      ],
+      "correct": "Christine Ebersole",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Sanrio character was introduced in 1996?",
+      "answers": [
+        "Badtz-Maru",
+        "My Melody",
+        "Kerropi",
+        "Pompompurin"
+      ],
+      "correct": "Pompompurin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these characters live in a pineapple under the sea in the cartoon \"SpongeBob SquarePants\".",
+      "answers": [
+        "Patrick Star",
+        "SpongeBob SquarePants ",
+        "Mr. Krabs",
+        "Squidward Tentacles"
+      ],
+      "correct": "SpongeBob SquarePants ",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is Scooby-Doo's real name?",
+      "answers": [
+        "Shooby",
+        "Scooter",
+        "Scoobert",
+        "Scrappy"
+      ],
+      "correct": "Scoobert",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Before becoming the Autobot leader, Optimus Prime was known by what name on Cybertron?",
+      "answers": [
+        "P-138",
+        "Orion Pax",
+        "Long Haul",
+        "Teletran-1"
+      ],
+      "correct": "Orion Pax",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Donald Duck played the role of Bob Cratchit in Disney's 1983 adaptation of A Christmas Carol.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
       "difficulty": "medium"
     }
   ]

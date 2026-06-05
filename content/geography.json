@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "prompt": "What is the capital of Australia?",
@@ -3904,6 +3904,248 @@
       ],
       "correct": "False",
       "difficulty": "medium"
+    },
+    {
+      "prompt": "Which European city is known as the \"City of Light\"?",
+      "answers": [
+        "Rome",
+        "London",
+        "Paris",
+        "Madrid"
+      ],
+      "correct": "Paris",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the capital of Peru?",
+      "answers": [
+        "Buenos Aires",
+        "Montevideo",
+        "Santiago",
+        "Lima"
+      ],
+      "correct": "Lima",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the tallest mountain in Canada?",
+      "answers": [
+        "Mount Logan",
+        "Blue Mountain",
+        "Mont Tremblant",
+        "Whistler Mountain"
+      ],
+      "correct": "Mount Logan",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Nova Scotia is on the east coast of Canada.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Seoul is the capital of North Korea.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Svalbard Archipelago is a dependency of which country?",
+      "answers": [
+        "Norway",
+        "Iceland",
+        "Russia",
+        "Denmark"
+      ],
+      "correct": "Norway",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the capital of Mauritius?",
+      "answers": [
+        "Port Louis",
+        "Port Vila",
+        "Port-au-Prince",
+        "Port Moresby"
+      ],
+      "correct": "Port Louis",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the largest hot desert in the world?",
+      "answers": [
+        "Gobi",
+        "Mojave",
+        "Sahara",
+        "Kalahari"
+      ],
+      "correct": "Sahara",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which city is the capital of Michigan?",
+      "answers": [
+        "Ann Arbor",
+        "Kalamazoo",
+        "Lansing",
+        "Detroit"
+      ],
+      "correct": "Lansing",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Bosnia and Herzegovina is a country located in the Baltic region in Europe.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Rhode Island is actually located on the US mainland, despite its name.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Is Tartu the capital of Estonia?",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "There is 47 prefectures in Japan.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Washington, D.C. is considered a US state.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Miami is Florida's largest city.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is NOT a capital city?",
+      "answers": [
+        "Beijing",
+        "Cairo",
+        "Sydney",
+        "Moscow"
+      ],
+      "correct": "Sydney",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The longest place named in the United States is Lake Chargoggagoggmanchauggagoggchaubunagungamaugg, located near Webster, MA.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many timezones does Russia have?",
+      "answers": [
+        "16",
+        "6",
+        "24",
+        "11"
+      ],
+      "correct": "11",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The flag of Belarus has a red and white embroidery pattern on the hoist side.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which country features a maple leaf on its flag?",
+      "answers": [
+        "Brazil",
+        "India",
+        "Mexico",
+        "Canada"
+      ],
+      "correct": "Canada",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year is on the flag of the US state Wisconsin?",
+      "answers": [
+        "1848",
+        "1783",
+        "1634",
+        "1901"
+      ],
+      "correct": "1848",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what part of Wales will you find the village Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch?",
+      "answers": [
+        "Anglesey",
+        "Wrexham",
+        "Pembrokeshire",
+        "Bridgend"
+      ],
+      "correct": "Anglesey",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "There exists an island named \"Java\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the capital of Burkina Faso?",
+      "answers": [
+        "Abidjan",
+        "Ouagadougou",
+        "Yamoussoukro",
+        "Yaoundé"
+      ],
+      "correct": "Ouagadougou",
+      "difficulty": "hard"
     }
   ]
 }

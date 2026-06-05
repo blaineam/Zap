@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "prompt": "Which was the most successful Grand National racehorse?",
@@ -1793,6 +1793,229 @@
       ],
       "correct": "Mercedes-AMG Petronas",
       "difficulty": "medium"
+    },
+    {
+      "prompt": "The first episode of WWF Monday Night RAW aired on January 11, 1990.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following sports is not part of the triathlon?",
+      "answers": [
+        "Horse-Riding",
+        "Cycling",
+        "Swimming",
+        "Running"
+      ],
+      "correct": "Horse-Riding",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country produced football players such as Cafu, Roberto Carlos and Pelé?",
+      "answers": [
+        "Brazil",
+        "Portugal",
+        "Argentina",
+        "Spain"
+      ],
+      "correct": "Brazil",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Olympics tennis court is a giant green screen.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Tennis was once known as Racquetball.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Skateboarding was included in the 2020 Summer Olympics in Tokyo.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In 2008, Usain Bolt set the world record for the 100 meters with one shoelace untied.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the 2016 Formula 1 World Driver's Championship?",
+      "answers": [
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Kimi Raikkonen",
+        "Nico Rosberg"
+      ],
+      "correct": "Nico Rosberg",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Soccer player Cristiano Ronaldo opened a museum dedicated to himself.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+      "answers": [
+        "Leicester City",
+        "Watford",
+        "Tottenham Hotspur",
+        "Stoke City"
+      ],
+      "correct": "Leicester City",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "ATP tennis hosted several tournaments on carpet court before being replaced to reduce injuries.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During Wimbledon, spectators in the grounds can buy the tennis balls that have been used in matches.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Wilt Chamberlain scored his infamous 100-point-game against the New York Knicks in 1962.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Roger Federer is a famous soccer player.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In association football, or soccer, a corner kick is when the game restarts after someone scores a goal.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "There are a total of 20 races in Formula One 2016 season.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which car manufacturer won the 2016 24 Hours of Le Mans?",
+      "answers": [
+        "Ferrari",
+        "Porsche",
+        "Audi",
+        "Toyota"
+      ],
+      "correct": "Porsche",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Formula E is an auto racing series that uses hybrid electric race cars.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following Grand Slam tennis tournaments occurs LAST?",
+      "answers": [
+        "Wimbledon",
+        "US Open",
+        "French Open",
+        "Australian Open"
+      ],
+      "correct": "US Open",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is regarded as the best Romanian footballer of all time?",
+      "answers": [
+        "Nicolae Dobrin",
+        "Gheorghe Popescu",
+        "Gheorghe Hagi",
+        "Cristian Chivu"
+      ],
+      "correct": "Gheorghe Hagi",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Rugby League, performing a \"40-20\" is punished by a free kick for the opposing team.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country is hosting the 2022 FIFA World Cup?",
+      "answers": [
+        "Qatar",
+        "Vietnam",
+        "Uganda",
+        "Bolivia"
+      ],
+      "correct": "Qatar",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Shaquille O’Neal has only made one three pointer in his career.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
     }
   ]
 }

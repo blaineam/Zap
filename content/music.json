@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "prompt": "Carl and the Passions changed their band name to what?",
@@ -5001,6 +5001,434 @@
       "answers": [
         "True",
         "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many semitones are in an octave?",
+      "answers": [
+        "7",
+        "12",
+        "14",
+        "11"
+      ],
+      "correct": "12",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which iconic album cover features the pulsar waves of CP 1919 placed in the center of the cover?",
+      "answers": [
+        "London Calling",
+        "The Velvet Underground & Nico",
+        "Unknown Pleasures",
+        "The Dark Side of the Moon"
+      ],
+      "correct": "Unknown Pleasures",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "EDM label Monstercat signs tracks instead of artists.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these artists did NOT remix the song \"Faded\" by Alan Walker?",
+      "answers": [
+        "Slushii",
+        "Skrillex",
+        "Dash Berlin",
+        "Tiësto"
+      ],
+      "correct": "Skrillex",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "According to the American rapper Nelly, what should you do when its hot in here?",
+      "answers": [
+        "Take off all your clothes",
+        "Drink some water",
+        "Take a cool shower",
+        "Go skinny dipping"
+      ],
+      "correct": "Take off all your clothes",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was not in the band \"The Smiths\"?",
+      "answers": [
+        "Andy Rourke",
+        "Morrissey",
+        "Martin Chambers",
+        "Mike Joyce"
+      ],
+      "correct": "Martin Chambers",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these is NOT a song featured on the Lockjaw EP released in 2013 by Flume & Chet Faker?",
+      "answers": [
+        "Drop The Game",
+        "Left Alone",
+        "This Song Is Not About A Girl",
+        "What About Us"
+      ],
+      "correct": "Left Alone",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Daft Punk originated in France.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Elton John hit starts with the line \"When are you gonna come down\"?",
+      "answers": [
+        "Crocodile Rock",
+        "Goodbye Yellow Brick Road",
+        "Rocket Man",
+        "Bennie and the Jets"
+      ],
+      "correct": "Goodbye Yellow Brick Road",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In August 1964, who introduced the Beatles to cannabis?",
+      "answers": [
+        "Brian Epstein",
+        "Jim Morrison",
+        "Jerry Garcia",
+        "Bob Dylan"
+      ],
+      "correct": "Bob Dylan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which artist collaborated with American DJ Dillon Francis to release the song 2016 \"Need You\"?",
+      "answers": [
+        "KRNE",
+        "NGHTMRE",
+        "DVBBS",
+        "LOUDPVCK"
+      ],
+      "correct": "NGHTMRE",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What genre of music did the band Type O Negative play?",
+      "answers": [
+        "Pop Rock",
+        "Hard Rock ",
+        "Gothic Metal",
+        "Thrash Metal"
+      ],
+      "correct": "Gothic Metal",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these bands is the oldest?",
+      "answers": [
+        "AC/DC",
+        "Red Hot Chili Peppers",
+        "Pink Floyd",
+        "Metallica"
+      ],
+      "correct": "Pink Floyd",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The singer Billie Holiday was also known as \"Lady Day\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of Rivers Cuomo's wife?",
+      "answers": [
+        "Kyoko Ito",
+        "LiSA",
+        "Yoko Ono",
+        "Kyary Pamyu Pamyu"
+      ],
+      "correct": "Kyoko Ito",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which American family band had a 1986 top 10 hit with the song 'Crush On You'?",
+      "answers": [
+        "The Jacksons",
+        "The Jets",
+        "DeBarge",
+        "The Cover Girls"
+      ],
+      "correct": "The Jets",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of Michael Jackson's albums sold the most copies?",
+      "answers": [
+        "Dangerous",
+        "Bad",
+        "Thriller",
+        "Off the Wall"
+      ],
+      "correct": "Thriller",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"The Day the Music Died\" was a tragic plane crash that killed three musicians in which decade?",
+      "answers": [
+        "70's",
+        "50's",
+        "40's",
+        "60's"
+      ],
+      "correct": "50's",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the cold-war singer who has a song in Grand Theft Auto IV, and a wall landmark in Moscow for his memorial?",
+      "answers": [
+        "Jimi Hendrix",
+        "Brian Jones",
+        "Viktor Tsoi",
+        "Vladimir Vysotsky"
+      ],
+      "correct": "Viktor Tsoi",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the lead singer of Silverchair?",
+      "answers": [
+        "George Costanza",
+        "Ben Gillies",
+        "Daniel Johns",
+        "Chris Joannou"
+      ],
+      "correct": "Daniel Johns",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Metallica collaborated with Rowan Atkinson's Mr Bean on a 1992 comic relief single.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which British band won the first edition of the Brit Awards in 1977?",
+      "answers": [
+        "The Rolling Stones",
+        "The Beatles",
+        "Pink Floyd",
+        "The Who"
+      ],
+      "correct": "The Beatles",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The song \"Caramelldansen\" is commonly mistaken as a Japanese song, what language is the song actually sung in?",
+      "answers": [
+        "Finnish",
+        "Chinese",
+        "Swedish",
+        "Hungarian"
+      ],
+      "correct": "Swedish",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following stars was not mentioned in the lyrics of Madonna's \"Vogue\"?",
+      "answers": [
+        "Mae West",
+        "Marlene Dietrich",
+        "Grace Kelly",
+        "Lana Turner"
+      ],
+      "correct": "Mae West",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Korean girl group, TWICE, consists of 9 members",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "A classic 1976 song by Blue Oyster Cult features the advice “Don’t Fear The” what?",
+      "answers": [
+        "Reaper",
+        "Dark",
+        "Silence",
+        "Clowns"
+      ],
+      "correct": "Reaper",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the birthplace of musical artist 'Sir Robert Bryson Hall II' (aka. Logic)?",
+      "answers": [
+        "Atlanta, United States",
+        " Botswana, Africa",
+        "Maryland, United States",
+        "London, United Kingdom"
+      ],
+      "correct": "Maryland, United States",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who performed the hit single 'Call Me' for the 1980 film 'American Gigolo'?",
+      "answers": [
+        "Blondie",
+        "Tina Turner",
+        "Janet Jackson",
+        "Madonna"
+      ],
+      "correct": "Blondie",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these bands are NOT from Australia?",
+      "answers": [
+        "The Naked and Famous",
+        "Tame Impala",
+        "Cut Copy",
+        "Empire of the Sun"
+      ],
+      "correct": "The Naked and Famous",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What event inspired The Cranberries song \"Zombie\" ?",
+      "answers": [
+        "The July 7th bombings",
+        "The Warrington Bombings",
+        "September 11 Attacks",
+        "The Manchester Arena Bombing"
+      ],
+      "correct": "The Warrington Bombings",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these artists was NOT a member of the electronic music supergroup Swedish House Mafia, which split up in 2013?",
+      "answers": [
+        "Sebastian Ingrosso",
+        "Alesso",
+        "Steve Angello",
+        "Axwell"
+      ],
+      "correct": "Alesso",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which M83 album is the song \"Midnight City\" featured in?",
+      "answers": [
+        "Junk",
+        "Before the Dawn Heals Us",
+        "Hurry Up, We're Dreaming",
+        "Saturdays = Youth"
+      ],
+      "correct": "Hurry Up, We're Dreaming",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Rush song \"YYZ\" derives its name from the IATA aiport identification code for which city?",
+      "answers": [
+        "Toronto",
+        "Calgary",
+        "Vancouver",
+        "Ottawa"
+      ],
+      "correct": "Toronto",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the Beatles band members is barefoot on the front cover of the 'Abbey Road' album?",
+      "answers": [
+        "Paul McCartney",
+        "John Lennon",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "correct": "Paul McCartney",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Hallelujah\" is a song written by which Canadian recording artist?",
+      "answers": [
+        "Kory Lefkowits",
+        "Leonard Cohen",
+        "Ryan Letourneau ",
+        "Justin Bieber "
+      ],
+      "correct": "Leonard Cohen",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "La Fenice opera house is in which Italian city?",
+      "answers": [
+        "Venice",
+        "Pompeii",
+        "Rome",
+        "Milan"
+      ],
+      "correct": "Venice",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of these people has been in the band ''Metallica'' in the past?",
+      "answers": [
+        "Joey Belladonna",
+        "Dave Lombardo",
+        "Kurt Cobain",
+        "Dave Mustaine"
+      ],
+      "correct": "Dave Mustaine",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Electronic artists Boys Noize and Skrillex have collaborated and released tracks under what name?",
+      "answers": [
+        "What So Not",
+        "Jack Ü",
+        "Dog Blood",
+        "Noisia"
+      ],
+      "correct": "Dog Blood",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What are the first few words in the lyrics of A-Ha's 'Take On Me'?",
+      "answers": [
+        "We're talking away",
+        "We're finding a way",
+        "We're dreaming today",
+        "We're blocking the way"
+      ],
+      "correct": "We're talking away",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Friday,\" the single by Rebecca Black, was released in February 10th, 2011.",
+      "answers": [
+        "False",
+        "True"
       ],
       "correct": "True",
       "difficulty": "easy"

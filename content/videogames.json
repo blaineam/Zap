@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "prompt": "What is the name of the plumber in Nintendo's most famous franchise?",
@@ -12482,6 +12482,335 @@
       ],
       "correct": "True",
       "difficulty": "easy"
+    },
+    {
+      "prompt": "In the Resident Evil series, Leon S. Kennedy is a member of STARS.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Resident Evil 2\", which virus was William Birkin mutated by?",
+      "answers": [
+        "C-Virus",
+        "E-Virus",
+        "G-Virus",
+        "T-Virus"
+      ],
+      "correct": "G-Virus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the subtitle for Gran Turismo 3?",
+      "answers": [
+        "Nitro",
+        "Drive",
+        "A-Spec",
+        "Championship"
+      ],
+      "correct": "A-Spec",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which ones of these Mario Kart games was made for the Gameboy Advance?",
+      "answers": [
+        "Super Mario Kart",
+        "Mario Kart: Super Circuit",
+        "Mario Kart 64",
+        "Mario Kart: Double Dash"
+      ],
+      "correct": "Mario Kart: Super Circuit",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Metal Gear Solid V: The Phantom Pain runs on the Fox Engine.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Of the following space shooter games, which came out first?",
+      "answers": [
+        "Galaxian",
+        "Sinistar",
+        "Space Invaders",
+        "Galaga"
+      ],
+      "correct": "Space Invaders",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "POLYBIUS is a myth arcade cabinet/game",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the game Warframe, what Mastery Rank do you need to have to build the Tigris Prime?",
+      "answers": [
+        "10",
+        "6",
+        "13",
+        "18"
+      ],
+      "correct": "13",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the Half-Life franchise, what is the real name of the \"gravity gun\"?",
+      "answers": [
+        "Universal Gravity Manipulation Device",
+        "Quantum Energy Displacement Modifier",
+        "Zero-Point Energy Field Manipulator",
+        "Isaac Newton's Theory Disprover"
+      ],
+      "correct": "Zero-Point Energy Field Manipulator",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Return to Castle Wolfenstein\" was the only game of the Wolfenstein series where you don't play as William \"B.J.\" Blazkowicz.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the game \"Subnautica\", a \"Cave Crawler\" will attack you.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Fallout: New Vegas add-on Lonesome Road, Ulysses wields a flag pole named The Liberator.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the main protagonist of \"Ace Combat Zero: The Belkan War\"?",
+      "answers": [
+        "Blaze",
+        "Cipher",
+        "Mobius 1",
+        "Pixy"
+      ],
+      "correct": "Cipher",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Metal Gear Solid 3: Snake Eater\" was released in 2004.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the original name of Crash Bandicoot?",
+      "answers": [
+        "Coco Bandicoot",
+        "Marvelous Mole",
+        "Willie Wombat",
+        "Wally Wombat"
+      ],
+      "correct": "Willie Wombat",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What character is NOT apart of the Grand Theft Auto series?",
+      "answers": [
+        "Packie McReary",
+        "Michael Cardenas",
+        "Lester Crest",
+        "Tommy Vercetti"
+      ],
+      "correct": "Michael Cardenas",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Monster Hunter Series, G-Rank is the highest possible prestige a Hunter can recieve.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the game \"Brawlhalla\", what species is the character Bödvar is?",
+      "answers": [
+        "A Human",
+        "Half Human / Half Bear",
+        "Half Wolf / Half Bear",
+        "Half Tiger /  Half Human"
+      ],
+      "correct": "Half Human / Half Bear",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The game \"Jetpack Joyride\" was created by \"Redbrick Studios\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Faust is a playable character in \"Guilty Gear Xrd Revelator\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In 2019, Minecraft outsold Tetris to become the world's best-selling video game.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Super Mario and Paarthurnax (Skyrim) are voiced by the same actor.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The first PlayStation console was released in the USA on December 3rd, 1994.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Resident Evil 4 was originally meant to be a Nintendo GameCube exclusive.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the plane of existence in MicroProse's 1997 \"Magic the Gathering\"?",
+      "answers": [
+        "Ravnica",
+        "Theros",
+        "Shandalar",
+        "Amonkhet"
+      ],
+      "correct": "Shandalar",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which is the protagonist of Bioshock Infinite?",
+      "answers": [
+        "Booker DeWitt",
+        "Arthas Menethil",
+        "Herbie Hancock",
+        "Zachary Comstock"
+      ],
+      "correct": "Booker DeWitt",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the main character in \"Life is Strange\"?",
+      "answers": [
+        "Chloe Price",
+        "Stella Hill",
+        "Maxine Caulfield",
+        "Victoria Chase"
+      ],
+      "correct": "Maxine Caulfield",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the Disgaea series, any character can equip any weapon.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Call Of Duty: World At War\", the first appearance of the \"PPSH-41\" in \"Zombies\" was in the map \"Der Riese\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Doki Doki Literature Club was developed in Japan.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The city of Rockport is featured in which of the following video games?",
+      "answers": [
+        "Saints Row: The Third",
+        "Infamous 2",
+        "Burnout Revenge",
+        "Need for Speed: Most Wanted (2005)"
+      ],
+      "correct": "Need for Speed: Most Wanted (2005)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What Nationality is D.Va from Overwatch?",
+      "answers": [
+        "Vietnamese ",
+        "Chinese",
+        "Japanese",
+        "Korean"
+      ],
+      "correct": "Korean",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which is the model number of the common laser rifle found in Fallout 3, Fallout: New Vegas, and Fallout 4?",
+      "answers": [
+        "AER9",
+        "AER12",
+        "AER14",
+        "AER10"
+      ],
+      "correct": "AER9",
+      "difficulty": "hard"
     }
   ]
 }

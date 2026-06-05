@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "Which actress's real name was Frances Ethel Gumm?",
+      "answers": [
+        "Julie Andrews",
+        "Marilyn Monroe",
+        "Judy Garland",
+        "Doris Day"
+      ],
+      "correct": "Judy Garland",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "By which name is Ramon Estevez better known as?",
+      "answers": [
+        "Charlie Sheen",
+        "Martin Sheen",
+        "Ramon Sheen",
+        "Emilio Estevez"
+      ],
+      "correct": "Martin Sheen",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is generally considered to be William Shakespeare's birth date?",
+      "answers": [
+        "July 4th, 1409",
+        "April 23rd, 1564",
+        "September 29th, 1699",
+        "December 1st, 1750"
+      ],
+      "correct": "April 23rd, 1564",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?",
+      "answers": [
+        "Racism",
+        "Criminal Record",
+        "Nomination for Worst Actor",
+        "Bullying"
+      ],
+      "correct": "Bullying",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year was O.J. Simpson aquitted of his murder charges?",
+      "answers": [
+        "1995",
+        "1992",
+        "1991",
+        "1996"
+      ],
+      "correct": "1995",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How tall is Tom Cruise?",
+      "answers": [
+        "5′ 9″",
+        "5′ 7″",
+        "5′ 4″",
+        "5′ 5″"
+      ],
+      "correct": "5′ 7″",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is Doug Walker's YouTube name?",
+      "answers": [
+        "AngryJoeShow",
+        "The Angry Video Game Nerd",
+        "The Cinema Snob",
+        "The Nostalgia Critic"
+      ],
+      "correct": "The Nostalgia Critic",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which American celebrity died in 1977 playing golf in La Moraleja, Madrid?",
+      "answers": [
+        "Groucho Marx",
+        "Elvis Presley",
+        "Charlie Chaplin",
+        "Bing Crosby"
+      ],
+      "correct": "Bing Crosby",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was James Coburn's last film role before his death?",
+      "answers": [
+        "American Gun",
+        "Monsters Inc",
+        "Snow Dogs",
+        "Texas Rangers"
+      ],
+      "correct": "American Gun",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+      "answers": [
+        "Hell's Kitchen",
+        "Auction Hunters",
+        "Hotel Hell",
+        "Ramsay's Kitchen Nightmares"
+      ],
+      "correct": "Auction Hunters",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What does film maker Dan Bell typically focus his films on?",
+      "answers": [
+        "Documentaries ",
+        "Historic Landmarks",
+        "Abandoned Buildings and Dead Malls",
+        "Action Films"
+      ],
+      "correct": "Abandoned Buildings and Dead Malls",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "If he was still alive, in what year would Elvis Presley celebrate his 100th birthday?",
+      "answers": [
+        "2045",
+        "2030",
+        "2040",
+        "2035"
+      ],
+      "correct": "2035",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which TV chef wrote an autobiography titled \"Humble Pie\"?",
+      "answers": [
+        "Antony Worrall Thompson",
+        "Ainsley Harriott",
+        "Gordon Ramsay",
+        "Jamie Oliver"
+      ],
+      "correct": "Gordon Ramsay",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which television show has Dan Gheesling been on?",
+      "answers": [
+        "Survivor",
+        "The Bachelor",
+        "Jeopardy",
+        "Big Brother"
+      ],
+      "correct": "Big Brother",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Tupac Shakur died due to complications from being stabbed in 1996.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which situation was musician John Lennon assassinated?",
+      "answers": [
+        "Signing an autograph outside the Record Plant studio",
+        "Waiting outside a music venue in Manhattan following a gig",
+        "Attempting to enter the Dakota Apartments building",
+        "During an impromptu walk through Central Park"
+      ],
+      "correct": "Attempting to enter the Dakota Apartments building",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Lady Gaga's real name is Stefani Joanne Angelina Germanotta.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these celebrities was not a member of the Jackson 5?",
+      "answers": [
+        "Tito Jackson",
+        "Jermaine Jackson",
+        "Bo Jackson",
+        "Marlon Jackson"
+      ],
+      "correct": "Bo Jackson",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which famous New York Yankees outfielder did Marilyn Monroe marry?",
+      "answers": [
+        "Joe DiMaggio",
+        "Tino Martinez",
+        "Mason Williams",
+        "Babe Ruth"
+      ],
+      "correct": "Joe DiMaggio",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year did radio icon Howard Stern start a job at radio station WNBC?",
+      "answers": [
+        "1982",
+        "1985",
+        "1995",
+        "1984"
+      ],
+      "correct": "1982",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which school in Surrey, England did Steve Backshall attend?",
+      "answers": [
+        "Collingwood College",
+        "Tomlinscote School",
+        "Kings International College",
+        "Lyndhurst School"
+      ],
+      "correct": "Collingwood College",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Aubrey Graham is better known as",
+      "answers": [
+        "Travis Scott",
+        "Lil Wayne",
+        "2 Chainz",
+        "Drake"
+      ],
+      "correct": "Drake",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Marilyn Monroe was born on July 1, 1926.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The eccentric natural philosopher Tycho Brahe kept what as a pet?",
+      "answers": [
+        "Goat",
+        "Bear",
+        "Moose",
+        "Dog"
+      ],
+      "correct": "Moose",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "By what name is Carlos Estevez better known? ",
+      "answers": [
+        "Ricky Martin",
+        "Joaquin Phoenix",
+        "Charlie Sheen",
+        "Bruno Mars"
+      ],
+      "correct": "Charlie Sheen",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is \"James Rolfe\" better known as?",
+      "answers": [
+        "PewDiePie",
+        "TotalBiscuit",
+        "PeanutButterGamer",
+        "The Angry Video Game Nerd"
+      ],
+      "correct": "The Angry Video Game Nerd",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Terry Gilliam is the only American member of the comedy troupe \"Monty Python.\"",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Paul McCartney has always used his middle name. What is his real first name? ",
+      "answers": [
+        "Justin",
+        "Jack",
+        "John",
+        "James"
+      ],
+      "correct": "James",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of Marilyn Monroe's first husband?",
+      "answers": [
+        "Kirk Douglas",
+        "Arthur Miller",
+        "Joe Dimaggio",
+        "James Dougherty"
+      ],
+      "correct": "James Dougherty",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Where was Kanye West born?",
+      "answers": [
+        "Detroit, Michigan",
+        "Chicago, Illinois",
+        "Atlanta, Georgia",
+        "Los Angeles, California"
+      ],
+      "correct": "Atlanta, Georgia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which celebrity announced his presidency in 2015?",
+      "answers": [
+        "Leonardo DiCaprio",
+        "Miley Cyrus",
+        "Kanye West",
+        "Donald Trump"
+      ],
+      "correct": "Kanye West",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Michael Jackson had a pet python named ‘Crusher’.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Gwyneth Paltrow has a daughter named...?",
+      "answers": [
+        "Dakota",
+        "French",
+        "Lily",
+        "Apple"
+      ],
+      "correct": "Apple",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which radio personality calls himself \"The King of All Media\"?",
+      "answers": [
+        "Ryan Seacrest",
+        "Pete Tong",
+        "Howard Stern",
+        "Rush Limbaugh"
+      ],
+      "correct": "Howard Stern",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who out of these actresses is the youngest?",
+      "answers": [
+        "Ariel Winter",
+        "Emma Watson",
+        "Kiernan Shipka",
+        "Bonnie Wright"
+      ],
+      "correct": "Kiernan Shipka",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Nikki Diamond portrayed which Gladiator in the 1992 TV show \"Gladiators\"?",
+      "answers": [
+        "Jet",
+        "Falcon",
+        "Scorpio",
+        "Nightshade"
+      ],
+      "correct": "Scorpio",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How old was Muhammad Ali when he died?",
+      "answers": [
+        "He's still alive",
+        "74",
+        "61",
+        "56"
+      ],
+      "correct": "74",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was Donald Trump's first wife?",
+      "answers": [
+        "Nancy Davis",
+        "Melania Knauss",
+        "Marla Maples",
+        "Ivana Zelníčková"
+      ],
+      "correct": "Ivana Zelníčková",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+      "answers": [
+        "Swae Lee",
+        "DJ Snake",
+        "Young Thug",
+        "Bobby Shmurda"
+      ],
+      "correct": "Bobby Shmurda",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Named after a character he played in a 1969 film, what is the name of the ski resort in Utah that Robert Redford bought in 1968?",
+      "answers": [
+        "Woodward",
+        "Booker",
+        "Turner",
+        "Sundance"
+      ],
+      "correct": "Sundance",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Donald J. Trump's Middle Name is...",
+      "answers": [
+        "Jason",
+        "Jerald",
+        "John",
+        "Jeff"
+      ],
+      "correct": "John",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Before voicing Pearl in Steven Universe, Deedee Magno Hall was part of which American band?",
+      "answers": [
+        "The Party",
+        "The Cheetah Girls",
+        "The Weather Girls",
+        "The Pussycat Dolls"
+      ],
+      "correct": "The Party",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these people is NOT a part of the Internet comedy group Mega64?",
+      "answers": [
+        "Rocco Botte",
+        "Jon Jafari",
+        "Derrick Acosta",
+        "Shawn Chatfield"
+      ],
+      "correct": "Jon Jafari",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Gabe Newell was born in which year?",
+      "answers": [
+        "1970",
+        "1962 ",
+        "1960",
+        "1972"
+      ],
+      "correct": "1962 ",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which actress married Michael Douglas in 2000?",
+      "answers": [
+        "Sara Sugarman",
+        "Catherine Zeta-Jones",
+        "Ruth Jones",
+        "Pam Ferris"
+      ],
+      "correct": "Catherine Zeta-Jones",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When was Elvis Presley born?",
+      "answers": [
+        "July 18, 1940",
+        "April 17, 1938",
+        "December 13, 1931",
+        "January 8, 1935"
+      ],
+      "correct": "January 8, 1935",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the cause of Marilyn Monroes suicide?",
+      "answers": [
+        "House Fire",
+        "Gunshot",
+        "Knife Attack",
+        "Drug Overdose"
+      ],
+      "correct": "Drug Overdose",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year did \"Bob Ross\" die?",
+      "answers": [
+        "1986",
+        "1997",
+        "1989",
+        "1995"
+      ],
+      "correct": "1995",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How much weight did Chris Pratt lose for his role as Star-Lord in \"Guardians of the Galaxy\"?",
+      "answers": [
+        "70 lbs",
+        "50 lbs",
+        "60 lbs",
+        "30 lbs"
+      ],
+      "correct": "60 lbs",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Billy Herrington is from which US state?",
+      "answers": [
+        "New York",
+        "Georgia",
+        "Arizona",
+        "California"
+      ],
+      "correct": "New York",
+      "difficulty": "hard"
+    }
+  ]
+}

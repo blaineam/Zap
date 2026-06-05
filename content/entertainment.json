@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "prompt": "On television, what kind of animal was Flipper?",
@@ -2882,6 +2882,501 @@
       ],
       "correct": "14",
       "difficulty": "hard"
+    },
+    {
+      "prompt": "The weapon Clint Eastwood uses in \"Dirty Harry\" was a .44 Automag.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"Minions\" was released on the June 10th, 2015.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who did the score to the original Blade Runner?",
+      "answers": [
+        "Yanni",
+        "Enya",
+        "Vangelis",
+        "Kitaro"
+      ],
+      "correct": "Vangelis",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the 1979 British film \"Quadrophenia\" what is the name of the main protagonist?",
+      "answers": [
+        "Archie Bunker",
+        "Pete Townshend",
+        "Jimmy Cooper",
+        "Franc Roddam"
+      ],
+      "correct": "Jimmy Cooper",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Brandon Routh plays the titular character in the movie \"John Wick\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Velma Kelly and Roxie Hart are the protagonists of which Oscar winning movie?",
+      "answers": [
+        "Cabaret",
+        "All That Jazz",
+        "Chicago",
+        "Dreamgirls"
+      ],
+      "correct": "Chicago",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the 1964 film \"Zulu\", what song does the British Army company sing before the final battle?",
+      "answers": [
+        "Colonel Bogey March",
+        "Men of Harlech",
+        "Scotland the Brave",
+        "The British Grenadiers"
+      ],
+      "correct": "Men of Harlech",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The movie \"The Rocky Horror Picture Show\" (1975) opens with giant floating lips singing the opening song",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Samuel L. Jackson had the words, 'Bad Motherf*cker' in-scripted on his lightsaber during the filming of Star Wars.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The 2010 film \"The Social Network\" is a biographical drama film about MySpace founder Tom Anderson.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which movie did NOT feature the late actor John Candy?",
+      "answers": [
+        "Ghostbusters",
+        "Home Alone",
+        "Planes Trains and Automobiles",
+        "Little Shop Of Horrors"
+      ],
+      "correct": "Ghostbusters",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "YouTube personality Jenna Marbles served as an executive producer of the film Maximum Ride (2016).",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the original Star Wars: A New Hope, Han Solo is the first to shoot his blaster in a conversation with Greedo.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The film \"2001: A Space Odyssey\" was released on December 31st, 2000.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Ewan McGregor did not know the name of the second prequel film of Star Wars during and after filming.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which actress portrayed Dr. Grace Augustine in the James Cameron movie \"Avatar\"?",
+      "answers": [
+        "Jessica Chastain",
+        "Melissa Beckett",
+        "Sigourney Weaver",
+        "Alyssa Monroe "
+      ],
+      "correct": "Sigourney Weaver",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Han Solo's co-pilot and best friend, \"Chewbacca\", is an Ewok.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Stanley Kubrick's \"Dr. Strangelove\" (1964) originally ended with a large pie fight in the war room.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "There aren't any live-action clones in \"Star Wars: Episode III - Revenge of the Sith\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year did the movie \"Napoleon Dynamite\" come out?",
+      "answers": [
+        "2003",
+        "2002",
+        "2005",
+        "2004"
+      ],
+      "correct": "2004",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?",
+      "answers": [
+        "Ewan McGregor",
+        "Liam Neeson",
+        "Hayden Christensen",
+        "Alec Guinness"
+      ],
+      "correct": "Ewan McGregor",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which one of these actors is said to be cut from the film 'E.T. the Extra-Terrestrial'?",
+      "answers": [
+        "Michael J. Fox",
+        "Andy Kaufman",
+        "Arnold Schwarzenegger",
+        "Harrison Ford"
+      ],
+      "correct": "Harrison Ford",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Foodfight!\" earned less than $80,000 at box office.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The word \"Inception\" came from the 2010 blockbuster hit \"Inception\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The movie \"Tron\" received an Oscar nomination for Best Visual Effects.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who directed \"E.T. the Extra-Terrestrial\" (1982)?",
+      "answers": [
+        "Tim Burton",
+        "Steven Spielberg",
+        "James Cameron",
+        "Stanley Kubrick"
+      ],
+      "correct": "Steven Spielberg",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Avengers: Infinity War, the Reality Stone (aka the Aether) was kept under safe possession by who?",
+      "answers": [
+        "Scarlet Witch",
+        "The Grandmaster",
+        "Doctor Strange",
+        "The Collector"
+      ],
+      "correct": "The Collector",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was Dorothy's surname in 'The Wizard Of Oz'?",
+      "answers": [
+        "Perkins",
+        "Day",
+        "Gale",
+        "Parker"
+      ],
+      "correct": "Gale",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Leonardo DiCaprio won an Oscar for Best Actor in 2004's \"The Aviator\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Alfred Hitchcock's film 'Psycho' it is said he used chocolate syrup to simulate the blood in the famous shower scene from ",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Matt Damon played an astronaut stranded on an extraterrestrial planet in both of the movies Interstellar and The Martian.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "George Lucas directed the entire original Star Wars trilogy.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the 2010 Nightmare on Elm Street reboot, who played Freddy Kruger?",
+      "answers": [
+        "Jackie Earle Haley",
+        "Tyler Mane",
+        "Derek Mears",
+        "Gunnar Hansen"
+      ],
+      "correct": "Jackie Earle Haley",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The movie \"The Nightmare before Christmas\" was all done with physical objects.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which 1958 movie starred Kirk Douglas and Tony Curtis as half-brothers Einar and Eric?",
+      "answers": [
+        "The Vikings ",
+        "The Long Ships",
+        "Prince Valiant",
+        "Spartacus"
+      ],
+      "correct": "The Vikings ",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the original script of \"The Matrix\", the machines used humans as additional computing power instead of batteries.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "\"Cube\", \"Cube 2: Hypercube\" and \"Cube Zero\" were directed by the same person.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What were the Chilled Monkey Brains made from during Indiana Jones and the Temple of Doom?",
+      "answers": [
+        "Cherry Yogurt",
+        "Raspberry Sorbet",
+        "Strawberry Ice Cream",
+        "Custard and Raspberry Sauce"
+      ],
+      "correct": "Custard and Raspberry Sauce",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The original ending of \"Little Shop Of Horrors\" has the plants taking over the world.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Xenomorph from the science fiction film \"Alien\" has acidic blood.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In what year did Clint Eastwood star as Inspector Harry Callahan in the film \"Dirty Harry\"?",
+      "answers": [
+        "1969",
+        "1983",
+        "1971",
+        "1975"
+      ],
+      "correct": "1971",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the original Star Wars trilogy, Alec Guinness provided the voice for Darth Vader.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Tron: Legacy, Kevin Flynn wrote a program to create the perfect system. What was the program's name?",
+      "answers": [
+        "Quorra",
+        "MCP",
+        "Tron",
+        "Clu"
+      ],
+      "correct": "Clu",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Shaquille O'Neal appeared in the 1997 film \"Space Jam\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Actor Tommy Chong served prison time.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the movie The Revenant, DiCaprio's character hunts down the killer of his son.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the original Star Wars trilogy, David Prowse was the actor who physically portrayed Darth Vader.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Sean Connery wasn't in \"Indiana Jones and the Kingdom of the Crystal Skull\" because he found retirement too enjoyable.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?",
+      "answers": [
+        "Friday",
+        "Wilson",
+        "Billy",
+        "Jones"
+      ],
+      "correct": "Wilson",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Joan Cusack starred in the 2009 disaster movie, \"2012\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The color of the pills in the Matrix were Blue and Yellow.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
     }
   ]
 }

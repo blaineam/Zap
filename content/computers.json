@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "What was the name of the image that features as the default background wallpaper for Windows XP?",
@@ -1100,6 +1100,738 @@
       ],
       "correct": "Cheetah",
       "difficulty": "hard"
+    },
+    {
+      "prompt": "\"Windows NT\" is a monolithic kernel.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The last Windows operating system to be based on the Windows 9x kernel was Windows 98.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the process that sends one qubit of information using two bits of classical information?",
+      "answers": [
+        "Quantum Teleportation",
+        "Super Dense Coding",
+        "Quantum Programming",
+        "Quantum Entanglement"
+      ],
+      "correct": "Quantum Teleportation",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Time on Computers is measured via the EPOX System.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The logo for Snapchat is a Bell.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Apple was on the verge of bankruptcy in 1997 and was saved by Microsoft",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Linus Sebastian is the creator of the Linux kernel, which went on to be used in Linux, Android, and Chrome OS.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the server hosting industry IaaS stands for...",
+      "answers": [
+        "Internet and a Server",
+        "Infrastructure as a Server",
+        "Infrastructure as a Service",
+        "Internet as a Service"
+      ],
+      "correct": "Infrastructure as a Service",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Python programming language gets its name from the British comedy group \"Monty Python.\"",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What did the name of the Tor Anonymity Network orignially stand for?",
+      "answers": [
+        "The Orange Router",
+        "The Ominous Router",
+        "The Only Router",
+        "The Onion Router"
+      ],
+      "correct": "The Onion Router",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What internet protocol was documented in RFC 1459?",
+      "answers": [
+        "FTP",
+        "HTTP",
+        "HTTPS",
+        "IRC"
+      ],
+      "correct": "IRC",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "MacOS is based on Linux.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Windows ME operating system was released in the year 2000.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which programming language shares its name with an island in Indonesia?",
+      "answers": [
+        "Jakarta",
+        "Python",
+        "Java",
+        "C"
+      ],
+      "correct": "Java",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is a personal computer made by the Japanese company Fujitsu?",
+      "answers": [
+        "FM-7",
+        "Xmillennium ",
+        "MSX",
+        "PC-9801"
+      ],
+      "correct": "FM-7",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In most programming languages, the operator ++ is equivalent to the statement \"+= 1\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What five letter word is the motto of the IBM Computer company?",
+      "answers": [
+        "Think",
+        "Logic",
+        "Pixel",
+        "Click"
+      ],
+      "correct": "Think",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name given to layer 4 of the Open Systems Interconnection (ISO) model?",
+      "answers": [
+        "Network",
+        "Data link",
+        "Transport",
+        "Session"
+      ],
+      "correct": "Transport",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The series of the Intel HD graphics generation succeeding that of the 5000 and 6000 series (Broadwell) is called:",
+      "answers": [
+        "HD Graphics 500",
+        "HD Graphics 600",
+        "HD Graphics 7000",
+        "HD Graphics 700 "
+      ],
+      "correct": "HD Graphics 500",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "A Boolean value of \"0\" represents which of these words?",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What does GHz stand for?",
+      "answers": [
+        "Gigahotz",
+        "Gigahatz",
+        "Gigahertz",
+        "Gigahetz"
+      ],
+      "correct": "Gigahertz",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Whistler was the codename of this Microsoft Operating System.",
+      "answers": [
+        "Windows 2000",
+        "Windows 7",
+        "Windows 95",
+        "Windows XP"
+      ],
+      "correct": "Windows XP",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The name of the programming language AWK is abbreviated from the names of the developers – Aho, Weinberger, and Kernighan.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Linus Torvalds created Linux and Git.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The programming language \"Python\" is based off a modified version of \"JavaScript\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "It's not possible to format a write-protected DVD-R Hard Disk.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "To bypass US Munitions Export Laws, the creator of the PGP published all the source code in book form. ",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Early RAM was directly seated onto the motherboard and could not be easily removed.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "All of the following programs are classified as raster graphics editors EXCEPT:",
+      "answers": [
+        "Paint.NET",
+        "Inkscape",
+        "GIMP",
+        "Adobe Photoshop"
+      ],
+      "correct": "Inkscape",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which coding language was the #1 programming language in terms of usage on GitHub in 2015?",
+      "answers": [
+        "C#",
+        "PHP",
+        "JavaScript",
+        "Python"
+      ],
+      "correct": "JavaScript",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many bits make up the significand portion of a single precision floating point number?",
+      "answers": [
+        "8",
+        "15",
+        "23",
+        "53"
+      ],
+      "correct": "23",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Hexadecimal\", what color would be displayed from the color code? \"#00FF00\"?",
+      "answers": [
+        "Green",
+        "Blue",
+        "Red",
+        "Yellow"
+      ],
+      "correct": "Green",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the original author of the realtime physics engine called PhysX?",
+      "answers": [
+        "NovodeX",
+        "AMD",
+        "Ageia",
+        "Nvidia"
+      ],
+      "correct": "NovodeX",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these people was NOT a founder of Apple Inc?",
+      "answers": [
+        "Jonathan Ive",
+        "Ronald Wayne",
+        "Steve Wozniak",
+        "Steve Jobs"
+      ],
+      "correct": "Jonathan Ive",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which company was established on April 1st, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?",
+      "answers": [
+        "Apple",
+        "Microsoft",
+        "Atari",
+        "Commodore"
+      ],
+      "correct": "Apple",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The 'Raspberry Pi' series of single-board computers were created in the United States.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "All program codes have to be compiled into an executable file in order to be run. This file can then be executed on any machine.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The HTML5 standard was published in 2014.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the default theme that is installed with Windows XP?",
+      "answers": [
+        "Bliss",
+        "Luna",
+        "Whistler",
+        "Neptune"
+      ],
+      "correct": "Luna",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The first dual-core CPU was the Intel Pentium D.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Pointers were not used in the original C programming language; they were added later on in C++.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "DHCP stands for Dynamic Host Configuration Port.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which SQL keyword is used to fetch data from a database?",
+      "answers": [
+        "EXEC",
+        "INDEX",
+        "SELECT",
+        "VALUES"
+      ],
+      "correct": "SELECT",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many bytes are in a single Kibibyte?",
+      "answers": [
+        "1024",
+        "1240",
+        "2400",
+        "1000"
+      ],
+      "correct": "1024",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In computing, what does LAN stand for?",
+      "answers": [
+        "Local Area Network",
+        "Land Address Navigation",
+        "Light Access Node",
+        "Long Antenna Node"
+      ],
+      "correct": "Local Area Network",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The very first recorded computer \"bug\" was a moth found inside a Harvard Mark II computer.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was Bitcoin's block size limit in 2010?",
+      "answers": [
+        "1 MB",
+        "1 TB",
+        "1 KB",
+        "1GB"
+      ],
+      "correct": "1 MB",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Android versions are named in alphabetical order.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is not a key value of Agile software development?",
+      "answers": [
+        "Responding to change",
+        "Comprehensive documentation",
+        "Customer collaboration",
+        "Individuals and interactions"
+      ],
+      "correct": "Comprehensive documentation",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The C programming language was created by this American computer scientist. ",
+      "answers": [
+        "Dennis Ritchie",
+        "al-Khwārizmī",
+        "Tim Berners Lee",
+        "Willis Ware"
+      ],
+      "correct": "Dennis Ritchie",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What does the term USB stand for?",
+      "answers": [
+        "Universal Serial Bus",
+        "Unityped Semtex Backer",
+        "Unified Signal Bus",
+        "Universal Simtex Blot"
+      ],
+      "correct": "Universal Serial Bus",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What type of sound chip does the Super Nintendo Entertainment System (SNES) have?",
+      "answers": [
+        "ADPCM Sampler",
+        "PCM Sampler",
+        "FM Synthesizer",
+        "Programmable Sound Generator (PSG)"
+      ],
+      "correct": "ADPCM Sampler",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Windows OS was delevoped by which company?",
+      "answers": [
+        "Apple",
+        "Microsoft",
+        "Nokia",
+        "IBM"
+      ],
+      "correct": "Microsoft",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When was the programming language \"C#\" released?",
+      "answers": [
+        "2000",
+        "2001",
+        "1999",
+        "1998"
+      ],
+      "correct": "2000",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which operating system was released first?",
+      "answers": [
+        "OS/2",
+        "Windows",
+        "Mac OS",
+        "Linux"
+      ],
+      "correct": "Mac OS",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "AMD created the first consumer 64-bit processor.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In programming, the ternary operator is mostly defined with what symbol(s)?",
+      "answers": [
+        "if then",
+        "?",
+        "??",
+        "?:"
+      ],
+      "correct": "?:",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What kind of memory is used on memory cache?",
+      "answers": [
+        "Flash",
+        "DRAM",
+        "SRAM",
+        "ROM"
+      ],
+      "correct": "SRAM",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What does the DOS in Microsoft's first operating system \"MS-DOS\" stand for?",
+      "answers": [
+        "Diskless Operating System",
+        "Dumb Operating System",
+        "Driver Oriented System",
+        "Disk Operating System"
+      ],
+      "correct": "Disk Operating System",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following languages is used as a scripting language in the Unity 3D game engine?",
+      "answers": [
+        "Objective-C",
+        "C#",
+        "C++",
+        "Java"
+      ],
+      "correct": "C#",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the first Bulgarian personal computer?",
+      "answers": [
+        "IMKO-1",
+        "Pravetz 8D",
+        "Pravetz 82",
+        "IZOT 1030"
+      ],
+      "correct": "IMKO-1",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Generally, which component of a computer draws the most power?",
+      "answers": [
+        "Power Supply",
+        "Processor",
+        "Video Card",
+        "Hard Drive"
+      ],
+      "correct": "Video Card",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "RAM stands for Random Access Memory.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Linux was first created as an alternative to Windows XP.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Originally used in PCM adapters, what frequency is the standard for sampling audio in the Compact Disc Digital Audio format?",
+      "answers": [
+        "20.5 kHz",
+        "1.5 MHz",
+        "32.0 kHz",
+        "44.1 kHz"
+      ],
+      "correct": "44.1 kHz",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The open source program Redis is a relational database server.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the founder of Palantir?",
+      "answers": [
+        "Marc Benioff",
+        "Mark Zuckerberg",
+        "Peter Thiel",
+        "Jack Dorsey"
+      ],
+      "correct": "Peter Thiel",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"HTML\" stands for Hypertext Markup Language.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of Layer 7 of the OSI model?",
+      "answers": [
+        "Session",
+        "Application",
+        "Present",
+        "Network"
+      ],
+      "correct": "Application",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Nvidia's headquarters are based in which Silicon Valley city?",
+      "answers": [
+        "Mountain View",
+        "Santa Clara",
+        "Cupertino",
+        "Palo Alto"
+      ],
+      "correct": "Santa Clara",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?",
+      "answers": [
+        "Broadwell",
+        "Skylake",
+        "Sandy Bridge",
+        "Coffee Lake"
+      ],
+      "correct": "Coffee Lake",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Linus Torvalds created which of these?",
+      "answers": [
+        "Wikipedia",
+        "Linux",
+        "Python",
+        "Microsoft Windows"
+      ],
+      "correct": "Linux",
+      "difficulty": "medium"
     }
   ]
 }

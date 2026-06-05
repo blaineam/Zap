@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "prompt": "Who was the first man in space?",
@@ -4410,6 +4410,106 @@
       ],
       "correct": "True",
       "difficulty": "medium"
+    },
+    {
+      "prompt": "According to legend, the ancient Greeks constructed a huge wooden model of which animal to gain entrance to Troy?",
+      "answers": [
+        "Wolf",
+        "Elephant",
+        "Goat",
+        "Horse"
+      ],
+      "correct": "Horse",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Adolf Hitler was tried at the Nuremberg trials.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who assassinated Archduke Franz Ferdinand?",
+      "answers": [
+        "Gavrilo Princip",
+        "Oskar Potiorek",
+        "Ferdinand Cohen-Blind",
+        "Nedeljko Čabrinović"
+      ],
+      "correct": "Gavrilo Princip",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In which year did the First World War begin?",
+      "answers": [
+        "1914",
+        "1917",
+        "1930",
+        "1939"
+      ],
+      "correct": "1914",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The fork came to Italy before any other European country.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Sargon II, a king of the Neo-Assyrian Empire, was a direct descendant of Sargon of Akkad.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Emus won the Great Emu War of 1932.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The idea of Socialism was articulated and advanced by whom?",
+      "answers": [
+        "Vladimir Lenin",
+        "Vladimir Putin",
+        "Karl Marx",
+        "Joseph Stalin"
+      ],
+      "correct": "Karl Marx",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Australian Prime Minister disappeared in 1967 and was never found?",
+      "answers": [
+        "Paul Keating",
+        "Scott Morrison",
+        "Edmund Barton",
+        "Harold Holt"
+      ],
+      "correct": "Harold Holt",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Kublai Khan is the grandchild of Genghis Khan?",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
     }
   ]
 }

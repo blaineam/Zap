@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "Which planet did Superman come from?",
@@ -550,6 +550,198 @@
       ],
       "correct": "Guardians of the Globe",
       "difficulty": "easy"
+    },
+    {
+      "prompt": "In the Marvel Universe, the planet of Svartalfheim is home to what race?",
+      "answers": [
+        "Skrulls",
+        "Kronans",
+        "Dark Elves",
+        "Frost Giants"
+      ],
+      "correct": "Dark Elves",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Bionicle, who was formerly a Av-Matoran and is now the Toa of Light?",
+      "answers": [
+        "Vakama",
+        "Tahu",
+        "Jaller",
+        "Takua"
+      ],
+      "correct": "Takua",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The stuffed tiger in Calvin and Hobbes is named after what philosopher?",
+      "answers": [
+        "David Hobbes",
+        "Thomas Hobbes",
+        "John Hobbes",
+        "Nathaniel Hobbes"
+      ],
+      "correct": "Thomas Hobbes",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The X-Men's Storm and Nightcrawler were originally planned to be characters in DC Comics' Legion of Super-Heroes.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which universe crossover was introduced in the \"Sonic the Hedgehog\" comic issue #247?",
+      "answers": [
+        "Super Monkey Ball",
+        "Mega Man",
+        "Alex Kidd",
+        "Super Mario Brothers"
+      ],
+      "correct": "Mega Man",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is Homestuck character Gamzee's last name?",
+      "answers": [
+        "Makare",
+        "Makrea",
+        "Makara",
+        "Makera"
+      ],
+      "correct": "Makara",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the webcomic Homestuck, the first character introduced is Dave Strider.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In 1978, Superman teamed up with what celebrity, to defeat an alien invasion?",
+      "answers": [
+        "Mike Tyson",
+        "Muhammad Ali",
+        "Arnold Schwarzenegger",
+        "Sylvester Stallone"
+      ],
+      "correct": "Muhammad Ali",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who created Ultron of Earth-616?",
+      "answers": [
+        "Tony Stark",
+        "Henry Pym",
+        "Amadeus Cho",
+        "Reed Richards"
+      ],
+      "correct": "Henry Pym",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Pre-Super Genesis universe of \"Sonic the Hedgehog\" comic, what was the name of  Sally Acorn's brother?",
+      "answers": [
+        "Frederick Acorn",
+        "Maximillian Acorn",
+        "Alexis Acorn",
+        "Elias Acorn"
+      ],
+      "correct": "Elias Acorn",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the real hair colour of the mainstream comic book version (Earth-616) of Daredevil?",
+      "answers": [
+        "Black",
+        "Auburn",
+        "Blonde",
+        "Brown"
+      ],
+      "correct": "Blonde",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Marvel comics, which of the following is not one of the infinity stones?",
+      "answers": [
+        "Power",
+        "Energy",
+        "Time",
+        "Soul"
+      ],
+      "correct": "Energy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the comics, which Sonic character took command of the Dark Legion after Luger's assassination?",
+      "answers": [
+        "Lien-Da",
+        "Remington",
+        "Kragok",
+        "Dimitri"
+      ],
+      "correct": "Lien-Da",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What are the names of the two \"Canon fan trolls\" in \"Homestuck\"?",
+      "answers": [
+        "The Wrycrown and Voksea Olkido",
+        "Grekei Ceknux and Riya Camacho",
+        "Mierfa Durgas and Nektan Whelan",
+        "Aikter Frekik and Xagrai Ollomu"
+      ],
+      "correct": "Mierfa Durgas and Nektan Whelan",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The \"Pepe\" meme originated from a comic drawn by Matt Furie called \"Boy's Club\"?",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Calvin and Hobbes, what is the name of the babysitter's boyfriend?",
+      "answers": [
+        "Nathaniel",
+        "Charlie",
+        "Dave",
+        "Charles"
+      ],
+      "correct": "Charlie",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Marvel comic \"The Superior Spider-Man\", Peter Parker's body is taken over by which character?",
+      "answers": [
+        "Otto Octavius ",
+        "Norman Osborn",
+        "Mary Jane",
+        "Eddie Brock "
+      ],
+      "correct": "Otto Octavius ",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the name of the first Robin in the Batman comics?",
+      "answers": [
+        "Jason Todd",
+        "Dick Grayson",
+        "Bruce Wayne",
+        "Tim Drake"
+      ],
+      "correct": "Dick Grayson",
+      "difficulty": "medium"
     }
   ]
 }
