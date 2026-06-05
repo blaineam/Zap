@@ -60,12 +60,13 @@ struct IMessageLandingView: View {
     }
 
     private func takeTurn(_ match: Match, _ slot: PlayerSlot) -> some View {
-        VStack(spacing: 14) {
+        let qNum = min(match.answersGiven(by: slot) + 1, match.totalRounds)
+        return VStack(spacing: 14) {
             header
             Text("Your turn!").font(.title3.weight(.heavy)).foregroundStyle(ZapTheme.ink)
-            Text("\(match.player(at: slot.opponent).displayName) scored \(match.score(for: slot.opponent)). Beat it!")
+            Text("Question \(qNum) of \(match.totalRounds)  ·  You \(match.score(for: slot)) – \(match.score(for: slot.opponent)) \(match.player(at: slot.opponent).displayName)")
                 .font(.subheadline).foregroundStyle(ZapTheme.inkDim).multilineTextAlignment(.center)
-            Button("Answer \(match.totalRounds) questions") { onTakeTurn(match, slot) }
+            Button("Answer Question \(qNum)") { onTakeTurn(match, slot) }
                 .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow)).padding(.horizontal, 30)
         }.padding()
     }

@@ -29,6 +29,48 @@ final class ZapCoreTests: XCTestCase {
         XCTAssertFalse(orderA.isEmpty)
     }
 
+    func testMatchQuestionsAreDistinctWhenPackIsLargeEnough() {
+        // Guards the "questions repeat" bug: a single player's match must draw
+        // distinct questions when the pack has at least `count` of them.
+        let cat = TriviaCategory(id: "big", title: "Big", symbol: "star", accentHex: "FFF")
+        let qs = (0..<40).map {
+            Question(categoryID: "big", prompt: "Q\($0)", answers: ["a", "b", "c", "d"], correctIndex: 0)
+        }
+        let bank = QuestionBank(packs: [QuestionPack(category: cat, version: 1, questions: qs)])
+        let drawn = bank.matchQuestions(categoryID: "big", seed: 123, count: 7)
+        XCTAssertEqual(drawn.count, 7)
+        XCTAssertEqual(Set(drawn.map(\.id)).count, 7, "All 7 match questions must be distinct — no repeats")
+    }
+
+    func testSoloProgressionNeverReplaysQuestionsEvenWhenWrong() {
+        // Models exactly what the app's solo GameViewModel does: a single slot
+        // (.one) answers in order, indexing questions by answersGiven(by: .one).
+        // A WRONG answer must still advance — never re-show the same question.
+        let cat = TriviaCategory(id: "g", title: "G", symbol: "star", accentHex: "FFF")
+        let qs = (0..<40).map {
+            Question(categoryID: "g", prompt: "Q\($0)", answers: ["right", "wrong"], correctIndex: 0)
+        }
+        let bank = QuestionBank(packs: [QuestionPack(category: cat, version: 1, questions: qs)])
+        var match = Match(categoryID: "g", totalRounds: 7,
+                          player1: .localGuest, player2: .localGuest, rangeSeed: 555)
+        let questions = bank.matchQuestions(categoryID: "g", seed: 555, count: 7)
+
+        var seenPrompts: [String] = []
+        for round in 0..<7 {
+            let idx = match.answersGiven(by: .one)
+            XCTAssertEqual(idx, round, "Active index must advance one per answer — no replay")
+            let q = questions[idx]
+            seenPrompts.append(q.prompt)
+            // Answer WRONG on round 2 — must NOT re-show this question.
+            let chosen = (round == 2) ? 1 : 0
+            match.recordAnswer(
+                AnsweredQuestion(questionID: q.id, roundIndex: idx, chosenIndex: chosen,
+                                 correct: chosen == q.correctIndex, secondsTaken: 1, pointsAwarded: 0),
+                by: .one)
+        }
+        XCTAssertEqual(Set(seenPrompts).count, 7, "Solo run must show 7 distinct questions")
+    }
+
     func testMatchQuestionsWrapWhenPackTooSmall() {
         let bank = makeBank()
         let cat = bank.categories.first!.id

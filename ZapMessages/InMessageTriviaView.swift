@@ -32,6 +32,9 @@ final class InMessageTurnModel: ObservableObject {
     var localScore: Int { match.score(for: localSlot) }
     var accent: Color { Color(hex: match.player(at: localSlot).colorHex) }
 
+    /// Answer THIS one question, then hand the match back — one question per
+    /// bubble. `Match.recordAnswer` advances `currentResponder` to the opponent
+    /// (or resolves the match), so the next bubble is the opponent's turn.
     func answer(_ index: Int) {
         guard case .answering = phase, let q = currentQuestion else { return }
         selectedIndex = index
@@ -41,17 +44,10 @@ final class InMessageTurnModel: ObservableObject {
         match.recordAnswer(AnsweredQuestion(questionID: q.id, roundIndex: round, chosenIndex: index,
                                             correct: correct, secondsTaken: elapsed, pointsAwarded: pts), by: localSlot)
         phase = .revealing(correct)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) { [weak self] in
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.1) { [weak self] in
             guard let self else { return }
-            self.selectedIndex = nil
-            if self.match.answersGiven(by: self.localSlot) >= self.match.totalRounds {
-                self.phase = .done
-                if !self.match.isComplete { self.match.currentResponder = self.localSlot.opponent }
-                self.onComplete(self.match)
-            } else {
-                self.start = Date()
-                self.phase = .answering
-            }
+            self.phase = .done
+            self.onComplete(self.match)
         }
     }
 }
@@ -68,7 +64,7 @@ struct InMessageTriviaView: View {
             ZapTheme.background.ignoresSafeArea()
             VStack(spacing: 14) {
                 HStack {
-                    Label("Round \(min(model.round + 1, model.match.totalRounds))/\(model.match.totalRounds)",
+                    Label("Question \(min(model.round + 1, model.match.totalRounds))/\(model.match.totalRounds)",
                           systemImage: "bolt.fill")
                         .font(.caption.weight(.bold)).foregroundStyle(ZapTheme.voltYellow)
                     Spacer()

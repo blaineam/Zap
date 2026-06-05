@@ -67,9 +67,11 @@ final class MessagesViewController: MSMessagesAppViewController {
     private func landingState(triggerMessage: MSMessage?) -> IMessageLandingView.State {
         guard let match = currentMatch else { return .newChallenge }
         if match.isComplete { return .complete(match) }
-        let slot = viewerSlot(for: match)
         if didJustSendTurn { return .waiting(match) }
-        if match.answersGiven(by: slot) < match.totalRounds { return .takeTurn(match, slot) }
+        let slot = viewerSlot(for: match)
+        // One question per bubble: it's your turn only when you're the current
+        // responder. Otherwise you've answered and it's the opponent's move.
+        if match.currentResponder == slot { return .takeTurn(match, slot) }
         return .waiting(match)
     }
 
