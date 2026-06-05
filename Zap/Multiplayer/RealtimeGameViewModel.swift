@@ -40,9 +40,11 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     private let bank: QuestionBank
     private let gkMatch: GKMatch
     private let localPlayerId: String
-    private let opponentName: String
-    private let opponentId: String
-    let isHost: Bool
+    private var opponentName = "Opponent"
+    private var opponentId = "opponent"
+    private(set) var isHost = false
+    private var didHandshake = false
+    private var gameBegun = false
 
     private var categoryID: String
     private var seed: UInt64 = 0
@@ -66,19 +68,36 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         self.bank = bank
         self.localPlayerId = localPlayerId
         self.categoryID = preferredCategory
-        let opp = match.players.first
-        self.opponentName = opp?.displayName ?? "Opponent"
-        self.opponentId = opp?.gamePlayerID ?? "opponent"
-        let allIds = match.players.map(\.gamePlayerID) + [localPlayerId]
-        self.isHost = (localPlayerId == allIds.min())
         super.init()
         gkMatch.delegate = self
+        maybeStart()
+    }
+
+    /// Host election + the config handshake MUST wait until both players are
+    /// actually connected. Joining from an invite often runs `init` before the
+    /// connection finishes, when `match.players` is still empty — electing the
+    /// host then makes BOTH sides think they're host, and a config sent that
+    /// early is dropped (so the other side is stuck on "Connecting"). Defer
+    /// until `expectedPlayerCount == 0`.
+    private func maybeStart() {
+        guard !didHandshake, gkMatch.expectedPlayerCount == 0 else { return }
+        didHandshake = true
+        let opp = gkMatch.players.first
+        opponentName = opp?.displayName ?? "Opponent"
+        opponentId = opp?.gamePlayerID ?? "opponent"
+        let allIds = gkMatch.players.map(\.gamePlayerID) + [localPlayerId]
+        isHost = (localPlayerId == allIds.min())
         send(.hello(name: GKLocalPlayer.local.displayName))
         if isHost {
             seed = UInt64.random(in: .min ... .max)
-            send(.config(categoryID: categoryID, seed: seed, totalRounds: totalRounds))
+            sendConfig()
             beginGame()
         }
+        // Guest stays on .connecting until it receives .config.
+    }
+
+    private func sendConfig() {
+        send(.config(categoryID: categoryID, seed: seed, totalRounds: totalRounds))
     }
 
     // MARK: - Derived UI
@@ -100,6 +119,8 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     // MARK: - Game flow
 
     private func beginGame() {
+        guard !gameBegun else { return }   // config may arrive more than once
+        gameBegun = true
         questions = bank.matchQuestions(categoryID: categoryID, seed: seed, count: totalRounds)
         startRound(0)
     }
@@ -300,7 +321,11 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
                     self.goReveal()
                 }
             }
-        case .rematch, .hello:
+        case .hello:
+            // The opponent just checked in — if we're the host, (re)send config
+            // in case our first one raced ahead of their connection.
+            if isHost, didHandshake { sendConfig() }
+        case .rematch:
             break
         }
     }
@@ -313,11 +338,18 @@ extension RealtimeGameViewModel: GKMatchDelegate {
     }
 
     nonisolated func match(_ match: GKMatch, player: GKPlayer, didChange state: GKPlayerConnectionState) {
-        guard state == .disconnected else { return }
         Task { @MainActor in
-            guard self.phase != .finished else { return }
-            self.stopTicker()
-            self.phase = .opponentLeft
+            switch state {
+            case .connected:
+                // Now that everyone's connected, run the deferred handshake.
+                self.maybeStart()
+            case .disconnected:
+                guard self.phase != .finished else { return }
+                self.stopTicker()
+                self.phase = .opponentLeft
+            default:
+                break
+            }
         }
     }
 
