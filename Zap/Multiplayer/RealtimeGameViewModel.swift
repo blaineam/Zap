@@ -132,6 +132,9 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     var opponentColor: Color { isHost ? ZapTheme.voltBlue : ZapTheme.voltYellow }
     var isRevealing: Bool { phase == .revealing }
     var roundLabel: String { "\(min(currentRound + 1, totalRounds)) / \(totalRounds)" }
+    /// Whether the local player's answer this round was correct (for the
+    /// "waiting" message — "you got it, waiting to see who was faster").
+    var localAnsweredCorrectly: Bool { localAnswers[currentRound]?.correct ?? false }
     /// The shared grid for the round currently being watched.
     var watchGrid: CardGrid { CardGrid(seed: Match.gridSeed(rangeSeed: seed, round: currentRound)) }
 
@@ -188,44 +191,37 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
 
         send(.answer(round: currentRound, correct: correct, points: 0, seconds: elapsed))
 
-        // The HOST decides the race as it observes answers; the GUEST waits for
-        // the host's verdict. First correct answer wins and locks out the other.
-        if isHost { hostObserve(round: currentRound, slot: localSlot, correct: correct) }
-        if phase == .answering { phase = .waitingOpponent }
+        // Decide once both have answered — comparing REACTION TIME, which each
+        // player measures locally, so it's fair regardless of who's host or who
+        // has more network latency.
+        if remoteAnswers[currentRound] != nil { adjudicate(currentRound) }
+        else { phase = .waitingOpponent }
     }
 
-    /// Host-only: react to an observed answer. The FIRST correct answer the host
-    /// sees (its own or the relayed guest answer) wins the draw — decided
-    /// instantly, no waiting on un-synced reaction clocks.
-    private func hostObserve(round r: Int, slot: PlayerSlot, correct: Bool) {
-        guard isHost, !decided.contains(r) else { return }
-        if correct {
-            decided.insert(r)
-            send(.winner(round: r, winner: slot))
-            applyDecision(round: r, winner: slot)
-        } else if localAnswers[r] != nil && remoteAnswers[r] != nil {
-            // Both answered, neither was correct → nobody draws.
-            decided.insert(r)
-            send(.noDraw(round: r))
-            applyNoDraw(round: r)
-        }
-    }
-
-    /// Route this device by the decided winner: draw if it's you, else watch
-    /// (and lock out — stop answering immediately).
-    private func applyDecision(round r: Int, winner: PlayerSlot) {
+    /// Both players have answered round `r`. The faster CORRECT reaction wins the
+    /// draw; the other watches. Both devices run this with the identical pair of
+    /// answers, so they reach the same verdict with no central arbiter (and no
+    /// host advantage).
+    private func adjudicate(_ r: Int) {
+        guard !decided.contains(r), let la = localAnswers[r], let ra = remoteAnswers[r] else { return }
+        decided.insert(r)
         stopTicker()
-        if winner == localSlot {
+        let localWins: Bool
+        if la.correct && !ra.correct { localWins = true }
+        else if !la.correct && ra.correct { localWins = false }
+        else if la.correct && ra.correct {
+            // Faster reaction wins. Exact ties are effectively impossible with
+            // continuous reaction times; break deterministically by host.
+            localWins = la.seconds != ra.seconds ? la.seconds < ra.seconds : isHost
+        } else {
+            localPoints[r] = 0; remotePoints[r] = 0   // both missed it → no draw
+            goReveal(); return
+        }
+        if localWins {
             phase = .drawing(CardGrid(seed: Match.gridSeed(rangeSeed: seed, round: r)))
         } else {
             phase = .watchingDraw
         }
-    }
-
-    private func applyNoDraw(round r: Int) {
-        stopTicker()
-        localPoints[r] = 0; remotePoints[r] = 0
-        goReveal()
     }
 
     /// Called by `CardDrawView` when the local race winner locks or busts.
@@ -314,16 +310,8 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         case .answer(let round, let correct, _, let seconds):
             remoteAnswers[round] = (correct, seconds)
             if round == currentRound { opponentAnsweredThisRound = true }
-            // Host arbitrates the moment it sees the opponent's answer.
-            if isHost { hostObserve(round: round, slot: localSlot.opponent, correct: correct) }
-        case .winner(let round, let winner):
-            guard !isHost, !decided.contains(round) else { break }
-            decided.insert(round)
-            applyDecision(round: round, winner: winner)
-        case .noDraw(let round):
-            guard !isHost, !decided.contains(round) else { break }
-            decided.insert(round)
-            applyNoDraw(round: round)
+            // Decide as soon as we have both answers for the round.
+            if localAnswers[round] != nil { adjudicate(round) }
         case .flip(let round, let slot):
             // Live: reveal the opponent's pick as they make it.
             if round == currentRound, !liveOpponentDraw.contains(slot) {

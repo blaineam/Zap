@@ -124,8 +124,12 @@ struct RealtimeGameView: View {
                 .background(RoundedRectangle(cornerRadius: 22).fill(Color.white.opacity(0.06)))
                 .padding(.horizontal, 20)
             if vm.phase == .waitingOpponent {
-                Label("Waiting for \(vm.opponentDisplayName)…", systemImage: "hourglass")
-                    .font(.footnote.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
+                Label(vm.localAnsweredCorrectly
+                      ? "Got it! ⚡ Waiting to see who was faster…"
+                      : "Waiting for \(vm.opponentDisplayName)…",
+                      systemImage: vm.localAnsweredCorrectly ? "bolt.fill" : "hourglass")
+                    .font(.footnote.weight(.semibold))
+                    .foregroundStyle(vm.localAnsweredCorrectly ? ZapTheme.correct : ZapTheme.inkDim)
             }
             Spacer()
             VStack(spacing: 12) {

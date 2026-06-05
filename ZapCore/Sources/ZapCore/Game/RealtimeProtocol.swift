@@ -9,12 +9,6 @@ public enum RealtimeMessage: Codable, Sendable, Equatable {
     case config(categoryID: String, seed: UInt64, totalRounds: Int)
     /// Either player → other after answering (or timing out) round `round`.
     case answer(round: Int, correct: Bool, points: Int, seconds: Double)
-    /// Host → guest: who won the trivia race for `round` (first correct answer).
-    /// The loser is locked out and watches. The host is the single arbiter so
-    /// both clients agree without relying on un-synced reaction clocks.
-    case winner(round: Int, winner: PlayerSlot)
-    /// Host → guest: nobody answered `round` correctly — no draw this round.
-    case noDraw(round: Int)
     /// Race winner → other: each card they flip, the instant they flip it, so
     /// the opponent can watch the draw live.
     case flip(round: Int, slot: Int)
