@@ -62,8 +62,11 @@ struct ZapButtonStyle: ButtonStyle {
         configuration.label
             .font(.system(size: 20, weight: .heavy, design: .rounded))
             .foregroundStyle(ZapTheme.stormTop)
-            .frame(maxWidth: .infinity)
+            // Inset the content first, THEN fill width, so the icon/label/chevron
+            // never hug the rounded edges.
+            .padding(.horizontal, 22)
             .padding(.vertical, 17)
+            .frame(maxWidth: .infinity)
             .background(
                 ZStack {
                     RoundedRectangle(cornerRadius: 20, style: .continuous)
