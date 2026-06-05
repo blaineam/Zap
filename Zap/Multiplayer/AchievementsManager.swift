@@ -29,7 +29,29 @@ final class AchievementsManager: ObservableObject {
         let reports = AchievementEngine.evaluate(localSlot: localSlot, match: match, isVersus: isVersus, stats: &snapshot)
         stats = snapshot
         persist()
-        Task { await report(reports) }
+        // Press-your-luck leaderboards from this match's draws, plus solo high score.
+        let card = AchievementEngine.playResult(answers: match.answersByPlayer[localSlot] ?? [])
+        let soloScore = isVersus ? 0 : match.score(for: localSlot)
+        Task {
+            await report(reports)
+            await submitCardLeaderboards(bigRound: card.biggestRound, luckyStreak: card.longestLuckyStreak, soloHigh: soloScore)
+        }
+    }
+
+    private func submitCardLeaderboards(bigRound: Int, luckyStreak: Int, soloHigh: Int) async {
+        guard GKLocalPlayer.local.isAuthenticated else { return }
+        if bigRound > 0 {
+            try? await GKLeaderboard.submitScore(bigRound, context: 0, player: GKLocalPlayer.local,
+                                                 leaderboardIDs: [AchievementEngine.Leaderboard.bigRound])
+        }
+        if luckyStreak > 0 {
+            try? await GKLeaderboard.submitScore(luckyStreak, context: 0, player: GKLocalPlayer.local,
+                                                 leaderboardIDs: [AchievementEngine.Leaderboard.luckyStreak])
+        }
+        if soloHigh > 0 {
+            try? await GKLeaderboard.submitScore(soloHigh, context: 0, player: GKLocalPlayer.local,
+                                                 leaderboardIDs: [AchievementEngine.Leaderboard.soloHigh])
+        }
     }
 
     private func persist() {

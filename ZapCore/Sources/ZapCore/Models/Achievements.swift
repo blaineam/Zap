@@ -61,6 +61,16 @@ public struct MatchPlayResult: Sendable, Equatable {
         self.wasZapped = wasZapped
         self.clearedBoard = clearedBoard
     }
+
+    /// Combine two summaries (max the tallies, OR the flags).
+    public func merged(with other: MatchPlayResult) -> MatchPlayResult {
+        MatchPlayResult(
+            biggestRound: max(biggestRound, other.biggestRound),
+            longestLuckyStreak: max(longestLuckyStreak, other.longestLuckyStreak),
+            wasZapped: wasZapped || other.wasZapped,
+            clearedBoard: clearedBoard || other.clearedBoard
+        )
+    }
 }
 
 /// One achievement's metadata. Mirror these IDs in App Store Connect.
@@ -125,12 +135,12 @@ public enum AchievementEngine {
         .init(id: ID.zapped,      title: "Zapped!",         detail: "Get Zapped. It happens to everyone.", isIncremental: false, target: 1),
         .init(id: ID.comeback,    title: "Comeback Kid",    detail: "Win a match after getting Zapped during it.", isIncremental: false, target: 1),
         .init(id: ID.untouchable, title: "Untouchable",     detail: "Win a match without ever getting Zapped.", isIncremental: false, target: 1),
-        .init(id: ID.master,      title: "Category Master", detail: "Play all 20 categories.", isIncremental: false, target: 1),
+        .init(id: ID.master,      title: "Category Master", detail: "Play all 21 categories.", isIncremental: false, target: 1),
         .init(id: ID.brainiac,    title: "Brainiac",        detail: "Answer 500 questions correctly.", isIncremental: true, target: 500),
     ]
 
     /// Number of trivia categories (used for Category Master).
-    public static let totalCategories = 20
+    public static let totalCategories = 21
 
     // MARK: - Evaluation
 
@@ -159,16 +169,32 @@ public enum AchievementEngine {
             stats.soloHighScore = max(stats.soloHighScore, score)
         }
 
-        // Press-your-luck card details (fed by the game engine).
-        stats.biggestRound = max(stats.biggestRound, play.biggestRound)
-        stats.longestLuckyStreak = max(stats.longestLuckyStreak, play.longestLuckyStreak)
-        if play.wasZapped { stats.everZapped = true }
-        if play.clearedBoard { stats.clearedBoard = true }
+        // Press-your-luck card details: read from the stored draws and merge
+        // with any explicitly-passed result (e.g. a live realtime summary).
+        let card = playResult(answers: mine).merged(with: play)
+        stats.biggestRound = max(stats.biggestRound, card.biggestRound)
+        stats.longestLuckyStreak = max(stats.longestLuckyStreak, card.longestLuckyStreak)
+        if card.wasZapped { stats.everZapped = true }
+        if card.clearedBoard { stats.clearedBoard = true }
         if isVersus && won {
-            if play.wasZapped { stats.comebackWin = true } else { stats.untouchableWin = true }
+            if card.wasZapped { stats.comebackWin = true } else { stats.untouchableWin = true }
         }
 
         return reports(for: stats)
+    }
+
+    /// Fold a player's answered rounds into a press-your-luck summary by
+    /// replaying each stored draw (seed + flipped slots) deterministically.
+    public static func playResult(answers: [AnsweredQuestion]) -> MatchPlayResult {
+        var r = MatchPlayResult()
+        for a in answers {
+            guard let o = a.drawOutcome else { continue }
+            r.biggestRound = max(r.biggestRound, o.pot)
+            r.longestLuckyStreak = max(r.longestLuckyStreak, o.streak)
+            if o.busted { r.wasZapped = true }
+            if o.cleared { r.clearedBoard = true }
+        }
+        return r
     }
 
     /// Rounds the local player won the trivia race: answered correctly and either

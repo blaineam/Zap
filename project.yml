@@ -14,7 +14,7 @@ settings:
     IPHONEOS_DEPLOYMENT_TARGET: "17.0"
     ENABLE_USER_SCRIPT_SANDBOXING: NO
     MARKETING_VERSION: "1.0.0"
-    CURRENT_PROJECT_VERSION: "6"
+    CURRENT_PROJECT_VERSION: "7"
     DEVELOPMENT_TEAM: "8ZVSPZYSVF"
     CODE_SIGN_STYLE: Automatic
     # Treat warnings as errors so they don't slip back in. Covers Swift
@@ -76,6 +76,7 @@ targets:
       - path: Zap/Game/ZapEffectsScene.swift
       - path: Zap/Game/ZapEffectsView.swift
       - path: Zap/Game/MenuAmbianceScene.swift
+      - path: Zap/UI/CardDrawView.swift
       - path: Zap/Audio/SoundManager.swift
       - path: Zap/Audio/Zapzap.wav
       - path: Zap/Audio/ZapCorrectAnswer.wav

@@ -249,6 +249,63 @@ final class ZapCoreTests: XCTestCase {
         XCTAssertEqual(reports.first { $0.id == AchievementEngine.ID.win10 }?.percentComplete, 50)
     }
 
+    // MARK: - Card grid (press-your-luck)
+
+    func testGridAlwaysHasNineCardsAndTwoZaps() {
+        for seed in stride(from: UInt64(1), through: 50, by: 1) {
+            let grid = CardGrid(seed: seed)
+            XCTAssertEqual(grid.cards.count, 9)
+            XCTAssertEqual(grid.cards.filter(\.isZap).count, 2, "exactly two Zaps, seed \(seed)")
+            XCTAssertEqual(grid.cards.filter { !$0.isZap }.count, 7)
+            for c in grid.cards where !c.isZap { XCTAssertTrue((1...3).contains(c.value)) }
+        }
+    }
+
+    func testGridIsDeterministicForSeed() {
+        XCTAssertEqual(CardGrid(seed: 0xABCDEF).cards, CardGrid(seed: 0xABCDEF).cards)
+    }
+
+    func testDrawOutcomeBanksUntilZap() {
+        let grid = CardGrid(seed: 7)
+        // Flip safe slots, then a Zap → busts to zero.
+        let safe = (0..<9).filter { !grid.card(at: $0).isZap }
+        let zap = (0..<9).first { grid.card(at: $0).isZap }!
+        let lockEarly = grid.outcome(drawn: Array(safe.prefix(2)))
+        XCTAssertEqual(lockEarly.pot, grid.card(at: safe[0]).value + grid.card(at: safe[1]).value)
+        XCTAssertEqual(lockEarly.streak, 2)
+        XCTAssertFalse(lockEarly.busted)
+        let busted = grid.outcome(drawn: [safe[0], zap, safe[1]])
+        XCTAssertEqual(busted.pot, 0, "a Zap busts the round")
+        XCTAssertTrue(busted.busted)
+        let cleared = grid.outcome(drawn: safe)
+        XCTAssertTrue(cleared.cleared)
+        XCTAssertEqual(cleared.streak, 7)
+    }
+
+    func testEvaluateReadsCardStatsFromAnswers() {
+        var match = Match(categoryID: "general", totalRounds: 2,
+                          player1: Player(id: "me", displayName: "Me"),
+                          player2: Player(id: "op", displayName: "Op"))
+        let seed = match.gridSeed(round: 0)
+        let grid = CardGrid(seed: seed)
+        let zap = (0..<9).first { grid.card(at: $0).isZap }!
+        let safe = (0..<9).filter { !grid.card(at: $0).isZap }
+        // Round 0: bank 3 safe cards (no zap). Round 1: bust on a zap.
+        match.answersByPlayer[.one] = [
+            AnsweredQuestion(questionID: UUID(), roundIndex: 0, chosenIndex: 0, correct: true,
+                             secondsTaken: 1, pointsAwarded: grid.outcome(drawn: Array(safe.prefix(3))).pot,
+                             drawSeed: seed, drawnSlots: Array(safe.prefix(3))),
+            AnsweredQuestion(questionID: UUID(), roundIndex: 1, chosenIndex: 0, correct: true,
+                             secondsTaken: 1, pointsAwarded: 0,
+                             drawSeed: match.gridSeed(round: 1),
+                             drawnSlots: [ (0..<9).first { CardGrid(seed: match.gridSeed(round: 1)).card(at: $0).isZap }! ]),
+        ]
+        let result = AchievementEngine.playResult(answers: match.answersByPlayer[.one]!)
+        XCTAssertTrue(result.wasZapped, "round 1 busted on a Zap")
+        XCTAssertEqual(result.longestLuckyStreak, 3, "round 0 flipped 3 safe cards")
+        XCTAssertGreaterThanOrEqual(result.biggestRound, 3)
+    }
+
     func testRealtimeMessageRoundTrips() {
         let msgs: [RealtimeMessage] = [
             .config(categoryID: "music", seed: 0xABCDEF, totalRounds: 7),

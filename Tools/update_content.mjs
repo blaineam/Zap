@@ -162,6 +162,7 @@ async function main() {
 
   let touched = 0;
   for (const meta of cats) {
+    if (!meta.opentdb) { console.log(`· skip ${meta.id} (curated, not on OpenTDB)`); continue; }
     const existing = loadExisting(meta.id);
     try {
       const incoming = fromMirror ? fetchCategoryFromMirror(meta) : await fetchCategory(meta, token);

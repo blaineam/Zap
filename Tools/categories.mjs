@@ -22,6 +22,9 @@ export const CATEGORIES = [
   { id: "anime",         title: "Anime & Manga",     symbol: "sparkles",             accentHex: "FF7AB2", opentdb: 31 },
   { id: "cartoons",      title: "Cartoons",          symbol: "theatermasks.fill",    accentHex: "FFB340", opentdb: 32 },
   { id: "comics",        title: "Comics",            symbol: "bubble.left.fill",     accentHex: "5AC8FA", opentdb: 29 },
+  // Curated (not from OpenTDB) — hand-authored, KJV-based. opentdb: null so the
+  // OpenTDB fetch/mirror tooling skips it.
+  { id: "bible",         title: "Bible",             symbol: "book.closed.fill",     accentHex: "C9A227", opentdb: null, curated: true },
 ];
 
 export function categoryById(id) {

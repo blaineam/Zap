@@ -17,9 +17,21 @@ final class GameViewModel: ObservableObject {
     enum Phase: Equatable {
         case answering
         case revealing(AnsweredQuestion)
+        case drawing(CardGrid)          // press-your-luck card phase after a correct answer
         case handoff(nextName: String)
         case finished
     }
+
+    /// The answer context held while the reveal + draw phase play out (points
+    /// aren't final until the card draw locks or busts).
+    private struct DrawContext {
+        let question: Question
+        let chosen: Int
+        let correct: Bool
+        let seconds: Double
+        let round: Int
+    }
+    private var drawContext: DrawContext?
 
     @Published private(set) var phase: Phase = .answering
     @Published private(set) var match: Match
@@ -94,28 +106,46 @@ final class GameViewModel: ObservableObject {
         selectedIndex = index >= 0 ? index : nil
         let elapsed = Date().timeIntervalSince(questionStart)
         let correct = index == q.correctIndex
-        let pts = Scoring.points(correct: correct, difficulty: q.difficulty, secondsTaken: elapsed)
-        let answer = AnsweredQuestion(questionID: q.id, roundIndex: activeIndex, chosenIndex: index,
-                                      correct: correct, secondsTaken: elapsed, pointsAwarded: pts)
 
+        // No lightning for a correct answer — getting it right just earns you a
+        // draw. The drama (and the lightning) is saved for drawing a Zap.
         if correct {
             sound.play(.correct); sound.haptic(success: true)
-            effects.correct(color: responderColor)
         } else {
             sound.play(.wrong); sound.haptic(success: false)
             effects.wrong()
         }
 
-        // Show the reveal on the QUESTION JUST ANSWERED. We do NOT record into
-        // the match yet — recording advances `answersGiven`, which `currentQuestion`
-        // is derived from, and would flip the tiles to the next question mid-reveal.
-        // Record only after the reveal window, then move on.
-        phase = .revealing(answer)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.6) { [weak self] in
+        // Reveal the answer just given (points aren't final until the draw).
+        let prelim = AnsweredQuestion(questionID: q.id, roundIndex: activeIndex, chosenIndex: index,
+                                      correct: correct, secondsTaken: elapsed, pointsAwarded: 0)
+        drawContext = DrawContext(question: q, chosen: index, correct: correct, seconds: elapsed, round: activeIndex)
+        phase = .revealing(prelim)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) { [weak self] in
             guard let self else { return }
-            self.match.recordAnswer(answer, by: self.activeSlot)
-            self.advanceAfterReveal()
+            if correct {
+                // Earn a press-your-luck draw on the shared, deterministic grid.
+                self.phase = .drawing(CardGrid(seed: self.match.gridSeed(round: self.activeIndex)))
+            } else {
+                self.recordAndAdvance(pointsAwarded: 0, drawSeed: nil, slots: [])
+            }
         }
+    }
+
+    /// Called by `CardDrawView` when the player locks or busts.
+    func completeDraw(slots: [Int], busted: Bool, pot: Int) {
+        guard case .drawing(let grid) = phase else { return }
+        recordAndAdvance(pointsAwarded: pot, drawSeed: grid.seed, slots: slots)
+    }
+
+    private func recordAndAdvance(pointsAwarded: Int, drawSeed: UInt64?, slots: [Int]) {
+        guard let ctx = drawContext else { return }
+        let answer = AnsweredQuestion(questionID: ctx.question.id, roundIndex: ctx.round, chosenIndex: ctx.chosen,
+                                      correct: ctx.correct, secondsTaken: ctx.seconds, pointsAwarded: pointsAwarded,
+                                      drawSeed: drawSeed, drawnSlots: slots)
+        drawContext = nil
+        match.recordAnswer(answer, by: activeSlot)
+        advanceAfterReveal()
     }
 
     private func advanceAfterReveal() {

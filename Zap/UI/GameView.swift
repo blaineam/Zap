@@ -34,9 +34,34 @@ struct GameView: View {
                         onAgain: { restart() }, onMenu: { model.route = .menu })
         case .handoff(let nextName):
             HandoffView(nextName: nextName, color: vm.responderColor) { vm.continueAfterHandoff() }
+        case .drawing(let grid):
+            drawfield(grid)
         default:
             playfield
         }
+    }
+
+    /// The press-your-luck card phase, earned by a correct answer.
+    private func drawfield(_ grid: CardGrid) -> some View {
+        VStack(spacing: 18) {
+            topBar
+            scoreboard
+            Spacer(minLength: 0)
+            CardDrawView(
+                grid: grid,
+                accent: categoryAccent,
+                onComplete: { slots, busted, pot in vm.completeDraw(slots: slots, busted: busted, pot: pot) },
+                effects: vm.effects
+            )
+            Spacer(minLength: 0)
+        }
+        .padding(.horizontal, 20)
+        .padding(.vertical, 12)
+    }
+
+    private var categoryAccent: Color {
+        if let hex = model.bank.category(vm.config.categoryID)?.accentHex { return Color(hex: hex) }
+        return ZapTheme.voltYellow
     }
 
     private var playfield: some View {

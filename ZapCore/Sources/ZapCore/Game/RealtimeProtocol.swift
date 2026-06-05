@@ -9,6 +9,9 @@ public enum RealtimeMessage: Codable, Sendable, Equatable {
     case config(categoryID: String, seed: UInt64, totalRounds: Int)
     /// Either player → other after answering (or timing out) round `round`.
     case answer(round: Int, correct: Bool, points: Int, seconds: Double)
+    /// Race winner → other: the press-your-luck draw they made for `round`
+    /// (slots flipped in order; whether it busted on a Zap; the banked pot).
+    case draw(round: Int, slots: [Int], busted: Bool, pot: Int)
     /// Sent to request a rematch with the same opponent.
     case rematch
     /// Heartbeat / presence (sent once on connect).

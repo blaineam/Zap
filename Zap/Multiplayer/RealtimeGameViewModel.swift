@@ -3,10 +3,11 @@ import GameKit
 import Combine
 import ZapCore
 
-/// Drives a real-time `GKMatch` trivia duel. Both players see the SAME question
-/// (seeded order) against a shared answer clock, exchange one `.answer` per
-/// round over the match data channel, reveal once both have answered (or timed
-/// out), and advance in lockstep. Host (smaller game id) picks category + seed.
+/// Drives a real-time `GKMatch` Zap duel. Both players see the SAME question
+/// (seeded order) on a shared clock and race to answer. The faster correct
+/// answer **wins the trivia race** and earns a press-your-luck card draw; the
+/// other player watches and scores nothing that round. Points come from the
+/// banked pot. Host (smaller game id) picks category + seed.
 @MainActor
 final class RealtimeGameViewModel: NSObject, ObservableObject {
 
@@ -14,6 +15,8 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         case connecting
         case answering
         case waitingOpponent     // you answered, opponent hasn't
+        case drawing(CardGrid)   // you won the race — press your luck
+        case watchingDraw        // opponent won the race — they're drawing
         case revealing
         case finished
         case opponentLeft
@@ -26,6 +29,8 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     @Published private(set) var opponentScore = 0
     @Published private(set) var currentRound = 0
     @Published private(set) var opponentAnsweredThisRound = false
+    /// Last opponent draw result, for the watcher panel.
+    @Published private(set) var opponentDrawSummary: String?
 
     let effects = ZapEffectsController()
 
@@ -41,15 +46,18 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     private var totalRounds = 7
     private var questions: [Question] = []
 
-    private var localResults: [Int: (correct: Bool, points: Int)] = [:]
-    private var remoteResults: [Int: (correct: Bool, points: Int)] = [:]
+    private var localAnswers: [Int: (correct: Bool, seconds: Double)] = [:]
+    private var remoteAnswers: [Int: (correct: Bool, seconds: Double)] = [:]
+    private var localPoints: [Int: Int] = [:]
+    private var remotePoints: [Int: Int] = [:]
+    private var localDraws: [Int: (slots: [Int], busted: Bool)] = [:]
+    private var remoteDraws: [Int: (slots: [Int], busted: Bool)] = [:]
+    private var adjudicated: Set<Int> = []
 
     private let sound = SoundManager.shared
     private var ticker: AnyCancellable?
     private var questionStart = Date()
 
-    /// `preferredCategory` is the local player's pick; the host's pick wins and
-    /// is broadcast to the guest in `.config`.
     init(match: GKMatch, bank: QuestionBank, localPlayerId: String, preferredCategory: String) {
         self.gkMatch = match
         self.bank = bank
@@ -68,7 +76,6 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
             send(.config(categoryID: categoryID, seed: seed, totalRounds: totalRounds))
             beginGame()
         }
-        // Guest waits for .config.
     }
 
     // MARK: - Derived UI
@@ -77,6 +84,7 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     var currentQuestion: Question? { currentRound < questions.count ? questions[currentRound] : nil }
     var opponentDisplayName: String { opponentName }
     var localColor: Color { isHost ? ZapTheme.voltYellow : ZapTheme.voltBlue }
+    var accentColor: Color { localColor }
     var isRevealing: Bool { phase == .revealing }
     var roundLabel: String { "\(min(currentRound + 1, totalRounds)) / \(totalRounds)" }
 
@@ -91,7 +99,8 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         currentRound = r
         guard r < totalRounds, currentQuestion != nil else { finish(); return }
         selectedIndex = nil
-        opponentAnsweredThisRound = (remoteResults[r] != nil)
+        opponentAnsweredThisRound = (remoteAnswers[r] != nil)
+        opponentDrawSummary = nil
         timeRemaining = Scoring.answerWindowSeconds
         questionStart = Date()
         phase = .answering
@@ -117,25 +126,52 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         selectedIndex = index >= 0 ? index : nil
         let elapsed = Date().timeIntervalSince(questionStart)
         let correct = index == q.correctIndex
-        let points = Scoring.points(correct: correct, difficulty: q.difficulty, secondsTaken: elapsed)
-        localResults[currentRound] = (correct, points)
-        localScore = localResults.values.reduce(0) { $0 + $1.points }
+        localAnswers[currentRound] = (correct, elapsed)
 
-        if correct { sound.play(.correct); sound.haptic(success: true); effects.correct(color: localColor) }
+        // No lightning for a correct answer — winning the race just earns a draw.
+        if correct { sound.play(.correct); sound.haptic(success: true) }
         else { sound.play(.wrong); sound.haptic(success: false); effects.wrong() }
 
-        send(.answer(round: currentRound, correct: correct, points: points, seconds: elapsed))
+        send(.answer(round: currentRound, correct: correct, points: 0, seconds: elapsed))
 
-        if remoteResults[currentRound] != nil {
-            goReveal()
-        } else {
-            phase = .waitingOpponent
+        if remoteAnswers[currentRound] != nil { adjudicate(currentRound) }
+        else { phase = .waitingOpponent }
+    }
+
+    /// Decide who won the trivia race and route into the draw / watch / reveal.
+    private func adjudicate(_ r: Int) {
+        guard !adjudicated.contains(r), let la = localAnswers[r], let ra = remoteAnswers[r] else { return }
+        adjudicated.insert(r)
+        let localWins: Bool
+        if la.correct && !ra.correct { localWins = true }
+        else if !la.correct && ra.correct { localWins = false }
+        else if la.correct && ra.correct { localWins = la.seconds != ra.seconds ? la.seconds < ra.seconds : isHost }
+        else {
+            // Both missed it — nobody draws.
+            localPoints[r] = 0; remotePoints[r] = 0
+            goReveal(); return
         }
+        if localWins {
+            phase = .drawing(CardGrid(seed: Match.gridSeed(rangeSeed: seed, round: r)))
+        } else {
+            phase = .watchingDraw
+        }
+    }
+
+    /// Called by `CardDrawView` when the local race winner locks or busts.
+    func completeDraw(slots: [Int], busted: Bool, pot: Int) {
+        guard case .drawing = phase else { return }
+        let r = currentRound
+        localPoints[r] = pot
+        localDraws[r] = (slots, busted)
+        localScore = localPoints.values.reduce(0, +)
+        send(.draw(round: r, slots: slots, busted: busted, pot: pot))
+        goReveal()
     }
 
     private func goReveal() {
         phase = .revealing
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) { [weak self] in
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.9) { [weak self] in
             guard let self else { return }
             let next = self.currentRound + 1
             if next >= self.totalRounds { self.finish() } else { self.startRound(next) }
@@ -153,13 +189,11 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
                || (match.outcome == .player2Won && localSlot == .two)
         Task {
             guard GKLocalPlayer.local.isAuthenticated, won else { return }
-            // Realtime is head-to-head → a win goes to the Most Wins board.
             try? await GKLeaderboard.submitScore(1, context: 0, player: GKLocalPlayer.local,
                                                  leaderboardIDs: [GameCenterManager.winsLeaderboardID])
         }
     }
 
-    /// Final match snapshot for the results screen (and achievements).
     @Published private(set) var resultMatch: Match?
 
     private func buildResultMatch() -> Match {
@@ -172,25 +206,28 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         var match = Match(categoryID: categoryID, totalRounds: totalRounds,
                           player1: hostPlayer, player2: guestPlayer, rangeSeed: seed)
         for r in 0..<totalRounds {
-            let host = isHost ? localResults[r] : remoteResults[r]
-            let guest = isHost ? remoteResults[r] : localResults[r]
-            if let host {
-                match.answersByPlayer[.one]?.append(.init(questionID: questions[safe: r]?.id ?? UUID(),
-                    roundIndex: r, chosenIndex: host.correct ? 0 : 1, correct: host.correct, secondsTaken: 0, pointsAwarded: host.points))
-            }
-            if let guest {
-                match.answersByPlayer[.two]?.append(.init(questionID: questions[safe: r]?.id ?? UUID(),
-                    roundIndex: r, chosenIndex: guest.correct ? 0 : 1, correct: guest.correct, secondsTaken: 0, pointsAwarded: guest.points))
-            }
+            appendAnswer(&match, slot: .one, round: r, local: isHost)
+            appendAnswer(&match, slot: .two, round: r, local: !isHost)
         }
         let s1 = match.score(for: .one), s2 = match.score(for: .two)
         match.outcome = s1 > s2 ? .player1Won : (s2 > s1 ? .player2Won : .tied)
         return match
     }
 
-    func leave() {
-        gkMatch.disconnect()
+    private func appendAnswer(_ match: inout Match, slot: PlayerSlot, round r: Int, local: Bool) {
+        let ans = local ? localAnswers[r] : remoteAnswers[r]
+        guard let ans else { return }
+        let pts = (local ? localPoints[r] : remotePoints[r]) ?? 0
+        let draw = local ? localDraws[r] : remoteDraws[r]
+        match.answersByPlayer[slot]?.append(
+            AnsweredQuestion(questionID: questions[safe: r]?.id ?? UUID(), roundIndex: r,
+                             chosenIndex: ans.correct ? 0 : 1, correct: ans.correct, secondsTaken: ans.seconds,
+                             pointsAwarded: pts,
+                             drawSeed: draw != nil ? Match.gridSeed(rangeSeed: seed, round: r) : nil,
+                             drawnSlots: draw?.slots ?? []))
     }
+
+    func leave() { gkMatch.disconnect() }
 
     // MARK: - Networking
 
@@ -204,17 +241,18 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
             guard !isHost else { return }
             categoryID = cat; seed = s; totalRounds = rounds
             beginGame()
-        case .answer(let round, let correct, let points, _):
-            remoteResults[round] = (correct, points)
-            opponentScore = remoteResults.values.reduce(0) { $0 + $1.points }
+        case .answer(let round, let correct, _, let seconds):
+            remoteAnswers[round] = (correct, seconds)
             if round == currentRound { opponentAnsweredThisRound = true }
-            // If we've already answered this round and were waiting, reveal now.
-            if round == currentRound, localResults[round] != nil, phase == .waitingOpponent {
-                goReveal()
-            }
-        case .rematch:
-            break // future: surface a rematch prompt
-        case .hello:
+            if localAnswers[round] != nil { adjudicate(round) }
+        case .draw(let round, let slots, let busted, let pot):
+            remotePoints[round] = pot
+            remoteDraws[round] = (slots, busted)
+            opponentScore = remotePoints.values.reduce(0, +)
+            if busted { effects.zap(color: ZapTheme.voltYellow); sound.play(.zap) }
+            opponentDrawSummary = busted ? "\(opponentName) got ZAPPED!" : "\(opponentName) banked \(pot)"
+            if phase == .watchingDraw, round == currentRound { goReveal() }
+        case .rematch, .hello:
             break
         }
     }

@@ -103,6 +103,17 @@ public struct Match: Codable, Sendable, Equatable, Identifiable {
 
     public var isComplete: Bool { outcome != .inProgress }
 
+    /// Deterministic card-grid seed for a round's draw phase. Both players derive
+    /// the identical board from the shared `rangeSeed`, so a replayed draw lands
+    /// on the same cards on every device.
+    public func gridSeed(round: Int) -> UInt64 { Match.gridSeed(rangeSeed: rangeSeed, round: round) }
+
+    /// Same derivation without a `Match` instance (realtime computes grids from
+    /// just the shared seed before a result `Match` exists).
+    public static func gridSeed(rangeSeed: UInt64, round: Int) -> UInt64 {
+        rangeSeed ^ (0xC7E6_A1B2_3D4F_5061 &* UInt64(round &+ 1))
+    }
+
     // MARK: - Turn ownership (online + iMessage)
 
     /// Which slot the local player owns, by their Game Center / iMessage id.

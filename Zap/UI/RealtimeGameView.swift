@@ -51,6 +51,8 @@ struct RealtimeGameView: View {
             case .connecting: connecting
             case .finished: finished
             case .opponentLeft: opponentLeft
+            case .drawing(let grid): drawing(grid)
+            case .watchingDraw: watching
             default: play
             }
             ZapEffectsView(controller: vm.effects)
@@ -102,6 +104,56 @@ struct RealtimeGameView: View {
                     tile(i, text)
                 }
             }.padding(.horizontal, 20).padding(.bottom, 16)
+        }
+    }
+
+    private var liveTopBar: some View {
+        VStack(spacing: 14) {
+            HStack {
+                Button { vm.leave(); onExit() } label: {
+                    Image(systemName: "xmark").foregroundStyle(ZapTheme.inkDim).padding(8)
+                }
+                Spacer()
+                Text("LIVE · \(vm.roundLabel)").font(.callout.weight(.heavy)).foregroundStyle(ZapTheme.wrong)
+                Spacer()
+                Color.clear.frame(width: 28, height: 28)
+            }.padding(.horizontal, 20)
+            HStack {
+                liveScore("You", vm.localScore, vm.localColor, active: true)
+                liveScore(vm.opponentDisplayName, vm.opponentScore, ZapTheme.inkDim, active: vm.opponentAnsweredThisRound)
+            }.padding(.horizontal, 18)
+        }
+    }
+
+    /// You won the race — press your luck.
+    private func drawing(_ grid: CardGrid) -> some View {
+        VStack(spacing: 16) {
+            liveTopBar
+            Label("You won the race!", systemImage: "bolt.fill")
+                .font(.footnote.weight(.bold)).foregroundStyle(ZapTheme.correct)
+            Spacer(minLength: 0)
+            CardDrawView(
+                grid: grid,
+                accent: vm.accentColor,
+                onComplete: { slots, busted, pot in vm.completeDraw(slots: slots, busted: busted, pot: pot) },
+                effects: vm.effects
+            )
+            Spacer(minLength: 0)
+        }
+    }
+
+    /// Opponent won the race — watch them sweat the cards.
+    private var watching: some View {
+        VStack(spacing: 18) {
+            liveTopBar
+            Spacer()
+            Image(systemName: "hourglass")
+                .font(.system(size: 44)).foregroundStyle(ZapTheme.voltYellow)
+                .symbolEffect(.pulse)
+            Text(vm.opponentDrawSummary ?? "\(vm.opponentDisplayName) is pressing their luck…")
+                .font(.title3.weight(.heavy)).foregroundStyle(ZapTheme.ink)
+                .multilineTextAlignment(.center).padding(.horizontal, 30)
+            Spacer()
         }
     }
 
