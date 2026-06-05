@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Zap's electric brand palette + reusable styles. Keeps the high-voltage
 /// look consistent across every screen: deep storm-navy backgrounds, electric
@@ -44,7 +45,17 @@ extension Color {
     }
 }
 
-/// A glowing, tappable Zap button used for primary menu actions.
+extension Color {
+    /// Multiply this colour's brightness (1.0 = same, >1 lighter, <1 darker).
+    func adjusted(brightness factor: CGFloat) -> Color {
+        var h: CGFloat = 0, s: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
+        UIColor(self).getHue(&h, saturation: &s, brightness: &b, alpha: &a)
+        return Color(hue: h, saturation: s, brightness: min(1, max(0, b * factor)), opacity: a)
+    }
+}
+
+/// A glowing, glossy, tappable Zap button used for primary menu actions —
+/// vertical brand gradient, a top sheen, a hairline rim, and a soft tinted glow.
 struct ZapButtonStyle: ButtonStyle {
     var tint: Color = ZapTheme.voltYellow
     func makeBody(configuration: Configuration) -> some View {
@@ -52,11 +63,24 @@ struct ZapButtonStyle: ButtonStyle {
             .font(.system(size: 20, weight: .heavy, design: .rounded))
             .foregroundStyle(ZapTheme.stormTop)
             .frame(maxWidth: .infinity)
-            .padding(.vertical, 16)
+            .padding(.vertical, 17)
             .background(
-                RoundedRectangle(cornerRadius: 18, style: .continuous)
-                    .fill(tint)
-                    .shadow(color: tint.opacity(0.6), radius: configuration.isPressed ? 4 : 14, y: 2)
+                ZStack {
+                    RoundedRectangle(cornerRadius: 20, style: .continuous)
+                        .fill(LinearGradient(
+                            colors: [tint.adjusted(brightness: 1.18), tint, tint.adjusted(brightness: 0.82)],
+                            startPoint: .top, endPoint: .bottom))
+                    // Glossy top sheen.
+                    RoundedRectangle(cornerRadius: 20, style: .continuous)
+                        .fill(LinearGradient(
+                            colors: [.white.opacity(0.4), .white.opacity(0.0)],
+                            startPoint: .top, endPoint: .center))
+                        .blendMode(.plusLighter)
+                    RoundedRectangle(cornerRadius: 20, style: .continuous)
+                        .strokeBorder(.white.opacity(0.28), lineWidth: 1)
+                }
+                .shadow(color: tint.opacity(configuration.isPressed ? 0.35 : 0.6),
+                        radius: configuration.isPressed ? 5 : 18, y: 4)
             )
             .scaleEffect(configuration.isPressed ? 0.96 : 1)
             .animation(.spring(response: 0.25, dampingFraction: 0.6), value: configuration.isPressed)

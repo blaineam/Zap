@@ -1,4 +1,5 @@
 import SwiftUI
+import SpriteKit
 import ZapCore
 
 struct MainMenuView: View {
@@ -6,94 +7,156 @@ struct MainMenuView: View {
     @EnvironmentObject private var sound: SoundManager
     @State private var showSettings = false
     @State private var boltPulse = false
+    @State private var shimmer = false
+    @State private var appear = false
+    @State private var flash = false
+
+    private let ambiance = MenuAmbianceScene(size: CGSize(width: 400, height: 860))
+    private let flashTimer = Timer.publish(every: 3.4, on: .main, in: .common).autoconnect()
 
     var body: some View {
-        VStack(spacing: 28) {
-            Spacer(minLength: 20)
-            logo
-            Spacer(minLength: 8)
-            VStack(spacing: 14) {
-                menuButton("Solo Play", systemImage: "bolt.fill", tint: ZapTheme.voltYellow) {
-                    model.route = .category(.solo)
-                }
-                menuButton("Pass N' Play", systemImage: "person.2.fill", tint: ZapTheme.voltBlue) {
-                    model.route = .category(.passAndPlay)
-                }
-                menuButton("Play Online", systemImage: "globe", tint: ZapTheme.voltPurple) {
-                    model.route = .online
-                }
-            }
-            .padding(.horizontal, 32)
-            .disabled(!model.contentReady)
-            .opacity(model.contentReady ? 1 : 0.5)
+        ZStack {
+            // Ambient electric particle field behind everything.
+            SpriteView(scene: ambiance, options: [.allowsTransparency])
+                .ignoresSafeArea()
+                .allowsHitTesting(false)
 
-            if !model.contentReady {
-                ProgressView().tint(ZapTheme.voltYellow)
+            VStack(spacing: 26) {
+                Spacer(minLength: 24)
+                logo
+                Spacer(minLength: 4)
+                buttons
+                if !model.contentReady {
+                    ProgressView().tint(ZapTheme.voltYellow)
+                }
+                Spacer()
+                footer
             }
-            Spacer()
-            footer
         }
         .sheet(isPresented: $showSettings) { SettingsView() }
         .overlay(alignment: .topTrailing) {
             Button { sound.tap(); showSettings = true } label: {
-                Image(systemName: "gearshape.fill")
-                    .font(.title2)
-                    .foregroundStyle(ZapTheme.inkDim)
-                    .padding()
+                Image(systemName: "gearshape.fill").font(.title2)
+                    .foregroundStyle(ZapTheme.inkDim).padding()
             }
         }
         .overlay(alignment: .topLeading) {
             if model.gameCenter.isAuthenticated {
                 Button { sound.tap(); AchievementsManager.shared.showDashboard() } label: {
-                    Image(systemName: "trophy.fill")
-                        .font(.title2)
-                        .foregroundStyle(ZapTheme.voltYellow)
-                        .padding()
+                    Image(systemName: "trophy.fill").font(.title2)
+                        .foregroundStyle(ZapTheme.voltYellow).padding()
                 }
+            }
+        }
+        .onAppear {
+            boltPulse = true
+            withAnimation(.linear(duration: 2.6).repeatForever(autoreverses: false)) { shimmer = true }
+            withAnimation(.spring(response: 0.6, dampingFraction: 0.7).delay(0.15)) { appear = true }
+        }
+        .onReceive(flashTimer) { _ in
+            withAnimation(.easeOut(duration: 0.12)) { flash = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.16) {
+                withAnimation(.easeIn(duration: 0.5)) { flash = false }
             }
         }
     }
 
+    // MARK: - Logo
+
     private var logo: some View {
-        VStack(spacing: 4) {
-            Image(systemName: "bolt.fill")
-                .font(.system(size: 72, weight: .black))
-                .foregroundStyle(ZapTheme.voltYellow)
-                .shadow(color: ZapTheme.voltYellow.opacity(0.8), radius: boltPulse ? 26 : 10)
-                .scaleEffect(boltPulse ? 1.06 : 1)
-                .animation(.easeInOut(duration: 1.1).repeatForever(autoreverses: true), value: boltPulse)
-            Text("ZAP")
-                .font(.system(size: 64, weight: .black, design: .rounded))
-                .foregroundStyle(ZapTheme.ink)
-                .tracking(8)
+        VStack(spacing: 6) {
+            ZStack {
+                // Pulsing radial glow halo.
+                Circle()
+                    .fill(RadialGradient(colors: [ZapTheme.voltYellow.opacity(0.45), .clear],
+                                         center: .center, startRadius: 4, endRadius: 130))
+                    .frame(width: 260, height: 260)
+                    .scaleEffect(boltPulse ? 1.08 : 0.92)
+                    .opacity(boltPulse ? 1 : 0.7)
+                    .animation(.easeInOut(duration: 1.4).repeatForever(autoreverses: true), value: boltPulse)
+
+                Image(systemName: "bolt.fill")
+                    .font(.system(size: 88, weight: .black))
+                    .foregroundStyle(
+                        LinearGradient(colors: [Color(hex: "FFF06A"), ZapTheme.voltYellow, Color(hex: "FF9F0A")],
+                                       startPoint: .top, endPoint: .bottom))
+                    .shadow(color: ZapTheme.voltYellow.opacity(0.9), radius: flash ? 36 : (boltPulse ? 22 : 12))
+                    .overlay(
+                        Image(systemName: "bolt.fill").font(.system(size: 88, weight: .black))
+                            .foregroundStyle(.white).opacity(flash ? 0.85 : 0)
+                    )
+                    .scaleEffect((boltPulse ? 1.05 : 1.0) * (flash ? 1.06 : 1.0))
+                    .animation(.easeInOut(duration: 1.1).repeatForever(autoreverses: true), value: boltPulse)
+            }
+            .frame(height: 180)
+
+            zapTitle
             Text("ELECTRIC TRIVIA")
                 .font(.system(size: 13, weight: .bold, design: .rounded))
-                .foregroundStyle(ZapTheme.voltBlue)
-                .tracking(6)
+                .foregroundStyle(ZapTheme.voltBlue).tracking(7)
         }
-        .onAppear { boltPulse = true }
     }
 
-    private func menuButton(_ title: String, systemImage: String, tint: Color, action: @escaping () -> Void) -> some View {
+    /// "ZAP" with a brand gradient fill and a sweeping shimmer highlight.
+    private var zapTitle: some View {
+        let base = Text("ZAP").font(.system(size: 68, weight: .black, design: .rounded)).tracking(8)
+        return base
+            .foregroundStyle(LinearGradient(colors: [.white, ZapTheme.ink, Color(hex: "C9D2FF")],
+                                            startPoint: .top, endPoint: .bottom))
+            .overlay(
+                LinearGradient(colors: [.clear, .white.opacity(0.9), .clear],
+                               startPoint: .leading, endPoint: .trailing)
+                    .frame(width: 90)
+                    .offset(x: shimmer ? 200 : -200)
+                    .blendMode(.plusLighter)
+                    .mask(base)
+            )
+            .shadow(color: ZapTheme.voltBlue.opacity(0.35), radius: 12)
+    }
+
+    // MARK: - Buttons
+
+    private var buttons: some View {
+        VStack(spacing: 14) {
+            menuButton("Solo Play", icon: "bolt.fill", tint: ZapTheme.voltYellow, index: 0) {
+                model.route = .category(.solo)
+            }
+            menuButton("Pass N' Play", icon: "person.2.fill", tint: ZapTheme.voltBlue, index: 1) {
+                model.route = .category(.passAndPlay)
+            }
+            menuButton("Play Online", icon: "globe", tint: ZapTheme.voltPurple, index: 2) {
+                model.route = .online
+            }
+        }
+        .padding(.horizontal, 32)
+        .disabled(!model.contentReady)
+        .opacity(model.contentReady ? 1 : 0.5)
+    }
+
+    private func menuButton(_ title: String, icon: String, tint: Color, index: Int, action: @escaping () -> Void) -> some View {
         Button {
-            sound.tap()
-            sound.play(.click)
-            action()
+            sound.tap(); sound.play(.click); action()
         } label: {
-            Label(title, systemImage: systemImage)
+            HStack(spacing: 12) {
+                Image(systemName: icon).font(.system(size: 19, weight: .heavy))
+                Text(title)
+                Spacer()
+                Image(systemName: "chevron.right").font(.subheadline.weight(.bold)).opacity(0.45)
+            }
         }
         .buttonStyle(ZapButtonStyle(tint: tint))
+        .opacity(appear ? 1 : 0)
+        .offset(y: appear ? 0 : 24)
+        .animation(.spring(response: 0.55, dampingFraction: 0.75).delay(0.12 * Double(index)), value: appear)
     }
 
     private var footer: some View {
         VStack(spacing: 2) {
             Text("\(model.bank.categories.count) categories · \(totalQuestions) questions")
-                .font(.caption2.weight(.medium))
-                .foregroundStyle(ZapTheme.inkDim)
+                .font(.caption2.weight(.medium)).foregroundStyle(ZapTheme.inkDim)
             if model.gameCenter.isAuthenticated, let name = model.gameCenter.localPlayer?.displayName {
                 Text("Game Center: \(name)")
-                    .font(.caption2)
-                    .foregroundStyle(ZapTheme.inkDim.opacity(0.7))
+                    .font(.caption2).foregroundStyle(ZapTheme.inkDim.opacity(0.7))
             }
         }
         .padding(.bottom, 12)
