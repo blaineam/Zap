@@ -1,71 +1,2503 @@
 {
-  "version": 1,
+  "version": 2,
   "note": "Curated, hand-authored Bible trivia (KJV). Not from OpenTDB. Facts kept to widely-agreed, unambiguous references.",
   "questions": [
-    { "prompt": "In which book of the Bible does the account of creation appear?", "answers": ["Genesis", "Exodus", "Psalms", "John"], "correct": "Genesis", "difficulty": "easy" },
-    { "prompt": "Who built an ark to survive the great flood?", "answers": ["Noah", "Moses", "Abraham", "David"], "correct": "Noah", "difficulty": "easy" },
-    { "prompt": "For how many days and nights did it rain during the flood?", "answers": ["40", "7", "100", "12"], "correct": "40", "difficulty": "medium" },
-    { "prompt": "Who was the first man, according to Genesis?", "answers": ["Adam", "Cain", "Abel", "Seth"], "correct": "Adam", "difficulty": "easy" },
-    { "prompt": "What did God create on the first day?", "answers": ["Light", "Animals", "Mankind", "The seas"], "correct": "Light", "difficulty": "medium" },
-    { "prompt": "Which prophet was swallowed by a great fish?", "answers": ["Jonah", "Job", "Joshua", "Elijah"], "correct": "Jonah", "difficulty": "easy" },
-    { "prompt": "On which mountain did Moses receive the Ten Commandments?", "answers": ["Mount Sinai", "Mount Ararat", "Mount Nebo", "Mount Carmel"], "correct": "Mount Sinai", "difficulty": "medium" },
-    { "prompt": "Who led the Israelites out of slavery in Egypt?", "answers": ["Moses", "Joshua", "Aaron", "Jacob"], "correct": "Moses", "difficulty": "easy" },
-    { "prompt": "How many commandments did God give Moses on the mountain?", "answers": ["Ten", "Seven", "Twelve", "Five"], "correct": "Ten", "difficulty": "easy" },
-    { "prompt": "Which sea did Moses part so the Israelites could cross?", "answers": ["The Red Sea", "The Dead Sea", "The Sea of Galilee", "The Mediterranean"], "correct": "The Red Sea", "difficulty": "easy" },
-    { "prompt": "Who was thrown into a den of lions but kept safe by God?", "answers": ["Daniel", "David", "Samson", "Joseph"], "correct": "Daniel", "difficulty": "easy" },
-    { "prompt": "Who defeated the giant Goliath?", "answers": ["David", "Saul", "Samson", "Jonathan"], "correct": "David", "difficulty": "easy" },
-    { "prompt": "What weapon did David use to defeat Goliath?", "answers": ["A sling", "A sword", "A spear", "A bow"], "correct": "A sling", "difficulty": "medium" },
-    { "prompt": "Which judge of Israel had great strength tied to his hair?", "answers": ["Samson", "Gideon", "Ehud", "Barak"], "correct": "Samson", "difficulty": "medium" },
-    { "prompt": "Who interpreted Pharaoh's dreams of seven years of plenty and famine?", "answers": ["Joseph", "Daniel", "Moses", "Aaron"], "correct": "Joseph", "difficulty": "medium" },
-    { "prompt": "What special garment did Jacob give to his son Joseph?", "answers": ["A coat of many colors", "A red cloak", "A white robe", "A leather belt"], "correct": "A coat of many colors", "difficulty": "medium" },
-    { "prompt": "How many plagues did God send upon Egypt?", "answers": ["Ten", "Seven", "Three", "Twelve"], "correct": "Ten", "difficulty": "medium" },
-    { "prompt": "Who was the wife of Abraham and mother of Isaac?", "answers": ["Sarah", "Rebekah", "Rachel", "Leah"], "correct": "Sarah", "difficulty": "medium" },
-    { "prompt": "What was the name of the son God promised to Abraham and Sarah?", "answers": ["Isaac", "Ishmael", "Jacob", "Esau"], "correct": "Isaac", "difficulty": "medium" },
-    { "prompt": "What were the names of the first two people God created?", "answers": ["Adam and Eve", "Cain and Abel", "Abraham and Sarah", "Isaac and Rebekah"], "correct": "Adam and Eve", "difficulty": "easy" },
-    { "prompt": "In which town was Jesus born?", "answers": ["Bethlehem", "Nazareth", "Jerusalem", "Capernaum"], "correct": "Bethlehem", "difficulty": "easy" },
-    { "prompt": "Who was the mother of Jesus?", "answers": ["Mary", "Martha", "Elizabeth", "Ruth"], "correct": "Mary", "difficulty": "easy" },
-    { "prompt": "Who baptized Jesus in the Jordan River?", "answers": ["John the Baptist", "Peter", "Paul", "Matthew"], "correct": "John the Baptist", "difficulty": "easy" },
-    { "prompt": "How many disciples (apostles) did Jesus choose?", "answers": ["Twelve", "Ten", "Seven", "Three"], "correct": "Twelve", "difficulty": "easy" },
-    { "prompt": "Which disciple denied knowing Jesus three times?", "answers": ["Peter", "Judas", "John", "Thomas"], "correct": "Peter", "difficulty": "medium" },
-    { "prompt": "Which disciple betrayed Jesus for thirty pieces of silver?", "answers": ["Judas Iscariot", "Peter", "Thomas", "Andrew"], "correct": "Judas Iscariot", "difficulty": "easy" },
-    { "prompt": "In which river was Jesus baptized?", "answers": ["The Jordan", "The Nile", "The Euphrates", "The Tigris"], "correct": "The Jordan", "difficulty": "medium" },
-    { "prompt": "According to John, what was Jesus' first miracle?", "answers": ["Turning water into wine", "Healing a blind man", "Walking on water", "Feeding the five thousand"], "correct": "Turning water into wine", "difficulty": "medium" },
-    { "prompt": "How many loaves of bread did Jesus use to feed the five thousand?", "answers": ["Five", "Two", "Seven", "Twelve"], "correct": "Five", "difficulty": "hard" },
-    { "prompt": "Who carried Jesus' cross on the way to Golgotha?", "answers": ["Simon of Cyrene", "Peter", "John", "Barabbas"], "correct": "Simon of Cyrene", "difficulty": "hard" },
-    { "prompt": "In which town did Jesus grow up?", "answers": ["Nazareth", "Bethlehem", "Capernaum", "Jericho"], "correct": "Nazareth", "difficulty": "medium" },
-    { "prompt": "What is the first book of the New Testament?", "answers": ["Matthew", "Mark", "Acts", "Genesis"], "correct": "Matthew", "difficulty": "medium" },
-    { "prompt": "What is the last book of the Bible?", "answers": ["Revelation", "Malachi", "Jude", "Acts"], "correct": "Revelation", "difficulty": "easy" },
-    { "prompt": "Which of these is NOT one of the four Gospels?", "answers": ["Acts", "Luke", "John", "Mark"], "correct": "Acts", "difficulty": "medium" },
-    { "prompt": "Which apostle wrote the most letters (epistles) in the New Testament?", "answers": ["Paul", "Peter", "Luke", "John"], "correct": "Paul", "difficulty": "medium" },
-    { "prompt": "On the road to which city was Saul converted?", "answers": ["Damascus", "Jericho", "Emmaus", "Bethany"], "correct": "Damascus", "difficulty": "hard" },
-    { "prompt": "What was the apostle Paul's name before his conversion?", "answers": ["Saul", "Silas", "Simon", "Stephen"], "correct": "Saul", "difficulty": "medium" },
-    { "prompt": "Who is considered the first martyr of the early Christian church?", "answers": ["Stephen", "Paul", "James", "Peter"], "correct": "Stephen", "difficulty": "hard" },
-    { "prompt": "How many books are in the Protestant Bible?", "answers": ["66", "39", "27", "72"], "correct": "66", "difficulty": "hard" },
-    { "prompt": "How many books are in the Old Testament (Protestant)?", "answers": ["39", "27", "66", "24"], "correct": "39", "difficulty": "hard" },
-    { "prompt": "How many books are in the New Testament?", "answers": ["27", "39", "12", "66"], "correct": "27", "difficulty": "hard" },
-    { "prompt": "In which garden did Adam and Eve live?", "answers": ["The Garden of Eden", "Gethsemane", "Babylon", "Canaan"], "correct": "The Garden of Eden", "difficulty": "easy" },
-    { "prompt": "Which tree were Adam and Eve forbidden to eat from?", "answers": ["The tree of knowledge of good and evil", "The tree of life", "A fig tree", "An olive tree"], "correct": "The tree of knowledge of good and evil", "difficulty": "medium" },
-    { "prompt": "Who was the brother of Moses and Israel's first high priest?", "answers": ["Aaron", "Joshua", "Caleb", "Hur"], "correct": "Aaron", "difficulty": "medium" },
-    { "prompt": "Who succeeded Moses to lead Israel into the Promised Land?", "answers": ["Joshua", "Caleb", "Aaron", "Gideon"], "correct": "Joshua", "difficulty": "medium" },
-    { "prompt": "Whose walls fell down after Israel marched around the city?", "answers": ["Jericho", "Babylon", "Nineveh", "Jerusalem"], "correct": "Jericho", "difficulty": "medium" },
-    { "prompt": "Who was the king of Israel famed for his great wisdom?", "answers": ["Solomon", "David", "Saul", "Hezekiah"], "correct": "Solomon", "difficulty": "easy" },
-    { "prompt": "Which king of Israel built the first temple in Jerusalem?", "answers": ["Solomon", "David", "Saul", "Rehoboam"], "correct": "Solomon", "difficulty": "medium" },
-    { "prompt": "Which Old Testament book is a collection of songs and prayers?", "answers": ["Psalms", "Proverbs", "Job", "Ecclesiastes"], "correct": "Psalms", "difficulty": "medium" },
-    { "prompt": "Which Psalm begins, 'The Lord is my shepherd'?", "answers": ["Psalm 23", "Psalm 1", "Psalm 100", "Psalm 51"], "correct": "Psalm 23", "difficulty": "medium" },
-    { "prompt": "Which prophet was taken up to heaven in a whirlwind?", "answers": ["Elijah", "Elisha", "Isaiah", "Jeremiah"], "correct": "Elijah", "difficulty": "hard" },
-    { "prompt": "Which queen traveled to test King Solomon with hard questions?", "answers": ["The Queen of Sheba", "Esther", "Jezebel", "Bathsheba"], "correct": "The Queen of Sheba", "difficulty": "hard" },
-    { "prompt": "Which queen risked her life to save the Jewish people from Haman?", "answers": ["Esther", "Ruth", "Deborah", "Miriam"], "correct": "Esther", "difficulty": "medium" },
-    { "prompt": "Who was Ruth's loyal mother-in-law?", "answers": ["Naomi", "Orpah", "Hannah", "Rachel"], "correct": "Naomi", "difficulty": "hard" },
-    { "prompt": "What food did God provide the Israelites each morning in the wilderness?", "answers": ["Manna", "Quail", "Bread from towns", "Fish"], "correct": "Manna", "difficulty": "medium" },
-    { "prompt": "How did God guide Israel through the wilderness by night?", "answers": ["A pillar of fire", "A bright star", "An angel", "The moon"], "correct": "A pillar of fire", "difficulty": "medium" },
-    { "prompt": "Which disciple doubted Jesus' resurrection until he saw the wounds?", "answers": ["Thomas", "Peter", "Philip", "Andrew"], "correct": "Thomas", "difficulty": "medium" },
-    { "prompt": "On which day did Jesus rise from the dead?", "answers": ["The third day", "The seventh day", "The fortieth day", "The first day of the month"], "correct": "The third day", "difficulty": "easy" },
-    { "prompt": "At Pentecost, the Holy Spirit appeared as what over the believers?", "answers": ["Tongues of fire", "A dove", "A cloud", "A bright light"], "correct": "Tongues of fire", "difficulty": "hard" },
-    { "prompt": "Which short tax collector climbed a sycamore tree to see Jesus?", "answers": ["Zacchaeus", "Matthew", "Nicodemus", "Bartimaeus"], "correct": "Zacchaeus", "difficulty": "hard" },
-    { "prompt": "Who came to Jesus by night and was told he must be 'born again'?", "answers": ["Nicodemus", "Joseph of Arimathea", "Lazarus", "Zacchaeus"], "correct": "Nicodemus", "difficulty": "hard" },
-    { "prompt": "Whom did Jesus raise from the dead after four days in the tomb?", "answers": ["Lazarus", "Jairus' daughter", "The widow's son", "Tabitha"], "correct": "Lazarus", "difficulty": "medium" },
-    { "prompt": "What is the shortest verse in the King James Bible?", "answers": ["Jesus wept.", "God is love.", "Rejoice evermore.", "Pray without ceasing."], "correct": "Jesus wept.", "difficulty": "hard" },
-    { "prompt": "How many people were saved on Noah's ark?", "answers": ["Eight", "Two", "Four", "Twelve"], "correct": "Eight", "difficulty": "hard" },
-    { "prompt": "What did God set in the sky as a sign of His promise after the flood?", "answers": ["A rainbow", "A new star", "The sun", "A cloud"], "correct": "A rainbow", "difficulty": "easy" }
+    {
+      "prompt": "In which book of the Bible does the account of creation appear?",
+      "answers": [
+        "Genesis",
+        "Exodus",
+        "Psalms",
+        "John"
+      ],
+      "correct": "Genesis",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who built an ark to survive the great flood?",
+      "answers": [
+        "Noah",
+        "Moses",
+        "Abraham",
+        "David"
+      ],
+      "correct": "Noah",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "For how many days and nights did it rain during the flood?",
+      "answers": [
+        "40",
+        "7",
+        "100",
+        "12"
+      ],
+      "correct": "40",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first man, according to Genesis?",
+      "answers": [
+        "Adam",
+        "Cain",
+        "Abel",
+        "Seth"
+      ],
+      "correct": "Adam",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What did God create on the first day?",
+      "answers": [
+        "Light",
+        "Animals",
+        "Mankind",
+        "The seas"
+      ],
+      "correct": "Light",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which prophet was swallowed by a great fish?",
+      "answers": [
+        "Jonah",
+        "Job",
+        "Joshua",
+        "Elijah"
+      ],
+      "correct": "Jonah",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "On which mountain did Moses receive the Ten Commandments?",
+      "answers": [
+        "Mount Sinai",
+        "Mount Ararat",
+        "Mount Nebo",
+        "Mount Carmel"
+      ],
+      "correct": "Mount Sinai",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who led the Israelites out of slavery in Egypt?",
+      "answers": [
+        "Moses",
+        "Joshua",
+        "Aaron",
+        "Jacob"
+      ],
+      "correct": "Moses",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many commandments did God give Moses on the mountain?",
+      "answers": [
+        "Ten",
+        "Seven",
+        "Twelve",
+        "Five"
+      ],
+      "correct": "Ten",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which sea did Moses part so the Israelites could cross?",
+      "answers": [
+        "The Red Sea",
+        "The Dead Sea",
+        "The Sea of Galilee",
+        "The Mediterranean"
+      ],
+      "correct": "The Red Sea",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was thrown into a den of lions but kept safe by God?",
+      "answers": [
+        "Daniel",
+        "David",
+        "Samson",
+        "Joseph"
+      ],
+      "correct": "Daniel",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who defeated the giant Goliath?",
+      "answers": [
+        "David",
+        "Saul",
+        "Samson",
+        "Jonathan"
+      ],
+      "correct": "David",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What weapon did David use to defeat Goliath?",
+      "answers": [
+        "A sling",
+        "A sword",
+        "A spear",
+        "A bow"
+      ],
+      "correct": "A sling",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which judge of Israel had great strength tied to his hair?",
+      "answers": [
+        "Samson",
+        "Gideon",
+        "Ehud",
+        "Barak"
+      ],
+      "correct": "Samson",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who interpreted Pharaoh's dreams of seven years of plenty and famine?",
+      "answers": [
+        "Joseph",
+        "Daniel",
+        "Moses",
+        "Aaron"
+      ],
+      "correct": "Joseph",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What special garment did Jacob give to his son Joseph?",
+      "answers": [
+        "A coat of many colors",
+        "A red cloak",
+        "A white robe",
+        "A leather belt"
+      ],
+      "correct": "A coat of many colors",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many plagues did God send upon Egypt?",
+      "answers": [
+        "Ten",
+        "Seven",
+        "Three",
+        "Twelve"
+      ],
+      "correct": "Ten",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the wife of Abraham and mother of Isaac?",
+      "answers": [
+        "Sarah",
+        "Rebekah",
+        "Rachel",
+        "Leah"
+      ],
+      "correct": "Sarah",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the son God promised to Abraham and Sarah?",
+      "answers": [
+        "Isaac",
+        "Ishmael",
+        "Jacob",
+        "Esau"
+      ],
+      "correct": "Isaac",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What were the names of the first two people God created?",
+      "answers": [
+        "Adam and Eve",
+        "Cain and Abel",
+        "Abraham and Sarah",
+        "Isaac and Rebekah"
+      ],
+      "correct": "Adam and Eve",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which town was Jesus born?",
+      "answers": [
+        "Bethlehem",
+        "Nazareth",
+        "Jerusalem",
+        "Capernaum"
+      ],
+      "correct": "Bethlehem",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the mother of Jesus?",
+      "answers": [
+        "Mary",
+        "Martha",
+        "Elizabeth",
+        "Ruth"
+      ],
+      "correct": "Mary",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who baptized Jesus in the Jordan River?",
+      "answers": [
+        "John the Baptist",
+        "Peter",
+        "Paul",
+        "Matthew"
+      ],
+      "correct": "John the Baptist",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many disciples (apostles) did Jesus choose?",
+      "answers": [
+        "Twelve",
+        "Ten",
+        "Seven",
+        "Three"
+      ],
+      "correct": "Twelve",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which disciple denied knowing Jesus three times?",
+      "answers": [
+        "Peter",
+        "Judas",
+        "John",
+        "Thomas"
+      ],
+      "correct": "Peter",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which disciple betrayed Jesus for thirty pieces of silver?",
+      "answers": [
+        "Judas Iscariot",
+        "Peter",
+        "Thomas",
+        "Andrew"
+      ],
+      "correct": "Judas Iscariot",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which river was Jesus baptized?",
+      "answers": [
+        "The Jordan",
+        "The Nile",
+        "The Euphrates",
+        "The Tigris"
+      ],
+      "correct": "The Jordan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "According to John, what was Jesus' first miracle?",
+      "answers": [
+        "Turning water into wine",
+        "Healing a blind man",
+        "Walking on water",
+        "Feeding the five thousand"
+      ],
+      "correct": "Turning water into wine",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many loaves of bread did Jesus use to feed the five thousand?",
+      "answers": [
+        "Five",
+        "Two",
+        "Seven",
+        "Twelve"
+      ],
+      "correct": "Five",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who carried Jesus' cross on the way to Golgotha?",
+      "answers": [
+        "Simon of Cyrene",
+        "Peter",
+        "John",
+        "Barabbas"
+      ],
+      "correct": "Simon of Cyrene",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In which town did Jesus grow up?",
+      "answers": [
+        "Nazareth",
+        "Bethlehem",
+        "Capernaum",
+        "Jericho"
+      ],
+      "correct": "Nazareth",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the first book of the New Testament?",
+      "answers": [
+        "Matthew",
+        "Mark",
+        "Acts",
+        "Genesis"
+      ],
+      "correct": "Matthew",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the last book of the Bible?",
+      "answers": [
+        "Revelation",
+        "Malachi",
+        "Jude",
+        "Acts"
+      ],
+      "correct": "Revelation",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is NOT one of the four Gospels?",
+      "answers": [
+        "Acts",
+        "Luke",
+        "John",
+        "Mark"
+      ],
+      "correct": "Acts",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which apostle wrote the most letters (epistles) in the New Testament?",
+      "answers": [
+        "Paul",
+        "Peter",
+        "Luke",
+        "John"
+      ],
+      "correct": "Paul",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On the road to which city was Saul converted?",
+      "answers": [
+        "Damascus",
+        "Jericho",
+        "Emmaus",
+        "Bethany"
+      ],
+      "correct": "Damascus",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was the apostle Paul's name before his conversion?",
+      "answers": [
+        "Saul",
+        "Silas",
+        "Simon",
+        "Stephen"
+      ],
+      "correct": "Saul",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is considered the first martyr of the early Christian church?",
+      "answers": [
+        "Stephen",
+        "Paul",
+        "James",
+        "Peter"
+      ],
+      "correct": "Stephen",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many books are in the Protestant Bible?",
+      "answers": [
+        "66",
+        "39",
+        "27",
+        "72"
+      ],
+      "correct": "66",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many books are in the Old Testament (Protestant)?",
+      "answers": [
+        "39",
+        "27",
+        "66",
+        "24"
+      ],
+      "correct": "39",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many books are in the New Testament?",
+      "answers": [
+        "27",
+        "39",
+        "12",
+        "66"
+      ],
+      "correct": "27",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In which garden did Adam and Eve live?",
+      "answers": [
+        "The Garden of Eden",
+        "Gethsemane",
+        "Babylon",
+        "Canaan"
+      ],
+      "correct": "The Garden of Eden",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which tree were Adam and Eve forbidden to eat from?",
+      "answers": [
+        "The tree of knowledge of good and evil",
+        "The tree of life",
+        "A fig tree",
+        "An olive tree"
+      ],
+      "correct": "The tree of knowledge of good and evil",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the brother of Moses and Israel's first high priest?",
+      "answers": [
+        "Aaron",
+        "Joshua",
+        "Caleb",
+        "Hur"
+      ],
+      "correct": "Aaron",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who succeeded Moses to lead Israel into the Promised Land?",
+      "answers": [
+        "Joshua",
+        "Caleb",
+        "Aaron",
+        "Gideon"
+      ],
+      "correct": "Joshua",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Whose walls fell down after Israel marched around the city?",
+      "answers": [
+        "Jericho",
+        "Babylon",
+        "Nineveh",
+        "Jerusalem"
+      ],
+      "correct": "Jericho",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the king of Israel famed for his great wisdom?",
+      "answers": [
+        "Solomon",
+        "David",
+        "Saul",
+        "Hezekiah"
+      ],
+      "correct": "Solomon",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which king of Israel built the first temple in Jerusalem?",
+      "answers": [
+        "Solomon",
+        "David",
+        "Saul",
+        "Rehoboam"
+      ],
+      "correct": "Solomon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Old Testament book is a collection of songs and prayers?",
+      "answers": [
+        "Psalms",
+        "Proverbs",
+        "Job",
+        "Ecclesiastes"
+      ],
+      "correct": "Psalms",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Psalm begins, 'The Lord is my shepherd'?",
+      "answers": [
+        "Psalm 23",
+        "Psalm 1",
+        "Psalm 100",
+        "Psalm 51"
+      ],
+      "correct": "Psalm 23",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which prophet was taken up to heaven in a whirlwind?",
+      "answers": [
+        "Elijah",
+        "Elisha",
+        "Isaiah",
+        "Jeremiah"
+      ],
+      "correct": "Elijah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which queen traveled to test King Solomon with hard questions?",
+      "answers": [
+        "The Queen of Sheba",
+        "Esther",
+        "Jezebel",
+        "Bathsheba"
+      ],
+      "correct": "The Queen of Sheba",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which queen risked her life to save the Jewish people from Haman?",
+      "answers": [
+        "Esther",
+        "Ruth",
+        "Deborah",
+        "Miriam"
+      ],
+      "correct": "Esther",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was Ruth's loyal mother-in-law?",
+      "answers": [
+        "Naomi",
+        "Orpah",
+        "Hannah",
+        "Rachel"
+      ],
+      "correct": "Naomi",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What food did God provide the Israelites each morning in the wilderness?",
+      "answers": [
+        "Manna",
+        "Quail",
+        "Bread from towns",
+        "Fish"
+      ],
+      "correct": "Manna",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How did God guide Israel through the wilderness by night?",
+      "answers": [
+        "A pillar of fire",
+        "A bright star",
+        "An angel",
+        "The moon"
+      ],
+      "correct": "A pillar of fire",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which disciple doubted Jesus' resurrection until he saw the wounds?",
+      "answers": [
+        "Thomas",
+        "Peter",
+        "Philip",
+        "Andrew"
+      ],
+      "correct": "Thomas",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On which day did Jesus rise from the dead?",
+      "answers": [
+        "The third day",
+        "The seventh day",
+        "The fortieth day",
+        "The first day of the month"
+      ],
+      "correct": "The third day",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "At Pentecost, the Holy Spirit appeared as what over the believers?",
+      "answers": [
+        "Tongues of fire",
+        "A dove",
+        "A cloud",
+        "A bright light"
+      ],
+      "correct": "Tongues of fire",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which short tax collector climbed a sycamore tree to see Jesus?",
+      "answers": [
+        "Zacchaeus",
+        "Matthew",
+        "Nicodemus",
+        "Bartimaeus"
+      ],
+      "correct": "Zacchaeus",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who came to Jesus by night and was told he must be 'born again'?",
+      "answers": [
+        "Nicodemus",
+        "Joseph of Arimathea",
+        "Lazarus",
+        "Zacchaeus"
+      ],
+      "correct": "Nicodemus",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Whom did Jesus raise from the dead after four days in the tomb?",
+      "answers": [
+        "Lazarus",
+        "Jairus' daughter",
+        "The widow's son",
+        "Tabitha"
+      ],
+      "correct": "Lazarus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the shortest verse in the King James Bible?",
+      "answers": [
+        "Jesus wept.",
+        "God is love.",
+        "Rejoice evermore.",
+        "Pray without ceasing."
+      ],
+      "correct": "Jesus wept.",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many people were saved on Noah's ark?",
+      "answers": [
+        "Eight",
+        "Two",
+        "Four",
+        "Twelve"
+      ],
+      "correct": "Eight",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What did God set in the sky as a sign of His promise after the flood?",
+      "answers": [
+        "A rainbow",
+        "A new star",
+        "The sun",
+        "A cloud"
+      ],
+      "correct": "A rainbow",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Adam and Eve's third son, born after Abel's death, was named?",
+      "answers": [
+        "Seth",
+        "Cain",
+        "Enoch",
+        "Noah"
+      ],
+      "correct": "Seth",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What were the names of Noah's three sons?",
+      "answers": [
+        "Shem, Ham, and Japheth",
+        "Cain, Abel, and Seth",
+        "Peter, James, and John",
+        "Isaac, Esau, and Jacob"
+      ],
+      "correct": "Shem, Ham, and Japheth",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What did God create on the fourth day?",
+      "answers": [
+        "The sun, moon, and stars",
+        "Light",
+        "Fish and birds",
+        "Man"
+      ],
+      "correct": "The sun, moon, and stars",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On which day of creation were land animals and man made?",
+      "answers": [
+        "The sixth",
+        "The third",
+        "The fifth",
+        "The seventh"
+      ],
+      "correct": "The sixth",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On which day did God rest?",
+      "answers": [
+        "The seventh",
+        "The sixth",
+        "The first",
+        "The third"
+      ],
+      "correct": "The seventh",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who tempted Eve to eat the forbidden fruit?",
+      "answers": [
+        "The serpent",
+        "A lion",
+        "An angel",
+        "Cain"
+      ],
+      "correct": "The serpent",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What did Adam and Eve sew together to cover themselves?",
+      "answers": [
+        "Fig leaves",
+        "Animal skins",
+        "Linen cloth",
+        "Palm branches"
+      ],
+      "correct": "Fig leaves",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first murderer in the Bible?",
+      "answers": [
+        "Cain",
+        "Esau",
+        "Pharaoh",
+        "Judas"
+      ],
+      "correct": "Cain",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On what mountain did Noah's ark come to rest?",
+      "answers": [
+        "Mount Ararat",
+        "Mount Sinai",
+        "Mount Nebo",
+        "Mount Carmel"
+      ],
+      "correct": "Mount Ararat",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What bird did Noah send out that returned with an olive leaf?",
+      "answers": [
+        "A dove",
+        "A raven",
+        "An eagle",
+        "A sparrow"
+      ],
+      "correct": "A dove",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "At the Tower of Babel, what did God confuse among the people?",
+      "answers": [
+        "Their language",
+        "Their food",
+        "Their money",
+        "Their armies"
+      ],
+      "correct": "Their language",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the oldest man in the Bible, living 969 years?",
+      "answers": [
+        "Methuselah",
+        "Adam",
+        "Noah",
+        "Abraham"
+      ],
+      "correct": "Methuselah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which man 'walked with God' and was taken up without dying?",
+      "answers": [
+        "Enoch",
+        "Elijah",
+        "Moses",
+        "Noah"
+      ],
+      "correct": "Enoch",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "From which city did God call Abraham to leave?",
+      "answers": [
+        "Ur",
+        "Babylon",
+        "Nineveh",
+        "Jericho"
+      ],
+      "correct": "Ur",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was Abraham's nephew who settled in Sodom?",
+      "answers": [
+        "Lot",
+        "Isaac",
+        "Jacob",
+        "Laban"
+      ],
+      "correct": "Lot",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What happened to Lot's wife when she looked back at Sodom?",
+      "answers": [
+        "She became a pillar of salt",
+        "She turned to stone",
+        "She was struck blind",
+        "She vanished"
+      ],
+      "correct": "She became a pillar of salt",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On which mountain was Abraham told to sacrifice Isaac?",
+      "answers": [
+        "Mount Moriah",
+        "Mount Sinai",
+        "Mount Carmel",
+        "Mount Ararat"
+      ],
+      "correct": "Mount Moriah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What animal did God provide for Abraham to sacrifice instead of Isaac?",
+      "answers": [
+        "A ram",
+        "A lamb",
+        "A goat",
+        "A bull"
+      ],
+      "correct": "A ram",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What covenant sign did God give Abraham?",
+      "answers": [
+        "Circumcision",
+        "A rainbow",
+        "A tablet of stone",
+        "A golden ring"
+      ],
+      "correct": "Circumcision",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was Isaac's wife?",
+      "answers": [
+        "Rebekah",
+        "Sarah",
+        "Rachel",
+        "Leah"
+      ],
+      "correct": "Rebekah",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Isaac and Rebekah were the parents of which twin sons?",
+      "answers": [
+        "Jacob and Esau",
+        "Cain and Abel",
+        "Shem and Ham",
+        "Moses and Aaron"
+      ],
+      "correct": "Jacob and Esau",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who sold his birthright to his brother for a bowl of stew?",
+      "answers": [
+        "Esau",
+        "Jacob",
+        "Reuben",
+        "Judah"
+      ],
+      "correct": "Esau",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Jacob's name was changed by God to what?",
+      "answers": [
+        "Israel",
+        "Abraham",
+        "Peter",
+        "Paul"
+      ],
+      "correct": "Israel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In his dream, Jacob saw angels going up and down on what?",
+      "answers": [
+        "A ladder",
+        "A mountain",
+        "A river",
+        "A cloud"
+      ],
+      "correct": "A ladder",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many sons did Jacob have, who became the tribes of Israel?",
+      "answers": [
+        "Twelve",
+        "Seven",
+        "Ten",
+        "Forty"
+      ],
+      "correct": "Twelve",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Joseph was sold by his brothers to which traders heading for Egypt?",
+      "answers": [
+        "Ishmaelites",
+        "Romans",
+        "Philistines",
+        "Egyptians"
+      ],
+      "correct": "Ishmaelites",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was Joseph's Egyptian master, captain of Pharaoh's guard?",
+      "answers": [
+        "Potiphar",
+        "Nebuchadnezzar",
+        "Herod",
+        "Pilate"
+      ],
+      "correct": "Potiphar",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Pharaoh's dream, seven fat cows were eaten by seven what?",
+      "answers": [
+        "Lean cows",
+        "Black cows",
+        "Wild cows",
+        "Spotted cows"
+      ],
+      "correct": "Lean cows",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the sister who watched over baby Moses in the river?",
+      "answers": [
+        "Miriam",
+        "Sarah",
+        "Rachel",
+        "Deborah"
+      ],
+      "correct": "Miriam",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who found baby Moses among the reeds of the Nile?",
+      "answers": [
+        "Pharaoh's daughter",
+        "A shepherd",
+        "Miriam",
+        "An Egyptian priest"
+      ],
+      "correct": "Pharaoh's daughter",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "From what did God speak to Moses on Mount Horeb?",
+      "answers": [
+        "A burning bush",
+        "A whirlwind",
+        "A cloud",
+        "A still small voice"
+      ],
+      "correct": "A burning bush",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was Moses' brother who spoke for him before Pharaoh?",
+      "answers": [
+        "Aaron",
+        "Joshua",
+        "Caleb",
+        "Jethro"
+      ],
+      "correct": "Aaron",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the first plague God sent on Egypt?",
+      "answers": [
+        "Water turned to blood",
+        "Locusts",
+        "Darkness",
+        "Frogs"
+      ],
+      "correct": "Water turned to blood",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the tenth and final plague on Egypt?",
+      "answers": [
+        "Death of the firstborn",
+        "Hail",
+        "Boils",
+        "Flies"
+      ],
+      "correct": "Death of the firstborn",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What feast did God establish to remember Israel's escape from Egypt?",
+      "answers": [
+        "Passover",
+        "Pentecost",
+        "Tabernacles",
+        "Purim"
+      ],
+      "correct": "Passover",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What did the Israelites put on their doorposts on the first Passover?",
+      "answers": [
+        "Lamb's blood",
+        "Oil",
+        "Water",
+        "Ash"
+      ],
+      "correct": "Lamb's blood",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What did Moses' staff turn into before Pharaoh?",
+      "answers": [
+        "A serpent",
+        "A flower",
+        "A river",
+        "Fire"
+      ],
+      "correct": "A serpent",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What came out of the rock when Moses struck it?",
+      "answers": [
+        "Water",
+        "Oil",
+        "Fire",
+        "Manna"
+      ],
+      "correct": "Water",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On what were the Ten Commandments written?",
+      "answers": [
+        "Tablets of stone",
+        "Scrolls of leather",
+        "Sheets of gold",
+        "Clay bricks"
+      ],
+      "correct": "Tablets of stone",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What golden idol did Israel make while Moses was on the mountain?",
+      "answers": [
+        "A golden calf",
+        "A golden serpent",
+        "A golden lamb",
+        "A golden eagle"
+      ],
+      "correct": "A golden calf",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What portable tent did Israel use to worship God in the wilderness?",
+      "answers": [
+        "The Tabernacle",
+        "The Temple",
+        "The Synagogue",
+        "The Ark"
+      ],
+      "correct": "The Tabernacle",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was Moses' father-in-law, a priest of Midian?",
+      "answers": [
+        "Jethro",
+        "Aaron",
+        "Laban",
+        "Boaz"
+      ],
+      "correct": "Jethro",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many spies did Moses send to scout the land of Canaan?",
+      "answers": [
+        "Twelve",
+        "Two",
+        "Seven",
+        "Forty"
+      ],
+      "correct": "Twelve",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which two spies gave a faithful report about Canaan?",
+      "answers": [
+        "Joshua and Caleb",
+        "Moses and Aaron",
+        "Shem and Ham",
+        "Peter and John"
+      ],
+      "correct": "Joshua and Caleb",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "On what mountain did Moses die, viewing the Promised Land?",
+      "answers": [
+        "Mount Nebo",
+        "Mount Sinai",
+        "Mount Carmel",
+        "Mount Tabor"
+      ],
+      "correct": "Mount Nebo",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Did Moses himself enter the Promised Land?",
+      "answers": [
+        "No",
+        "Yes",
+        "Only briefly",
+        "The Bible doesn't say"
+      ],
+      "correct": "No",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the first of the Ten Commandments?",
+      "answers": [
+        "You shall have no other gods before Me",
+        "Do not steal",
+        "Do not murder",
+        "Honor your parents"
+      ],
+      "correct": "You shall have no other gods before Me",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many times did Israel march around Jericho on the seventh day?",
+      "answers": [
+        "Seven",
+        "One",
+        "Three",
+        "Twelve"
+      ],
+      "correct": "Seven",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who hid the Israelite spies in Jericho?",
+      "answers": [
+        "Rahab",
+        "Ruth",
+        "Deborah",
+        "Esther"
+      ],
+      "correct": "Rahab",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which judge defeated the Midianites with only 300 men?",
+      "answers": [
+        "Gideon",
+        "Samson",
+        "Ehud",
+        "Barak"
+      ],
+      "correct": "Gideon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What did Gideon use to ask God for a sign?",
+      "answers": [
+        "A fleece of wool",
+        "A staff",
+        "A lamp",
+        "A stone"
+      ],
+      "correct": "A fleece of wool",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the prophetess and judge who led Israel with Barak?",
+      "answers": [
+        "Deborah",
+        "Miriam",
+        "Hannah",
+        "Esther"
+      ],
+      "correct": "Deborah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who killed the commander Sisera with a tent peg?",
+      "answers": [
+        "Jael",
+        "Deborah",
+        "Rahab",
+        "Delilah"
+      ],
+      "correct": "Jael",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who cut Samson's hair and betrayed him?",
+      "answers": [
+        "Delilah",
+        "Jezebel",
+        "Rahab",
+        "Bathsheba"
+      ],
+      "correct": "Delilah",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How did Samson destroy the temple of the Philistine god Dagon?",
+      "answers": [
+        "He pushed down the pillars",
+        "He set it on fire",
+        "He flooded it",
+        "He called down lightning"
+      ],
+      "correct": "He pushed down the pillars",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Ruth was a woman from which country?",
+      "answers": [
+        "Moab",
+        "Egypt",
+        "Babylon",
+        "Canaan"
+      ],
+      "correct": "Moab",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Whom did Ruth marry in Bethlehem?",
+      "answers": [
+        "Boaz",
+        "Obed",
+        "Jesse",
+        "Elimelech"
+      ],
+      "correct": "Boaz",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Ruth became the great-grandmother of which king?",
+      "answers": [
+        "David",
+        "Saul",
+        "Solomon",
+        "Hezekiah"
+      ],
+      "correct": "David",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who prayed for a son and gave birth to Samuel?",
+      "answers": [
+        "Hannah",
+        "Sarah",
+        "Mary",
+        "Elizabeth"
+      ],
+      "correct": "Hannah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "As a boy, Samuel served under which priest?",
+      "answers": [
+        "Eli",
+        "Aaron",
+        "Nathan",
+        "Zechariah"
+      ],
+      "correct": "Eli",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who anointed both Saul and David as king?",
+      "answers": [
+        "Samuel",
+        "Nathan",
+        "Elijah",
+        "Moses"
+      ],
+      "correct": "Samuel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first king of Israel?",
+      "answers": [
+        "Saul",
+        "David",
+        "Solomon",
+        "Samuel"
+      ],
+      "correct": "Saul",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What instrument did David play to soothe King Saul?",
+      "answers": [
+        "The harp",
+        "The trumpet",
+        "The flute",
+        "The drum"
+      ],
+      "correct": "The harp",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was David's loyal friend, the son of King Saul?",
+      "answers": [
+        "Jonathan",
+        "Absalom",
+        "Nathan",
+        "Joab"
+      ],
+      "correct": "Jonathan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "From which city did the giant Goliath come?",
+      "answers": [
+        "Gath",
+        "Gaza",
+        "Jericho",
+        "Babylon"
+      ],
+      "correct": "Gath",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "With whom did David commit adultery?",
+      "answers": [
+        "Bathsheba",
+        "Abigail",
+        "Michal",
+        "Tamar"
+      ],
+      "correct": "Bathsheba",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which prophet confronted David over his sin with Bathsheba?",
+      "answers": [
+        "Nathan",
+        "Samuel",
+        "Elijah",
+        "Isaiah"
+      ],
+      "correct": "Nathan",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which son of David led a rebellion against him?",
+      "answers": [
+        "Absalom",
+        "Solomon",
+        "Amnon",
+        "Adonijah"
+      ],
+      "correct": "Absalom",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What did Solomon famously ask God to give him?",
+      "answers": [
+        "Wisdom",
+        "Riches",
+        "Long life",
+        "Victory in battle"
+      ],
+      "correct": "Wisdom",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "To find the true mother, Solomon offered to divide what in two?",
+      "answers": [
+        "A baby",
+        "A field",
+        "A cloak",
+        "A loaf of bread"
+      ],
+      "correct": "A baby",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "After Solomon died, the kingdom split into Israel and what?",
+      "answers": [
+        "Judah",
+        "Egypt",
+        "Assyria",
+        "Moab"
+      ],
+      "correct": "Judah",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which king succeeded Solomon, leading to the kingdom's split?",
+      "answers": [
+        "Rehoboam",
+        "Jeroboam",
+        "Ahab",
+        "Hezekiah"
+      ],
+      "correct": "Rehoboam",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which prophet defeated the prophets of Baal on Mount Carmel?",
+      "answers": [
+        "Elijah",
+        "Elisha",
+        "Isaiah",
+        "Samuel"
+      ],
+      "correct": "Elijah",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What birds fed Elijah by the brook?",
+      "answers": [
+        "Ravens",
+        "Doves",
+        "Eagles",
+        "Sparrows"
+      ],
+      "correct": "Ravens",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who succeeded Elijah and received a double portion of his spirit?",
+      "answers": [
+        "Elisha",
+        "Isaiah",
+        "Jeremiah",
+        "Samuel"
+      ],
+      "correct": "Elisha",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Elisha made what float on the water?",
+      "answers": [
+        "An axe head",
+        "A stone",
+        "A staff",
+        "A boat"
+      ],
+      "correct": "An axe head",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many times did Naaman dip in the Jordan to be healed of leprosy?",
+      "answers": [
+        "Seven",
+        "Three",
+        "One",
+        "Twelve"
+      ],
+      "correct": "Seven",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the wicked queen, the wife of King Ahab?",
+      "answers": [
+        "Jezebel",
+        "Athaliah",
+        "Delilah",
+        "Herodias"
+      ],
+      "correct": "Jezebel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which king found the Book of the Law and led a great reform?",
+      "answers": [
+        "Josiah",
+        "Hezekiah",
+        "David",
+        "Saul"
+      ],
+      "correct": "Josiah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which king was granted 15 more years of life after praying?",
+      "answers": [
+        "Hezekiah",
+        "Josiah",
+        "Solomon",
+        "Asa"
+      ],
+      "correct": "Hezekiah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which empire conquered Judah and carried the people into exile?",
+      "answers": [
+        "Babylon",
+        "Egypt",
+        "Rome",
+        "Persia"
+      ],
+      "correct": "Babylon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Babylonian king threw three men into the fiery furnace?",
+      "answers": [
+        "Nebuchadnezzar",
+        "Belshazzar",
+        "Darius",
+        "Cyrus"
+      ],
+      "correct": "Nebuchadnezzar",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What were the names of Daniel's three friends?",
+      "answers": [
+        "Shadrach, Meshach, and Abednego",
+        "Peter, James, and John",
+        "Shem, Ham, and Japheth",
+        "Caleb, Joshua, and Aaron"
+      ],
+      "correct": "Shadrach, Meshach, and Abednego",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During whose feast did a hand write on the wall?",
+      "answers": [
+        "Belshazzar",
+        "Nebuchadnezzar",
+        "Herod",
+        "Pharaoh"
+      ],
+      "correct": "Belshazzar",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Why was Daniel thrown into the lions' den?",
+      "answers": [
+        "He kept praying to God",
+        "He stole gold",
+        "He led a revolt",
+        "He worshiped idols"
+      ],
+      "correct": "He kept praying to God",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the cousin who raised Esther?",
+      "answers": [
+        "Mordecai",
+        "Nehemiah",
+        "Ezra",
+        "Boaz"
+      ],
+      "correct": "Mordecai",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who plotted to destroy the Jews in the book of Esther?",
+      "answers": [
+        "Haman",
+        "Pharaoh",
+        "Herod",
+        "Goliath"
+      ],
+      "correct": "Haman",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who led the rebuilding of Jerusalem's walls after the exile?",
+      "answers": [
+        "Nehemiah",
+        "Ezra",
+        "Daniel",
+        "Zerubbabel"
+      ],
+      "correct": "Nehemiah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is traditionally credited with writing most of the Psalms?",
+      "answers": [
+        "David",
+        "Solomon",
+        "Moses",
+        "Asaph"
+      ],
+      "correct": "David",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which man lost everything yet stayed faithful when tested?",
+      "answers": [
+        "Job",
+        "Jonah",
+        "Joseph",
+        "Jeremiah"
+      ],
+      "correct": "Job",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which book repeatedly says 'Vanity of vanities'?",
+      "answers": [
+        "Ecclesiastes",
+        "Proverbs",
+        "Job",
+        "Psalms"
+      ],
+      "correct": "Ecclesiastes",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which book is a collection of wise sayings, many from Solomon?",
+      "answers": [
+        "Proverbs",
+        "Psalms",
+        "Ecclesiastes",
+        "Job"
+      ],
+      "correct": "Proverbs",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which prophet saw the Lord with seraphim crying 'Holy, holy, holy'?",
+      "answers": [
+        "Isaiah",
+        "Jeremiah",
+        "Ezekiel",
+        "Daniel"
+      ],
+      "correct": "Isaiah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which prophet is known as the 'weeping prophet'?",
+      "answers": [
+        "Jeremiah",
+        "Isaiah",
+        "Hosea",
+        "Amos"
+      ],
+      "correct": "Jeremiah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which prophet saw a vision of a valley of dry bones?",
+      "answers": [
+        "Ezekiel",
+        "Daniel",
+        "Isaiah",
+        "Elijah"
+      ],
+      "correct": "Ezekiel",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which prophet was told to marry Gomer to picture Israel's unfaithfulness?",
+      "answers": [
+        "Hosea",
+        "Amos",
+        "Joel",
+        "Micah"
+      ],
+      "correct": "Hosea",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the last book of the Old Testament?",
+      "answers": [
+        "Malachi",
+        "Revelation",
+        "Matthew",
+        "Zechariah"
+      ],
+      "correct": "Malachi",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "To which great city was Jonah sent to preach?",
+      "answers": [
+        "Nineveh",
+        "Babylon",
+        "Jerusalem",
+        "Tarshish"
+      ],
+      "correct": "Nineveh",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many days and nights was Jonah inside the great fish?",
+      "answers": [
+        "Three",
+        "One",
+        "Seven",
+        "Forty"
+      ],
+      "correct": "Three",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which angel told Mary she would give birth to Jesus?",
+      "answers": [
+        "Gabriel",
+        "Michael",
+        "Raphael",
+        "Uriel"
+      ],
+      "correct": "Gabriel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was Joseph, the husband of Mary, by trade?",
+      "answers": [
+        "A carpenter",
+        "A fisherman",
+        "A shepherd",
+        "A tax collector"
+      ],
+      "correct": "A carpenter",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who followed a star to find the young Jesus?",
+      "answers": [
+        "The wise men",
+        "The shepherds",
+        "The disciples",
+        "The priests"
+      ],
+      "correct": "The wise men",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What three gifts did the wise men bring Jesus?",
+      "answers": [
+        "Gold, frankincense, and myrrh",
+        "Silver, bread, and wine",
+        "Gold, silver, and bronze",
+        "Oil, incense, and grain"
+      ],
+      "correct": "Gold, frankincense, and myrrh",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which king tried to kill the baby Jesus?",
+      "answers": [
+        "Herod",
+        "Pilate",
+        "Caesar",
+        "Nero"
+      ],
+      "correct": "Herod",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "To which country did Joseph and Mary flee with Jesus?",
+      "answers": [
+        "Egypt",
+        "Babylon",
+        "Greece",
+        "Rome"
+      ],
+      "correct": "Egypt",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What did John the Baptist eat in the wilderness?",
+      "answers": [
+        "Locusts and wild honey",
+        "Bread and fish",
+        "Figs and dates",
+        "Manna"
+      ],
+      "correct": "Locusts and wild honey",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was John the Baptist's father, struck silent until John's birth?",
+      "answers": [
+        "Zechariah",
+        "Joseph",
+        "Eli",
+        "Simeon"
+      ],
+      "correct": "Zechariah",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many days did Jesus fast in the wilderness?",
+      "answers": [
+        "Forty",
+        "Three",
+        "Seven",
+        "Ten"
+      ],
+      "correct": "Forty",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who tempted Jesus in the wilderness?",
+      "answers": [
+        "Satan",
+        "Herod",
+        "Pilate",
+        "Judas"
+      ],
+      "correct": "Satan",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what town did Jesus turn water into wine at a wedding?",
+      "answers": [
+        "Cana",
+        "Nazareth",
+        "Bethany",
+        "Capernaum"
+      ],
+      "correct": "Cana",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "On which body of water did Jesus walk?",
+      "answers": [
+        "The Sea of Galilee",
+        "The Dead Sea",
+        "The Jordan River",
+        "The Mediterranean"
+      ],
+      "correct": "The Sea of Galilee",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which disciple briefly walked on water toward Jesus?",
+      "answers": [
+        "Peter",
+        "John",
+        "Andrew",
+        "Thomas"
+      ],
+      "correct": "Peter",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Besides five loaves, how many fish did Jesus use to feed the 5,000?",
+      "answers": [
+        "Two",
+        "Five",
+        "Seven",
+        "Twelve"
+      ],
+      "correct": "Two",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many baskets of leftovers remained after feeding the 5,000?",
+      "answers": [
+        "Twelve",
+        "Five",
+        "Seven",
+        "Three"
+      ],
+      "correct": "Twelve",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Jesus healed ten lepers, but how many came back to thank Him?",
+      "answers": [
+        "One",
+        "Ten",
+        "Three",
+        "None"
+      ],
+      "correct": "One",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Whom did Jesus call from collecting taxes to follow Him?",
+      "answers": [
+        "Matthew",
+        "Peter",
+        "Thomas",
+        "Philip"
+      ],
+      "correct": "Matthew",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What new name did Jesus give Simon, meaning 'rock'?",
+      "answers": [
+        "Peter",
+        "Paul",
+        "Andrew",
+        "Mark"
+      ],
+      "correct": "Peter",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which disciple is often called 'the beloved'?",
+      "answers": [
+        "John",
+        "Peter",
+        "James",
+        "Thomas"
+      ],
+      "correct": "John",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Jesus' parable, who helped the man beaten by robbers?",
+      "answers": [
+        "The Good Samaritan",
+        "A priest",
+        "A Levite",
+        "A Pharisee"
+      ],
+      "correct": "The Good Samaritan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The parable of the lost son is also known as the parable of the what?",
+      "answers": [
+        "Prodigal Son",
+        "Good Shepherd",
+        "Sower",
+        "Talents"
+      ],
+      "correct": "Prodigal Son",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In one parable, seed falls on the path, rocks, thorns, and what?",
+      "answers": [
+        "Good soil",
+        "Sand",
+        "Water",
+        "Clay"
+      ],
+      "correct": "Good soil",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Jesus compared the kingdom of heaven to which tiny seed?",
+      "answers": [
+        "Mustard seed",
+        "Wheat seed",
+        "Fig seed",
+        "Olive seed"
+      ],
+      "correct": "Mustard seed",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the parable of the lost sheep, how many sheep were left behind?",
+      "answers": [
+        "Ninety-nine",
+        "One",
+        "Ten",
+        "Fifty"
+      ],
+      "correct": "Ninety-nine",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is Jesus' great sermon delivered on a mountainside called?",
+      "answers": [
+        "The Sermon on the Mount",
+        "The Olivet Discourse",
+        "The Last Supper",
+        "The Great Commission"
+      ],
+      "correct": "The Sermon on the Mount",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The blessings beginning 'Blessed are...' are known as the what?",
+      "answers": [
+        "Beatitudes",
+        "Commandments",
+        "Parables",
+        "Psalms"
+      ],
+      "correct": "Beatitudes",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The prayer beginning 'Our Father' is known as the what?",
+      "answers": [
+        "Lord's Prayer",
+        "Shepherd's Psalm",
+        "Sinner's Prayer",
+        "Apostles' Creed"
+      ],
+      "correct": "Lord's Prayer",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Jesus said, 'I am the way, the truth, and the' what?",
+      "answers": [
+        "Life",
+        "Light",
+        "Door",
+        "Vine"
+      ],
+      "correct": "Life",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Jesus said, 'I am the bread of' what?",
+      "answers": [
+        "Life",
+        "Heaven",
+        "Glory",
+        "Truth"
+      ],
+      "correct": "Life",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In which garden was Jesus arrested?",
+      "answers": [
+        "Gethsemane",
+        "Eden",
+        "Olivet",
+        "Bethany"
+      ],
+      "correct": "Gethsemane",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many pieces of silver did Judas receive to betray Jesus?",
+      "answers": [
+        "Thirty",
+        "Twenty",
+        "Ten",
+        "Fifty"
+      ],
+      "correct": "Thirty",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Roman governor sentenced Jesus to be crucified?",
+      "answers": [
+        "Pontius Pilate",
+        "Herod",
+        "Caesar",
+        "Felix"
+      ],
+      "correct": "Pontius Pilate",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Whom did the crowd ask to be released instead of Jesus?",
+      "answers": [
+        "Barabbas",
+        "Lazarus",
+        "Judas",
+        "Stephen"
+      ],
+      "correct": "Barabbas",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was placed on Jesus' head before the crucifixion?",
+      "answers": [
+        "A crown of thorns",
+        "A golden crown",
+        "A purple veil",
+        "An olive wreath"
+      ],
+      "correct": "A crown of thorns",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "At which place, meaning 'the skull', was Jesus crucified?",
+      "answers": [
+        "Golgotha",
+        "Gethsemane",
+        "Bethlehem",
+        "Bethany"
+      ],
+      "correct": "Golgotha",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who gave his own tomb for Jesus' burial?",
+      "answers": [
+        "Joseph of Arimathea",
+        "Nicodemus",
+        "Peter",
+        "Simon"
+      ],
+      "correct": "Joseph of Arimathea",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who first saw the risen Jesus at the tomb?",
+      "answers": [
+        "Mary Magdalene",
+        "Peter",
+        "John",
+        "Thomas"
+      ],
+      "correct": "Mary Magdalene",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "After rising, how many days until Jesus ascended to heaven?",
+      "answers": [
+        "Forty",
+        "Three",
+        "Seven",
+        "Fifty"
+      ],
+      "correct": "Forty",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "On the road to which village did the risen Jesus appear to two disciples?",
+      "answers": [
+        "Emmaus",
+        "Bethany",
+        "Jericho",
+        "Cana"
+      ],
+      "correct": "Emmaus",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Jesus entered Jerusalem riding on what animal?",
+      "answers": [
+        "A donkey",
+        "A horse",
+        "A camel",
+        "A mule"
+      ],
+      "correct": "A donkey",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What branches did the crowds wave as Jesus entered Jerusalem?",
+      "answers": [
+        "Palm branches",
+        "Olive branches",
+        "Fig branches",
+        "Cedar branches"
+      ],
+      "correct": "Palm branches",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who preached at Pentecost when about 3,000 were saved?",
+      "answers": [
+        "Peter",
+        "Paul",
+        "Stephen",
+        "John"
+      ],
+      "correct": "Peter",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who baptized the Ethiopian official on the desert road?",
+      "answers": [
+        "Philip",
+        "Peter",
+        "Paul",
+        "Barnabas"
+      ],
+      "correct": "Philip",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In which city were believers first called 'Christians'?",
+      "answers": [
+        "Antioch",
+        "Jerusalem",
+        "Rome",
+        "Ephesus"
+      ],
+      "correct": "Antioch",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Paul and Silas were freed from prison by an earthquake in which city?",
+      "answers": [
+        "Philippi",
+        "Corinth",
+        "Athens",
+        "Rome"
+      ],
+      "correct": "Philippi",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "On which island was Paul shipwrecked?",
+      "answers": [
+        "Malta",
+        "Cyprus",
+        "Crete",
+        "Patmos"
+      ],
+      "correct": "Malta",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was Saul's name changed to after his conversion?",
+      "answers": [
+        "Paul",
+        "Peter",
+        "Silas",
+        "Stephen"
+      ],
+      "correct": "Paul",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which letter lists the 'fruit of the Spirit'?",
+      "answers": [
+        "Galatians",
+        "Romans",
+        "Hebrews",
+        "James"
+      ],
+      "correct": "Galatians",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "'Love is patient, love is kind' comes from which book?",
+      "answers": [
+        "1 Corinthians",
+        "John",
+        "Psalms",
+        "Romans"
+      ],
+      "correct": "1 Corinthians",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The 'armor of God' is described in which letter?",
+      "answers": [
+        "Ephesians",
+        "Galatians",
+        "Philippians",
+        "Colossians"
+      ],
+      "correct": "Ephesians",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who wrote the book of Revelation?",
+      "answers": [
+        "John",
+        "Paul",
+        "Peter",
+        "Luke"
+      ],
+      "correct": "John",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On which island was John exiled when he received Revelation?",
+      "answers": [
+        "Patmos",
+        "Malta",
+        "Cyprus",
+        "Crete"
+      ],
+      "correct": "Patmos",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the number of the beast in Revelation?",
+      "answers": [
+        "666",
+        "777",
+        "144",
+        "12"
+      ],
+      "correct": "666",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What holy city does John see coming down from heaven?",
+      "answers": [
+        "The New Jerusalem",
+        "Babylon",
+        "Zion",
+        "Eden"
+      ],
+      "correct": "The New Jerusalem",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "To which young pastor did Paul write two letters?",
+      "answers": [
+        "Timothy",
+        "Titus",
+        "Philemon",
+        "Silas"
+      ],
+      "correct": "Timothy",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who wrote both a Gospel and the book of Acts?",
+      "answers": [
+        "Luke",
+        "Mark",
+        "Matthew",
+        "John"
+      ],
+      "correct": "Luke",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "'For God so loved the world...' is found in which Gospel?",
+      "answers": [
+        "John",
+        "Matthew",
+        "Mark",
+        "Luke"
+      ],
+      "correct": "John",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "According to James, faith without works is what?",
+      "answers": [
+        "Dead",
+        "Weak",
+        "Hidden",
+        "Enough"
+      ],
+      "correct": "Dead",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many tribes of Israel were there?",
+      "answers": [
+        "Twelve",
+        "Ten",
+        "Seven",
+        "Forty"
+      ],
+      "correct": "Twelve",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In how many days did God create the world?",
+      "answers": [
+        "Six",
+        "Seven",
+        "Three",
+        "Forty"
+      ],
+      "correct": "Six",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many books make up the first five (the Law of Moses)?",
+      "answers": [
+        "Five",
+        "Four",
+        "Ten",
+        "Twelve"
+      ],
+      "correct": "Five",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The first four books of the New Testament are called the what?",
+      "answers": [
+        "Gospels",
+        "Epistles",
+        "Acts",
+        "Prophets"
+      ],
+      "correct": "Gospels",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many apostles did Jesus send out to preach?",
+      "answers": [
+        "Twelve",
+        "Seven",
+        "Three",
+        "Seventy"
+      ],
+      "correct": "Twelve",
+      "difficulty": "easy"
+    }
   ]
 }
