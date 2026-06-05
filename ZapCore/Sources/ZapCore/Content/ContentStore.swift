@@ -81,9 +81,14 @@ public actor ContentStore {
             }
             let manifest = try JSONDecoder().decode(ContentManifest.self, from: data)
             try ensureCacheDirectory()
+            // Version floor we already have available offline (bundled ⊕ cache),
+            // so first launch doesn't re-download packs the app already ships.
+            let offline = loadOfflineBank()
             for ref in manifest.packs {
-                if let cached = cachedPack(categoryID: ref.categoryID), cached.version >= ref.version {
-                    continue // already have this version or newer
+                let haveVersion = offline.packsByCategory[ref.categoryID]?.version
+                    ?? cachedPack(categoryID: ref.categoryID)?.version ?? -1
+                if haveVersion >= ref.version {
+                    continue // bundled/cached copy is this version or newer
                 }
                 guard let packURL = resolvePackURL(ref.url, manifestURL: manifestURL) else { continue }
                 guard let packData = try? await download(packURL) else { continue }
