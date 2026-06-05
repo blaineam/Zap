@@ -33,9 +33,15 @@ final class SoundManager: ObservableObject {
     private let impact = UIImpactFeedbackGenerator(style: .medium)
 
     private init() {
-        // Default ON for a fresh install; respect stored prefs after.
-        self.soundEnabled = UserDefaults.standard.object(forKey: "zap.soundEnabled") as? Bool ?? true
-        self.musicEnabled = UserDefaults.standard.object(forKey: "zap.musicEnabled") as? Bool ?? true
+        // Sound + music default ON for a fresh install. Register the defaults
+        // explicitly so `bool(forKey:)` returns true until the player toggles
+        // them off — unambiguous and not dependent on a `?? true` fallback.
+        UserDefaults.standard.register(defaults: [
+            "zap.soundEnabled": true,
+            "zap.musicEnabled": true,
+        ])
+        self.soundEnabled = UserDefaults.standard.bool(forKey: "zap.soundEnabled")
+        self.musicEnabled = UserDefaults.standard.bool(forKey: "zap.musicEnabled")
         configureSession()
         preload()
     }

@@ -1,0 +1,22 @@
+{
+  "locale": "en-US",
+  "leaderboards": [
+    { "id": "zap.global.wins",      "referenceName": "Global Wins",       "name": "Most Wins",         "suffix": "wins",    "suffixSingular": "win" },
+    { "id": "zap.global.bestScore", "referenceName": "Best Match Score",  "name": "Best Match Score",  "suffix": "points",  "suffixSingular": "point" },
+    { "id": "zap.global.streak",    "referenceName": "Best Streak",       "name": "Best Streak",       "suffix": "in a row", "suffixSingular": "in a row" }
+  ],
+  "achievements": [
+    { "id": "zap.ach.firstWin",       "referenceName": "First Spark",     "name": "First Spark",     "points": 10, "description": "Win your first match." },
+    { "id": "zap.ach.win10",          "referenceName": "Charged Up",      "name": "Charged Up",      "points": 20, "description": "Win 10 matches." },
+    { "id": "zap.ach.win25",          "referenceName": "Overloaded",      "name": "Overloaded",      "points": 30, "description": "Win 25 matches." },
+    { "id": "zap.ach.perfectGame",    "referenceName": "Flawless",        "name": "Flawless",        "points": 25, "description": "Answer every question correctly in a match." },
+    { "id": "zap.ach.streak5",        "referenceName": "On a Roll",       "name": "On a Roll",       "points": 10, "description": "Get 5 correct answers in a row." },
+    { "id": "zap.ach.streak10",       "referenceName": "Unstoppable",     "name": "Unstoppable",     "points": 20, "description": "Get 10 correct answers in a row." },
+    { "id": "zap.ach.speedster",      "referenceName": "Quick Draw",      "name": "Quick Draw",      "points": 20, "description": "Answer 25 questions correctly in under 3 seconds." },
+    { "id": "zap.ach.highScorer",     "referenceName": "High Voltage",    "name": "High Voltage",    "points": 15, "description": "Score 1,200 or more in a single match." },
+    { "id": "zap.ach.explorer",       "referenceName": "Explorer",        "name": "Explorer",        "points": 15, "description": "Play 10 different categories." },
+    { "id": "zap.ach.categoryMaster", "referenceName": "Category Master", "name": "Category Master", "points": 30, "description": "Play all 19 categories." },
+    { "id": "zap.ach.dedicated",      "referenceName": "Dedicated",       "name": "Dedicated",       "points": 20, "description": "Play 50 matches." },
+    { "id": "zap.ach.brainiac",       "referenceName": "Brainiac",        "name": "Brainiac",        "points": 30, "description": "Answer 500 questions correctly." }
+  ]
+}
