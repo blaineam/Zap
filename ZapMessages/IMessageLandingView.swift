@@ -8,6 +8,7 @@ struct IMessageLandingView: View {
     enum State {
         case newChallenge
         case takeTurn(Match, PlayerSlot)
+        case sendTurn(Match)       // played but not yet sent (or composed msg deleted)
         case waiting(Match)
         case complete(Match)
     }
@@ -16,6 +17,7 @@ struct IMessageLandingView: View {
     let categories: [TriviaCategory]
     let onCreate: (String) -> Void
     let onTakeTurn: (Match, PlayerSlot) -> Void
+    let onSendTurn: (Match) -> Void
     let onRematch: (Match) -> Void
 
     private let ambiance = MenuAmbianceScene(size: CGSize(width: 360, height: 760))
@@ -28,6 +30,7 @@ struct IMessageLandingView: View {
             switch state {
             case .newChallenge: newChallenge
             case .takeTurn(let m, let slot): takeTurn(m, slot)
+            case .sendTurn(let m): sendTurn(m)
             case .waiting(let m): waiting(m)
             case .complete(let m): complete(m)
             }
@@ -72,6 +75,21 @@ struct IMessageLandingView: View {
             Text("Question \(qNum) of \(match.totalRounds)  ·  You \(match.score(for: slot)) – \(match.score(for: slot.opponent)) \(match.player(at: slot.opponent).displayName)")
                 .font(.subheadline).foregroundStyle(ZapTheme.inkDim).multilineTextAlignment(.center)
             Button("Answer Question \(qNum)") { onTakeTurn(match, slot) }
+                .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow)).padding(.horizontal, 30)
+        }.padding()
+    }
+
+    /// Your turn is played but the bubble hasn't been sent (e.g. you deleted the
+    /// composed message). Offer to send it again — never to replay the turn.
+    private func sendTurn(_ match: Match) -> some View {
+        VStack(spacing: 12) {
+            header
+            Image(systemName: "paperplane.circle.fill").font(.system(size: 50)).foregroundStyle(ZapTheme.voltYellow)
+            Text(match.isComplete ? "Send the final result" : "Send your turn")
+                .font(.title3.weight(.heavy)).foregroundStyle(ZapTheme.ink)
+            Text("Your answer is ready — tap to send it to your friend.")
+                .font(.subheadline).foregroundStyle(ZapTheme.inkDim).multilineTextAlignment(.center)
+            Button(match.isComplete ? "Send Result" : "Send My Turn") { onSendTurn(match) }
                 .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow)).padding(.horizontal, 30)
         }.padding()
     }

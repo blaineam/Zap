@@ -30,7 +30,26 @@ final class MessagesViewController: MSMessagesAppViewController {
     override func didReceive(_ message: MSMessage, conversation: MSConversation) {
         decodeMatch(from: message)
         didJustSendTurn = false
+        // The opponent responded past our pending turn → it's been superseded,
+        // clear it so we don't keep offering to re-send a turn that's now stale.
+        if let pending = IMessageMatchBridge.loadPendingTurn(), let cur = currentMatch,
+           cur.id == pending.id, cur.totalAnswers > pending.totalAnswers {
+            IMessageMatchBridge.clearPendingTurn()
+        }
         if !isPlayingTurn { presentLanding(triggerMessage: message) }
+    }
+
+    override func didStartSending(_ message: MSMessage, conversation: MSConversation) {
+        // The composed turn actually went out — clear the pending so the UI
+        // shows "waiting", not "send again".
+        IMessageMatchBridge.clearPendingTurn()
+        didJustSendTurn = true
+    }
+
+    override func didCancelSending(_ message: MSMessage, conversation: MSConversation) {
+        // They deleted the composed turn before sending it — keep the pending
+        // and re-offer "Send my turn" (never a replay).
+        presentLanding(triggerMessage: conversation.selectedMessage)
     }
 
     override func willTransition(to presentationStyle: MSMessagesAppPresentationStyle) {
@@ -66,15 +85,27 @@ final class MessagesViewController: MSMessagesAppViewController {
             categories: bank.categories,
             onCreate: { [weak self] in self?.createMatch(categoryID: $0) },
             onTakeTurn: { [weak self] in self?.startTurn(match: $0, slot: $1) },
+            onSendTurn: { [weak self] in self?.sendTurn($0) },
             onRematch: { [weak self] in self?.rematch(prior: $0) }
         )
         embed(UIHostingController(rootView: view))
     }
 
     private func landingState(triggerMessage: MSMessage?) -> IMessageLandingView.State {
+        // A played-but-unsent turn takes priority — offer to (re)send it, never
+        // to replay. It's cleared when actually sent (didStartSending) or when
+        // the opponent's response arrives (didReceive). This is what makes
+        // "delete the composed message, re-open" offer Send again instead of
+        // dead-ending on "waiting" or letting you answer twice.
+        if let pending = IMessageMatchBridge.loadPendingTurn() {
+            if let cur = currentMatch, cur.id == pending.id, cur.totalAnswers > pending.totalAnswers {
+                IMessageMatchBridge.clearPendingTurn() // opponent already moved past it
+            } else {
+                return .sendTurn(pending)
+            }
+        }
         guard let match = currentMatch else { return .newChallenge }
         if match.isComplete { return .complete(match) }
-        if didJustSendTurn { return .waiting(match) }
         let slot = viewerSlot(for: match)
         // One question per bubble: it's your turn only when you're the current
         // responder. Otherwise you've answered and it's the opponent's move.
@@ -92,6 +123,7 @@ final class MessagesViewController: MSMessagesAppViewController {
     // MARK: - Actions
 
     private func createMatch(categoryID: String) {
+        IMessageMatchBridge.clearPendingTurn() // fresh match — drop any stale pending
         let myId = activeConversation?.localParticipantIdentifier.uuidString ?? UUID().uuidString
         var me = Player(id: myId, displayName: "You", colorHex: "FFD400")
         var opp = Player(id: UUID().uuidString, displayName: "Challenger", colorHex: "1FB6FF")
@@ -103,6 +135,7 @@ final class MessagesViewController: MSMessagesAppViewController {
     }
 
     private func rematch(prior: Match) {
+        IMessageMatchBridge.clearPendingTurn()
         let myId = activeConversation?.localParticipantIdentifier.uuidString ?? UUID().uuidString
         let id = UUID.deterministicRematchID(from: prior.id)
         let match = Match(id: id, categoryID: prior.categoryID, totalRounds: prior.totalRounds,
@@ -126,8 +159,18 @@ final class MessagesViewController: MSMessagesAppViewController {
         currentMatch = match
         didJustSendTurn = true
         IMessageMatchBridge.recordMatchProgress(match)
+        // Remember the played-but-unsent turn so we can offer to (re)send it if
+        // the user deletes the composed message. Cleared in didStartSending.
+        IMessageMatchBridge.savePendingTurn(match)
         sendBubble(match)
         presentLanding(triggerMessage: nil)
+        DispatchQueue.main.async { [weak self] in self?.requestPresentationStyle(.compact) }
+    }
+
+    /// Re-insert the played turn so the user can send it (e.g. after deleting the
+    /// composed message). Never replays — the answer is already locked.
+    private func sendTurn(_ match: Match) {
+        sendBubble(match)
         DispatchQueue.main.async { [weak self] in self?.requestPresentationStyle(.compact) }
     }
 
@@ -158,7 +201,7 @@ final class MessagesViewController: MSMessagesAppViewController {
         case .landingTakeTurn:
             currentMatch = IMessageScreenshotStub.syntheticInProgressMatch()
             let view = IMessageLandingView(state: .takeTurn(currentMatch!, .two), categories: bank.categories,
-                                           onCreate: { _ in }, onTakeTurn: { _, _ in }, onRematch: { _ in })
+                                           onCreate: { _ in }, onTakeTurn: { _, _ in }, onSendTurn: { _ in }, onRematch: { _ in })
             embed(UIHostingController(rootView: view))
         case .inProgressBubble, .gameOverBubble:
             let match = mode == .gameOverBubble
@@ -166,7 +209,7 @@ final class MessagesViewController: MSMessagesAppViewController {
                 : IMessageScreenshotStub.syntheticInProgressMatch()
             let state: IMessageLandingView.State = mode == .gameOverBubble ? .complete(match) : .waiting(match)
             let view = IMessageLandingView(state: state, categories: bank.categories,
-                                           onCreate: { _ in }, onTakeTurn: { _, _ in }, onRematch: { _ in })
+                                           onCreate: { _ in }, onTakeTurn: { _, _ in }, onSendTurn: { _ in }, onRematch: { _ in })
             embed(UIHostingController(rootView: view))
         }
         return true
