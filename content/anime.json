@@ -1,0 +1,1655 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "What year did \"Bishoujo Senshi Sailor Moon\" air in Japan?",
+      "answers": [
+        "1992",
+        "1990",
+        "1994",
+        "1989"
+      ],
+      "correct": "1992",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The two main characters of \"No Game No Life\", Sora and Shiro, together go by what name?",
+      "answers": [
+        "Warbeasts",
+        "Disboard",
+        "Immanity",
+        "Blank"
+      ],
+      "correct": "Blank",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"JoJo's Bizarre Adventure\", which of the following Stands does NOT have a time-based ability?",
+      "answers": [
+        "Made in Heaven",
+        "Star Platinum",
+        "The World",
+        "20th Century Boy"
+      ],
+      "correct": "20th Century Boy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Inuyasha\", what are the heros are looking to collect?",
+      "answers": [
+        "Dragon Balls",
+        "Jewel Shards",
+        "Sacred Stones",
+        "Rave Stones"
+      ],
+      "correct": "Jewel Shards",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Toriko\", which of the following foods is knowingly compatible with Toriko?",
+      "answers": [
+        "Parmesansho Fruit",
+        "Alpacookie",
+        "Poison Potato",
+        "Mors Oil"
+      ],
+      "correct": "Poison Potato",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which animation studio animated \"Hidamari Sketch\"?",
+      "answers": [
+        "Kyoto Animation",
+        "Trigger",
+        "Shaft",
+        "Production I.G"
+      ],
+      "correct": "Shaft",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"Puella Magi Madoka Magica\", what is the first name of Madoka's younger brother?",
+      "answers": [
+        "Tomohisa",
+        "Montoya",
+        "Minato",
+        "Tatsuya"
+      ],
+      "correct": "Tatsuya",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which animation studio animated \"To Love-Ru\"?",
+      "answers": [
+        "Kyoto Animation",
+        "Xebec",
+        "Trigger",
+        "Sunrise"
+      ],
+      "correct": "Xebec",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which anime did Seiji Kishi NOT direct?",
+      "answers": [
+        "Danganronpa: The Animation",
+        "Another",
+        "Humanity Has Declined",
+        "Assassination Classroom"
+      ],
+      "correct": "Another",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the armored titan in \"Attack On Titan\"?",
+      "answers": [
+        "Reiner Braun",
+        "Armin Arlelt",
+        "Mikasa Ackermann",
+        "Eren Jaeger"
+      ],
+      "correct": "Reiner Braun",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What's the English Dub Name of \"Smile Precure\"?",
+      "answers": [
+        "Glitter Force",
+        "Fairy Tale Patrol",
+        "Sparkle Girls",
+        "Power Princesses"
+      ],
+      "correct": "Glitter Force",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The main protagonist of the fifth part of JoJo's Bizarre Adventure is which of the following?",
+      "answers": [
+        "Joey JoJo",
+        "Guido Mista",
+        "Jonathan Joestar",
+        "Giorno Giovanna"
+      ],
+      "correct": "Giorno Giovanna",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The main protagonist of the fourth part of JoJo's Bizarre Adventure is which of the following?",
+      "answers": [
+        "Josuke Higashikata",
+        "Koichi Hirose",
+        "Yoshikage kira",
+        "Joey JoJo"
+      ],
+      "correct": "Josuke Higashikata",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which animation studio produced \"Sword Art Online\"?",
+      "answers": [
+        "Production I.G",
+        "Silver Link",
+        "A-1 Pictures",
+        "Kyoto Animation"
+      ],
+      "correct": "A-1 Pictures",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of JoJo's Bizarre Adventure Part 5?",
+      "answers": [
+        "Vento Eureo",
+        "Vento Oreo",
+        "Vanto Aureo",
+        "Vento Aureo"
+      ],
+      "correct": "Vento Aureo",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who wrote and directed the animated movie \"Spirited Away\" (2001)?",
+      "answers": [
+        "Isao Takahata",
+        "Hayao Miyazaki",
+        "Mamoru Hosoda",
+        "Hidetaka Miyazaki"
+      ],
+      "correct": "Hayao Miyazaki",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the anime \"Mr. Osomatsu\", how many brothers does Osomatsu-san have?",
+      "answers": [
+        "7",
+        "4",
+        "6",
+        "5"
+      ],
+      "correct": "5",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"A Certain Magical Index,\" what is Accelerator able to control?",
+      "answers": [
+        "Wormholes",
+        "Velocity",
+        "Quantums",
+        "Vectors"
+      ],
+      "correct": "Vectors",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the creator of the manga series \"One Piece\"?",
+      "answers": [
+        "Yoshihiro Togashi",
+        "Masashi Kishimoto",
+        "Eiichiro Oda",
+        "Hayao Miyazaki"
+      ],
+      "correct": "Eiichiro Oda",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first Legendary Pokemon to be defeated by Ash Ketchum in the Pokémon anime?",
+      "answers": [
+        "Articuno",
+        "Regice",
+        "Darkrai",
+        "Latios"
+      ],
+      "correct": "Articuno",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The \"To Love-Ru\" Manga was started in what year?",
+      "answers": [
+        "2007",
+        "2005",
+        "2006",
+        "2004"
+      ],
+      "correct": "2006",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"Fairy Tail\", what is the nickname of Natsu Dragneel?",
+      "answers": [
+        "The Dragon Slayer",
+        "The Dragon",
+        "The Demon",
+        "The Salamander"
+      ],
+      "correct": "The Salamander",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Little Witch Academia\", what is Shiny Chariot's alias at Luna Nova Academy?",
+      "answers": [
+        "Ursula Callistis",
+        "Miranda Holbrook",
+        "Croix Meridies",
+        "Anne Finnelan"
+      ],
+      "correct": "Ursula Callistis",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"The Melancholy of Haruhi Suzumiya\" series, the SOS Brigade club leader is unknowingly treated as a(n) __ by her peers.",
+      "answers": [
+        "God",
+        "Time Traveler",
+        "Esper",
+        "Alien"
+      ],
+      "correct": "God",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which animation studio animated \"Psycho Pass\"?",
+      "answers": [
+        "Shaft",
+        "Kyoto Animation",
+        "Production I.G",
+        "Trigger"
+      ],
+      "correct": "Production I.G",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the ADV (English) Dub of the anime \"Ghost Stories\", which character is portrayed as a Pentacostal Christian?",
+      "answers": [
+        "Mio Itai",
+        "Satsuki Miyanoshita",
+        "Hajime Aoyama",
+        "Momoko Koigakubo"
+      ],
+      "correct": "Momoko Koigakubo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which studio animated Soul Eater?",
+      "answers": [
+        "Bones",
+        "Kyoto Animation",
+        "xebec",
+        "Production I.G"
+      ],
+      "correct": "Bones",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Satella in \"Re:Zero\" is the witch of what?",
+      "answers": [
+        "Wrath",
+        "Sloth",
+        "Envy",
+        "Pride"
+      ],
+      "correct": "Envy",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What studio animated Ouran High School Host Club?",
+      "answers": [
+        "Bones",
+        "xebec",
+        "Production I.G",
+        "Kyoto Animation"
+      ],
+      "correct": "Bones",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which character in Touhou is able to control dolls?",
+      "answers": [
+        "Alice Margatroid",
+        "Flandre Scarlet",
+        "Clownpiece",
+        "Marisa Kirisame"
+      ],
+      "correct": "Alice Margatroid",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following countries does \"JoJo's Bizarre Adventure: Stardust Crusaders\" not take place in?",
+      "answers": [
+        "Egypt",
+        "India",
+        "Philippines",
+        "Pakistan"
+      ],
+      "correct": "Philippines",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which Pokémon and it's evolutions were banned from appearing in a main role after the Episode 38 Incident?",
+      "answers": [
+        "The Magby Line",
+        "The Elekid Line",
+        "The Pikachu Line",
+        "The Porygon Line"
+      ],
+      "correct": "The Porygon Line",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the last line muttered in the anime film \"The End of Evangelion\"?",
+      "answers": [
+        "\"How disgusting.\"",
+        "\"Nothing.\"",
+        "\"Goddammit, Shinji.\"",
+        "\"Idiot, I won't let you kill me!\""
+      ],
+      "correct": "\"How disgusting.\"",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the anime Assassination Classroom what is the class that Korosensei teaches?",
+      "answers": [
+        "Class 3-A",
+        "Class 3-B",
+        "Class 3-E",
+        "Class 3-D"
+      ],
+      "correct": "Class 3-E",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the \"Dragon Ball\" franchise, what is the name of Goku's brother?",
+      "answers": [
+        "Raditz",
+        "Gohan",
+        "Bardock",
+        "Vegeta"
+      ],
+      "correct": "Raditz",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Kirito and Asuna are main characters from which anime?",
+      "answers": [
+        "Fairy Tail",
+        "Sword Art Online",
+        "Death Note",
+        "One Piece"
+      ],
+      "correct": "Sword Art Online",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year did the manga \"Ping Pong\" begin serialization?",
+      "answers": [
+        "2010",
+        "2003",
+        "1996",
+        "2014"
+      ],
+      "correct": "1996",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following anime of the mecha genre began airing in 1982?",
+      "answers": [
+        "The Super Dimension Fortress Macross",
+        "Armored Trooper VOTOMS",
+        "Neon Genesis Evangelion",
+        "Mobile Suit Gundam"
+      ],
+      "correct": "The Super Dimension Fortress Macross",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the anime \"Gintama\" which accessory/article of clothing is the character Shinpachi commonly referred to as?",
+      "answers": [
+        "Nose Ring",
+        "Glasses",
+        "T-Shirt",
+        "Underwear"
+      ],
+      "correct": "Glasses",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year was \"JoJo's Bizarre Adventure: Phantom Blood\" first released?",
+      "answers": [
+        "2013",
+        "1987",
+        "1995",
+        "1983"
+      ],
+      "correct": "1987",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What animation studio produced \"Gurren Lagann\"?",
+      "answers": [
+        "A-1 Pictures",
+        "Kyoto Animation",
+        "Gainax",
+        "Pierrot"
+      ],
+      "correct": "Gainax",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Ms. Kobayashi's Dragon Maid, who is Kobayashi's maid?",
+      "answers": [
+        "Elma",
+        "Tohru",
+        "Lucoa",
+        "Kanna"
+      ],
+      "correct": "Tohru",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which studio made Cowboy Bebop?",
+      "answers": [
+        "Bones",
+        "Madhouse",
+        "Pierriot",
+        "Sunrise"
+      ],
+      "correct": "Sunrise",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"To Love-Ru\", Ren and Run are from what planet?",
+      "answers": [
+        "Okiwana",
+        "Deviluke",
+        "Mistletoe",
+        "Memorze"
+      ],
+      "correct": "Memorze",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the superhero anime, \"One Punch Man\", what is the main protagonist's Hero name?",
+      "answers": [
+        "Strong Fist",
+        "Mad Boxer",
+        "Caped Baldy",
+        "Justice Puncher"
+      ],
+      "correct": "Caped Baldy",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the anime, \"Super Sonico\", what is Super Sonico's favorite food?",
+      "answers": [
+        "Pizza",
+        "Ice Cream",
+        "Macroons",
+        "Chips"
+      ],
+      "correct": "Macroons",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Ikki Kurogane is known by what nickname at the beginning of \"Chivalry of a Failed Knight\"?",
+      "answers": [
+        "Blazer",
+        "Another One",
+        "Worst One",
+        "Princess"
+      ],
+      "correct": "Worst One",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "My Hero Academia's main character Midoriya goes by what superhero name?",
+      "answers": [
+        "All Might",
+        "Kona",
+        "Saitama",
+        "Deku"
+      ],
+      "correct": "Deku",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Silhouette\", a song performed by the group 'KANA-BOON' is featured as the sixteenth opening of which anime?",
+      "answers": [
+        "One Piece",
+        "Gurren Lagann",
+        "Naruto",
+        "Naruto: Shippūden"
+      ],
+      "correct": "Naruto: Shippūden",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the \"Sailor Moon\" series, what is Sailor Jupiter's civilian name?",
+      "answers": [
+        "Rei Hino",
+        "Minako Aino",
+        "Usagi Tsukino",
+        "Makoto Kino"
+      ],
+      "correct": "Makoto Kino",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the corgi in Cowboy Bebop?",
+      "answers": [
+        "Joel",
+        "Einstein",
+        "Edward",
+        "Rocket"
+      ],
+      "correct": "Einstein",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Krusty is the guild master of which guild in \"Log Horizon\"?",
+      "answers": [
+        "Silver Sword",
+        "D. D. D",
+        "West Wind Brigade",
+        "Oceanic Systems (Marine Agency)"
+      ],
+      "correct": "D. D. D",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Highschool DxD\", what is the name of the item some humans are born with?",
+      "answers": [
+        "Imperial Arm",
+        "Hallowed Relic",
+        "Sacred Gear",
+        "Blessed Artifact"
+      ],
+      "correct": "Sacred Gear",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which studio animated Afro Samurai?",
+      "answers": [
+        "Gonzo",
+        "Kyoto Animation",
+        "Production I.G",
+        "xebec"
+      ],
+      "correct": "Gonzo",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the anime, \"Fullmetal Alchemist\", who is known as the 'Flame Alchemist'?",
+      "answers": [
+        "Maes Hughes",
+        "Lin Yao",
+        "Edward Elric",
+        "Roy Mustang"
+      ],
+      "correct": "Roy Mustang",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Naruto manga, what is the last name of Tsunade?",
+      "answers": [
+        "Haruno",
+        "Yamanaka",
+        "Senju",
+        "Uzumaki"
+      ],
+      "correct": "Senju",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these anime have over 7,500 episodes?",
+      "answers": [
+        "Naruto",
+        "Sazae-san",
+        "One Piece",
+        "Chibi Maruko-chan"
+      ],
+      "correct": "Sazae-san",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"Highschool of the Dead\", where did Komuro and Saeko establish to meet after the bus explosion?",
+      "answers": [
+        "Eastern Police Station",
+        "Komuro's House",
+        "The Center Mall",
+        "On The Main Bridge"
+      ],
+      "correct": "Eastern Police Station",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the protagonist of the 2017 anime \"Land of the Lustrous\"?",
+      "answers": [
+        "Padparadscha",
+        "Watermelon Tourmaline",
+        "Cinnabar",
+        "Phosphophyllite"
+      ],
+      "correct": "Phosphophyllite",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year did \"Attack on Titan\" Season 2 begin airing?",
+      "answers": [
+        "2017",
+        "2018",
+        "2020",
+        "2019"
+      ],
+      "correct": "2017",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What caused the titular mascot of Yo-Kai Watch, Jibanyan, to become a yokai?",
+      "answers": [
+        "Ate one too many chocobars",
+        "Through a magical ritual",
+        "Being run over by a truck",
+        "When he put on the harmaki"
+      ],
+      "correct": "Being run over by a truck",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"A Certain Scientific Railgun\", how many \"sisters\" did Accelerator have to kill to achieve the rumored level 6?",
+      "answers": [
+        "20,000",
+        "5,000",
+        "10,000",
+        "128"
+      ],
+      "correct": "20,000",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Japanese music group was formed to produce theme music for the anime \"Guilty Crown\"?",
+      "answers": [
+        "Goose house",
+        "Garnidelia",
+        "Egoist",
+        "Babymetal"
+      ],
+      "correct": "Egoist",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the main character of the anime \"One-Punch Man\"?",
+      "answers": [
+        "Saitama",
+        "Sonic",
+        "Genos",
+        "King"
+      ],
+      "correct": "Saitama",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following originated as a manga?",
+      "answers": [
+        "Akira",
+        "Cowboy Bebop",
+        "High School DxD",
+        "Gurren Lagann"
+      ],
+      "correct": "Akira",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What anime studio was in charge of the hit anime \"Made in Abyss\"?",
+      "answers": [
+        "Trigger",
+        "8bit",
+        "Studio 3hz",
+        "Kinema Citrus"
+      ],
+      "correct": "Kinema Citrus",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the last name of Edward and Alphonse in the Fullmetal Alchemist series.",
+      "answers": [
+        "Eliek",
+        "Ellis",
+        "Elric",
+        "Elwood"
+      ],
+      "correct": "Elric",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What sport is being played in the Anime Eyeshield 21?",
+      "answers": [
+        "Basketball",
+        "Football",
+        "Baseball",
+        "American Football"
+      ],
+      "correct": "American Football",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the Author of the manga Monster Hunter Orage?",
+      "answers": [
+        "Hiro Mashima",
+        "Shin Yamamoto",
+        "Hirohiko Araki",
+        "Keiichi Hikami"
+      ],
+      "correct": "Hiro Mashima",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the first episode of Yu-Gi-Oh: Duel Monsters, what book is Seto Kaiba seen reading at Domino High School?",
+      "answers": [
+        "Meditations",
+        "Beyond Good and Evil",
+        "The Republic",
+        "Thus Spoke Zarathustra"
+      ],
+      "correct": "Thus Spoke Zarathustra",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was a voice actor for the English dubbing of HOWL'S MOVING CASTLE (2004)?",
+      "answers": [
+        "Joseph Gordon-Levitt",
+        "Matt Damon",
+        "Christian Bale",
+        "Willem Dafoe"
+      ],
+      "correct": "Christian Bale",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the infamous pachinko machine from \"Kaiji\"?",
+      "answers": [
+        "The Bog",
+        "The Devil",
+        "The Undefeated",
+        "The Dragon"
+      ],
+      "correct": "The Bog",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is not a world in the anime \"Buddyfight\"?",
+      "answers": [
+        "Ancient Dragon World",
+        "Dragon World",
+        "Star Dragon World",
+        "Darkness Dragon World"
+      ],
+      "correct": "Ancient Dragon World",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Hunter x Hunter\", which of the following is NOT a type of Nen aura?",
+      "answers": [
+        "Transmutation",
+        "Restoration",
+        "Specialization",
+        "Emission"
+      ],
+      "correct": "Restoration",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"Hunter x Hunter\", what are members in Killua's family known for being?",
+      "answers": [
+        "Ninjas",
+        "Assassins",
+        "Bandits",
+        "Hunters"
+      ],
+      "correct": "Assassins",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In 2013, virtual pop-star Hatsune Miku had a sponsorship with which pizza chain?",
+      "answers": [
+        "Sabarro's",
+        "Pizza Hut",
+        "Papa John's",
+        "Domino's"
+      ],
+      "correct": "Domino's",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the anime Noragami who is one of the main protagonists?",
+      "answers": [
+        "Mineha",
+        "Yukine",
+        "Mayu",
+        "Karuha"
+      ],
+      "correct": "Yukine",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which band name isn't a Stand in \"JoJo's Bizarre Adventure\"?",
+      "answers": [
+        "Survivor",
+        "Red Hot Chili Peppers",
+        "AC/DC",
+        "Green Day"
+      ],
+      "correct": "AC/DC",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the \"To Love-Ru\" series, how many Trans-weapons were created?",
+      "answers": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "correct": "3",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the main character in One Piece?",
+      "answers": [
+        "Luffy",
+        "Smoker",
+        "Zoro",
+        "Shanks"
+      ],
+      "correct": "Luffy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the device that allows for infinite energy in the anime \"Dimension W\"?",
+      "answers": [
+        "Tesla",
+        "Wires",
+        "Collectors",
+        "Coils"
+      ],
+      "correct": "Coils",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Dragon Ball Z, who was the first character to go Super Saiyan 2?",
+      "answers": [
+        "Gohan",
+        "Goku",
+        "Trunks",
+        "Vegeta"
+      ],
+      "correct": "Gohan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Black Lagoon\", what colour is Rock's tie?",
+      "answers": [
+        "Teal",
+        "Black",
+        "Dark Brown",
+        "Crimson"
+      ],
+      "correct": "Teal",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"One Piece\", what does \"the Pirate King\" mean to the captain of the Straw Hat Pirates?",
+      "answers": [
+        "Promise",
+        "Adventure",
+        "Freedom",
+        "Friendship"
+      ],
+      "correct": "Freedom",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What color is Ryūko Matoi's half of the Scissor Blade in the anime Kill la KIll?",
+      "answers": [
+        "Purple",
+        "Blue",
+        "Green",
+        "Red"
+      ],
+      "correct": "Red",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the Overlord Anime who was Cocytus made by?",
+      "answers": [
+        "Bukubukuchagama",
+        "Warrior Takemikazuchi",
+        "Ulbert Alain Odle",
+        "Peroroncino"
+      ],
+      "correct": "Warrior Takemikazuchi",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Digimon, what is the Japanese name for the final evolutionary stage?",
+      "answers": [
+        "Champion",
+        "Ultimate",
+        "Adult",
+        "Mega"
+      ],
+      "correct": "Ultimate",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the stands from \"JoJo's Bizarre Adventure\" mimics the likeness of a tomato?",
+      "answers": [
+        "Red Hot Chili Pepper",
+        "Pearl Jam",
+        "Cream Starter",
+        "Nut King Call"
+      ],
+      "correct": "Pearl Jam",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which part from the JoJo's Bizarre Adventure manga is about a horse race across America?",
+      "answers": [
+        "Part 7: Steel Ball Run",
+        "Part 5: Golden Wind",
+        "Part 3: Stardust Crusaders",
+        "Part 6: Stone Ocean"
+      ],
+      "correct": "Part 7: Steel Ball Run",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was studio Trigger's first original long-form animated series for television?",
+      "answers": [
+        "Kill la Kill",
+        "Gurren Lagann",
+        "Inferno Cop",
+        "Kiznaiver"
+      ],
+      "correct": "Kill la Kill",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The character Plum from \"No Game No Life\" is of what race?",
+      "answers": [
+        "Seiren",
+        "Dhampir",
+        "Flügel",
+        "Imanity"
+      ],
+      "correct": "Dhampir",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the 9th Pokemon movie, who is the Prince of the Sea?",
+      "answers": [
+        "Phantom",
+        "Ash",
+        "May",
+        "Manaphy"
+      ],
+      "correct": "Manaphy",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which manga did the \"404 Girl\" from 4chan originate from?",
+      "answers": [
+        "Yotsuba&!",
+        "Clover",
+        "Azumanga Daioh",
+        "Lucky Star"
+      ],
+      "correct": "Yotsuba&!",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the anime Initial D, how does Takumi Fujiwara describe a drift?",
+      "answers": [
+        "'. . . the car oversteers through a curve, causing it to turn faster'",
+        "'. . . you turn a lot'",
+        "'. . . the wheels lose traction, making the car slide sideways'",
+        "'. . . the front tires slide so the car won't face the inside'"
+      ],
+      "correct": "'. . . the front tires slide so the car won't face the inside'",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who voices the character \"Reigen\"  in the English dub of \"Mob Psycho 100\"?",
+      "answers": [
+        "Kyle McCarley",
+        "Casey Mongillo",
+        "Chris Niosi",
+        "Max Mittelman"
+      ],
+      "correct": "Chris Niosi",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the anime series \"Full Metal Alchemist\", what do Alchemists consider the greatest taboo?",
+      "answers": [
+        "Preforming Without A Permit",
+        "Human Transmutation ",
+        "Using Alchemy For Crime ",
+        "Transmuting Lead Into Gold"
+      ],
+      "correct": "Human Transmutation ",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"To Love-Ru: Darkness\", which of the girls attempt making a harem for Rito Yuuki?",
+      "answers": [
+        "Mea Kurosaki",
+        "Yami (Golden Darkness)",
+        "Haruna Sairenji",
+        "Momo Deviluke"
+      ],
+      "correct": "Momo Deviluke",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"To Love-Ru\", who is the first to hear of Yami's past from her?",
+      "answers": [
+        "Lala",
+        "Rito",
+        "Haruna",
+        "Mikan"
+      ],
+      "correct": "Rito",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In JoJo's Bizarre Adventure, which character is able to accelerate time?",
+      "answers": [
+        "Enrico Pucci",
+        "Kujo Jotaro",
+        "Jotaro Kujo",
+        "Jolyne Cujoh"
+      ],
+      "correct": "Enrico Pucci",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Medaka Kurokami from \"Medaka Box\" has what abnormality?",
+      "answers": [
+        "Perfection",
+        "Sandbox",
+        "Fairness",
+        "The End"
+      ],
+      "correct": "The End",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"One Piece,\" what color is Tony Tony Chopper's nose?",
+      "answers": [
+        "Grey",
+        "Black",
+        "Red",
+        "Blue"
+      ],
+      "correct": "Blue",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Pokémon Chronicles, why was Misty afraid of Gyarados?",
+      "answers": [
+        "She was badly injured from it.",
+        "She crawled into it's mouth as a baby.",
+        "It is part Bug.",
+        "She found it scary."
+      ],
+      "correct": "She crawled into it's mouth as a baby.",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the Author of the manga Uzumaki?",
+      "answers": [
+        "\tNoboru Takahashi",
+        "Masashi Kishimoto",
+        "Akira Toriyama",
+        "Junji Ito"
+      ],
+      "correct": "Junji Ito",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the Director of the 1988 Anime film \"Grave of the Fireflies\"?",
+      "answers": [
+        "Sunao Katabuchi",
+        "Isao Takahata",
+        "Hayao Miyazaki",
+        "Satoshi Kon"
+      ],
+      "correct": "Isao Takahata",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is Gatomon's name in the original Japanese version of Digimon Adventure?",
+      "answers": [
+        "Nekomon",
+        "Tailmon",
+        "Pawmon",
+        "Catmon"
+      ],
+      "correct": "Tailmon",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The name of Junko Enoshima's imposter at the beginning of Danganronpa: Trigger Happy Havoc is?",
+      "answers": [
+        "Ultimate Imposter",
+        "Mukuro Ikusaba",
+        "Komaru Naegi",
+        "Ryota Mitarai"
+      ],
+      "correct": "Mukuro Ikusaba",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of Ryūko Matoi's theme song in the anime Kill la Kill?",
+      "answers": [
+        "Before My Body Is Dry",
+        "Suck Your Blood",
+        "Don't Lose Your Way",
+        "Till I Die"
+      ],
+      "correct": "Before My Body Is Dry",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of these characters is from \"Legendz : Tale of the Dragon Kings\"?",
+      "answers": [
+        "Drum",
+        "Axia",
+        "Shiron",
+        "Jack"
+      ],
+      "correct": "Shiron",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What studio animated Fullmetal Alchemist?",
+      "answers": [
+        "Trigger",
+        "Bones",
+        "Pierrot",
+        "xebec"
+      ],
+      "correct": "Bones",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the reason for the banning of episode 35 of the \"Pokémon Original Series\" Anime?",
+      "answers": [
+        "Flashing Images",
+        "Gun Usage",
+        "Jynx",
+        "Strong Violence"
+      ],
+      "correct": "Gun Usage",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of these Manga titles was not created by Urasawa Naoki?",
+      "answers": [
+        "Billy Bat",
+        "My Father's Journal",
+        "20th Century Boys",
+        "Monster"
+      ],
+      "correct": "My Father's Journal",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the \"Toaru Majutsu no Index\" anime, Touma Kamijou is a level 0 esper that has the ability to do what?",
+      "answers": [
+        "Make telepathic communications",
+        "Dispell any esper or magical powers",
+        "Teleport",
+        "Create electricity from his own body"
+      ],
+      "correct": "Dispell any esper or magical powers",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On what medium was \"Clannad\" first created?",
+      "answers": [
+        "Anime",
+        "Light novel",
+        "Manga",
+        "Visual novel"
+      ],
+      "correct": "Visual novel",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What colour hair does the main character of the Yu-Gi-Oh! original anime series have?",
+      "answers": [
+        "Red, black and green",
+        "Red, purple and blue",
+        "Red, black and yellow",
+        "Red, yellow and green"
+      ],
+      "correct": "Red, black and yellow",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Toriko\", which of the following Heavenly Kings has an enhanced sense of Hearing?",
+      "answers": [
+        "Toriko",
+        "Coco",
+        "Zebra",
+        "Sunny"
+      ],
+      "correct": "Zebra",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"One Piece\", who is the girl who overcame her enslaved past and became an agent of an army to fight the corrupt government?",
+      "answers": [
+        "Emporio Ivankov ",
+        "Boa Hancock",
+        "Nico Robin",
+        "Koala"
+      ],
+      "correct": "Koala",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which song was the callsign for Stefan Verdemann's KWFM radio station in Urasawa Naoki's \"Monster\"?",
+      "answers": [
+        "What a Wonderful World",
+        "Singing In The Rain",
+        "When You Wish Upon A Star",
+        "Over the Rainbow"
+      ],
+      "correct": "Over the Rainbow",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What year does Part 7 of \"JoJo's Bizarre Adventure\" take place in?",
+      "answers": [
+        "1890",
+        "2003",
+        "1888",
+        "1999"
+      ],
+      "correct": "1890",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"One Piece\", which one of the following is NOT an Ancient Weapon?",
+      "answers": [
+        "Poseidon",
+        "Uranus",
+        "Jupiter",
+        "Pluton"
+      ],
+      "correct": "Jupiter",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Aoi Miyamori is the production manager of what anime in \"Shirobako\"?",
+      "answers": [
+        "Exodus!",
+        "Angel Beats!",
+        "The Third Aerial Girls Squad",
+        "Andes Chucky"
+      ],
+      "correct": "The Third Aerial Girls Squad",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The heroine of \"Humanity Has Declined\" is a mediator between humans and what?",
+      "answers": [
+        "Fairies",
+        "Elves",
+        "Animals",
+        "The Earth"
+      ],
+      "correct": "Fairies",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In JoJo's Bizarre Adventure, who says \"Yare yare daze\"?",
+      "answers": [
+        "Jolyne Cujoh",
+        "Koichi Hirose",
+        "Jotaro Kujo",
+        "Joseph Joestar"
+      ],
+      "correct": "Jotaro Kujo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the anime \"My Hero Academia\", which character is shown with the ability to manipulate gravity?",
+      "answers": [
+        "Asui ",
+        "Uraraka",
+        "Bakugo",
+        "Deku"
+      ],
+      "correct": "Uraraka",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the theme song of \"Neon Genesis Evangelion\"?",
+      "answers": [
+        "A Cruel Angel's Thesis",
+        "Stardust Crusaders",
+        "Requiem for a Dream",
+        "God Knows"
+      ],
+      "correct": "A Cruel Angel's Thesis",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the final villain in the manga series \"Bleach\"?",
+      "answers": [
+        "Juhabach",
+        "Yuhabah",
+        "Juha Bach",
+        "Yhwach"
+      ],
+      "correct": "Yhwach",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was Ash Ketchum's second Pokemon?",
+      "answers": [
+        "Pidgey",
+        "Pikachu",
+        "Charmander",
+        "Caterpie"
+      ],
+      "correct": "Caterpie",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the main heroine of the anime, Full Metal Panic!",
+      "answers": [
+        "Teletha Testarossa",
+        "Kaname Chidori",
+        "Kyoko Tokiwa",
+        "Melissa Mao"
+      ],
+      "correct": "Kaname Chidori",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The character Momonga from the \"Overlord\" series orders his servants to call him by what name?",
+      "answers": [
+        "Kugane Maruyama",
+        "Yggdrasil",
+        "Ainz Ooal Gown",
+        "Master"
+      ],
+      "correct": "Ainz Ooal Gown",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Love Live: School Idol Project\" what pseudonym does Kotori Minami use in her job as a maid?",
+      "answers": [
+        "Stanoytchev",
+        "Kuznetsov",
+        "Aqours",
+        "Minalinsky"
+      ],
+      "correct": "Minalinsky",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which JoJo's Bizarre Adventure character possesses the Stand named Silver Chariot?",
+      "answers": [
+        "Jean Pierre Polnareff",
+        "Hermes Costello",
+        "Hol Horse",
+        "Noriaki Kakyoin"
+      ],
+      "correct": "Jean Pierre Polnareff",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of Funny Valentine's stand in Jojo's Bizarre Adventure Part 7, Steel Ball Run?",
+      "answers": [
+        "Filthy Acts Done For A Reasonable Price",
+        "Dirty Deeds Done Dirt Cheap",
+        "Civil War",
+        "God Bless The USA"
+      ],
+      "correct": "Dirty Deeds Done Dirt Cheap",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year did the anime \"Himouto! Umaru-chan\" air?",
+      "answers": [
+        "2014",
+        "2015",
+        "2012",
+        "2013"
+      ],
+      "correct": "2015",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which animation studio animated the 2016 anime \"Mob Psycho 100\"?",
+      "answers": [
+        "Madhouse",
+        "Bones",
+        "A-1 Pictures",
+        "Shaft"
+      ],
+      "correct": "Bones",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the colossal titan in \"Attack On Titan\"?",
+      "answers": [
+        "Reiner",
+        "Eren",
+        "Bertolt Hoover",
+        "Sasha"
+      ],
+      "correct": "Bertolt Hoover",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year did \"Attack on Titan\" first air?",
+      "answers": [
+        "2015",
+        "2014",
+        "2013",
+        "2012"
+      ],
+      "correct": "2013",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Shakugan no Shana\" what was the Shana usually referred as?",
+      "answers": [
+        "Flame Haze",
+        "Flame-Haired Burning-Eyed Hunter",
+        "Shana",
+        "Flame-Haired Burning-Eyed Haze"
+      ],
+      "correct": "Flame-Haired Burning-Eyed Hunter",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Future Diary\", what is the name of Yuno Gasai's Phone Diary?",
+      "answers": [
+        "Yukiteru Diary",
+        "Escape Diary ",
+        "Murder Diary",
+        "Justice Diary "
+      ],
+      "correct": "Yukiteru Diary",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the age of Ash Ketchum in Pokemon when he starts his journey?",
+      "answers": [
+        "10",
+        "12",
+        "11",
+        "9"
+      ],
+      "correct": "10",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When was the first episode of Soul Eater released?",
+      "answers": [
+        "2005",
+        "2008",
+        "2003",
+        "2011"
+      ],
+      "correct": "2008",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Jewelpet Sunshine\", what is the song that plays when Kanon and her friends bust out of prison?",
+      "answers": [
+        "Born to be Wild",
+        "Ruby Ring",
+        "I Don't Want to Miss a Thing",
+        "Eye Of The Tiger"
+      ],
+      "correct": "I Don't Want to Miss a Thing",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the anime Seven Deadly Sins what is the name of one of the sins?",
+      "answers": [
+        "Ayano",
+        "Sheska",
+        "Diane",
+        "Sakura"
+      ],
+      "correct": "Diane",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Haikyuu!!, who is not a member of Karasuno VBC?",
+      "answers": [
+        "Hisashi Kinoshita",
+        "Kazuhito Narita",
+        "Tadashi Yamaguchi",
+        "Shigeru Yahaba"
+      ],
+      "correct": "Shigeru Yahaba",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"JoJo's Bizarre Adventure: Stardust Crusaders\", what is the last name of the protagonist Jotaro?",
+      "answers": [
+        "Higashikata",
+        "Cujoh",
+        "Kujo",
+        "Joestar"
+      ],
+      "correct": "Kujo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which animation studio produced the anime adaptation of \"xxxHolic\"?",
+      "answers": [
+        "Xebec",
+        "Kyoto Animation",
+        "Sunrise",
+        "Production I.G"
+      ],
+      "correct": "Production I.G",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"One Piece\", who confirms the existence of the legendary treasure, One Piece?",
+      "answers": [
+        "Silvers Rayleigh",
+        "Pirate King Gol D Roger",
+        "Edward \"Whitebeard\" Newgate",
+        "Former Marine Fleet Admiral Sengoku"
+      ],
+      "correct": "Edward \"Whitebeard\" Newgate",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the true moon princess in Sailor Moon?",
+      "answers": [
+        "Sailor Moon",
+        "Sailor Jupiter",
+        "Sailor Mars",
+        "Sailor Venus"
+      ],
+      "correct": "Sailor Moon",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year did the popular Vocaloid: Hatsune Miku come out?",
+      "answers": [
+        "2010",
+        "2007",
+        "2000",
+        "2008"
+      ],
+      "correct": "2007",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was given the title \"Full Metal\" in the anime series \"Full Metal Alchemist\"?",
+      "answers": [
+        "Van Hohenheim",
+        "Edward Elric",
+        "Izumi Curtis",
+        "Alphonse Elric"
+      ],
+      "correct": "Edward Elric",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How does the character Dragowizard, Qinus Axia's from the anime \"Buddyfight\" differ between the Japanese and English dubs?",
+      "answers": [
+        "Different Backstory",
+        "Different Appearance",
+        "Different Body Proportions",
+        "Different Gender"
+      ],
+      "correct": "Different Gender",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Akatsuki's subclass in \"Log Horizon\" is what?",
+      "answers": [
+        "Apprentice",
+        "Scribe",
+        "Assassin",
+        " Tracker"
+      ],
+      "correct": " Tracker",
+      "difficulty": "hard"
+    }
+  ]
+}

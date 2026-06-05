@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "questions": [
     {
       "prompt": "Carl and the Passions changed their band name to what?",
@@ -681,6 +681,4328 @@
         " Bruce Willis"
       ],
       "correct": "Jamie Foxx",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these artists has NOT been a member of dancehall group Major Lazer?",
+      "answers": [
+        "Diplo",
+        "Skrillex",
+        "Jillionaire",
+        "Walshy Fire"
+      ],
+      "correct": "Skrillex",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the subject of the 2014 song \"CoCo\" by American rapper O. T. Genasis?",
+      "answers": [
+        "Coconut cream pie",
+        "Cocaine",
+        "Conan O'Brien",
+        "Cobalt(II) carbonate"
+      ],
+      "correct": "Cocaine",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the first track on Kanye West's 808s & Heartbreak?",
+      "answers": [
+        "Welcome to Heartbreak",
+        "Heartless",
+        "Street Lights",
+        "Say You Will"
+      ],
+      "correct": "Say You Will",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which band recorded the album \"Parallel Lines\"?",
+      "answers": [
+        "Paramore",
+        "The Police",
+        "Blondie",
+        "Coldplay"
+      ],
+      "correct": "Blondie",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What band featured Sting, Stewart Copeland and Andy Summers?",
+      "answers": [
+        "Bon Jovi",
+        "The Cure",
+        "Def Leppard",
+        "The Police"
+      ],
+      "correct": "The Police",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which lyric is about Red Hot Chili Peppers frontman Anthony Kiedis?",
+      "answers": [
+        "\"A rainy Lithuanian / Is dancing as an Indian\"",
+        "\"You used to be so warm and affectionate...but now you're quick to get into your regret\"",
+        "\"Fly away on, my zephyr / I feel it more than ever\"",
+        "\"And I liked the dimple in your chin / Your pale blue eyes\""
+      ],
+      "correct": "\"A rainy Lithuanian / Is dancing as an Indian\"",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which song in rapper Kanye West's album \"The Life of Pablo\" features Rihanna?",
+      "answers": [
+        "Famous",
+        "Ultralight Beam",
+        "Wolves",
+        "Highlights"
+      ],
+      "correct": "Famous",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is rapper Drake's real name?",
+      "answers": [
+        "Andre Young",
+        "Dwayne Carter",
+        "Aubrey Graham",
+        "Shaun Carter"
+      ],
+      "correct": "Aubrey Graham",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which band had hits in 1972 with the songs \"Baby I'm A Want You\", \"Everything I Own\" and \"The Guitar Man\"",
+      "answers": [
+        "Bread",
+        "Smokie",
+        "America",
+        "Chicago"
+      ],
+      "correct": "Bread",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who released the song \"Photograph\" in 2005?",
+      "answers": [
+        "Green Day",
+        "Coldplay",
+        "Fall Out Boy",
+        "Nickelback"
+      ],
+      "correct": "Nickelback",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which band, with Boy George on lead vocals, won the Brit Awards in 1984?",
+      "answers": [
+        "Culture Club\t",
+        "Eurythmics",
+        "The Police",
+        "UB40"
+      ],
+      "correct": "Culture Club\t",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Disney character sings the song \"A Dream is a Wish Your Heart Makes\"?",
+      "answers": [
+        "Cinderella",
+        "Pocahontas",
+        "Snow White",
+        "Belle"
+      ],
+      "correct": "Cinderella",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the name of the Wu-Tang Clan album Martin Shkreli bought for $2 million dollars?",
+      "answers": [
+        "The Saga Continues",
+        "A Better Tomorrow",
+        "Once Upon a Time in Shaolin",
+        "8 Diagrams"
+      ],
+      "correct": "Once Upon a Time in Shaolin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On the cover of 'Abbey Road,' which of the Beatles is not wearing shoes?",
+      "answers": [
+        "Ringo Starr",
+        "Paul McCartney",
+        "George Harrison",
+        "John Lennon"
+      ],
+      "correct": "Paul McCartney",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these songs by Skrillex features Fatman Scoop as a side artist?",
+      "answers": [
+        "All is Fair in Love and Brostep",
+        "Rock N Roll (Will Take You to the Mountain)",
+        "Recess",
+        "Scary Monsters and Nice Sprites"
+      ],
+      "correct": "Recess",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which member of the Wu-Tang Clan had only one verse in their debut album Enter the Wu-Tang (36 Chambers)?",
+      "answers": [
+        "Method Man",
+        "GZA",
+        "Masta Killa",
+        "Inspectah Deck"
+      ],
+      "correct": "Masta Killa",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the lead singer and frontman of rock band R.E.M?",
+      "answers": [
+        "Chris Martin",
+        "Thom Yorke",
+        "George Michael",
+        "Michael Stipe"
+      ],
+      "correct": "Michael Stipe",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which British female singer and songwriter was sampled Eminem's hit single 'Stan'?",
+      "answers": [
+        "Dido",
+        "Leona Lewis",
+        "Adele",
+        "Lily Allen"
+      ],
+      "correct": "Dido",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which singer was featured in Swedish producer Avicii's song \"Wake Me Up\"?",
+      "answers": [
+        "Aloe Blacc",
+        "Pharrell Williams",
+        "John Legend",
+        "CeeLo Green"
+      ],
+      "correct": "Aloe Blacc",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these languages was NOT included in the 2016 song \"Don't Mind\" by Kent Jones?",
+      "answers": [
+        "Portuguese",
+        "Spanish",
+        "French",
+        "Japanese"
+      ],
+      "correct": "Portuguese",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Drink the Sea\" is an album by which electronic music artist?",
+      "answers": [
+        "Flux Pavilion",
+        "XXYYXX",
+        "Avicii",
+        "The Glitch Mob"
+      ],
+      "correct": "The Glitch Mob",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the 2016 studio album by the French electronic music duo Justice?",
+      "answers": [
+        "Randy",
+        "Safe and Sound",
+        "Woman",
+        "Pleasure"
+      ],
+      "correct": "Woman",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Canadian reggae musician had a 1993 hit with the song 'Informer'?",
+      "answers": [
+        "Rain",
+        "Sleet",
+        "Snow",
+        "Hail"
+      ],
+      "correct": "Snow",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What French artist/band is known for playing on the midi instrument \"Launchpad\"?",
+      "answers": [
+        "Madeon",
+        "Daft Punk ",
+        "David Guetta",
+        "Disclosure"
+      ],
+      "correct": "Madeon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In which city did American rap producer DJ Khaled originate from?",
+      "answers": [
+        "Miami",
+        "New York",
+        "Detroit",
+        "Atlanta"
+      ],
+      "correct": "Miami",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Artis Leon Ivey Jr. is better known as which rap artist?",
+      "answers": [
+        "Coolio",
+        "Dr Dre",
+        "Ice T",
+        "Snoop Dogg"
+      ],
+      "correct": "Coolio",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "According to a Beatles song, who kept her face in a jar by the door?",
+      "answers": [
+        "Molly Jones",
+        "Eleanor Rigby",
+        "Lady Madonna",
+        "Loretta Martin"
+      ],
+      "correct": "Eleanor Rigby",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is Justin Bieber's debut Album?",
+      "answers": [
+        "U Smile",
+        "My World 2.0",
+        "Baby",
+        "Purpose"
+      ],
+      "correct": "My World 2.0",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which song by Swedish electronic musician Avicii samples the song \"Something's Got A Hold On Me\" by Etta James?",
+      "answers": [
+        "Silhouettes",
+        "Seek Bromance",
+        "Fade Into Darkness",
+        "Levels"
+      ],
+      "correct": "Levels",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the opening track on Lorde's Pure Heroine?",
+      "answers": [
+        "Tennis Court",
+        "Team",
+        "Royals",
+        "400 Lux"
+      ],
+      "correct": "Tennis Court",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which famous 90's rap album is commonly referred to as \"The Bible of Hip Hop\"?",
+      "answers": [
+        "Illmatic",
+        "The Low End Theory",
+        "Enter The Wu-Tang (36 Chambers)",
+        "The Chronic"
+      ],
+      "correct": "Illmatic",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which year was the album \"Year of the Snitch\" by Death Grips released?",
+      "answers": [
+        "2013",
+        "2017",
+        "2011",
+        "2018"
+      ],
+      "correct": "2018",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "\"Some people call me the space cowboy\" is the first line from what song?",
+      "answers": [
+        "The Joker",
+        "Take The Money and Run",
+        "Fandango",
+        "Fly Like an Eagle"
+      ],
+      "correct": "The Joker",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Prior to going solo in 1982, Lionel Richie was a member of which Motown group?",
+      "answers": [
+        "The Miracles",
+        "The Temptations",
+        "The Supremes",
+        "The Commodores"
+      ],
+      "correct": "The Commodores",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the real name of Canadian electronic music producer deadmau5?",
+      "answers": [
+        "Thomas Wesley Pentz",
+        "Joel Zimmerman",
+        "Adam Richard Wiles",
+        "Sonny Moore"
+      ],
+      "correct": "Joel Zimmerman",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which artist released the 2012 single \"Harlem Shake\", which was used in numerous YouTube videos in 2013?",
+      "answers": [
+        "NGHTMRE",
+        "Flosstradamus",
+        "RL Grime",
+        "Baauer"
+      ],
+      "correct": "Baauer",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the lead singer of Arctic Monkeys?",
+      "answers": [
+        "Matt Helders",
+        "Alex Turner",
+        "Jamie Cook",
+        "Nick O'Malley"
+      ],
+      "correct": "Alex Turner",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which famous artist featured on Rowdy Rebel's 2015 song \"Computers\"?",
+      "answers": [
+        "Will.I.AM",
+        "Bobby Shmurda ",
+        "Lil Wayne",
+        "Kendrick Lamar"
+      ],
+      "correct": "Bobby Shmurda ",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What song on ScHoolboy Q's album Black Face LP featured Kanye West?",
+      "answers": [
+        "Big Body",
+        "Blank Face",
+        "THat Part",
+        "Neva CHange"
+      ],
+      "correct": "THat Part",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who had a 1969 top 5 hit with the song,  'A Boy Named Sue'?",
+      "answers": [
+        "Bob Dylan",
+        "Johnny Cash",
+        "Willie Nelson",
+        "Kris Kristofferson"
+      ],
+      "correct": "Johnny Cash",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which artist curated the official soundtrack for \"The Hunger Games: Mockingjay - Part 1\"?",
+      "answers": [
+        "Charli XCX",
+        "Lorde",
+        "Tove Lo",
+        "Kanye West"
+      ],
+      "correct": "Lorde",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year did Dire Straits's Song \"Money for Nothing\" release?",
+      "answers": [
+        "1980",
+        "1973",
+        "1991",
+        "1985"
+      ],
+      "correct": "1985",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was the 3rd album \"Notes from the Underground\" of the band \"Hollywood Undead\" released?",
+      "answers": [
+        "2014",
+        "2011",
+        "2009",
+        "2013"
+      ],
+      "correct": "2013",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is Daft Punk's debut single?",
+      "answers": [
+        "Around the World",
+        "Da Funk",
+        "The New Wave",
+        "Discovery"
+      ],
+      "correct": "The New Wave",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the last song on the first Panic! At the Disco album?",
+      "answers": [
+        "Build God, Then We'll Talk",
+        "I Write Sins Not Tragedies",
+        "Lying Is The Most Fun A Girl Can Have Without Taking Her Clothes Off",
+        "Nails for Breakfast, Tacks for Snacks"
+      ],
+      "correct": "Build God, Then We'll Talk",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Queen song was covered by Brittany Murphy in the 2006 film \"Happy Feet\"?",
+      "answers": [
+        "Under Pressure",
+        "Somebody to Love",
+        "Bohemian Rhapsody",
+        "Flash"
+      ],
+      "correct": "Somebody to Love",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which rapper had an album that went double platinum with no features?",
+      "answers": [
+        "J. Cole",
+        "Big Sean",
+        "Kendrick Lamar",
+        "Drake"
+      ],
+      "correct": "J. Cole",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first white band to play the Apollo Theater?",
+      "answers": [
+        "Elvis",
+        "The Beatles",
+        "Chuck Berry",
+        "Buddy Holly and The Crickets"
+      ],
+      "correct": "Buddy Holly and The Crickets",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which song in Drake's \"Views\" features Future?",
+      "answers": [
+        "Faithful",
+        "Too Good",
+        "Grammys",
+        "Pop Style"
+      ],
+      "correct": "Grammys",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who recorded the album called \"Down to the Moon\" in 1986?",
+      "answers": [
+        "Andreas Vollenweider",
+        "Enya",
+        "Jean-Michel Jarre",
+        "Bing Crosby"
+      ],
+      "correct": "Andreas Vollenweider",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of Finnish DJ Darude's hit single released in October 1999?",
+      "answers": [
+        "Sirocco",
+        "Sandstorm",
+        "Khamsin",
+        "Dust Devil"
+      ],
+      "correct": "Sandstorm",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is not a song on the album Graduation by Kanye West?",
+      "answers": [
+        "Big Brother",
+        "I Wonder",
+        "Waves",
+        "The Glory"
+      ],
+      "correct": "Waves",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT considered a woodwind instrument?",
+      "answers": [
+        "Oboe",
+        "Bassoon",
+        "Clarinet",
+        "Trombone"
+      ],
+      "correct": "Trombone",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which English guitarist has the nickname \"Slowhand\"?",
+      "answers": [
+        "Eric Clapton",
+        "Jeff Beck",
+        "Jimmy Page",
+        "Mark Knopfler"
+      ],
+      "correct": "Eric Clapton",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What rock group is named after a gym teacher who taught at the original band members' high school?",
+      "answers": [
+        "Jefferson Airplane",
+        "Lynyrd Skynyrd",
+        "Pink Floyd",
+        "The Byrds"
+      ],
+      "correct": "Lynyrd Skynyrd",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What genre of EDM is the Dutch DJ, musician, and remixer Armin van Buuren most well-known for?",
+      "answers": [
+        "Drum and Bass",
+        "House",
+        "Dubstep",
+        "Trance"
+      ],
+      "correct": "Trance",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which song on Daft Punk's \"Random Access Memories\" features Pharrell Williams?",
+      "answers": [
+        "Instant Crush",
+        "Doin' It Right",
+        "Get Lucky",
+        "The Game of Love"
+      ],
+      "correct": "Get Lucky",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Manchester nightclub was considered central to the 'Madchester' music scene in the late 80's?",
+      "answers": [
+        "The Warehouse Project",
+        "The Liar's Club",
+        "The Haçienda",
+        "LIV"
+      ],
+      "correct": "The Haçienda",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the lead singer of Green Day?",
+      "answers": [
+        "Billie Joe Armstrong",
+        "Tré Cool",
+        "Mike Dirnt",
+        "Sean Hughes"
+      ],
+      "correct": "Billie Joe Armstrong",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the lead singer of The Lumineers?",
+      "answers": [
+        "Jay Van Dyke",
+        "Wesley Schultz",
+        "Neyla Pekarek",
+        "Jeremiah Fraites"
+      ],
+      "correct": "Wesley Schultz",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Grand Theft Autumn/Where Is Your Boy is a song by which band?",
+      "answers": [
+        "Blink-182",
+        "Fall Out Boy",
+        "Paramore",
+        "Panic! At The Disco"
+      ],
+      "correct": "Fall Out Boy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these bands was a featuring artist in Compton rapper Kendrick Lamar's 2017 album, \"DAMN.\"?",
+      "answers": [
+        "Coldplay",
+        "Bon Jovi",
+        "U2",
+        "Radiohead"
+      ],
+      "correct": "U2",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who sung the opening theme song to the 1995 James Bond film 'Goldeneye'?",
+      "answers": [
+        "Madonna",
+        "Shirley Bassey",
+        "Tina Turner",
+        "Sheryl Crow"
+      ],
+      "correct": "Tina Turner",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What song by Tina Turner is the theme for Mad Max Beyond Thunderdome?",
+      "answers": [
+        "Let's Stay Together",
+        "I Don't Wanna Lose You",
+        "What's Love Got To Do With It",
+        "We Don't Need Another Hero"
+      ],
+      "correct": "We Don't Need Another Hero",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the lead singer of Bastille?",
+      "answers": [
+        "Dan Smith",
+        "Will Farquarson",
+        "Kyle Simmons",
+        "Chris Wood"
+      ],
+      "correct": "Dan Smith",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The song \"Twin Size Mattress\" was written by which band?",
+      "answers": [
+        "The Smith Street Band",
+        "The Front Bottoms",
+        "Twenty One Pilots",
+        "The Wonder Years"
+      ],
+      "correct": "The Front Bottoms",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "'Don't You Want Me?' was a number one hit in 1981 for which electropop band?",
+      "answers": [
+        "Pet Shop Boys",
+        "Depeche Mode",
+        "Eurythmics",
+        "Human League"
+      ],
+      "correct": "Human League",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The four strings on a violin are the G string, D string, A string, and...",
+      "answers": [
+        "C string",
+        "F string",
+        "E string",
+        "B string"
+      ],
+      "correct": "E string",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Ellie Goulding's earliest album was named?",
+      "answers": [
+        "Bright Lights",
+        "Halcyon Days",
+        "Halcyon",
+        "Lights"
+      ],
+      "correct": "Lights",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the hip hop group Kanye West was a member of in the late 90s?",
+      "answers": [
+        "The Kickstarters",
+        "The Jumpers",
+        "The Go-Getters",
+        "The Beat-Busters"
+      ],
+      "correct": "The Go-Getters",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Kendrick Lamar's 2012 album, \"Good Kid, M.A.A.D City\", the album's story takes place in which city?",
+      "answers": [
+        "New York",
+        "Detroit",
+        "Compton",
+        "Baltimore"
+      ],
+      "correct": "Compton",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the lead singer of the Smashing Pumpkins?",
+      "answers": [
+        "Brett Scallions",
+        "Billy Corgan",
+        "Chino Moreno",
+        "Eddie Vedder"
+      ],
+      "correct": "Billy Corgan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the frontman of Muse?",
+      "answers": [
+        "Dominic Howard",
+        "Matt Bellamy",
+        "Jonny Greenwood",
+        "Thom Yorke"
+      ],
+      "correct": "Matt Bellamy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of Pink Floyd's first studio album?",
+      "answers": [
+        "The Piper at the Gates of Dawn",
+        "Atom Heart Mother",
+        "Ummagumma",
+        "More"
+      ],
+      "correct": "The Piper at the Gates of Dawn",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the guitarist in the band \"The Doors\"?",
+      "answers": [
+        "Eric Clapton",
+        "Robby Krieger",
+        "Jimi Hendrix",
+        "John Densmore"
+      ],
+      "correct": "Robby Krieger",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which album by American rapper Kanye West contained songs such as \"Love Lockdown\", \"Paranoid\" and \"Heartless\"?",
+      "answers": [
+        "Late Registration",
+        "Graduation",
+        "808s & Heartbreak",
+        "The Life of Pablo"
+      ],
+      "correct": "808s & Heartbreak",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is not a wind instrument?",
+      "answers": [
+        "Viola",
+        "Trombone",
+        "Duduk",
+        "Oboe"
+      ],
+      "correct": "Viola",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When did Radiohead release their album \"OK Computer\"?",
+      "answers": [
+        "1993",
+        "1997",
+        "2000",
+        "1995"
+      ],
+      "correct": "1997",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What album did The Lumineers release in 2016?",
+      "answers": [
+        "Cleopatra",
+        "Tracks From The Attic",
+        "The Lumineers",
+        "Winter"
+      ],
+      "correct": "Cleopatra",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the second studio album released by American rapper Post Malone in 2018?",
+      "answers": [
+        "Better Now",
+        "Rockstar",
+        "Beerbongs & Bentleys",
+        "Takin' Shots"
+      ],
+      "correct": "Beerbongs & Bentleys",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Where does the Mac part of the name Fleetwood Mac come from?",
+      "answers": [
+        "John McVie",
+        "Christine McVie",
+        "Mac McAnally",
+        "David Tennant"
+      ],
+      "correct": "John McVie",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the official name of Prince's backing band?",
+      "answers": [
+        "The Paupers",
+        "The Revolution",
+        "The Wailers",
+        "The Heartbreakers"
+      ],
+      "correct": "The Revolution",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Saul Hudson (Slash) of the band Guns N' Roses is known for playing what type of guitar?",
+      "answers": [
+        "Fender Stratocaster",
+        "Gretsch Falcon",
+        "Les Paul Standard",
+        "LsL Mongrel"
+      ],
+      "correct": "Les Paul Standard",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following bands is Tom DeLonge not a part of?",
+      "answers": [
+        "+44",
+        "Angels & Airwaves",
+        "Box Car Racer",
+        "Blink-182"
+      ],
+      "correct": "+44",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was \"Kung Fu Fighting\" in 1974?",
+      "answers": [
+        "Kool & the Gang",
+        "Carl Douglas",
+        "Heatwave",
+        "The Bee Gees"
+      ],
+      "correct": "Carl Douglas",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which city is the American singer \"Pitbull\" from?",
+      "answers": [
+        "Kodiak",
+        "St. Louis",
+        "Boston",
+        "Miami"
+      ],
+      "correct": "Miami",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who released the 1991 album \"Out of Time\"?",
+      "answers": [
+        "Coldplay",
+        "U2",
+        "R.E.M.",
+        "The Rolling Stones"
+      ],
+      "correct": "R.E.M.",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the lead singer of Foo Fighters?",
+      "answers": [
+        "Little Red Riding Hood",
+        "James Hetfield",
+        "Dave Grohl",
+        "Dave Mustaine"
+      ],
+      "correct": "Dave Grohl",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Irish musician Hozier released a music track in 2013 titled, \"Take Me to ______\"",
+      "answers": [
+        "Synagogue",
+        "Church",
+        "Mosque",
+        "Temple"
+      ],
+      "correct": "Church",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Of which 90s boy band was Justin Timberlake a member?",
+      "answers": [
+        "Boyzone",
+        "*NSYNC",
+        "Backstreet Boys",
+        "Westlife"
+      ],
+      "correct": "*NSYNC",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many strings are there on a cello?",
+      "answers": [
+        "5",
+        "6",
+        "8",
+        "4"
+      ],
+      "correct": "4",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the original drummer for The Beatles?",
+      "answers": [
+        "Ringo Starr",
+        "Stuart Sutcliffe",
+        "Tommy Moore",
+        "Pete Best"
+      ],
+      "correct": "Tommy Moore",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which chain restaurant increased sales after it was mentioned in the 2016 Beyoncé song: \"Formation\"?",
+      "answers": [
+        "Red Lobster",
+        "TGI Fridays",
+        "Applebee's",
+        "Outback Steakhouse"
+      ],
+      "correct": "Red Lobster",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Pearl Jam was originally named after which sports figure?",
+      "answers": [
+        "Oil Can Boyd",
+        "Danger Fourpence",
+        "Mookie Blaylock",
+        "Blue Moon Odom"
+      ],
+      "correct": "Mookie Blaylock",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT a name of an album released by American rapper Pitbull?",
+      "answers": [
+        "Armando",
+        "Dale",
+        "Welcome to Miami",
+        "Global Warming"
+      ],
+      "correct": "Welcome to Miami",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The 2023 Beatles song \"Now and Then\" originated from an unfinished demo recorded by which Beatle?",
+      "answers": [
+        "Ringo Starr",
+        "John Lennon",
+        "Paul McCartney",
+        "George Harrison"
+      ],
+      "correct": "John Lennon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these songs was NOT released in the 90s?",
+      "answers": [
+        "\"Vogue\" by Madonna",
+        "\"I Want It All\" by Queen",
+        "\"King of Wishful Thinking\" by Go West",
+        "\"Can't Stop This Thing We Started\" by Bryan Adams"
+      ],
+      "correct": "\"I Want It All\" by Queen",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following songs did Elton John perform following Princess Diane's passing?",
+      "answers": [
+        "Your Song",
+        "I Guess That's Why They Call It The Blues",
+        "Candles in the Wind",
+        "Island Girl"
+      ],
+      "correct": "Candles in the Wind",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is the name of an American psychedelic rock band formed in 2002 by Benjamin Goldwasser and Andrew VanWyngarden?",
+      "answers": [
+        "SBTRKT",
+        "STRFKR",
+        "MGMT",
+        "MSTRKRFT"
+      ],
+      "correct": "MGMT",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the Pink Floyd song \"Shine On You Crazy Diamond\" written about?",
+      "answers": [
+        "Floyd",
+        "David Gilmour",
+        "Syd Barrett",
+        "John Lennon"
+      ],
+      "correct": "Syd Barrett",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which song previously recorded by Elvis Presley was covered by UB40 with a reggae beat?",
+      "answers": [
+        "Wooden Heart",
+        "Jailhouse Rock",
+        "Can't Help Falling in Love",
+        "In the Ghetto"
+      ],
+      "correct": "Can't Help Falling in Love",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Doctor Jones\", \"Turn Back Time\" and \"Barbie Girl\" were UK number ones for which Eurodance group?",
+      "answers": [
+        "Aqua",
+        "Sash!",
+        "Eiffel 65",
+        "Vengaboys"
+      ],
+      "correct": "Aqua",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "According to the RIAA: Which artist has sold the most albums by the million?",
+      "answers": [
+        "Elvis Presley",
+        "Michael Jackson",
+        "Pink Floyd",
+        "The Beatles"
+      ],
+      "correct": "The Beatles",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the lead singer of the British pop rock band Coldplay?",
+      "answers": [
+        "Guy Berryman",
+        "Chris Martin",
+        "Jonny Buckland",
+        "Will Champion"
+      ],
+      "correct": "Chris Martin",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "May 16th of every year is known as __________ Day, named after a punk band prominent in the 1990s.",
+      "answers": [
+        "Lagwagon",
+        "Goldfinger",
+        "Less Than Jake",
+        "Lit"
+      ],
+      "correct": "Lagwagon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was walking like an Egyptian in 1981?",
+      "answers": [
+        "R.E.M.",
+        "The Bangles",
+        "The Ocean Blue",
+        "The Connells"
+      ],
+      "correct": "The Bangles",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the real name of rapper, The Notorious B.I.G?",
+      "answers": [
+        "Eric Lynn Wright",
+        "Calvin Cordozar Broadus Jr.",
+        "O'Shea Jackson",
+        "Christopher Wallace"
+      ],
+      "correct": "Christopher Wallace",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of these Rammstein songs has two official music videos?",
+      "answers": [
+        "Du Riechst So Gut",
+        "Mein Teil",
+        "Du Hast",
+        "Benzin"
+      ],
+      "correct": "Du Riechst So Gut",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the first Studio Album to be released on the Internet with a \"Pay-What-You-Want\" price?",
+      "answers": [
+        "Skrillex and Diplo Present Jack Ü",
+        "The Help Album",
+        "In Rainbows",
+        "Blackstar"
+      ],
+      "correct": "In Rainbows",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"All the Boys\" by Panic! At the Disco was released as a bonus track on what album?",
+      "answers": [
+        "Vices & Virtues",
+        "Death Of A Bachelor",
+        "Too Weird To Live, Too Rare To Die!",
+        "A Fever You Can't Sweat Out"
+      ],
+      "correct": "Too Weird To Live, Too Rare To Die!",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the bassist of the British rock band Queen?",
+      "answers": [
+        "John Deacon",
+        "John Major",
+        "John Mayer",
+        "John Barrowman"
+      ],
+      "correct": "John Deacon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What album is the song 'New Slang' by The Shins found on?",
+      "answers": [
+        "Oh, Inverted World",
+        "Port Of Morrow",
+        "Chutes Too Narrow",
+        "Wincing The Night Away"
+      ],
+      "correct": "Oh, Inverted World",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "'I'm never gonna dance again, guilty feet have got no rhythm' were lyrics from which Wham! hit single?",
+      "answers": [
+        "Wake Me Up Before You Go-Go",
+        "Everything She Wants",
+        "Careless Whisper",
+        "Last Christmas"
+      ],
+      "correct": "Careless Whisper",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Swedish DJ Tim Bergling, who produced songs such as \"Levels\" and \"Wake Me Up\", is better known under what alias?",
+      "answers": [
+        "Avicii",
+        "Alesso",
+        "deadmau5",
+        "Skrillex"
+      ],
+      "correct": "Avicii",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The \"British Invasion\" was a cultural phenomenon in music where British boy bands became popular in the USA in what decade?",
+      "answers": [
+        "40's",
+        "60's",
+        "50's",
+        "30's"
+      ],
+      "correct": "60's",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Daft Punk album is the song \"Harder, Better, Faster, Stronger\" from?",
+      "answers": [
+        "Random Access Memories",
+        "Discovery",
+        "Homework",
+        "Human After All"
+      ],
+      "correct": "Discovery",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the name of singer Frank Ocean's second studio album, which was released on August 20, 2016?",
+      "answers": [
+        "Brunette",
+        "Burgundy",
+        "Black",
+        "Blonde"
+      ],
+      "correct": "Blonde",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which one of these artists appears in the album Deltron 3030?",
+      "answers": [
+        "CeeLo Green",
+        "Danger Mouse",
+        "Dan the Automater",
+        "Lamarr Kendrick"
+      ],
+      "correct": "Dan the Automater",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The 2010 song \"Eenie Meenie\" was a collaboration between which two popular artists?",
+      "answers": [
+        "Usher & Pitbull",
+        "Sean Kingston & Justin Bieber",
+        "Eminem & Rihanna",
+        "Lady Gaga & Beyoncé"
+      ],
+      "correct": "Sean Kingston & Justin Bieber",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these songs did Jimi Hendrix cover?",
+      "answers": [
+        "Sgt. Pepper's Lonely Hearts Club Band",
+        "House of the Rising Sun",
+        "All Along the Watchtower",
+        "All of these songs"
+      ],
+      "correct": "All of these songs",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Lift Your Spirit\" is an album by which artist?",
+      "answers": [
+        "Stevie Wonder",
+        "Aloe Blacc",
+        "Lena Meyer-Landrut",
+        "Taylor Swift"
+      ],
+      "correct": "Aloe Blacc",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Twitch streamer is the vocalist for Red Vox?",
+      "answers": [
+        "LIRIK",
+        "Sodapoppin",
+        "Vinesauce",
+        "The8BitDrummer"
+      ],
+      "correct": "Vinesauce",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What M83 was featured in Grand Theft Auto V's radio?",
+      "answers": [
+        "Midnight City",
+        "Outro",
+        "Wait",
+        "Reunion"
+      ],
+      "correct": "Midnight City",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The band Muse released their first album, Showbiz, in what year?",
+      "answers": [
+        "1998",
+        "1999",
+        "2000",
+        "2001"
+      ],
+      "correct": "1999",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Beatle led the way across the zebra crossing on the Abbey Road album cover?",
+      "answers": [
+        "John",
+        "Paul",
+        "George",
+        "Ringo"
+      ],
+      "correct": "John",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which member of the Foo Fighters was previously the drummer for Nirvana?",
+      "answers": [
+        "Taylor Hawkins",
+        "Dave Grohl",
+        "Chris Shiflett",
+        "Nate Mendel"
+      ],
+      "correct": "Dave Grohl",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year was Taylor Swift born?",
+      "answers": [
+        "1990",
+        "1987",
+        "1989",
+        "1988"
+      ],
+      "correct": "1989",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first Jazz Musician to win the Pulitzer Prize for Music",
+      "answers": [
+        "Wynton Marsalis",
+        "Herbie Hancock",
+        "Michael Brecker",
+        "Joe Henderson"
+      ],
+      "correct": "Wynton Marsalis",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was featured in the song \"Words\" by Feint? ",
+      "answers": [
+        "Laura Brehm",
+        "Veela",
+        "Danyka Nadeau",
+        "Anna Yvette "
+      ],
+      "correct": "Laura Brehm",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of French electronic music producer Madeon's 2015 debut studio album?",
+      "answers": [
+        "Pop Culture",
+        "Icarus",
+        "The City",
+        "Adventure"
+      ],
+      "correct": "Adventure",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the rock band that Nobuo Uematsu formed that played songs from various Final Fantasy games?",
+      "answers": [
+        "The Rock Summoners",
+        "The Black Mages",
+        "The Espers",
+        "The Final Fantasies"
+      ],
+      "correct": "The Black Mages",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is a pioneer of \"Minimal Music\" in 1960s?",
+      "answers": [
+        "Sigur Rós",
+        "Steve Reich",
+        "Brian Eno",
+        "Wolfgang Amadeus Mozart"
+      ],
+      "correct": "Steve Reich",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "With his distinctive red hair, which Italian composer, born in 1678, was known as the 'Red Priest'?",
+      "answers": [
+        "Monteverdi",
+        "Vivaldi",
+        "Puccini",
+        "Verdi"
+      ],
+      "correct": "Vivaldi",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of these Pink Floyd albums were also a movie?",
+      "answers": [
+        "The Dark Side of the Moon",
+        "The Wall",
+        "Animals",
+        "Wish You Were Here"
+      ],
+      "correct": "The Wall",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the relationship between the band members of American rock band King of Leon?",
+      "answers": [
+        "Brothers & cousins",
+        "Former classmates",
+        "Fraternity house members",
+        "Childhood friends"
+      ],
+      "correct": "Brothers & cousins",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which artist or group did John Lennon consider \"son(s) of the Beatles\"?",
+      "answers": [
+        "The Who",
+        "Pink Floyd",
+        "Jeff Lynne's Electric Light Orchestra",
+        "The Rolling Stones"
+      ],
+      "correct": "Jeff Lynne's Electric Light Orchestra",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the song by Beyoncé and Alejandro Fernández released in 2007?",
+      "answers": [
+        "Amor Gitano",
+        "La ultima vez",
+        "Hasta Dondes Estes",
+        "Rocket"
+      ],
+      "correct": "Amor Gitano",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Madonna's song \"Hung Up\" includes a piece from which popular 70s song?",
+      "answers": [
+        "Staying Alive",
+        "Gimmie! Gimmie! Gimme! (A Man After Midnight)",
+        "The Chain",
+        "Night Fever"
+      ],
+      "correct": "Gimmie! Gimmie! Gimme! (A Man After Midnight)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The 'In the Flesh' tour was used in support of what Pink Floyd album?",
+      "answers": [
+        "The Wall",
+        "The Final Cut",
+        "Animals",
+        "Wish You Were Here"
+      ],
+      "correct": "Animals",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the album released in 2014 by American band Maroon 5?",
+      "answers": [
+        "IV",
+        "V",
+        "X",
+        "III"
+      ],
+      "correct": "V",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which band is the longest active band in the world with no breaks or line-up changes?",
+      "answers": [
+        "Radiohead",
+        "U2",
+        "Rolling Stones",
+        "Rush"
+      ],
+      "correct": "U2",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what year was Avril Lavigne’s first studio album, “Let Go”, released?",
+      "answers": [
+        "2004",
+        "2001",
+        "2005",
+        "2002"
+      ],
+      "correct": "2002",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was Bon Iver's debut album released in 2007?",
+      "answers": [
+        "22, A Million",
+        "Blood Bank EP",
+        "For Emma, Forever Ago",
+        "Bon Iver, Bon Iver"
+      ],
+      "correct": "For Emma, Forever Ago",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The heavy metal band Black Sabbath hail from which English city?",
+      "answers": [
+        "London",
+        "Manchester",
+        "Birmingham",
+        "Newcastle-Upon-Tyne"
+      ],
+      "correct": "Birmingham",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what year did US band Weezer release Weezer (The White Album)?",
+      "answers": [
+        "2001",
+        "2016",
+        "2019",
+        "2008"
+      ],
+      "correct": "2016",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In what year was the smash hit song \"Scatman's World\" released?",
+      "answers": [
+        "1994",
+        "1996",
+        "1993",
+        "1995"
+      ],
+      "correct": "1995",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country does the power metal band \"Sabaton\" originate from?",
+      "answers": [
+        "Germany",
+        "Sweden",
+        "United States",
+        "Finland"
+      ],
+      "correct": "Sweden",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these black metal acts was a solo project?",
+      "answers": [
+        "Darkthrone",
+        "Dissection",
+        "Mayhem",
+        "Burzum"
+      ],
+      "correct": "Burzum",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which popular jazz standard begins with the line \"Someday, when I'm awfully low\"?",
+      "answers": [
+        "All the Things You Are",
+        "Autumn Leaves",
+        "The Way You Look Tonight",
+        "Dream a Little Dream of Me"
+      ],
+      "correct": "The Way You Look Tonight",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In 2015, David Hasselhof released a single called...",
+      "answers": [
+        "Real Warrior",
+        "True Fighter",
+        "True Survivor",
+        "Real Kung-Fury"
+      ],
+      "correct": "True Survivor",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What album did Bon Iver release in 2016?",
+      "answers": [
+        "Bon Iver, Bon Iver",
+        "For Emma, Forever Ago",
+        "22, A Million",
+        "Blood Bank EP"
+      ],
+      "correct": "22, A Million",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What collaborative album was released by Kanye West and Jay-Z in 2011?",
+      "answers": [
+        "Unfinished Business",
+        "Watch the Throne",
+        "Distant Relatives",
+        "What a Time to be Alive"
+      ],
+      "correct": "Watch the Throne",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these songs is NOT in The Beatles' album \"Sgt. Pepper's Lonely Hearts Club Band\"?",
+      "answers": [
+        "Fixing a Hole",
+        "Getting Better",
+        "Strawberry Fields Forever",
+        "Lucy in the Sky with Diamonds"
+      ],
+      "correct": "Strawberry Fields Forever",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these songs is not on the \"untitled\" album by Led Zeppelin?",
+      "answers": [
+        "Stairway to Heaven",
+        "Celebration Day",
+        "Rock and Roll",
+        "Black Dog"
+      ],
+      "correct": "Celebration Day",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who sang backup vocals on Rockwell's hit 1984 single 'Somebody's Watching Me'?",
+      "answers": [
+        "Elton John",
+        "Prince",
+        "Michael Jackson",
+        "Paul McCartney"
+      ],
+      "correct": "Michael Jackson",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The song \"Feel Good Inc.\" by British band Gorillaz features which hip hop group?",
+      "answers": [
+        "Cypress Hill",
+        "Public Enemy",
+        "OutKast",
+        "De La Soul"
+      ],
+      "correct": "De La Soul",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Panic! At the Disco's sixth album \"Pray For The Wicked\" was released on which date?",
+      "answers": [
+        "February 21, 2018",
+        "March 13, 2018",
+        "June 22, 2018",
+        "May 9, 2018"
+      ],
+      "correct": "June 22, 2018",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Moby, an American DJ, singer, and musician, achieved worldwide success for the 1999 release of which of the following albums?",
+      "answers": [
+        "Moby",
+        "Everything Is Wrong",
+        "18",
+        "Play"
+      ],
+      "correct": "Play",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who had hits in the 70s with the songs \"Lonely Boy\" and \"Never Let Her Slip Away\"?",
+      "answers": [
+        "Leo Sayer",
+        "Barry White ",
+        "Elton John",
+        "Andrew Gold"
+      ],
+      "correct": "Andrew Gold",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who had a 1973 hit with the song 'Hocus Pocus'?",
+      "answers": [
+        "Rush",
+        "AC/DC",
+        "Focus",
+        "Pilot"
+      ],
+      "correct": "Focus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the metal band Slipknot, there are 9 members, which member labelled themselves number 6? ",
+      "answers": [
+        "Mick Thomson",
+        "Shawn Crahan (Clown)",
+        "Cory Taylor",
+        "Sid Wilson"
+      ],
+      "correct": "Shawn Crahan (Clown)",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Whose albums included \"Back in Black\" and \"Ballbreaker\"?",
+      "answers": [
+        "Metallica",
+        "Black Sabbath",
+        "Iron Maiden",
+        "AC/DC"
+      ],
+      "correct": "AC/DC",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year was Weezer's album \"Pinkerton\" released? ",
+      "answers": [
+        "1994",
+        "1990",
+        "2001",
+        "1996"
+      ],
+      "correct": "1996",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which music artist made the songs \"Heart\", \"It's a Sin\", and \"West End Girls\"?",
+      "answers": [
+        "Pet Shop Boys",
+        "The Human League",
+        "Ultravox",
+        "New Order"
+      ],
+      "correct": "Pet Shop Boys",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Ringo Starr of The Beatles mainly played what instrument?",
+      "answers": [
+        "Bass",
+        "Drums",
+        "Guitar",
+        "Piano"
+      ],
+      "correct": "Drums",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Pete Townshend collaborated with which famous guitarist for an event at Brixton Academy in 1985?",
+      "answers": [
+        "Jimmy Page",
+        "Mark Knopfler",
+        "David Gilmour",
+        "Eric Clapton"
+      ],
+      "correct": "David Gilmour",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The co-creator of Gorillaz, Damon Albarn, is also the lead singer of what band?",
+      "answers": [
+        "Radiohead",
+        "Blur",
+        "Oasis",
+        "Queens of the Stone Age"
+      ],
+      "correct": "Blur",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the 1989 Drum Corps International championships?",
+      "answers": [
+        "Santa Clara Vanguard",
+        "The Bluecoats",
+        "The Academy",
+        "Blue Devils"
+      ],
+      "correct": "Santa Clara Vanguard",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In which year did \"Caravan Palace\" release their first album?",
+      "answers": [
+        "2015",
+        "2004",
+        "2000",
+        "2008"
+      ],
+      "correct": "2008",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the lead singer of Pearl Jam?",
+      "answers": [
+        "Ozzy Osbourne",
+        "Stone Gossard",
+        "Eddie Vedder",
+        "Kurt Cobain"
+      ],
+      "correct": "Eddie Vedder",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was Radiohead's first album?",
+      "answers": [
+        "Kid A",
+        "The Bends",
+        "A Moon Shaped Pool",
+        "Pablo Honey"
+      ],
+      "correct": "Pablo Honey",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is Brian May's guitar called?",
+      "answers": [
+        "Green Special",
+        "Yellow Special",
+        "Red Special",
+        "Blue Special"
+      ],
+      "correct": "Red Special",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these artists has Lil A collaborated with?",
+      "answers": [
+        "Lil Pump",
+        "6ix9ine",
+        "Boonk Gang",
+        "Lil Fortnite"
+      ],
+      "correct": "Lil Fortnite",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which one of the following musical instruments is NOT a part of the Woodwind section?",
+      "answers": [
+        "Oboe",
+        "Alto Saxophone",
+        "Clarinet",
+        "Trumpet"
+      ],
+      "correct": "Trumpet",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Cryoshell, known for \"Creeping in My Soul\" did the advertising music for what Lego Theme?",
+      "answers": [
+        "Ben 10 Alien Force",
+        "Hero Factory",
+        "Star Wars",
+        "Bionicle"
+      ],
+      "correct": "Bionicle",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these artists do NOT originate from France?",
+      "answers": [
+        "The Chemical Brothers",
+        "Justice",
+        "Air",
+        "Daft Punk"
+      ],
+      "correct": "The Chemical Brothers",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who recorded the 1975 album 'Captain Fantastic and the Brown Dirt Cowboy'?",
+      "answers": [
+        "John Denver",
+        "Elton John",
+        "Joe Cocker",
+        "Billy Joel"
+      ],
+      "correct": "Elton John",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the music artists did NOT perform in the Live Aid concert in Wembley Stadium, London in 1985?",
+      "answers": [
+        "David Bowie",
+        "Queen",
+        "The Rolling Stones",
+        "Elton John"
+      ],
+      "correct": "The Rolling Stones",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was David Bowie's real surname?",
+      "answers": [
+        "Carter",
+        "Edwards",
+        "Jones",
+        "Johnson"
+      ],
+      "correct": "Jones",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"The Singing Cowboy\" Gene Autry is credited with the first recording for all but which classic Christmas jingle?",
+      "answers": [
+        "Here Comes Santa Claus",
+        "Frosty the Snowman",
+        "White Christmas",
+        "Rudolph the Red-Nosed Reindeer"
+      ],
+      "correct": "White Christmas",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the artist of the recent new album the Uncanny Valley?",
+      "answers": [
+        "Dan Terminus ",
+        "Perturbator",
+        "GOST",
+        "Carpenter Brut"
+      ],
+      "correct": "Perturbator",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "A piccolo is a smaller version of what instrument?",
+      "answers": [
+        "Violin",
+        "Harp",
+        "Trumpet",
+        "Flute"
+      ],
+      "correct": "Flute",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT a song on The Beatles' 1968 self titled album, also known as the White album?",
+      "answers": [
+        "Why Don't We Do It in the Road?",
+        "Everybody's Got Something to Hide Except Me and My Monkey",
+        "Being For The Benefit Of Mr. Kite!",
+        "The Continuing Story of Bungalow Bill"
+      ],
+      "correct": "Being For The Benefit Of Mr. Kite!",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is the name of a song by Tears for Fears?",
+      "answers": [
+        "Shout",
+        "Yell",
+        "Scream",
+        "Shriek"
+      ],
+      "correct": "Shout",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What country did Shirley Bassey originate from?",
+      "answers": [
+        "America",
+        "England",
+        "Canada",
+        "Wales"
+      ],
+      "correct": "Wales",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is not an Ed Sheeran album?",
+      "answers": [
+        "X",
+        "+",
+        "÷",
+        "-"
+      ],
+      "correct": "-",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was Daft Punk's first studio album?",
+      "answers": [
+        "Homework",
+        "Discovery",
+        "Random Access Memories",
+        "Human After All"
+      ],
+      "correct": "Homework",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these are NOT a Men at Work song?",
+      "answers": [
+        "Basket Case",
+        "Dr. Heckyll and Mr. Jive",
+        "Who Can It Be Now?",
+        "Be Good Johnny"
+      ],
+      "correct": "Basket Case",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Pamina and Papageno are characters in what Mozart opera?",
+      "answers": [
+        "The Goose of Cairo",
+        "The Magic Flute",
+        "The Marriage of Figaro",
+        "The Impresario"
+      ],
+      "correct": "The Magic Flute",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who sings the rap song \"Secret Wars Part 1\"?",
+      "answers": [
+        "MC Frontalot",
+        "The Last Emperor",
+        "Busdriver",
+        "Masta Killa"
+      ],
+      "correct": "The Last Emperor",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What date is referenced in the 1971 song \"September\" by Earth, Wind & Fire?",
+      "answers": [
+        "24th of September",
+        "21st of September",
+        "26th of September",
+        "23rd of September"
+      ],
+      "correct": "21st of September",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was The Velvet Underground's first album called?",
+      "answers": [
+        "Loaded",
+        "White Light / White Heat",
+        "The Velvet Underground",
+        "The Velvet Underground & Nico"
+      ],
+      "correct": "The Velvet Underground & Nico",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which band had hits in 1975 with the songs, 'One Of These Nights' & 'Lyin Eyes'?",
+      "answers": [
+        "The Doobie Brothers",
+        "The Eagles",
+        "Fools Gold",
+        "Fleetwood Mac"
+      ],
+      "correct": "The Eagles",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following songs was not originally released by Sir Elton John? ",
+      "answers": [
+        "Crocodile Rock",
+        "Candle in the Wind",
+        "I Don't Wanna Go On With You Like That",
+        "You'll Be In My Heart"
+      ],
+      "correct": "You'll Be In My Heart",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year was Red Hot Chill Pepper's album \"Californication\" released?",
+      "answers": [
+        "1992",
+        "1997",
+        "1999",
+        "2000"
+      ],
+      "correct": "1999",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What kind of instrument is a \"Mandolin\"?",
+      "answers": [
+        "String",
+        "Percussion",
+        "Brass",
+        "Woodwind"
+      ],
+      "correct": "String",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The tuba is a part of which musical family?",
+      "answers": [
+        "Percussion",
+        "Brass",
+        "Strings",
+        "Woodwind"
+      ],
+      "correct": "Brass",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Coldplay album won the Grammy for Best Rock Album in the 2009 Grammy Awards?",
+      "answers": [
+        "Viva La Vida Or Death And All His Friends",
+        "A Rush Of Blood To The Head",
+        "Mylo Xyloto",
+        "X&Y"
+      ],
+      "correct": "Viva La Vida Or Death And All His Friends",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the first music video to be broadcast on MTV?",
+      "answers": [
+        "Hungry Like the Wolf",
+        "Walk This Way",
+        "Take On Me",
+        "Video Killed the Radio Star"
+      ],
+      "correct": "Video Killed the Radio Star",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Korean girl group TWICE is under which Entertainment Label?",
+      "answers": [
+        "YG",
+        "MBK",
+        "JYP",
+        "Stone Music"
+      ],
+      "correct": "JYP",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which group performs the song \"Crash into Me\"?",
+      "answers": [
+        "Destiny's Child",
+        "The Grateful Dead",
+        "Phish",
+        "Dave Matthews Band"
+      ],
+      "correct": "Dave Matthews Band",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which year was the album \"Floral Shoppe\" by Macintosh Plus released?",
+      "answers": [
+        "2012",
+        "2013",
+        "2011",
+        "2014"
+      ],
+      "correct": "2011",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"Grande Valse\" is a phrase from the song \"Gran Vals\". What is that song segment known as?",
+      "answers": [
+        "Droid Ringtone",
+        "Nokia Tune",
+        "Microsoft Ringtone",
+        "Hello Moto [Motorola Ringtone]"
+      ],
+      "correct": "Nokia Tune",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the real name of American rapper Eminem, also known as Slim Shady?",
+      "answers": [
+        "Calvin Broadus",
+        "Marshall Mathers",
+        "Shawn Carter",
+        "Nasir Jones"
+      ],
+      "correct": "Marshall Mathers",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "According to their 1974 hit, what were Brownsville Station doing \"In The Boys' Room\"?",
+      "answers": [
+        "Hangin'",
+        "Smokin'",
+        "Lovin'",
+        "Peein'"
+      ],
+      "correct": "Smokin'",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is not a member of the virtual band Gorillaz?",
+      "answers": [
+        "Noodle",
+        "Russel Hobbs",
+        "Murdoc Niccals",
+        "Phi Cypher"
+      ],
+      "correct": "Phi Cypher",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of Metallica's debut album, released in 1983?",
+      "answers": [
+        "Kill 'Em All",
+        "Master of Puppets",
+        "...And Justice for All",
+        "Countdown to Extinction"
+      ],
+      "correct": "Kill 'Em All",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which artist released his third and final studio album 'Electric Ladyland' before his death in 1970?",
+      "answers": [
+        "Prince",
+        "Captain Sensible",
+        "Eric Clapton",
+        "Jimi Hendrix"
+      ],
+      "correct": "Jimi Hendrix",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which term best describes the connection of two sections of a musical piece through a transitional passage?",
+      "answers": [
+        "Coda",
+        "Capo",
+        "Bridge",
+        "Binary Form"
+      ],
+      "correct": "Bridge",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the first track on the Dave Matthews Band album \"Before These Crowded Streets\"?",
+      "answers": [
+        "Pantala Naga Pampa",
+        "Rapunzel",
+        "Don't Drink The Water",
+        "Stay (Wasting Time)"
+      ],
+      "correct": "Pantala Naga Pampa",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the musical artist who released the hit song, \"Love Song,\" in 2007?",
+      "answers": [
+        "Sarah Silverman",
+        "Sara Bareilles",
+        "Katy Perry",
+        "Taylor Swift"
+      ],
+      "correct": "Sara Bareilles",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Where was Nicki Minaj born?",
+      "answers": [
+        "Haiti",
+        "Trinidad and Tobago",
+        "Saint Lucia",
+        "Grenada"
+      ],
+      "correct": "Trinidad and Tobago",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which one of these songs did the group \"Men At Work\" NOT make?",
+      "answers": [
+        "Who Can It Be Now?",
+        "It's a Mistake",
+        "Safety Dance",
+        "Down Under"
+      ],
+      "correct": "Safety Dance",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following music bands is not from Finland?",
+      "answers": [
+        "Apocalyptica",
+        "Sabaton",
+        "Waltari",
+        "Lordi"
+      ],
+      "correct": "Sabaton",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When was the Prince album \"Purple Rain\" released?",
+      "answers": [
+        "1983",
+        "1984",
+        "1979",
+        "1981"
+      ],
+      "correct": "1984",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which band released songs suchs as \"Rio\", \"Girls on Film\", and \"The Reflex\"?",
+      "answers": [
+        "Duran Duran",
+        "The Cure",
+        "Depeche Mode",
+        "New Order"
+      ],
+      "correct": "Duran Duran",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these songs by artist Eminem contain the lyric \"Nice to meet you. Hi, my name is... I forgot my name!\"?",
+      "answers": [
+        "Rain Man",
+        "Without Me",
+        "Kim",
+        "Square Dance"
+      ],
+      "correct": "Rain Man",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The \"K\" in \"K-Pop\" stands for which word?",
+      "answers": [
+        "Kazakhstan",
+        "Kenyan",
+        "Korean",
+        "Kuwaiti"
+      ],
+      "correct": "Korean",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the primary lyricist for Canadian progressive rock band Rush?",
+      "answers": [
+        "Geddy Lee",
+        "John Rutsey",
+        "Neil Peart",
+        "Alex Lifeson"
+      ],
+      "correct": "Neil Peart",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the oldest member of The Beatles?",
+      "answers": [
+        "Paul McCartney",
+        "John Lennon",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "correct": "Ringo Starr",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was Britney Spears' debut single?",
+      "answers": [
+        "Toxic",
+        "...Baby One More Time",
+        "Oops!... I Did It Again",
+        "(You Drive Me) Crazy"
+      ],
+      "correct": "...Baby One More Time",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The song \"Old Town Road\" by American rapper Lil Nas X samples the song \"34 Ghosts IV\" by which band?",
+      "answers": [
+        "Animal Collective",
+        "Nine Inch Nails",
+        "Iron Maiden",
+        "Death Grips"
+      ],
+      "correct": "Nine Inch Nails",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what film was the Michael Jackson song \"Will You Be There\" featured?",
+      "answers": [
+        "Free Willy",
+        "Sleepless in Seattle",
+        "Bad Boys",
+        "Men in Black"
+      ],
+      "correct": "Free Willy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the  Rossini opera, what was the name of 'The Barber of Seville'?",
+      "answers": [
+        "Figaro",
+        "Dave",
+        "Angelo",
+        "Fernando"
+      ],
+      "correct": "Figaro",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Ozzy Osbourne was the lead singer for what metal band?",
+      "answers": [
+        "Iron Maiden",
+        "AC/DC",
+        "Judas Priest",
+        "Black Sabbath"
+      ],
+      "correct": "Black Sabbath",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is NOT a song featured on Green Day's 21st Century Breakdown album?",
+      "answers": [
+        "Know Your Enemy",
+        "¿Viva la Gloria? (Little Girl)",
+        "She's A Rebel",
+        "Before The Lobotomy"
+      ],
+      "correct": "She's A Rebel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The 2016 song \"Starboy\" by Canadian singer The Weeknd features which prominent electronic artist?",
+      "answers": [
+        "Daft Punk",
+        "deadmau5",
+        "Disclosure",
+        "DJ Shadow"
+      ],
+      "correct": "Daft Punk",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many albums did King Gizzard & the Lizard Wizard release in 2017?",
+      "answers": [
+        "3",
+        "2",
+        "5",
+        "6"
+      ],
+      "correct": "5",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Chino Moreno is the lead singer of which alternative metal band?",
+      "answers": [
+        "Deftones",
+        "Tool",
+        "Type O Negative",
+        "Korn"
+      ],
+      "correct": "Deftones",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these songs from American Idiot: The Musical was a previously unreleased Green Day song?",
+      "answers": [
+        "Before The Lobotomy",
+        "When It's Time",
+        "Favorite Son",
+        "Are We The Waiting"
+      ],
+      "correct": "When It's Time",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who had a 1983 hit with the song 'Africa'?",
+      "answers": [
+        "Toto",
+        "Steely Dan",
+        "Foreigner",
+        "Journey"
+      ],
+      "correct": "Toto",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the Panic! At the Disco's song \"Nothern Downpour\", which lyric follows 'I know the world's a broken bone'.",
+      "answers": [
+        "\"So melt your headaches call it home\"",
+        "\"So start a fire in their cold stone\"",
+        "\"So let them know they're on their own\"",
+        "\"So sing your song until you're home\""
+      ],
+      "correct": "\"So melt your headaches call it home\"",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What year was Min Yoongi from South Korea boy band \"BTS\" born in?",
+      "answers": [
+        "1993",
+        "1995",
+        "1994",
+        "1992"
+      ],
+      "correct": "1993",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which musical group won the Brit Awards in 1985, with George Michael as a member?",
+      "answers": [
+        "Frankie Goes to Hollywood",
+        "Wham!",
+        "Culture Club",
+        "U2"
+      ],
+      "correct": "Wham!",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Long John Baldry, the voice of Dr. Robotnik in Adventures Of Sonic The Hedgehog, was in a band with which music artist in the 1960s?",
+      "answers": [
+        "Johnny Cash",
+        "Paul McCartney",
+        "Freddie Mercury",
+        "Elton John"
+      ],
+      "correct": "Elton John",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The key of sharps does the key of G# minor contain?",
+      "answers": [
+        "0",
+        "3",
+        "5",
+        "7"
+      ],
+      "correct": "5",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "According to a song by Belinda Carlisle, Heaven is a place on what?",
+      "answers": [
+        "Mars",
+        "Uranus",
+        "Venus",
+        "Earth"
+      ],
+      "correct": "Earth",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "A Caixa Malacacheta is what kind of musical instrument which is commonly used in Latin American music?",
+      "answers": [
+        "Snare Drum",
+        "Maraca",
+        "Bass Drum",
+        "Cow Bell"
+      ],
+      "correct": "Snare Drum",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who had a 1981 hit with the song \"Japanese Boy\"?",
+      "answers": [
+        "Toyah",
+        "Madonna",
+        "Sandra",
+        "Aneka"
+      ],
+      "correct": "Aneka",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many members are there in the idol group \"µ's\"?",
+      "answers": [
+        "48",
+        "3",
+        "9",
+        "6"
+      ],
+      "correct": "9",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the singer for Fall Out Boy?",
+      "answers": [
+        "Pete Wentz",
+        "Brendon Urie",
+        "Patrick Stump",
+        "Gary Lee Weinrib"
+      ],
+      "correct": "Patrick Stump",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Björk's \"Unison\" contains a sample of which Oval song?",
+      "answers": [
+        "Do While",
+        "Textuell",
+        "Aero Deck",
+        "Panorama"
+      ],
+      "correct": "Aero Deck",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which member of the British pop group \"The Spice Girls\" was known as Ginger Spice?",
+      "answers": [
+        "Geri Halliwell",
+        "Melanie Brown",
+        "Victoria Beckham",
+        "Emma Bunton"
+      ],
+      "correct": "Geri Halliwell",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which European capital city gives its name to a 1981 song by Ultravox?",
+      "answers": [
+        "Paris",
+        "Berlin",
+        "Vienna",
+        "Brussels"
+      ],
+      "correct": "Vienna",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Brian May was the guitarist for which band?",
+      "answers": [
+        "Pink Floyd",
+        "Rolling Stones",
+        "Queen",
+        "The Doors"
+      ],
+      "correct": "Queen",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which artists' version of the song \"The Tide is High\" came first?",
+      "answers": [
+        "The Paragons",
+        "Blondie",
+        "Kardinal Offishall",
+        "Atomic Kitten"
+      ],
+      "correct": "The Paragons",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which rap group released the album \"Straight Outta Compton\"?",
+      "answers": [
+        "Run-D.M.C.",
+        "Wu-Tang Clan",
+        "N.W.A",
+        "Beastie Boys"
+      ],
+      "correct": "N.W.A",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many members are there in the band Nirvana?",
+      "answers": [
+        "Two",
+        "Five",
+        "Three",
+        "Four"
+      ],
+      "correct": "Three",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which genre of music is John Coltrane primarily associated with?",
+      "answers": [
+        "Rock and Roll",
+        "Jazz",
+        "Folk",
+        "Death Metal"
+      ],
+      "correct": "Jazz",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was Raekwon the Chefs debut solo album?",
+      "answers": [
+        "The Lex Diamond Story",
+        "Only Built 4 Cuban Linx",
+        "The Wild",
+        "Shaolin vs Wu-Tang"
+      ],
+      "correct": "Only Built 4 Cuban Linx",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is an album by punk rock band Anti-Flag?",
+      "answers": [
+        "21st Century Breakdown",
+        "Infinity On High",
+        "For Blood And Empire",
+        "No Pads, No Helmets...Just Balls"
+      ],
+      "correct": "For Blood And Empire",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who wrote the Sinead O`Connor hit 'Nothing Compares 2 U'?",
+      "answers": [
+        "Rick James",
+        "Cameo",
+        "Michael Jackson",
+        "Prince"
+      ],
+      "correct": "Prince",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these songs is NOT included in the Suicide Squad OST?",
+      "answers": [
+        "Heathens - Twenty One Pilots",
+        "Skies on Fire - AC/DC",
+        "Without Me - Eminem",
+        "Fortunate Son - Creedence Clearwater Revival"
+      ],
+      "correct": "Skies on Fire - AC/DC",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the stage name of New Zealand singer Phillipa \"Pip\" Brown?",
+      "answers": [
+        "Ladyhawke",
+        "Lorde",
+        "Anika Moa",
+        "Kesha"
+      ],
+      "correct": "Ladyhawke",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who wrote the song \"You Know You Like It\"?",
+      "answers": [
+        "Major Lazer",
+        "DJ Snake",
+        "Steve Aoki",
+        "AlunaGeorge"
+      ],
+      "correct": "AlunaGeorge",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Whose signature guitar technique is called the \"windmill\"?",
+      "answers": [
+        "Jimi Hendrix",
+        "Pete Townshend",
+        "Jimmy Page",
+        "Eddie Van Halen"
+      ],
+      "correct": "Pete Townshend",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which company did the animation for Peter Gabriel's Video Sledgehammer (1986)?",
+      "answers": [
+        "Illumination Entertainment",
+        "Aardman Animations",
+        "HIT Entertainment",
+        "VIZ Media"
+      ],
+      "correct": "Aardman Animations",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was Rage Against the Machine's debut album?",
+      "answers": [
+        "Evil Empire",
+        "Bombtrack",
+        "The Battle Of Los Angeles",
+        "Rage Against the Machine"
+      ],
+      "correct": "Rage Against the Machine",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which punk rock band released hit songs such as \"Californication\", \"Can't Stop\" and \"Under the Bridge\"?",
+      "answers": [
+        "Foo Fighters",
+        "Green Day",
+        "Linkin Park",
+        "Red Hot Chilli Peppers"
+      ],
+      "correct": "Red Hot Chilli Peppers",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which novelty band was best known for their UK chart hits \"Combine Harvester\" and \"I Am a Cider Drinker\" in 1976?",
+      "answers": [
+        "The Firm",
+        "Goldie Lookin Chain",
+        "The Wurzels",
+        "Bonzo Dog Doo-Dah Band"
+      ],
+      "correct": "The Wurzels",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of these rappers is NOT a member of the rap group Wu-Tang Clan?",
+      "answers": [
+        "GZA",
+        "Method Man",
+        "Ol' Dirty Bastard",
+        "Dr.Dre"
+      ],
+      "correct": "Dr.Dre",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "For which civil rights activist did Stevie Wonder write the song 'Happy Birthday' in 1980?",
+      "answers": [
+        "Rosa Parks",
+        "Booker T. Washington",
+        "Nelson Mandella",
+        "Martin Luther King Jr"
+      ],
+      "correct": "Martin Luther King Jr",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many members are in the Japanese rock band SCANDAL?",
+      "answers": [
+        "18",
+        "4",
+        "2",
+        "5"
+      ],
+      "correct": "4",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country does the band Rammstein hail from?",
+      "answers": [
+        "Armenia",
+        "Austria",
+        "Belgium",
+        "Germany"
+      ],
+      "correct": "Germany",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is not a single by Pink Floyd guitarist, David Gilmour?",
+      "answers": [
+        "Rattle That Lock",
+        "Sunset Strip",
+        "Arnold Layne",
+        "Blue Light"
+      ],
+      "correct": "Sunset Strip",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Rick Astley's hit song \"Never Gonna Give You Up\" was released in what year?",
+      "answers": [
+        "1986",
+        "1985",
+        "1987",
+        "1988"
+      ],
+      "correct": "1987",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the best selling album of 2015?",
+      "answers": [
+        "Fetty Wap, Fetty Wap",
+        "Taylor Swift, 1989",
+        "Adele, 25",
+        "Justin Bieber, Purpose"
+      ],
+      "correct": "Adele, 25",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the youngest member of The Beatles?",
+      "answers": [
+        "Paul McCartney",
+        "Ringo Starr",
+        "George Harrison",
+        "John Lennon"
+      ],
+      "correct": "George Harrison",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On which Beatles album would you find the song 'Eleanor Rigby'?",
+      "answers": [
+        "Abbey Road",
+        "Help!",
+        "Revolver",
+        "Rubber Soul"
+      ],
+      "correct": "Revolver",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these Johns was murdered by gunshots outside the Dakota in New York in 1980?",
+      "answers": [
+        "John Lennon",
+        "John Denver",
+        "Johnny Thunders",
+        "John Cascella"
+      ],
+      "correct": "John Lennon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which 80s band is fronted by singer/guitarist Robert Smith?",
+      "answers": [
+        "Echo & the Bunnymen",
+        "The Cure",
+        "New Order",
+        "The Smiths"
+      ],
+      "correct": "The Cure",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the song “The Ultimate Showdown of Ultimate Destiny,” who is the only one to survive the battle?",
+      "answers": [
+        "Batman",
+        "Godzilla",
+        "Chuck Norris",
+        "Mr. Rogers"
+      ],
+      "correct": "Mr. Rogers",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which popular rock band has a one-armed drummer?",
+      "answers": [
+        "Def Leppard",
+        "Foreigner",
+        "Lynyrd Skynyrd",
+        "The Beatles"
+      ],
+      "correct": "Def Leppard",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Iconic cartoon character Mickey Mouse made his onscreen debut in what year?",
+      "answers": [
+        "1929",
+        "1932",
+        "1928",
+        "1922"
+      ],
+      "correct": "1928",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following rappers were NOT part of the hip-hop group Odd Future?",
+      "answers": [
+        "Vince Staples",
+        "Mike G",
+        "Tyler, the Creator",
+        "Frank Ocean"
+      ],
+      "correct": "Vince Staples",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT a song by Pegboard Nerds?",
+      "answers": [
+        "WiFi Tears",
+        "BAMF",
+        "Swamp Thing",
+        "Emoji"
+      ],
+      "correct": "WiFi Tears",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which French duo had UK hits in 1998 with the songs 'Sexy Boy', 'Kelly Watch The Stars' & 'All I Need'?",
+      "answers": [
+        "Water",
+        "Earth",
+        "Fire",
+        "Air"
+      ],
+      "correct": "Air",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Proclaimers - I'm Gonna Be (500 Miles) reached what position on the US Hot 100 Charts in 1993?",
+      "answers": [
+        "5th",
+        "3rd",
+        "1st",
+        "8th"
+      ],
+      "correct": "3rd",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which music publication is often abbreviated to NME?",
+      "answers": [
+        "New Musical Express",
+        "Next Musical Enterprise",
+        "New Metro Entertainment",
+        "North Manchester Express"
+      ],
+      "correct": "New Musical Express",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Where does \"Gasolina\" rapper Daddy Yankee originate from?",
+      "answers": [
+        "Cuba",
+        "Mexico",
+        "Puerto Rico",
+        "Spain"
+      ],
+      "correct": "Puerto Rico",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the title of Sakamoto Kyu's song \"Ue o Muite Arukou\" (I Look Up As I Walk) changed to in the United States?",
+      "answers": [
+        "Sukiyaki",
+        "Takoyaki",
+        "Oden",
+        "Sushi"
+      ],
+      "correct": "Sukiyaki",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the previous drummer of blink-182 before Travis Barker?",
+      "answers": [
+        "Derek Grant",
+        "Ilan Rubin",
+        "Atom Willard",
+        "Scott Raynor"
+      ],
+      "correct": "Scott Raynor",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these is NOT the name of an album released by Miami-based producer DJ Khaled?",
+      "answers": [
+        "Major Key",
+        "Suffering From Success",
+        "Don't Ever Play Yourself",
+        "I Changed A Lot"
+      ],
+      "correct": "Don't Ever Play Yourself",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which album was released by Kanye West in 2013?",
+      "answers": [
+        "The Life of Pablo",
+        "Yeezus",
+        "My Beautiful Dark Twisted Fantasy",
+        "Watch the Throne"
+      ],
+      "correct": "Yeezus",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of Death Grips Front Man, MC Ride?",
+      "answers": [
+        "Andy Morin",
+        "Stanley Burrell",
+        "Stefan Burnett",
+        "Zach Hill"
+      ],
+      "correct": "Stefan Burnett",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "From which country does the piano originate?",
+      "answers": [
+        "Austria",
+        "Germany",
+        "France",
+        "Italy"
+      ],
+      "correct": "Italy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In which year was the Megadeth album \"Peace Sells... but Who's Buying?\" released?",
+      "answers": [
+        "1986",
+        "1979",
+        "1987",
+        "1983"
+      ],
+      "correct": "1986",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the words of his 1973 song, Bob Dylan is \"knock, knock, knockin\" on which door?",
+      "answers": [
+        "Opportunity's",
+        "Heaven's",
+        "Eileen's",
+        "Angie's"
+      ],
+      "correct": "Heaven's",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the title of ABBA`s first UK hit single?",
+      "answers": [
+        "Fernando",
+        "Mamma Mia",
+        "Dancing Queen",
+        "Waterloo"
+      ],
+      "correct": "Waterloo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Sleepyhead\" is the debut single from which Electronic band?",
+      "answers": [
+        "Passion Pit",
+        "The Chemical Brothers",
+        "LadyTron",
+        "Kraftwerk"
+      ],
+      "correct": "Passion Pit",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What song includes the words \"Numa Numa\" which was subject to a Viral Video in 2004?",
+      "answers": [
+        "Asereje",
+        "Despacito",
+        "Dragostea Din Tei",
+        "Gangnam Style"
+      ],
+      "correct": "Dragostea Din Tei",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which Toronto landmark was featured on the cover art of Canadian rapper Drake's 2016 album \"Views\"?",
+      "answers": [
+        "CN Tower",
+        "Union Station",
+        "Allan Gardens",
+        "Prince of Wales Theatre"
+      ],
+      "correct": "CN Tower",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Make You Feel My Love\" was originally written and performed by which singer-songwriter?",
+      "answers": [
+        "Bob Dylan",
+        "Billy Joel",
+        "Elvis",
+        "Adele"
+      ],
+      "correct": "Bob Dylan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which band released songs such as \"Electric Feel\", \"Kids\", and \"Time to Pretend\"?",
+      "answers": [
+        "Phoenix",
+        "Passion Pit",
+        "Franz Ferdinand",
+        "MGMT"
+      ],
+      "correct": "MGMT",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these songs is not by Tatsuro Yamashita?",
+      "answers": [
+        "Let's Dance Baby",
+        "Merry-Go Round",
+        "Love Talkin'",
+        "Lucky Lady Feel So Good "
+      ],
+      "correct": "Lucky Lady Feel So Good ",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "'We Built This City' was a number one hit for which American rock band in 1985?",
+      "answers": [
+        "Jefferson Airplane",
+        "Starship",
+        "Aerosmith",
+        "Kansas"
+      ],
+      "correct": "Starship",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the real name of American rapper Pitbull?",
+      "answers": [
+        "Benito Antonio Martinez Ocasio",
+        "Ramón Luis Ayala Rodríguez",
+        "Armando Christian Pérez",
+        "Belcalis Marlenis Almánzar"
+      ],
+      "correct": "Armando Christian Pérez",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In 2006, which band released their debut album \"A Fever You Can't Sweat Out\"?",
+      "answers": [
+        "Twenty One Pilots",
+        "My Chemical Romance",
+        "Fall Out Boy",
+        "Panic! At the Disco"
+      ],
+      "correct": "Panic! At the Disco",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "'The Safety Dance' was the biggest hit single for which Canadian act?",
+      "answers": [
+        "Broken Social Scene",
+        "Men Without Hats",
+        "The Tragically Hip",
+        "Crash Test Dummies"
+      ],
+      "correct": "Men Without Hats",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year was Huun Huur Tu's album Altai Sayan Tandy-Uula released? ",
+      "answers": [
+        "1993",
+        "2006",
+        "2004",
+        "2010"
+      ],
+      "correct": "2004",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Kanye West at 2009 VMA's interrupted which celebrity?",
+      "answers": [
+        "Taylor Swift",
+        "MF DOOM",
+        "Beyonce",
+        "Beck"
+      ],
+      "correct": "Taylor Swift",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In The Bangles' 'Manic Monday', what time is it already?",
+      "answers": [
+        "Six o'clock",
+        "Four o'clock",
+        "Seven o'clock",
+        "Five o'clock"
+      ],
+      "correct": "Six o'clock",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What song originally performed by The Bee Gees in 1978 had a cover version by Steps 20 years later?",
+      "answers": [
+        "Night Fever",
+        "Tragedy",
+        "Stayin' Alive",
+        "You Should Be Dancing"
+      ],
+      "correct": "Tragedy",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who performed the guitar solo on Michael Jackson's hit \"Beat It\"?",
+      "answers": [
+        "Kirk Hammett",
+        "Eddie Van Halen",
+        "Zakk Wylde",
+        "Steve Vai"
+      ],
+      "correct": "Eddie Van Halen",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which alternative rock band released the critically-acclaimed album \"OK Computer\"?",
+      "answers": [
+        "R.E.M.",
+        "Radiohead",
+        "Nirvana",
+        "Coldplay"
+      ],
+      "correct": "Radiohead",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who designed the album cover for True Romance, an album by Estelle?",
+      "answers": [
+        "Rebecca Sugar",
+        "Matt Burnett",
+        "Ian Jones Quartey",
+        "Ben Leven"
+      ],
+      "correct": "Rebecca Sugar",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Who's eponymous line, \"Teenage Wasteland\", appears in which of their songs?",
+      "answers": [
+        "Pinball Wizard",
+        "The Seeker",
+        "Won't Get Fooled Again",
+        "Baba O' Riley"
+      ],
+      "correct": "Baba O' Riley",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Typically, how many keys are on a piano?",
+      "answers": [
+        "24",
+        "88",
+        "12",
+        "96"
+      ],
+      "correct": "88",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many copies have Metallica album \"Metallica\" (A.K.A The Black Album) sold worldwide (in Millions of Copies)?",
+      "answers": [
+        "20.5",
+        "25.5",
+        "22.5",
+        "19.5"
+      ],
+      "correct": "20.5",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is Fergie's debut album called?",
+      "answers": [
+        "The Sweet Escape",
+        "Fergalicious ",
+        "Loose",
+        "The Dutchess"
+      ],
+      "correct": "The Dutchess",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "This album, now considered to be one of the greatest of all time, was a commercial failure when it was released.",
+      "answers": [
+        "Led Zeppelin IV",
+        "Abbey Road",
+        "Pet Sounds",
+        "The Velvet Underground and Nico"
+      ],
+      "correct": "The Velvet Underground and Nico",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many studio albums have the heavy metal band, 'Metallica' released in the period between 1983 and 2016?",
+      "answers": [
+        "7",
+        "12",
+        "10",
+        "9"
+      ],
+      "correct": "10",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the best selling album of all time from 1976 to 2018?",
+      "answers": [
+        "The Dark Side of the Moon",
+        "Abbey Road",
+        "Thriller",
+        "Back in Black"
+      ],
+      "correct": "Thriller",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Nirvana album had a naked baby on the cover?",
+      "answers": [
+        "Nevermind",
+        "Bleach",
+        "In Utero",
+        "Incesticide"
+      ],
+      "correct": "Nevermind",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "EDM producer Marshmello performs live wearing clothes and a marshmallow mask of what colour?",
+      "answers": [
+        "Black",
+        "White",
+        "Yellow",
+        "Blue"
+      ],
+      "correct": "White",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which rock band released the album \"The Bends\" in March 1995?",
+      "answers": [
+        "Radiohead",
+        "Nirvana",
+        "Coldplay",
+        "U2"
+      ],
+      "correct": "Radiohead",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT the name of an album released by English singer-songwriter Adele?",
+      "answers": [
+        "21",
+        "25",
+        "12",
+        "19"
+      ],
+      "correct": "12",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country does the electronic music duo \"The Knife\" originate from?",
+      "answers": [
+        "Sweden",
+        "Denmark",
+        "Norway",
+        "Finland"
+      ],
+      "correct": "Sweden",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who performed \"I Took A Pill In Ibiza\"?",
+      "answers": [
+        "Robbie Williams",
+        "Harry Styles",
+        "Avicii",
+        "Mike Posner"
+      ],
+      "correct": "Mike Posner",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "From which country did the song \"Gangnam Style\" originate from?",
+      "answers": [
+        "Japan",
+        "China",
+        "South Korea",
+        "North Korea"
+      ],
+      "correct": "South Korea",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the most streamed artist on Spotify in 2019?",
+      "answers": [
+        "Ariana Grande",
+        "Drake",
+        "Post Malone",
+        "Billie Eilish"
+      ],
+      "correct": "Post Malone",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these aliases has NOT been used by electronic musician Aphex Twin?",
+      "answers": [
+        "Caustic Window",
+        "Bradley Strider",
+        "Burial",
+        "GAK"
+      ],
+      "correct": "Burial",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "EDM record label Monstercat is based in which country?",
+      "answers": [
+        "Canada",
+        "United States",
+        "Australia",
+        "United Kingdom"
+      ],
+      "correct": "Canada",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Death Grips album is the only one to feature a band member?",
+      "answers": [
+        "Bottomless Pit",
+        "No Love Deep Web",
+        "The Money Store",
+        "The Powers That B"
+      ],
+      "correct": "No Love Deep Web",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the real name of prominent electronic musician Aphex Twin?",
+      "answers": [
+        "Richard H. Blackmore",
+        "Richard D. James",
+        "Richard M. Hall",
+        "Richard W. Wright"
+      ],
+      "correct": "Richard D. James",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What Led Zeppelin album contains \"Stairway to Heaven\"?",
+      "answers": [
+        "Houses of the Holy",
+        "Led Zeppelin III",
+        "Led Zeppelin IV",
+        "Physical Graffiti"
+      ],
+      "correct": "Led Zeppelin IV",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which classical composer wrote the \"Moonlight Sonata\"?",
+      "answers": [
+        "Wolfgang Amadeus Mozart",
+        "Chief Keef",
+        "Ludvig Van Beethoven",
+        "Johannes Brahms"
+      ],
+      "correct": "Ludvig Van Beethoven",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What album did Gorillaz release in 2017?",
+      "answers": [
+        "The Fall",
+        "Humanz",
+        "Plastic Beach",
+        "Demon Days"
+      ],
+      "correct": "Humanz",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which song is NOT by singer Tom Jones?",
+      "answers": [
+        "What's New Pussycat",
+        "It's Not Unusual",
+        "Delilah",
+        "Never Gonna Give You Up"
+      ],
+      "correct": "Never Gonna Give You Up",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which former boy-band star released hit solo single \"Angels\" in 1997?",
+      "answers": [
+        "Justin Timberlake",
+        "Harry Styles",
+        "Gary Barlow",
+        "Robbie Williams"
+      ],
+      "correct": "Robbie Williams",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When was Gangnam Style uploaded to YouTube?",
+      "answers": [
+        "2011",
+        "2013",
+        "2012",
+        "2014"
+      ],
+      "correct": "2012",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which British band did Keith Moon play in until his death in 1978?",
+      "answers": [
+        "The Who",
+        "The Kinks",
+        "The Small Faces",
+        "The Yardbirds"
+      ],
+      "correct": "The Who",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which song made by MAN WITH A MISSION was used as the opening for the anime \"Log Horizon\"?",
+      "answers": [
+        "\"Out of Control\"",
+        "\"Database\"",
+        "\"Raise Your Flag\"",
+        "\"Dead End in Tokyo\""
+      ],
+      "correct": "\"Database\"",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the frontman of the band 30 Seconds to Mars?",
+      "answers": [
+        "Gerard Way",
+        "Matthew Bellamy",
+        "Jared Leto",
+        "Mike Shinoda"
+      ],
+      "correct": "Jared Leto",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The letters in the name of the band \"TWRP\" stand for what?",
+      "answers": [
+        "Team Wild and the Radio Pirates",
+        "Totally Wicked Robot Performers",
+        "Tupperware Remix Party",
+        "Taiwan Roleplay"
+      ],
+      "correct": "Tupperware Remix Party",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the lead singer of the band Coldplay?",
+      "answers": [
+        "Chris Isaak",
+        "Chris Wallace",
+        "Chris Connelly",
+        "Chris Martin"
+      ],
+      "correct": "Chris Martin",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who had a 1976 hit with the song 'You Make Me Feel Like Dancing'?",
+      "answers": [
+        "Andy Gibb",
+        "Billy Joel",
+        "Elton John",
+        "Leo Sayer"
+      ],
+      "correct": "Leo Sayer",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who wrote the musical composition, \"Rhapsody In Blue\"?",
+      "answers": [
+        "Duke Ellington",
+        "Irving Berlin",
+        "George Gershwin",
+        "Johnny Mandel"
+      ],
+      "correct": "George Gershwin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Beatle wrote and sang the song \"Why Don't We Do It in the Road\" after being inspired by seeing two monkeys copulating in the street?",
+      "answers": [
+        "Ringo",
+        "George",
+        "Paul",
+        "John"
+      ],
+      "correct": "Paul",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did Tame Impala release their second album?",
+      "answers": [
+        "2012",
+        "1967",
+        "2015",
+        "2010"
+      ],
+      "correct": "2012",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was Taylor Swift's 5th album called?",
+      "answers": [
+        "Speak Now",
+        "Red",
+        "1989",
+        "Fearless"
+      ],
+      "correct": "1989",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "'74–'75 is a 1993 single from the album Ring by what American band?",
+      "answers": [
+        "The Ocean Blue",
+        "The Connells",
+        "The Bangles",
+        "R.E.M."
+      ],
+      "correct": "The Connells",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Liam Howlett founded which electronic music group in 1990?",
+      "answers": [
+        "The Chemical Brothers",
+        "The Prodigy",
+        "Infected Mushroom",
+        "The Crystal Method"
+      ],
+      "correct": "The Prodigy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the founder and leader of industrial rock band, 'Nine Inch Nails'?",
+      "answers": [
+        "Josh Homme",
+        "Marilyn Manson",
+        "Robin Finck",
+        "Trent Reznor"
+      ],
+      "correct": "Trent Reznor",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Prokofiev's 'Peter and the Wolf', the wolf itself is represented by a trio of which musical instrument?",
+      "answers": [
+        "French horn",
+        "Clarinet",
+        "Oboe",
+        "Cello"
+      ],
+      "correct": "French horn",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT an album released by The Beatles?",
+      "answers": [
+        "Magical Mystery Tour",
+        "Abbey Road",
+        "Revolver",
+        "The Wall"
+      ],
+      "correct": "The Wall",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the release date of the They Might Be Giants album, 'Mink Car?'",
+      "answers": [
+        "December 20th, 2002",
+        "April 17th, 2003",
+        "November 4th, 1999",
+        "September 11th, 2001"
+      ],
+      "correct": "September 11th, 2001",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In music theory, how many notes are in a seventh chord?",
+      "answers": [
+        "2",
+        "4",
+        "7",
+        "3"
+      ],
+      "correct": "4",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Dallon Weekes, former touring basist of Panic! At the Disco, created his own band in 2016 called...",
+      "answers": [
+        "Where Did You All Come From?",
+        "Cheats At Hide And Seek",
+        "Run Away From The People",
+        "I Don't Know How But They Found Me"
+      ],
+      "correct": "I Don't Know How But They Found Me",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What musician made the song \"F**kin` Perfect\" in 2010?",
+      "answers": [
+        "P!nk",
+        "Koven",
+        "Adam lambert",
+        "Mitis"
+      ],
+      "correct": "P!nk",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What 1970's American ballad referred to the 1959 plane crash as the \"the day the music died\"?",
+      "answers": [
+        "Kentucky Rain",
+        "American Pie",
+        "Rock 'n' Roll Suicide",
+        "I Will Always Love You"
+      ],
+      "correct": "American Pie",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these albums is a Wu-Tang Clan album?",
+      "answers": [
+        "Iron Flag",
+        "The Low End Theory",
+        "Perfect Hair",
+        "Licensed to Ill"
+      ],
+      "correct": "Iron Flag",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The 1969 Frank Sinatra Song \"My Way\" was ironically not written by him.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Muse is a British (English) rock band",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Pete Townshend's solo album, \"White City: A Novel\", is set in the metropolitan area of Chicago.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Pete Townshend was the first musician to destroy their intrument live on stage.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "John Williams composed the music for \"Star Wars\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Pink Floyd's 1973 album \"Animals\" features a photograph of Battersea Power Station.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The country song  “A Boy Named Sue” was written by Shel Silverstein.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "3 members of 2 Live Crew were arrested for playing songs from their album, As Nasty As They Wanna Be, live.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Musical artist, Future, collaborated with Kendrick Lamar for the song: \"Mask Off\".",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In 1993, Prince changed his name to an unpronounceable symbol because he was unhappy with his contract with Warner Bros.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The band STRFKR was also briefly known as Pyramiddd.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The song \"Stronger Than You\" is a single by Estelle, who played Garnet in Steven Universe.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The alternative rock band, They Might Be Giants, released their album 'Flood' in 1990. ",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The music group Daft Punk got their name from a negative review they received.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Arcade Fire's 'The Suburbs' won the Album of the Year award in the 2011 Grammys.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Green Day's album 'American Idiot' is considered a \"punk rock opera.\"",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Michael Jackson wrote The Simpsons song \"Do the Bartman\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The composition \"1812 Overture\" by Tchaikovsky symbolized the War of 1812 between the United States, and Great Britain.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The album reputation by Taylor Swift has 15 songs",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Beatles' band name was inspired by the band The Crickets.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The cover of The Beatles album \"Abbey Road\" featured a Volkswagen Beetle in the background.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Soulja Boy's 'Crank That' won a Grammy for Best Rap Song in 2007.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Ashley Frangipane performs under the stage name Halsey.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Stevie Wonder's real name is Stevland Hardaway Morris.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The band \"Panic! At the Disco\" has released 4 albums total",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "For his performance at ComplexCon 2016 in Long Beach, California, Skrillex revived his \"Mothership\" set piece for one night only.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "A Facebook campaign placed Rage Against The Machine's \"Killing in the Name Of\" as the UK Christmas Number 1 in 2009.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"Twenty One Pilots\" made the song \"The Motion\" featuring Sampha.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Myoui Mina, member of Korean girl group TWICE, was born in South Korea, despite being Japanese.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"Neutral Milk Hotel\" is a real band.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Lead Singer Rivers Cuomo of American rock band Weezer attended Harvard.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The song \"Mystery Train\" was released by artist \"Little Junior's Blue Flames\" in 1953.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"Rumble\" by Link Wray is the only instrumental song to ever have been banned from US radio.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Nick Mason is the only member to appear on every Pink Floyd album.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The song Scatman's World was released after Scatman (Ski-Ba-Bop-Ba-Dop-Bop).",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The K-Pop Boy Band BTS debuted in the year 2013.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Scottish producer Calvin Harris is from the town of Dumfries, Scotland.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Pink Guy's debut album was \"Pink Season\".",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Norwegian producer Kygo released a remix of the song \"Sexual Healing\" by Marvin Gaye.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The band, HEALTH, is called HEALTH because they wanted to choose an everyday word for the band name.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The 2011 movie \"The Adventures of Tintin\" was directed by Steven Spielberg.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Rapper Snoop Dogg's real name is 'Cordozar Calvin Broadus, Jr.'.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Dave Grohl recorded the Foo Fighters' debut, \"Foo Fighters,\" by himself.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Scatman John's real name was John Paul Larkin.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "American rapper Dr. Dre actually has a Ph.D. doctorate.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "To become a \"one-hit wonder\" artist needs to release only one song per year.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "A Saxophone is a brass instrument.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "\"The Division Bell\" is the final album of the progressive rock band Pink Floyd.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Eurobeat is primarily an Italian genre of music.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The music video to The Buggle's \"Video Killed the Radio Star\" was the first music video to broadcast on MTV.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
       "difficulty": "easy"
     }
   ]

@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "Who was the first official world chess champion?",
+      "answers": [
+        "Bobby Fischer",
+        "Wilhelm Steinitz",
+        "Emanuel Lasker",
+        "José Raúl Capablanca"
+      ],
+      "correct": "Wilhelm Steinitz",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The board game Monopoly takes its street names from which real American city?",
+      "answers": [
+        "Las Vegas, Nevada",
+        "Atlantic City, New Jersey",
+        "Duluth, Minnesota",
+        "Charleston, South Carolina"
+      ],
+      "correct": "Atlantic City, New Jersey",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these cities is NOT featured in the Pandemic board game?",
+      "answers": [
+        "Lagos",
+        "Ho Chi Minh City",
+        "Berlin",
+        "Karachi"
+      ],
+      "correct": "Berlin",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many spaces are there on a standard Monopoly board?",
+      "answers": [
+        "55",
+        "28",
+        "36",
+        "40"
+      ],
+      "correct": "40",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What Magic: The Gathering card's flavor text is just 'Ribbit.'?",
+      "answers": [
+        "Frogmite",
+        "Turn to Frog",
+        "Spore Frog",
+        "Bloated Toad"
+      ],
+      "correct": "Turn to Frog",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the maximum level you can have in a single class in Dungeons and Dragons (5e)?",
+      "answers": [
+        "30",
+        "25",
+        "20",
+        "15"
+      ],
+      "correct": "20",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Magic: The Gathering\", during the design for Planar Chaos, what color did the developers think of adding in as the sixth color?",
+      "answers": [
+        "Brown",
+        "Purple",
+        "Orange",
+        "Pink"
+      ],
+      "correct": "Purple",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of these is not a real game in the Dungeons & Dragons series?",
+      "answers": [
+        "Extreme Dungeons & Dragons",
+        "Advanced Dungeons & Dragons",
+        "Advanced Dungeons & Dragons 2nd edition",
+        "Dungeons & Dragons 3.5th edition"
+      ],
+      "correct": "Extreme Dungeons & Dragons",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following tabletop games is the oldest?",
+      "answers": [
+        "Shogi",
+        "Chess",
+        "Go",
+        "Mahjong"
+      ],
+      "correct": "Go",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many dice are used in the game of Yahtzee?",
+      "answers": [
+        "Four",
+        "Six",
+        "Five",
+        "Eight"
+      ],
+      "correct": "Five",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following characters is not in the board game Clue?",
+      "answers": [
+        "Reverend Green",
+        "Mister Indigo",
+        "Miss Scarlet",
+        "Colonel Mustard"
+      ],
+      "correct": "Mister Indigo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Chess, the Queen has the combined movement of which two pieces?",
+      "answers": [
+        "Rook and King",
+        "Bishop and Rook",
+        "Knight and Bishop",
+        "King and Knight"
+      ],
+      "correct": "Bishop and Rook",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is NOT a class in Dungeons and Dragons 5e?",
+      "answers": [
+        "Fighter ",
+        "Bard",
+        "Paladin ",
+        "Engineer "
+      ],
+      "correct": "Engineer ",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In chess, which is a characteristic of the King's Gambit?",
+      "answers": [
+        "Sacrificing the king for a queen",
+        "Moving the king on the 2nd move",
+        "Sacrificing a pawn",
+        "Castling kingside"
+      ],
+      "correct": "Sacrificing a pawn",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In standard Monopoly, what's the rent if you land on Park Place with no houses?",
+      "answers": [
+        "$35",
+        "$30",
+        "$50",
+        "$45"
+      ],
+      "correct": "$35",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In poker, \"EV\" means what?",
+      "answers": [
+        "Expected Value",
+        "Equity Variation",
+        "Equity Value",
+        "Equivalent Variation"
+      ],
+      "correct": "Expected Value",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many dots are on a single die?",
+      "answers": [
+        "21",
+        "24",
+        "18",
+        "15"
+      ],
+      "correct": "21",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which year was the pen and paper RPG \"Deadlands\" released?",
+      "answers": [
+        "1996",
+        "1993",
+        "1999",
+        "2003"
+      ],
+      "correct": "1996",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What happens when you roll 3 doubles in a row in Monopoly?",
+      "answers": [
+        "Get paid $200",
+        "Go to jail",
+        "Pay $200",
+        "Move to Free Parking"
+      ],
+      "correct": "Go to jail",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Dungeons and Dragons (5th edition), what stat do you normally add onto your initiative die roll?",
+      "answers": [
+        "Speed",
+        "Wisdom",
+        "Strength",
+        "Dexterity"
+      ],
+      "correct": "Dexterity",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What type is \"Magic Drain\" in Yugioh! Trading Card Game?",
+      "answers": [
+        "Normal Trap",
+        "Field Spell",
+        "Counter Trap",
+        "Quick-Play Spell"
+      ],
+      "correct": "Counter Trap",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Magic: The Gathering, what term for blocking was established in the Portal set?",
+      "answers": [
+        "Shielding",
+        "Resisting",
+        "Intercepting",
+        "Blocking"
+      ],
+      "correct": "Intercepting",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In a standard game of Monopoly, what colour are the two cheapest properties?",
+      "answers": [
+        "Yellow",
+        "Blue",
+        "Green",
+        "Brown"
+      ],
+      "correct": "Brown",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the world's oldest board game?",
+      "answers": [
+        "Senet",
+        "Chess",
+        "Checkers",
+        "Go"
+      ],
+      "correct": "Senet",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these games includes the phrase \"Do not pass Go, do not collect $200\"?",
+      "answers": [
+        "Coppit",
+        "Cluedo",
+        "Monopoly",
+        "Pay Day"
+      ],
+      "correct": "Monopoly",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Magic: The Gathering, what was a tribute card to Jamie Wakefield's late wife Marilyn, who loved horses?",
+      "answers": [
+        "Timbermare",
+        "Loyal Pegasus",
+        "Sungrace Pegasus",
+        "Vryn Wingmare"
+      ],
+      "correct": "Timbermare",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which card is on the cover of the Beta rulebook of \"Magic: The Gathering\"?",
+      "answers": [
+        "Island",
+        "Rock Hydra",
+        "Bog Wraith",
+        "Elvish Archers"
+      ],
+      "correct": "Bog Wraith",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "At the start of a standard game of the Monopoly, if you throw a double six, which square would you land on?",
+      "answers": [
+        "Community Chest",
+        "Electric Company",
+        "Water Works",
+        "Chance"
+      ],
+      "correct": "Electric Company",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What special item did the creators of Cards Against Humanity ship for their Black Friday pack?",
+      "answers": [
+        "Bull Feces",
+        "Cat Urine",
+        "A Card Expansion",
+        "A Racist Toy"
+      ],
+      "correct": "Bull Feces",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Yu-Gi-Oh, how does a player perform an Xyz Summon?",
+      "answers": [
+        "Banish A Number of Monsters From Your Hand And Deck",
+        "Activate a Spell and Send Monsters to the Graveyard",
+        "Overlay at least 2 Monsters of the Same Level",
+        "Add the Monsters' Levels Together to Match the Xyz Monster"
+      ],
+      "correct": "Overlay at least 2 Monsters of the Same Level",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which ability from the \"Magic: The Gathering\" Scars of Mirrodin expansion involves having at least three artifacts in play?",
+      "answers": [
+        "Living Weapon",
+        "Imprint",
+        "Affinity",
+        "Metalcraft"
+      ],
+      "correct": "Metalcraft",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was the board game Twister, released to the public?",
+      "answers": [
+        "September 1965",
+        "April 1966",
+        "January 1969",
+        "February 1966"
+      ],
+      "correct": "April 1966",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What letter is used to refer to blue mana in the card game Magic The Gathering?",
+      "answers": [
+        "U",
+        "L",
+        "B",
+        "E"
+      ],
+      "correct": "U",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the sum of all the tiles in a standard box of Scrabble?",
+      "answers": [
+        "177",
+        "207",
+        "197",
+        "187"
+      ],
+      "correct": "187",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which Pokemon is #39 in the National Pokedex?",
+      "answers": [
+        "Pikachu",
+        "Fearow",
+        "Psyduck",
+        "Jigglypuff"
+      ],
+      "correct": "Jigglypuff",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was world chess champion between 1894 and 1921",
+      "answers": [
+        "Wilhelm Steinitz",
+        "José Raúl Capablanca",
+        "Emanuel Lasker",
+        "Bobby Fischer"
+      ],
+      "correct": "Emanuel Lasker",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the main character in the VHS tape included in the board game Nightmare?",
+      "answers": [
+        "The Gatekeeper",
+        "The Kryptkeeper",
+        "The Nightmare",
+        "The Monster"
+      ],
+      "correct": "The Gatekeeper",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the development code name for the \"Urza's Destiny\" expansion for \"Magic: The Gathering\", released in 1999?",
+      "answers": [
+        "Burrito",
+        "Enchilada",
+        "Chimichanga",
+        "Taquito"
+      ],
+      "correct": "Chimichanga",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what year was the card game Magic: the Gathering first introduced?",
+      "answers": [
+        "1993",
+        "1987",
+        "2003",
+        "1998"
+      ],
+      "correct": "1993",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many pieces are there on the board at the start of a game of chess?",
+      "answers": [
+        "20",
+        "32",
+        "36",
+        "16"
+      ],
+      "correct": "32",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "On a standard Monopoly board, which square is diagonally opposite 'Go'? ",
+      "answers": [
+        "The Electric Company",
+        "Free Parking",
+        "Go to Jail",
+        "Jail"
+      ],
+      "correct": "Free Parking",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many points is the Z tile worth in Scrabble?",
+      "answers": [
+        "8",
+        "5",
+        "6",
+        "10"
+      ],
+      "correct": "10",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the development code name for the \"Weatherlight\" expansion for \"Magic: The Gathering\", released in 1997?",
+      "answers": [
+        "Decaf",
+        "Frappuccino",
+        "Macchiato",
+        "Mocha Latte"
+      ],
+      "correct": "Mocha Latte",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"Magic: The Gathering\", what instant card has the highest converted mana cost?",
+      "answers": [
+        "Vitalizing Wind",
+        " Chant of Vitu-Ghazi",
+        "Blinkmoth Infusion",
+        "Assert Authority"
+      ],
+      "correct": "Blinkmoth Infusion",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the most challenging monster in the Dungeons & Dragons 5th Edition Monster Manual?",
+      "answers": [
+        "Tarrasque",
+        "Beholder",
+        "Lich",
+        "Displacer Beast"
+      ],
+      "correct": "Tarrasque",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What do you declare in Rīchi Mahjong when you've drawn your winning tile?",
+      "answers": [
+        "Rīchi",
+        "Tsumo",
+        "Ron",
+        "Kan"
+      ],
+      "correct": "Tsumo",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these board games do NOT utilize standard 6-sided dice?",
+      "answers": [
+        "The Game of Life",
+        "Snakes and Ladders",
+        "Monopoly",
+        "Risk"
+      ],
+      "correct": "The Game of Life",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "On a standard Monopoly board, how much do you have to pay for Tennessee Ave?",
+      "answers": [
+        "$200",
+        "$220",
+        "$160",
+        "$180"
+      ],
+      "correct": "$180",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the Board Game, Settlers of Catan, a die roll of what number causes the Robber to attack? ",
+      "answers": [
+        "7",
+        "3",
+        "1",
+        "10"
+      ],
+      "correct": "7",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Some of the \"Fallen Empires\" cards from \"Magic: The Gathering\" were misprinted on the backs of which other card game?",
+      "answers": [
+        "Wyvern",
+        "Pokemon",
+        "Yu-Gi-Oh",
+        "Dominion"
+      ],
+      "correct": "Wyvern",
+      "difficulty": "hard"
+    }
+  ]
+}

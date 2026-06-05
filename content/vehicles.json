@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "The LS3 engine is how many cubic inches?",
+      "answers": [
+        "427",
+        "364",
+        "346",
+        "376"
+      ],
+      "correct": "376",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the aircraft registration for the last Concorde built?",
+      "answers": [
+        "G-BOAC",
+        "G-BOAF",
+        "F-BVFF",
+        "F-BTSC"
+      ],
+      "correct": "G-BOAF",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which car tire manufacturer is famous for its \"P Zero\" line?",
+      "answers": [
+        "Bridgestone",
+        "Goodyear",
+        "Pirelli",
+        "Michelin"
+      ],
+      "correct": "Pirelli",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Jaguar Cars was previously owned by which car manfacturer?",
+      "answers": [
+        "Chrysler",
+        "Ford",
+        "Fiat",
+        "General Motors"
+      ],
+      "correct": "Ford",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these automotive brands originated in Sweden?",
+      "answers": [
+        "Lincoln",
+        "Mercedes",
+        "Volvo",
+        "Acura"
+      ],
+      "correct": "Volvo",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which one is NOT the function of engine oil in car engines?",
+      "answers": [
+        "Lubrication",
+        "Cooling",
+        "Reduce corrosion",
+        "Combustion"
+      ],
+      "correct": "Combustion",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which car manufacturer created the \"Aventador\"?",
+      "answers": [
+        "Ferrari",
+        "Bugatti",
+        "Lamborghini",
+        "Pagani"
+      ],
+      "correct": "Lamborghini",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following car models has been badge-engineered (rebadged) the most?",
+      "answers": [
+        "Suzuki Swift",
+        "Holden Monaro",
+        "Chevy Camaro",
+        "Isuzu Trooper"
+      ],
+      "correct": "Isuzu Trooper",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What kind of train was Stepney, a train on the Bluebell Railway notable for his appearance in \"The Railway Series\"?",
+      "answers": [
+        "LB&SCR D1",
+        "LB&SCR J1",
+        "LB&SCR E2",
+        "LB&SCR A1X"
+      ],
+      "correct": "LB&SCR A1X",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which car tire manufacturer is famous for its \"Eagle\" brand of tires, and is the official tire supplier of NASCAR?",
+      "answers": [
+        "Pirelli",
+        "Bridgestone",
+        "Michelin",
+        "Goodyear"
+      ],
+      "correct": "Goodyear",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The difference between the lengths of a Boeing 777-300ER and an Airbus A350-1000 is closest to:",
+      "answers": [
+        "10m ",
+        "1m",
+        "100m",
+        "0.1m"
+      ],
+      "correct": "0.1m",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these is NOT a car model produced by Malaysian car manufacturer Proton?",
+      "answers": [
+        "Saga",
+        "Inspira",
+        "Perdana",
+        "Kelisa"
+      ],
+      "correct": "Kelisa",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Complete the following analogy: Audi is to Volkswagen as Infiniti is to ?",
+      "answers": [
+        "Subaru",
+        "Honda",
+        "Nissan",
+        "Hyundai"
+      ],
+      "correct": "Nissan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Italian automaker Lamborghini uses what animal as its logo?",
+      "answers": [
+        "Bat",
+        "Snake",
+        "Horse",
+        "Bull"
+      ],
+      "correct": "Bull",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How much horsepower is produced by the SD40-2 Locomotive?",
+      "answers": [
+        "2,190",
+        "3,000",
+        "3,200",
+        "2,578"
+      ],
+      "correct": "3,000",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "During World War 2, with tank was the most fear by the allies?",
+      "answers": [
+        "PanzerKampfwagen V Panther",
+        "PanzerKampfwagen VI Tiger ",
+        "Marder III",
+        "Mks Matilda II"
+      ],
+      "correct": "PanzerKampfwagen V Panther",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In 2014, over 6 million General Motors vehicles were recalled due to what critical flaw?",
+      "answers": [
+        "Faulty brake pads",
+        "Malfunctioning gas pedal",
+        "Breaking fuel lines",
+        "Faulty ignition switch"
+      ],
+      "correct": "Faulty ignition switch",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What manufacturer made the car used in Back to the Future?",
+      "answers": [
+        "Toyota",
+        "Daihatsu",
+        "Ford",
+        "DeLorean"
+      ],
+      "correct": "DeLorean",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of Nissan's most popular electric car?",
+      "answers": [
+        "Roots",
+        "Leaf",
+        "Tree",
+        "Deer"
+      ],
+      "correct": "Leaf",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The LS2 engine is how many cubic inches?",
+      "answers": [
+        "364",
+        "376",
+        "402",
+        "346"
+      ],
+      "correct": "364",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the first vehicle that came with air conditioning as a factory standard?",
+      "answers": [
+        "Ford",
+        "Hudson",
+        "Packard",
+        "Tucker"
+      ],
+      "correct": "Packard",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which animal features on the logo for Abarth, the motorsport division of Fiat?",
+      "answers": [
+        "Bull",
+        "Scorpion",
+        "Horse",
+        "Snake"
+      ],
+      "correct": "Scorpion",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which car is the first mass-produced hybrid vehicle?",
+      "answers": [
+        "Toyota Prius",
+        "Peugeot 308 R HYbrid",
+        "Honda Fit",
+        "Chevrolet Volt"
+      ],
+      "correct": "Toyota Prius",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following vehicles from Ford is named after a WW2 Fighter Plane?",
+      "answers": [
+        "Explorer",
+        "Mustang",
+        "Ranger",
+        "Galaxy"
+      ],
+      "correct": "Mustang",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Japanese company is the world's largest manufacturer of motorcycles?",
+      "answers": [
+        "Yamaha",
+        "Honda",
+        "Kawasaki",
+        "Suzuki"
+      ],
+      "correct": "Honda",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many wheels does a unicycle have?",
+      "answers": [
+        "1",
+        "6",
+        "3",
+        "4"
+      ],
+      "correct": "1",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which supercar company is from Sweden?",
+      "answers": [
+        "Lamborghini",
+        "Bugatti",
+        "McLaren",
+        "Koenigsegg"
+      ],
+      "correct": "Koenigsegg",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country has the international vehicle registration letter 'A'?",
+      "answers": [
+        "Afghanistan",
+        "Austria",
+        "Armenia",
+        "Australia"
+      ],
+      "correct": "Austria",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these cars is NOT considered one of the 5 Modern Supercars by Ferrari?",
+      "answers": [
+        "288 GTO",
+        "Enzo Ferrari",
+        "Testarossa",
+        "F40"
+      ],
+      "correct": "Testarossa",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which car brand does NOT belong to General Motors?",
+      "answers": [
+        "Buick",
+        "Cadillac",
+        "Ford",
+        "Chevrolet"
+      ],
+      "correct": "Ford",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What car manufacturer gave away their patent for the seat-belt in the interest of saving lives?",
+      "answers": [
+        "Volvo",
+        "Renault",
+        "Ferrari",
+        "Ford"
+      ],
+      "correct": "Volvo",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What animal is pictured on the logo of the automobile manufacturer Porsche?",
+      "answers": [
+        "Lion",
+        "Cheetah",
+        "Bull",
+        "Horse"
+      ],
+      "correct": "Horse",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the name of the first front-wheel-drive car produced by Datsun (now Nissan)?",
+      "answers": [
+        "Skyline",
+        "Sunny",
+        "Bluebird",
+        "Cherry"
+      ],
+      "correct": "Cherry",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What model was the sports car gifted to Yuri Gagarin by the French government in 1965?",
+      "answers": [
+        "Matra Djet",
+        "AC Cobra",
+        "Porsche 911",
+        "Alpine A110"
+      ],
+      "correct": "Matra Djet",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was Tesla founded?",
+      "answers": [
+        "2008",
+        "2007",
+        "2005",
+        "2003"
+      ],
+      "correct": "2003",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Italian city is home of the car manufacturer 'Fiat'?",
+      "answers": [
+        "Turin",
+        "Rome",
+        "Modena",
+        "Maranello"
+      ],
+      "correct": "Turin",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Variable Valve Timing technology is used by BMW?",
+      "answers": [
+        "VVT-iw",
+        "VVEL",
+        "MultiAir",
+        "VANOS"
+      ],
+      "correct": "VANOS",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What nickname was given to Air Canada Flight 143 after it ran out of fuel and glided to safety in 1983?",
+      "answers": [
+        "Gimli Chaser",
+        "Gimli Microlight",
+        "Gimli Superb",
+        "Gimli Glider"
+      ],
+      "correct": "Gimli Glider",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following countries has officially banned the civilian use of dash cams in cars?",
+      "answers": [
+        "South Korea",
+        "Austria",
+        "United States",
+        "Czechia"
+      ],
+      "correct": "Austria",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What are the cylinder-like parts that pump up and down within the engine?",
+      "answers": [
+        "Radiators",
+        "Pistons",
+        "Leaf Springs",
+        "ABS"
+      ],
+      "correct": "Pistons",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which one of the following is not made by Ford?",
+      "answers": [
+        "Fusion",
+        "Model A",
+        "F-150",
+        "Camry"
+      ],
+      "correct": "Camry",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The British Rail Class 700, Class 707 and the Class 717 are part of what train family?",
+      "answers": [
+        "Networker",
+        "Aventra",
+        "Desiro City",
+        "Electrostar"
+      ],
+      "correct": "Desiro City",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following FIA Rally cars was approved for use in the Group B class first? ",
+      "answers": [
+        "BMW M1",
+        "Porsche 911 Turbo",
+        "Audi Quattro A2",
+        "Lancia Rally 037"
+      ],
+      "correct": "Porsche 911 Turbo",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What country is the Hussarya supercar, made by the car manufacturer \"Arrinera\", assembled in?",
+      "answers": [
+        "Poland",
+        "Italy",
+        "Sweden",
+        "China"
+      ],
+      "correct": "Poland",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of the following is NOT a sub-company of the Volkswagen Group?",
+      "answers": [
+        "Opel",
+        "Porsche",
+        "Bentley",
+        "Bugatti"
+      ],
+      "correct": "Opel",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following collision avoidance systems helps airplanes avoid colliding with each other?",
+      "answers": [
+        "TAWS",
+        "OCAS",
+        "GPWS",
+        "TCAS"
+      ],
+      "correct": "TCAS",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following vehicles featured a full glass roof at base model?",
+      "answers": [
+        "Mercedes-Benz A-Class",
+        "Honda Odyssey",
+        "Chevy Volt",
+        "Renault Avantime"
+      ],
+      "correct": "Renault Avantime",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Audi does not use Haldex based all wheel drive system?",
+      "answers": [
+        "Audi TT",
+        "Audi S3",
+        "Audi A3",
+        "Audi A8"
+      ],
+      "correct": "Audi A8",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What engine is in the Lexus SC400?",
+      "answers": [
+        "7M-GTE",
+        "2JZ-GTE",
+        "5M-GE",
+        "1UZ-FE"
+      ],
+      "correct": "1UZ-FE",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What do the 4 Rings in Audi's Logo represent?",
+      "answers": [
+        "Countries in which Audi makes the most sales",
+        "States in which Audi makes the most sales",
+        "Main cities vital to Audi",
+        "Previously independent automobile manufacturers"
+      ],
+      "correct": "Previously independent automobile manufacturers",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import ZapCore
 struct ZapApp: App {
     @StateObject private var model = AppModel()
     @StateObject private var sound = SoundManager.shared
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
         WindowGroup {
@@ -15,7 +16,18 @@ struct ZapApp: App {
                 .task {
                     await model.bootstrap()
                     await model.gameCenter.authenticate()
-                    sound.startMusic()
+                    sound.startMusic() // initial launch (scenePhase already .active)
+                }
+                .onChange(of: scenePhase) { _, phase in
+                    // Music plays ONLY while Zap is in the foreground. Pause it
+                    // the moment we go inactive/background (app switcher, lock,
+                    // another app) and resume on return — never play in the
+                    // background.
+                    switch phase {
+                    case .active: sound.startMusic()
+                    case .inactive, .background: sound.stopMusic()
+                    @unknown default: sound.stopMusic()
+                    }
                 }
         }
     }
@@ -36,6 +48,10 @@ struct RootView: View {
                 CategoryPickerView(mode: mode)
             case .game(let config):
                 GameView(config: config, bank: model.bank)
+                    // Identity keyed to the match seed so "Play Again" (a new
+                    // .game route with a fresh seed) rebuilds the view + its
+                    // @StateObject instead of reusing the finished one.
+                    .id(config.seed)
             case .online:
                 GameCenterLobbyView()
             }

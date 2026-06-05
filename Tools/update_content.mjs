@@ -5,11 +5,15 @@
 // each changed pack's version, then compiles packs + manifest + the bundled
 // offline snapshot.
 //
-//   node Tools/update_content.mjs                 # ~40 new Qs per category, merge
-//   node Tools/update_content.mjs --amount 50     # pull more per category
+//   node Tools/update_content.mjs                 # exhaust every category (no-repeat), merge
+//   node Tools/update_content.mjs --max 200       # cap big categories at 200 Qs
 //   node Tools/update_content.mjs --fresh         # REPLACE each category (don't merge)
 //   node Tools/update_content.mjs --category music # just one category
 //   node Tools/update_content.mjs --base-url https://raw.githubusercontent.com/blaineam/zap-content/main/
+//
+// Uses an OpenTDB session token to page each category with no repeats, pulling
+// both multiple-choice and true/false questions until the pool is exhausted.
+// Respects OpenTDB's ~1 req/5s limit, so a full run takes several minutes.
 //
 // content/<id>.json stays a plain, hand-editable file — edit it directly any
 // time and re-run `node Tools/build_content.mjs` if you'd rather not touch OpenTDB.
@@ -23,7 +27,9 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const CONTENT = join(ROOT, "content");
 
 const args = process.argv.slice(2);
-const amount = Number(getArg("--amount", "40"));
+// Per-category cap. Default 0 = exhaust the category fully (page until OpenTDB
+// reports it has no more questions). Set e.g. --max 200 to cap big categories.
+const max = Number(getArg("--max", "0"));
 const fresh = args.includes("--fresh");
 const only = getArg("--category", null);
 const baseURL = getArg("--base-url", null); // null → build_content default
@@ -33,21 +39,33 @@ function getArg(flag, dflt) {
   return i >= 0 && args[i + 1] ? args[i + 1] : dflt;
 }
 
-// Request base64-encoded results so we never have to wrangle HTML entities —
-// OpenTDB returns clean UTF-8 once decoded.
+// Base64-encoded results so we never wrangle HTML entities — clean UTF-8.
 const b64 = (s) => Buffer.from(String(s), "base64").toString("utf8");
-
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function fetchCategory(meta) {
-  const url = `https://opentdb.com/api.php?amount=${amount}&category=${meta.opentdb}&type=multiple&encode=base64`;
+// OpenTDB allows ~1 request / 5s per IP. Keep a global gap between every call.
+let lastRequestAt = 0;
+async function throttledJSON(url) {
+  const gap = 5200;
+  const wait = lastRequestAt + gap - Date.now();
+  if (wait > 0) await sleep(wait);
+  lastRequestAt = Date.now();
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
-  if (data.response_code !== 0 || !Array.isArray(data.results)) {
-    throw new Error(`OpenTDB response_code ${data.response_code}`);
-  }
-  return data.results.map((r) => {
+  return res.json();
+}
+
+// A session token makes OpenTDB never return a question twice until the token's
+// pool is exhausted — that's what lets us page a whole category with no repeats.
+async function requestToken() {
+  try {
+    const d = await throttledJSON("https://opentdb.com/api_token.php?command=request");
+    return d.response_code === 0 ? d.token : null;
+  } catch { return null; }
+}
+
+function mapResults(results) {
+  return results.map((r) => {
     const correct = b64(r.correct_answer);
     const answers = [correct, ...r.incorrect_answers.map(b64)];
     for (let i = answers.length - 1; i > 0; i--) {
@@ -62,6 +80,27 @@ async function fetchCategory(meta) {
       difficulty: ["easy", "medium", "hard"].includes(difficulty) ? difficulty : "medium",
     };
   });
+}
+
+// Page a category until OpenTDB says it's out of questions (response_code 4),
+// up to `max` if a cap is set. Pulls both multiple-choice and true/false types.
+async function fetchCategory(meta, token) {
+  const out = [];
+  for (const type of ["multiple", "boolean"]) {
+    while (true) {
+      const tokenParam = token ? `&token=${token}` : "";
+      const url = `https://opentdb.com/api.php?amount=50&category=${meta.opentdb}&type=${type}&encode=base64${tokenParam}`;
+      let data;
+      try { data = await throttledJSON(url); } catch (e) { throw e; }
+      if (data.response_code === 4) break;          // category exhausted for this type
+      if (data.response_code === 5) { await sleep(5500); continue; } // rate limited — back off
+      if (data.response_code !== 0 || !Array.isArray(data.results) || !data.results.length) break;
+      out.push(...mapResults(data.results));
+      if (max > 0 && out.length >= max) return out.slice(0, max);
+      if (data.results.length < 50) break;          // last page for this type
+    }
+  }
+  return out;
 }
 
 function loadExisting(id) {
@@ -88,12 +127,16 @@ async function main() {
   const cats = only ? [categoryById(only)].filter(Boolean) : CATEGORIES;
   if (!cats.length) { console.error(`No category "${only}"`); process.exit(1); }
 
+  console.log(`Requesting OpenTDB session token (no-repeat paging)…`);
+  const token = await requestToken();
+  console.log(token ? `Token acquired. ${max > 0 ? `Capping at ${max}/category.` : "Exhausting each category fully."}\n`
+                    : `No token (continuing without no-repeat guarantee).\n`);
+
   let touched = 0;
-  for (let i = 0; i < cats.length; i++) {
-    const meta = cats[i];
+  for (const meta of cats) {
     const existing = loadExisting(meta.id);
     try {
-      const incoming = await fetchCategory(meta);
+      const incoming = await fetchCategory(meta, token);
       let questions, added;
       if (fresh) {
         questions = incoming;
@@ -101,8 +144,6 @@ async function main() {
       } else {
         ({ merged: questions, added } = mergeQuestions(existing.questions || [], incoming));
       }
-      // Bump version only when content actually changed, so unchanged packs
-      // don't trigger needless OTA downloads.
       const changed = fresh || added > 0;
       const version = changed ? Number(existing.version || 0) + 1 : Number(existing.version || 1);
       writeFileSync(join(CONTENT, `${meta.id}.json`), JSON.stringify({ version, questions }, null, 2) + "\n");
@@ -111,7 +152,6 @@ async function main() {
     } catch (e) {
       console.warn(`· ${meta.id.padEnd(14)} kept existing (${(existing.questions || []).length} Qs) — OpenTDB: ${e.message}`);
     }
-    if (i < cats.length - 1) await sleep(5500); // OpenTDB rate limit (~1 req / 5s)
   }
 
   console.log(`\nCompiling packs + manifest + bundled snapshot…\n`);

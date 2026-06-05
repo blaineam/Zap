@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "Who is the \"dumb blonde\" character in Nickelodeon's \"The Loud House\"?",
+      "answers": [
+        "Leni",
+        "Lincoln",
+        "Luna",
+        "Luan"
+      ],
+      "correct": "Leni",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Bugs Bunny, Tony the Tiger, and other bipedal animal characters are known as what type of character?",
+      "answers": [
+        "Anthropomorphic",
+        "Anthropolegic ",
+        "Anthrologic",
+        "Anthrogenetic"
+      ],
+      "correct": "Anthropomorphic",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Butters Stotch, Pip Pirrup, and Wendy Testaburger are all characters in which long running animated TV series?",
+      "answers": [
+        "Bob's Burgers",
+        "The Simpsons",
+        "South Park",
+        "Family Guy"
+      ],
+      "correct": "South Park",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who played Stan's dog in the South Park episode \"Big Gay Al's Big Gay Boat Ride\"?",
+      "answers": [
+        "Robert Smith",
+        "Jay Leno",
+        "Matt Stone",
+        "George Clooney"
+      ],
+      "correct": "George Clooney",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What type of animal is Disney's Bambi?",
+      "answers": [
+        "Elephant",
+        "Mouse",
+        "Deer",
+        "Wolf"
+      ],
+      "correct": "Deer",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Adam West was the mayor of which cartoon town?",
+      "answers": [
+        "Langley Falls",
+        "South Park",
+        "Springfield",
+        "Quahog"
+      ],
+      "correct": "Quahog",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Gravity Falls\", the character Bill Cipher remarks that \"the universe is what?\"",
+      "answers": [
+        "Corrupting",
+        "An illusion ",
+        "A simulation",
+        "A hologram "
+      ],
+      "correct": "A hologram ",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Benny, Brain, Fancy-Fancy, Spook and Choo-Choo were known associates of what Hanna Barbera cartoon character?",
+      "answers": [
+        "Scooby-Doo",
+        "Snagglepuss",
+        "Top Cat",
+        "Yogi Bear"
+      ],
+      "correct": "Top Cat",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was Maggie Simpson's first canonical word, not including the Tracey Ullman shorts?",
+      "answers": [
+        "Rusty!",
+        "Ja!",
+        "Daddy.",
+        "Sequel?"
+      ],
+      "correct": "Daddy.",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In My Little Pony, what is the name of Applejack's younger sister?",
+      "answers": [
+        "Apple Sweets",
+        "Red Delicious",
+        "Apple Bloom",
+        "Apple Fritter"
+      ],
+      "correct": "Apple Bloom",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which singer provided the voice of Metroid's Mother Brain in the animated series \"Captain N: The Game Master\"?",
+      "answers": [
+        "Joan Jett",
+        "Levi Stubbs",
+        "Janet Jackson",
+        "Freddie Mercury"
+      ],
+      "correct": "Levi Stubbs",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these characters from \"SpongeBob SquarePants\" is not a squid?",
+      "answers": [
+        "Squidette",
+        "Orvillie",
+        "Gary",
+        "Squidward"
+      ],
+      "correct": "Gary",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"The Simpsons\", where did Homer and Marge first meet?",
+      "answers": [
+        "At Church",
+        "At High School",
+        "At Summer Camp",
+        "At 742 Evergreen Terrace"
+      ],
+      "correct": "At Summer Camp",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the sea witch in the 1989 Disney film \"The Little Mermaid\"?",
+      "answers": [
+        "Maleficent",
+        "Lady Tremaine",
+        "Madam Mim",
+        "Ursula"
+      ],
+      "correct": "Ursula",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the 1993 Disney animated series \"Bonkers\", what is the name of Bonker's second partner?",
+      "answers": [
+        "Dick Tracy",
+        "Miranda Wright",
+        "Eddie Valiant",
+        "Dr. Ludwig von Drake"
+      ],
+      "correct": "Miranda Wright",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is Scooby Doo's full name?",
+      "answers": [
+        "Scoobert Doo",
+        "Scooter Doo",
+        "Scooby Dooby Doo",
+        "Scoobity Doo"
+      ],
+      "correct": "Scoobert Doo",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the animated series RWBY, what is the name of the weapon used by Weiss Schnee?",
+      "answers": [
+        "Ember Celica",
+        "Crescent Rose",
+        "Myrtenaster",
+        "Gambol Shroud"
+      ],
+      "correct": "Myrtenaster",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of Ruby Rose's weapon from RWBY?",
+      "answers": [
+        "Thorned Rosebud",
+        "Magnhild",
+        "Crooked Scythe",
+        "Crescent Rose"
+      ],
+      "correct": "Crescent Rose",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which episode from The Amazing World Of Gumball won the Childrens Choice Award at the British Animation Awards in 2016?",
+      "answers": [
+        "The Shell",
+        "The Kids",
+        "The Gripes",
+        "The Limit"
+      ],
+      "correct": "The Shell",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following did not feature in the cartoon 'Wacky Races'?",
+      "answers": [
+        "The Bouldermobile",
+        "The Compact Pussycat",
+        "The Dragon Wagon",
+        "The Crimson Haybailer"
+      ],
+      "correct": "The Dragon Wagon",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What Cartoon Network show aired its first episode on November 4th, 2013?",
+      "answers": [
+        "Steven Universe",
+        "Regular Show",
+        "The Amazing World of Gumball",
+        "Adventure Time"
+      ],
+      "correct": "Steven Universe",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the first Disney movie to use CGI?",
+      "answers": [
+        "Fantasia",
+        "Tron",
+        "The Black Cauldron",
+        "Toy Story"
+      ],
+      "correct": "The Black Cauldron",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is NOT a Disney cartoon character?",
+      "answers": [
+        "Daffy Duck",
+        "Scrooge McDuck",
+        "Donald Duck",
+        "Daisy Duck"
+      ],
+      "correct": "Daffy Duck",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the relationship between Rick and Morty in the show \"Rick and Morty\"?",
+      "answers": [
+        "Crimefighting Partners",
+        "Father and Son",
+        "Best Friends",
+        "Grandfather and Grandson"
+      ],
+      "correct": "Grandfather and Grandson",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the \"Star Wars\" universe, what species is Grand Admiral Thrawn?",
+      "answers": [
+        "Twi'lek",
+        "Gungans",
+        "Pantorans",
+        "Chiss"
+      ],
+      "correct": "Chiss",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the Alligator that The Simpsons \"killed\" in the episode \"Kill The Alligator and Run\"?",
+      "answers": [
+        "Captain Flynn",
+        "Captain Hector",
+        "Captain Jake",
+        "Captain Jack"
+      ],
+      "correct": "Captain Jack",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Gravity Falls\", how much does Waddles weigh when Mable wins him in \"The Time Traveler's Pig\"?",
+      "answers": [
+        "10 pounds",
+        "30 pounds",
+        "20 pounds",
+        "15 pounds"
+      ],
+      "correct": "15 pounds",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What animated internet character is known to answer emails with his boxing gloves?",
+      "answers": [
+        "Strong Bad",
+        "Strong Glad",
+        "Strong Mad",
+        "Strong Sad"
+      ],
+      "correct": "Strong Bad",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of Sid's dog in \"Toy Story\"?",
+      "answers": [
+        "Whiskers",
+        "Buster",
+        "Scud",
+        "Mr. Jones"
+      ],
+      "correct": "Scud",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What ability does Princess Sofia the First have from her amulet that allows her to breathe underwater?",
+      "answers": [
+        "Artificial Gills",
+        "Mermaid Transformation",
+        "Bubble Head",
+        "Bubble Shield"
+      ],
+      "correct": "Mermaid Transformation",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of these cartoon characters is NOT voiced by Rob Paulsen?",
+      "answers": [
+        "The Mask (The Mask, TV Series)",
+        "Max Tennyson (Ben 10)",
+        "Yakko Warner (Animaniacs)",
+        "Carl Wheezer (Jimmy Neutron)"
+      ],
+      "correct": "Max Tennyson (Ben 10)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which city did Anger berate for ruining pizza in \"Inside Out\"?",
+      "answers": [
+        "San Francisco",
+        "Washington",
+        "Minnesota",
+        "California"
+      ],
+      "correct": "San Francisco",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is lost in Hawaiian and is also the name of a little girl in a 2002 film which features a alien named \"Stitch\"?",
+      "answers": [
+        "Lilo",
+        "Lucy",
+        "Lulu",
+        "Lolo"
+      ],
+      "correct": "Lilo",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the show \"Foster's Home For Imaginary Friends\", which character had an obsession with basketball?",
+      "answers": [
+        "Wilt",
+        "Cheese",
+        "Coco",
+        "Mac"
+      ],
+      "correct": "Wilt",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Rick and Morty\", from which dimension do Rick and Morty originate from?",
+      "answers": [
+        "C-136",
+        "J1977",
+        "C500-a",
+        "C-137"
+      ],
+      "correct": "C-137",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Nickelodeon is owned by what parent company?",
+      "answers": [
+        "Viacom",
+        "CBS",
+        "ABC",
+        "FOX"
+      ],
+      "correct": "Viacom",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who voice acted the character Hiccup in the movie \"How to Train Your Dragon\"?",
+      "answers": [
+        "Gerard Butler",
+        "John Powell",
+        "Jay Baruchel",
+        "Jack Brauchel"
+      ],
+      "correct": "Jay Baruchel",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who created the Cartoon Network series \"Regular Show\"?",
+      "answers": [
+        "Rebecca Sugar",
+        "Ben Bocquelet",
+        "Pendleton Ward",
+        "J. G. Quintel"
+      ],
+      "correct": "J. G. Quintel",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"My Little Pony: Friendship is Magic\", which of these ponies represents the quality of honesty?",
+      "answers": [
+        "Rarity",
+        "Applejack",
+        "Pinkie Pie",
+        "Twilight Sparkle"
+      ],
+      "correct": "Applejack",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the surname of one of the male teachers in the BBC series Postman Pat?",
+      "answers": [
+        "Dorito",
+        "Lays",
+        "Walker",
+        "Pringle"
+      ],
+      "correct": "Pringle",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is Winnie the Pooh's gloomy donkey friend?",
+      "answers": [
+        "Kanga",
+        "Tigger",
+        "Eeyore",
+        "Piglet"
+      ],
+      "correct": "Eeyore",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the TV show \"Rick and Morty\", Rick uses the catchphrase \"Wubba Lubba Dub Dub\", which means what in Birdperson?",
+      "answers": [
+        "I pray that my life ends soon.",
+        "I am suffering, please help me.",
+        "I am in great pain, please help me.",
+        "Lets get this party started!"
+      ],
+      "correct": "I am in great pain, please help me.",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these cartoon girlfriends of popular characters first appeared before their boyfriends?",
+      "answers": [
+        "Daisy Duck",
+        "Lola Bunny",
+        "Olive Oyl",
+        "Minnie Mouse"
+      ],
+      "correct": "Olive Oyl",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the standard frame rate for animation?",
+      "answers": [
+        "60 FPS",
+        "24 FPS",
+        "12 FPS",
+        "30 FPS"
+      ],
+      "correct": "24 FPS",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In The Simpsons, which war did Seymour Skinner serve in the USA Army as a Green Beret?",
+      "answers": [
+        "World War 1",
+        "Cold War",
+        "World War 2",
+        "Vietnam War"
+      ],
+      "correct": "Vietnam War",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the number on Gerald's shirt in \"Hey Arnold!\"?",
+      "answers": [
+        "83",
+        "33",
+        "88",
+        "38"
+      ],
+      "correct": "33",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following films was Don Bluth both the writer, director, and producer for?",
+      "answers": [
+        "Anastasia",
+        "All Dogs Go To Heaven",
+        "Titan A.E.",
+        "The Land Before Time"
+      ],
+      "correct": "All Dogs Go To Heaven",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the villain of ''The Lion King''?",
+      "answers": [
+        "Scar",
+        "Jafar",
+        "Vada",
+        "Fred"
+      ],
+      "correct": "Scar",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is NOT a catchphrase used by Rick Sanchez in the TV show \"Rick and Morty\"?",
+      "answers": [
+        "Slam dunk, nothing but net!",
+        "Wubba-lubba-dub-dub!",
+        "Hit the sack, Jack!",
+        "Rikki-Tikki-Tavi, biatch!"
+      ],
+      "correct": "Slam dunk, nothing but net!",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the Dreamworks animated movie \"Madagascar,\" who voices Maurice the lemur?",
+      "answers": [
+        "Sacha Baron Cohen",
+        "Cedric the Entertainer",
+        "Chris Rock",
+        "Jack Black"
+      ],
+      "correct": "Cedric the Entertainer",
+      "difficulty": "medium"
+    }
+  ]
+}

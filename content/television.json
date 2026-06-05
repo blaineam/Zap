@@ -1,0 +1,1655 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "In \"Star Trek\", what is the Klingon delicacy of \"gagh\" made from?",
+      "answers": [
+        "Serpent worms",
+        "Klingworms",
+        "Spaghetti noodles",
+        "Earthworms"
+      ],
+      "correct": "Serpent worms",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How long was Ken Jennings' win streak on Jeopardy?",
+      "answers": [
+        "88",
+        "49",
+        "62",
+        "74"
+      ],
+      "correct": "74",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Pat Cashman, the announcer for Super Smash Brothers: Brawl, also featured prominently in what famous TV show?",
+      "answers": [
+        "The Muppet Show",
+        "Seinfeld",
+        "Scooby-Doo",
+        "Bill Nye the Science Guy"
+      ],
+      "correct": "Bill Nye the Science Guy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many seasons did the Sci-Fi television show \"Stargate Atlantis\" have?",
+      "answers": [
+        "2",
+        "5",
+        "7",
+        "10"
+      ],
+      "correct": "5",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What actor portrays Hogan \"Wash\" Washburne in the TV Show Firefly?",
+      "answers": [
+        "Sean Maher",
+        "Adam Baldwin",
+        "Nathan Fillion",
+        "Alan Tudyk"
+      ],
+      "correct": "Alan Tudyk",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In season one of the Netflix political drama \"House of Cards\", what government position does Frank Underwood hold?",
+      "answers": [
+        "Attorney General",
+        "Chief of Staff",
+        "House Majority Whip",
+        "President"
+      ],
+      "correct": "House Majority Whip",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the UK \"Who Wants to be a Millionaire?\" cheating scandal known as?",
+      "answers": [
+        "Coughing Major",
+        "Ingram Cheater",
+        "Major Fraud",
+        "Millionaire Crime"
+      ],
+      "correct": "Major Fraud",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the cartoon 'SpongeBob SquarePants', what did the acronym E.V.I.L stand for?",
+      "answers": [
+        "Every Villain Is Lemons",
+        "Every Villain Is Lemonade",
+        "Every Villain Is Limes",
+        "Each Villain Is Lemonade"
+      ],
+      "correct": "Every Villain Is Lemons",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the star of the AMC series Breaking Bad?",
+      "answers": [
+        "Saul Goodman",
+        "Skyler White",
+        "Jesse Pinkman",
+        "Walter White"
+      ],
+      "correct": "Walter White",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What TV show is about a grandfather dragging his grandson around on adventures?",
+      "answers": [
+        "South Park",
+        "Rick & Morty",
+        "Family Guy",
+        "American Dad"
+      ],
+      "correct": "Rick & Morty",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which former Coronation Street actress was once a hostess on the British Game Show \"Double Your Money\"?",
+      "answers": [
+        "Sue Nicholls",
+        "Jean Alexander",
+        "Violet Carson",
+        "Amanda Barrie"
+      ],
+      "correct": "Amanda Barrie",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?",
+      "answers": [
+        "Screech",
+        "Zack",
+        "Mr. Belding",
+        "A.C. Slater"
+      ],
+      "correct": "Screech",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which actor was not a major character in TV Show Freaks and Geeks?",
+      "answers": [
+        "Jason Segel",
+        "Seth Rogen",
+        "Jonah Hill",
+        "James Franco"
+      ],
+      "correct": "Jonah Hill",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the \"Flash\" and \"Arrow\" spinoff featuring a team of characters that have appeared on both shows?",
+      "answers": [
+        "The Justice Society of America",
+        "Heroes of Tomorrow",
+        "The Justice Society",
+        "Legends of Tomorrow"
+      ],
+      "correct": "Legends of Tomorrow",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"The A Team\" first aired in the USA and in the UK in what year?",
+      "answers": [
+        "1985",
+        "1987",
+        "1983",
+        "1981"
+      ],
+      "correct": "1983",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many seasons did the Sci-Fi television show \"Stargate Universe\" have?",
+      "answers": [
+        "3",
+        "5",
+        "10",
+        "2"
+      ],
+      "correct": "2",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which show is known for the songs \"You are a Pirate\", \"Cooking by the Book\" and \"We Are Number One\"?",
+      "answers": [
+        "DuckTales",
+        "Tom and Jerry",
+        "LazyTown",
+        "Sofia the First"
+      ],
+      "correct": "LazyTown",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which boxing personality was one of the presenters in the 1999 revival of It's a Knockout?",
+      "answers": [
+        "Frank Bruno",
+        "Henry Cooper",
+        "Muhammad Ali",
+        "Joe Fraiser"
+      ],
+      "correct": "Frank Bruno",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these Disney shows is classified as an anime?",
+      "answers": [
+        "Hannah Montana",
+        "The Emperor's New School",
+        "Stitch!",
+        "Cory in the House"
+      ],
+      "correct": "Stitch!",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who composed the theme song for The Simpsons?",
+      "answers": [
+        "Ennio Morricone",
+        "John Williams",
+        "Hans Zimmer",
+        "Danny Elfman"
+      ],
+      "correct": "Danny Elfman",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the star of the TV series \"24\"?",
+      "answers": [
+        "Kiefer Sutherland",
+        "Hugh Laurie",
+        "Rob Lowe",
+        "Kevin Bacon"
+      ],
+      "correct": "Kiefer Sutherland",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"It's Always Sunny in Philadelphia\" what was the name of Frank's wrestling persona?",
+      "answers": [
+        "The Maniac",
+        "Bird of War",
+        "The Trash Man",
+        "Day Man"
+      ],
+      "correct": "The Trash Man",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "At which university do \"The Big Bang Theory\" characters Mr. Wolowitz and Drs. Cooper, Hofstadter and Koothrappali work?",
+      "answers": [
+        "UC Berkeley ",
+        "Caltech",
+        "MIT",
+        "UCLA"
+      ],
+      "correct": "Caltech",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the TV Show \"Donkey Kong Country\", which episode did the song \"Eddie, Let Me Go Back To My Home\" play in?",
+      "answers": [
+        "Message In A Bottle Show",
+        "It's a Wonderful Life",
+        "Ape-Nesia",
+        "To The Moon Baboon"
+      ],
+      "correct": "It's a Wonderful Life",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"Rick And Morty\", who shot \"Mr. Poopybutthole\" in the episode \"Total Rickall\"?",
+      "answers": [
+        "Morty",
+        "Rick",
+        "Beth",
+        "Jerry"
+      ],
+      "correct": "Beth",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Grant Gustin plays which superhero on the CW show of the same name?",
+      "answers": [
+        "The Arrow",
+        "The Flash",
+        "Daredevil",
+        "Black Canary"
+      ],
+      "correct": "The Flash",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many seasons did the TV show \"Donkey Kong Country\" last?",
+      "answers": [
+        "4",
+        "1",
+        "2",
+        "5"
+      ],
+      "correct": "2",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these Bojack Horseman characters is a human?",
+      "answers": [
+        "Lennie Turtletaub",
+        "Tom Jumbo-Grumbo",
+        "Todd Chavez",
+        "Princess Carolyn"
+      ],
+      "correct": "Todd Chavez",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What TV show featured older women named Blanche, Rose, Dorothy and Sophia?",
+      "answers": [
+        "The Wonder Years",
+        "The Golden Girls",
+        "Family Ties",
+        "Cheers"
+      ],
+      "correct": "The Golden Girls",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which state of America was the Fresh Prince of Bel-Air born and raised in?",
+      "answers": [
+        "California",
+        "Florida",
+        "Pennsylvania",
+        "New Jersey"
+      ],
+      "correct": "Pennsylvania",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?",
+      "answers": [
+        "Trapper",
+        "Hawkeye",
+        "Hot Lips",
+        "Radar"
+      ],
+      "correct": "Radar",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the name of Ross' pet monkey on \"Friends\"?",
+      "answers": [
+        "Champ",
+        "Marcel",
+        "Jojo",
+        "George"
+      ],
+      "correct": "Marcel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the show \"Futurama\" what is Fry's full name?",
+      "answers": [
+        "Philip J. Fry",
+        "Fry Philip",
+        "Fry Rodríguez",
+        "Fry J. Philip"
+      ],
+      "correct": "Philip J. Fry",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "This composer worked on the 2003 TV series Battlestar Galatica.",
+      "answers": [
+        "Harry Gregson-Williams",
+        "Ramin Djawadi",
+        "Bear McCreary",
+        "Jeremy Soule"
+      ],
+      "correct": "Bear McCreary",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the Klingon's afterlife called?",
+      "answers": [
+        "New Jersey",
+        "Valhalla",
+        "Sto-vo-kor",
+        "Karon'gahk"
+      ],
+      "correct": "Sto-vo-kor",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the show 'Doctor Who', what is the name of the time-capsule model stolen by 'the Doctor'?",
+      "answers": [
+        "TT Type 40, Mark 5 (TARDIS)",
+        "TT Type 1, Mark 5 (TARDIS)",
+        "TT Type 40, Mark 3 (TARDIS)",
+        "TT Type 1, Mark 3 (TARDIS)"
+      ],
+      "correct": "TT Type 40, Mark 3 (TARDIS)",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Star Trek, what is the name of Spock's father?",
+      "answers": [
+        "Sarek",
+        "Surak",
+        "T'Pal",
+        "Tuvok"
+      ],
+      "correct": "Sarek",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the show Stranger Things, what is Eleven's favorite breakfast food?",
+      "answers": [
+        "Toast",
+        "Eggo Waffles",
+        "Captain Crunch",
+        "Bacon and Eggs"
+      ],
+      "correct": "Eggo Waffles",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the mad scientist who owns Planet Express in Futurama?",
+      "answers": [
+        "Philip J. Fry",
+        "Hubert J. Farnsworth",
+        "Ogden Wernstrom",
+        "Rick Sanchez"
+      ],
+      "correct": "Hubert J. Farnsworth",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Game of Thrones, what continent lies across the Narrow Sea from Westeros?",
+      "answers": [
+        "Westereast",
+        "Easteros",
+        "Esuntos",
+        "Essos"
+      ],
+      "correct": "Essos",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Baron Silas Greenback is the arch nemesis of which cartoon hero?",
+      "answers": [
+        "Danger Mouse",
+        "SuperTed",
+        "Captain Star",
+        "Bananaman"
+      ],
+      "correct": "Danger Mouse",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What country is Cory in the House set in?",
+      "answers": [
+        "The United States of America",
+        "Venezuala",
+        "Canada",
+        "England"
+      ],
+      "correct": "The United States of America",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the surname of the character Daryl in AMC's show The Walking Dead?",
+      "answers": [
+        "Dixon",
+        "Dicketson",
+        "Dickinson",
+        "Grimes"
+      ],
+      "correct": "Dixon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the comedy series \"Trailer Park Boys\", which of the following characters takes care of stray cats?",
+      "answers": [
+        "Julian",
+        "Ricky",
+        "Randy",
+        "Bubbles"
+      ],
+      "correct": "Bubbles",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who plays the character of Dennis Reynolds on It's Always Sunny in Philadelphia?",
+      "answers": [
+        "Glenn Howerton",
+        "Charlie Day",
+        "Rob McElhenney",
+        "Danny DeVito"
+      ],
+      "correct": "Glenn Howerton",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the callsign of Commander William Adama in Battlestar Galactica (2004)?",
+      "answers": [
+        "Husker",
+        "Crashdown",
+        "Starbuck",
+        "Apollo"
+      ],
+      "correct": "Husker",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following awards do Matt Stone and Trey Parker NOT have?",
+      "answers": [
+        "Oscar",
+        "Grammy",
+        "Tony",
+        "Emmy"
+      ],
+      "correct": "Oscar",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which actor from The Young Ones also played Lord Flashheart in one episode of Blackadder II?",
+      "answers": [
+        "Nigel Planer",
+        "Adrian Edmondson",
+        "Christopher Ryan",
+        "Rik Mayall"
+      ],
+      "correct": "Rik Mayall",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the television show Breaking Bad, what is the street name of Walter and Jesse's notorious product?",
+      "answers": [
+        "Baby Blue",
+        "Blue Sky",
+        "Pure Glass",
+        "Rock Candy"
+      ],
+      "correct": "Blue Sky",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the show \"Dragonball Z\", what is the name of Cell's most powerful attack?",
+      "answers": [
+        "Super Kamehameha",
+        "Android Kamehameha",
+        "Solar Kamehameha",
+        "Cell Kamehameha"
+      ],
+      "correct": "Solar Kamehameha",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which character does voice actress Tara Strong NOT voice?",
+      "answers": [
+        "Harley Quinn",
+        "Timmy Turner",
+        "Bubbles (2016)",
+        "Twilight Sparkle"
+      ],
+      "correct": "Bubbles (2016)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the television show \"Lazy Town\", who is the actor of Robbie Rotten?",
+      "answers": [
+        "Stephen Carl",
+        "Stefán Stefánsson",
+        "Magnús Scheving",
+        "Adam Sandler"
+      ],
+      "correct": "Stefán Stefánsson",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Game of Thrones, what is Littlefinger's real name?",
+      "answers": [
+        "Podrick Payne",
+        "Petyr Baelish",
+        "Torrhen Karstark",
+        "Lancel Lannister"
+      ],
+      "correct": "Petyr Baelish",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Cesar Romero played which iconic Batman villain from the 1960's TV show?",
+      "answers": [
+        "Mr. Freeze",
+        "The Riddler",
+        "The Joker",
+        "The Penguin"
+      ],
+      "correct": "The Joker",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What breed of dog is \"Scooby Doo\"?",
+      "answers": [
+        "Doberman Pinscher",
+        "Pit bull",
+        "Great Dane",
+        "Boxer"
+      ],
+      "correct": "Great Dane",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Star Trek: The Next Generation, what is the name of Data's cat?",
+      "answers": [
+        "Kitty",
+        "Spot",
+        "Mittens",
+        "Tom"
+      ],
+      "correct": "Spot",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year was Netflix founded?",
+      "answers": [
+        "1999",
+        "2001",
+        "2004",
+        "1997"
+      ],
+      "correct": "1997",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Naruto: Shippuden, which of the following elements is a \"Kekkei Tōta?\"",
+      "answers": [
+        "Ice Style",
+        "Any Doujutsu",
+        "Shadow Style",
+        "Particle Style"
+      ],
+      "correct": "Particle Style",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Sci-Fi television show Doctor Who, who plays the Tenth Doctor?",
+      "answers": [
+        "Peter Capaldi",
+        "David Tennant",
+        "William Hartnell",
+        "Peter Davison"
+      ],
+      "correct": "David Tennant",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the TV show \"Mad Men\", what was Donald Draper's birthname?",
+      "answers": [
+        "John Ashbury",
+        "Michael \"Mikey\" Wilhelm",
+        "Donald Draper",
+        "Richard \"Dick\" Whitman"
+      ],
+      "correct": "Richard \"Dick\" Whitman",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the main character in the show \"Burn Notice\"?",
+      "answers": [
+        "Sam Axe",
+        "Michael Westen",
+        "Fiona Glenanne",
+        "Madeline Westen"
+      ],
+      "correct": "Michael Westen",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the winner of \"Big Brother\" Season 10?",
+      "answers": [
+        "Bryce Kranyik",
+        "Ryan Sutfin",
+        "Chris Mundorf",
+        "Dan Gheesling"
+      ],
+      "correct": "Dan Gheesling",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the winner of the 2016 WWE Royal Rumble?",
+      "answers": [
+        "Triple H",
+        "AJ Styles",
+        "Dean Ambrose",
+        "Roman Reigns"
+      ],
+      "correct": "Triple H",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What episode of \"Mr. Bean\" saw him trying to prevent people from seeing him naked?",
+      "answers": [
+        "Mr. Bean in Room 426",
+        "The Trouble with Mr. Bean",
+        "Mr. Bean Goes to Town",
+        "Back to School Mr. Bean"
+      ],
+      "correct": "Mr. Bean in Room 426",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who sang the theme song for the TV show 'Rawhide'?",
+      "answers": [
+        "Guy Mitchell",
+        "Slim Whitman",
+        "Frankie Laine",
+        " Tennessee Ernie Ford"
+      ],
+      "correct": "Frankie Laine",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Donkey Kong Country\", why does Donkey Kong want to know the secret of the crystal coconut?",
+      "answers": [
+        "He wants to punish brutes.",
+        "To find out where all the bananas are.",
+        "He's the big kahuna.",
+        "Because Diddy Kong forced him."
+      ],
+      "correct": "He's the big kahuna.",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the Black Mirror episode \"Bandersnatch\", PAC-MAN stands for:",
+      "answers": [
+        "Postgraduate Aplications Centre Man",
+        "Physics & Astronomy Classification Man",
+        "Program And Control Man",
+        "Political Action Committee Man"
+      ],
+      "correct": "Program And Control Man",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the date of original airing of the pilot episode of My Little Pony: Friendship is Magic?",
+      "answers": [
+        "October 10th, 2010",
+        "November 6th, 2010",
+        "April 14th, 1984",
+        "May 18th, 2015"
+      ],
+      "correct": "October 10th, 2010",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When did the TV show Rick and Morty first air on Adult Swim?",
+      "answers": [
+        "2015",
+        "2014",
+        "2013",
+        "2016"
+      ],
+      "correct": "2013",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The fictional movie 'Rochelle, Rochelle' features in which sitcom?",
+      "answers": [
+        "Frasier",
+        "Friends",
+        "Cheers",
+        "Seinfeld"
+      ],
+      "correct": "Seinfeld",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the show \"Tengen Toppa Gurren Lagann\" what is the name of the character who force everyone to live underground?",
+      "answers": [
+        "Lordgenome",
+        "Kingloname",
+        "King Loname",
+        "Lord Genome"
+      ],
+      "correct": "Lordgenome",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Star Trek\", what is the Ferengi's First Rule of Acquisition?",
+      "answers": [
+        "Never allow family to stand in the way of opportunity",
+        "Once you have their money, you never give it back. ",
+        "Never place friendship above profit",
+        "Greed is Eternal"
+      ],
+      "correct": "Once you have their money, you never give it back. ",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The first half-hour CGI cartoon, ReBoot, aired on which year?",
+      "answers": [
+        "1994",
+        "1998",
+        "1993",
+        "1999"
+      ],
+      "correct": "1994",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which race enjoys a glass of warm baghol in \"Star Trek\"?",
+      "answers": [
+        "Vulcan",
+        "Klingon",
+        "Human",
+        "Botha"
+      ],
+      "correct": "Klingon",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these Nickelodeon game shows aired first?",
+      "answers": [
+        "Nickelodeon Guts",
+        "Nick Arcade",
+        "Double Dare",
+        "Finders Keepers"
+      ],
+      "correct": "Double Dare",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In 2008, British celebrity chef Gordon Ramsay believes he almost died after suffering what accident in Iceland while filming?",
+      "answers": [
+        "A minor car accident in a snowstorm",
+        "Slipping off a cliff, and nearly drowning in icy water",
+        "Crash landing when arriving at Keflavík airport",
+        "Being served under-cooked chicken at his hotel"
+      ],
+      "correct": "Slipping off a cliff, and nearly drowning in icy water",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the Star Trek universe, what color is Vulcan blood?",
+      "answers": [
+        "Blue",
+        "Purple",
+        "Red",
+        "Green"
+      ],
+      "correct": "Green",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these characters in \"Stranger Things\" has the power of Telekinesis?",
+      "answers": [
+        "Mike",
+        "Lucas",
+        "Karen",
+        "Eleven"
+      ],
+      "correct": "Eleven",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Breaking Bad,\" which main character was planned to be killed in Season 1 but wasn't because the show creator liked the actor?",
+      "answers": [
+        "Hank Schrader",
+        "Gus Fring",
+        "Jesse Pinkman",
+        "Saul Goodman"
+      ],
+      "correct": "Jesse Pinkman",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the title of The Allman Brothers Band instrumental used as the theme to the BBC motoring show, 'Top Gear'?",
+      "answers": [
+        "Erica",
+        "Jessica",
+        "Angela",
+        "Sandra"
+      ],
+      "correct": "Jessica",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Star Trek\", who was the founder of the Klingon Empire and its philosophy?",
+      "answers": [
+        "Kahless the Unforgettable",
+        "Molor the Unforgiving",
+        "Lady Lukara of the Great Hall",
+        "Dahar Master Kor"
+      ],
+      "correct": "Kahless the Unforgettable",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What does Bart sell his soul for in The Simpsons episode 'Bart Sells His Soul'?",
+      "answers": [
+        "A Copy of Bonestorm 2",
+        "$100",
+        "A Giant Gobstopper",
+        "$5"
+      ],
+      "correct": "$5",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did Spongebob Squarepants first air?",
+      "answers": [
+        "June 27, 1997",
+        "July 20, 2000",
+        "February 6, 2003",
+        "May 1, 1999"
+      ],
+      "correct": "May 1, 1999",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of Chris's brother in \"Everybody Hates Chris\"?",
+      "answers": [
+        "Drew",
+        "Joe",
+        "Greg",
+        "Jerome"
+      ],
+      "correct": "Drew",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Battlestar Galactica (2004), what is the name of the President of the Twelve Colonies?",
+      "answers": [
+        "Harry Stills",
+        "Tricia Helfer",
+        "Laura Roslin",
+        "William Adama"
+      ],
+      "correct": "Laura Roslin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which WWF wrestler had the nickname \"The Ayatollah of Rock 'N' Rolla\"?",
+      "answers": [
+        "Marty Jannetty",
+        "Scott Hall",
+        "Chris Jericho",
+        "Shawn Michaels"
+      ],
+      "correct": "Chris Jericho",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is Meg's full name in \"Family Guy\"?",
+      "answers": [
+        "Who-Cares Griffin",
+        "Neil Griffin",
+        "Megatron Griffin",
+        "Megan Griffin"
+      ],
+      "correct": "Megatron Griffin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On the NBC show Community what was Star Burns' real name?",
+      "answers": [
+        "Alex",
+        "Neal",
+        "Grimus",
+        "Todd"
+      ],
+      "correct": "Alex",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the the first episode of Doctor Who to air in 1963?",
+      "answers": [
+        "An Unearthly Child",
+        "The Aztecs",
+        "The Edge of Destruction",
+        "The Daleks"
+      ],
+      "correct": "An Unearthly Child",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the setting of the show \"Parks and Recreation\"?",
+      "answers": [
+        "Eagleton, Indiana",
+        "Pawnee, Indiana",
+        "London, England",
+        "Pasadena, California"
+      ],
+      "correct": "Pawnee, Indiana",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In season one of the US Kitchen Nightmares, Gordan Ramsay tried to save 10 different restaurants. How many ended up closing afterwards?",
+      "answers": [
+        "0",
+        "9",
+        "6",
+        "3"
+      ],
+      "correct": "9",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following was not an actor/actress on the American television show \"Saturday Night Live\" in Season 42?",
+      "answers": [
+        "Sasheer Zamata",
+        "Tina Fey",
+        "Kate McKinnon",
+        "Mikey Day"
+      ],
+      "correct": "Tina Fey",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these television shows makes everyone look under their chair?",
+      "answers": [
+        "Larry Rubert",
+        "Oprah",
+        "Jimmy Fallon",
+        "Saturday Night Live"
+      ],
+      "correct": "Oprah",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the TV series \"Person of Interest\", who plays the character \"Harold Finch\"?",
+      "answers": [
+        "Jim Caviezel",
+        "Taraji P. Henson",
+        "Kevin Chapman",
+        "Michael Emerson"
+      ],
+      "correct": "Michael Emerson",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the main antagonists in Battlestar Galactica?",
+      "answers": [
+        "The Federation",
+        "The Collective",
+        "The Rebels",
+        "The Cylons"
+      ],
+      "correct": "The Cylons",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the TV show \"Cheers\", Sam Malone was a former relief pitcher for which baseball team?",
+      "answers": [
+        "Milwaukee Brewers",
+        "New York Mets",
+        "Boston Red Sox",
+        "Baltimore Orioles"
+      ],
+      "correct": "Boston Red Sox",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Supernatural, what's is Sam's brothers name?",
+      "answers": [
+        "Dave",
+        "Dean",
+        "Steve",
+        "Mike"
+      ],
+      "correct": "Dean",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following Autobot names in Michael Bay's movies was NOT a name for a Transformer in the original 1980's cartoon?",
+      "answers": [
+        "Skids",
+        "Mudflap",
+        "Ratchet",
+        "Sideswipe"
+      ],
+      "correct": "Mudflap",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which British writer wrote for both Doctor Who and Sherlock?",
+      "answers": [
+        "Toby Whithouse",
+        "Phil Ford",
+        "Russell T Davies",
+        "Steven Moffatt"
+      ],
+      "correct": "Steven Moffatt",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Star Trek\", what is the Klingon death ritual?",
+      "answers": [
+        "Split the deceased's earnings between bloodkin.",
+        "Kiss the jagged forehead before burial.",
+        "Look into sky and yell loudly in mourning.",
+        "Shoot into space in a torpedo casing."
+      ],
+      "correct": "Look into sky and yell loudly in mourning.",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which actor portrays \"Walter White\" in the series \"Breaking Bad\"?",
+      "answers": [
+        " Bryan Cranston",
+        "Aaron Paul",
+        "RJ Mitte",
+        "Andrew Lincoln"
+      ],
+      "correct": " Bryan Cranston",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In AMC's TV Series \"The Walking Dead\" what are \"Zombies\" referred to as?",
+      "answers": [
+        "Maggots",
+        "Hell Pigs",
+        "Creepers",
+        "Walkers"
+      ],
+      "correct": "Walkers",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of following is rude and dishonorable by Klingon standards?",
+      "answers": [
+        "Punching him and taking his ship station position",
+        "Reaching over and taking his meal",
+        "Insulting and laughing at him at the dinner table",
+        "Taking his D'k tahg"
+      ],
+      "correct": "Taking his D'k tahg",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Dee from \"It's Always Sunny in Philadelphia\" has dated all of the following guys EXCEPT",
+      "answers": [
+        "Colin the Thief",
+        "Matthew \"Rickety Cricket\" Mara",
+        "Kevin Gallagher aka Lil' Kevin",
+        "Ben the Soldier"
+      ],
+      "correct": "Matthew \"Rickety Cricket\" Mara",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who played the sun baby in the original run of Teletubbies?",
+      "answers": [
+        "Sue Monroe",
+        "Jessica Smith",
+        "Lisa Brockwell",
+        "Pui Fan Lee"
+      ],
+      "correct": "Jessica Smith",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"Star Trek: Voyager\", which episode did Voyager establish real-time communication with Starfleet Headquarters?",
+      "answers": [
+        "Counterpoint",
+        "Message In A Bottle",
+        "Pathfinder",
+        "Someone To Watch Over Me"
+      ],
+      "correct": "Pathfinder",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which PBS station was the first station to air \"Monty Python's Flying Circus\" (1969-1974) in the United States?",
+      "answers": [
+        "KLCS (Los Angeles)",
+        "KERA (Dallas-Fort Worth)",
+        "WETA (Washington D.C.)",
+        "WNET (New York City)"
+      ],
+      "correct": "KERA (Dallas-Fort Worth)",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the Doctor Who universe, how many times can a time lord normally regenerate?",
+      "answers": [
+        "13",
+        "15",
+        "12",
+        "11"
+      ],
+      "correct": "12",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many seasons did \"Stargate SG-1\" have?",
+      "answers": [
+        "7",
+        "3",
+        "12",
+        "10"
+      ],
+      "correct": "10",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Breaking Bad, the initials W.W. refer to which of the following?",
+      "answers": [
+        "Willy Wonka",
+        "Walter White",
+        "Wally Walrus",
+        "William Wolf"
+      ],
+      "correct": "Walter White",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Prior to working at Wizards of the Coast, \"Mark Rosewater\" was a writer for which show?",
+      "answers": [
+        "Boy Meets World",
+        "Roseanne",
+        "The X-Files",
+        "NYPD Blue"
+      ],
+      "correct": "Roseanne",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the first Big Brother US winner to win with a perfect game?",
+      "answers": [
+        "Rachael Reilly",
+        "Dan Gheesling",
+        "Ian Terry",
+        "Jordan Lloyd"
+      ],
+      "correct": "Dan Gheesling",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following actors portrayed the Ninth Doctor in the British television show \"Doctor Who\"?",
+      "answers": [
+        "Matt Smith",
+        "David Tennant",
+        "Christopher Eccleston",
+        "Tom Baker"
+      ],
+      "correct": "Christopher Eccleston",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which track by \"Massive Attack\" is used for the theme of \"House\"? ",
+      "answers": [
+        "Protection",
+        "Teardrop",
+        "Black Milk",
+        "Angel"
+      ],
+      "correct": "Teardrop",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the show, Doctor Who, what does T.A.R.D.I.S stand for?",
+      "answers": [
+        "Time And Relative Dimensions In Space",
+        "Time And Resting Dimensions In Space",
+        "Toilet Aid Rope Dog Is Soup",
+        "Time And Relative Dimensions In Style"
+      ],
+      "correct": "Time And Relative Dimensions In Space",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"The Big Bang Theory\", what is Howard Wolowitz's nickname in World of Warcraft?",
+      "answers": [
+        "Sheldor",
+        "Rajesh",
+        "Wolowizard",
+        "Priya"
+      ],
+      "correct": "Wolowizard",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the pirate that sings the intro to \"Spongebob Squarepants\"?",
+      "answers": [
+        "Patchy",
+        "Lloyd",
+        "Painty",
+        "Larry"
+      ],
+      "correct": "Painty",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In DuckTales, what is the name of the city where all the main characters live?",
+      "answers": [
+        "Tailspin",
+        "Wingford",
+        "Duckwing",
+        "Duckburg"
+      ],
+      "correct": "Duckburg",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who played Agent Fox Mulder in the TV sci-fi drama \"The X-Files\"?",
+      "answers": [
+        "Mitch Pileggi",
+        "Robert Patrick",
+        "David Duchovny",
+        "Gillian Anderson"
+      ],
+      "correct": "David Duchovny",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When Donkey Kong died in the \"Donkey Kong Country\" episode \"It's a Wonderful Life\", who was his guardian angel?",
+      "answers": [
+        "Eddie the Mean Old Yeti",
+        "Diddy Kong",
+        "King K. Rool",
+        "Kiddy Kong"
+      ],
+      "correct": "Eddie the Mean Old Yeti",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the name of the inflatable duck sacrified to the crowd at the end of Episode 34 of the 18th season of Big Brother?",
+      "answers": [
+        "Esteban",
+        "Carlos",
+        "Pablo",
+        "Duckster"
+      ],
+      "correct": "Pablo",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?",
+      "answers": [
+        "Tilly",
+        "Tiny",
+        "Tom",
+        "None of the Above"
+      ],
+      "correct": "Tilly",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the original voice actor of Shaggy Rogers in Scooby-Doo?",
+      "answers": [
+        "Billy West",
+        "Dante Basco",
+        "Frank Welker",
+        "Casey Kasem"
+      ],
+      "correct": "Casey Kasem",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What's Dr. Doofenshmirtz first name?",
+      "answers": [
+        "Hans",
+        "Heidi",
+        "Heinz",
+        "Hank"
+      ],
+      "correct": "Heinz",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was Nickelodeon's original name?",
+      "answers": [
+        "Pinwheel",
+        "MTVKids",
+        "Splat!",
+        "KidsTV"
+      ],
+      "correct": "Pinwheel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following won the first season of American Idol in 2002?",
+      "answers": [
+        "Chris Daughtry",
+        "Kelly Clarkson",
+        "Justin Guarini",
+        "Ruben Studdard"
+      ],
+      "correct": "Kelly Clarkson",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following figures did NOT have a cameo on \"The Drew Carey Show\" (1995-2004)?",
+      "answers": [
+        "Daffy Duck",
+        "\"Weird Al\" Yankovic",
+        "Bill Cosby",
+        "Donald Trump"
+      ],
+      "correct": "Bill Cosby",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On the NBC show Community, whose catch-phrase was \"Pop! Pop!\"?",
+      "answers": [
+        "Star Burns",
+        "Magnitude",
+        "Leonard",
+        "Senoir Chang"
+      ],
+      "correct": "Magnitude",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the original Doctor Who series (1963), fourth doctor Tom Baker's scarf was how long?",
+      "answers": [
+        "5 Meters",
+        "10 Meters",
+        "2 Meters",
+        "7 Meters"
+      ],
+      "correct": "7 Meters",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which movie served as the KTMA pilot episode for the show \"Mystery Science Theater 3000\"?",
+      "answers": [
+        "The Robot Vs. The Aztec Mummy",
+        "The Green Slime",
+        "Plan 9 From Outer Space",
+        "The Crawling Eye"
+      ],
+      "correct": "The Green Slime",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Spongebob Squarepants,\" what is Mr. Krabs' full name?",
+      "answers": [
+        "Eugene J. Krabs",
+        "Eugene D. Krabs",
+        "Eugene H. Krabs",
+        "Eugene G. Krabs"
+      ],
+      "correct": "Eugene H. Krabs",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The theme for the popular science fiction series \"Doctor Who\" was composed by who?",
+      "answers": [
+        "Ron Grainer",
+        "Delia Derbyshire",
+        "Murray Gold",
+        "Peter Howell"
+      ],
+      "correct": "Ron Grainer",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What NBC sitcom once saw two of its characters try to pitch NBC on a sitcom about nothing?",
+      "answers": [
+        "Becker",
+        "Seinfeld",
+        "Friends",
+        "Frasier"
+      ],
+      "correct": "Seinfeld",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the first ever actor to play \"The Doctor\" on \"Doctor Who\"?",
+      "answers": [
+        "Tom Baker",
+        "William Hartnell",
+        "David Tennant",
+        "Peter Capaldi"
+      ],
+      "correct": "William Hartnell",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which company has exclusive rights to air episodes of the \"The Grand Tour\"?",
+      "answers": [
+        "CCTV",
+        "Netflix",
+        "Amazon",
+        "BBC"
+      ],
+      "correct": "Amazon",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these voices wasn't a choice for the House AI in \"The Simpsons Treehouse of Horror\" short, House of Whacks?",
+      "answers": [
+        "Dennis Miller",
+        "Pierce Brosnan",
+        "George Clooney",
+        "Matthew Perry"
+      ],
+      "correct": "George Clooney",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the show \"The Office\" who does Michael Scott eventually end up with?",
+      "answers": [
+        "Holly Flax",
+        "Pam Beesly",
+        "Angela Martin",
+        "Jan Levinson"
+      ],
+      "correct": "Holly Flax",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the race horse that Tony Soprano becomes attached to?",
+      "answers": [
+        "Man o' war",
+        "Honest Earnings",
+        "Bada Bing",
+        "Pie-O-My"
+      ],
+      "correct": "Pie-O-My",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the real name of the famous spanish humorist, El Risitas?",
+      "answers": [
+        "Jesus Quintero",
+        "Juan Joya Borga",
+        "Ernesto Guevara",
+        "Gabriel Garcia Marquez"
+      ],
+      "correct": "Juan Joya Borga",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Alan Reed is known for providing the voice of which character?",
+      "answers": [
+        "G.I. Joe",
+        "Fangface",
+        "Fred Flintstone",
+        "Bugs Bunny"
+      ],
+      "correct": "Fred Flintstone",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Breaking Bad\", Walter White is a high school teacher diagnosed with which form of cancer?",
+      "answers": [
+        "Prostate Cancer",
+        "Lung Cancer",
+        "Brain Cancer",
+        "Testicular Cancer"
+      ],
+      "correct": "Lung Cancer",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the planet that the Doctor from television series \"Doctor Who\" comes from?",
+      "answers": [
+        "Sontar",
+        "Gallifrey",
+        "Skaro",
+        "Mondas"
+      ],
+      "correct": "Gallifrey",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which year did the British television series \"The Bill\" end?",
+      "answers": [
+        "2012",
+        "2010",
+        "2001",
+        "2007"
+      ],
+      "correct": "2010",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year did the television company BBC officially launch the channel BBC One?",
+      "answers": [
+        "1948",
+        "1932",
+        "1936",
+        "1955"
+      ],
+      "correct": "1936",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these in the Star Trek series is NOT Klingon food?",
+      "answers": [
+        "Bloodwine",
+        "Racht",
+        "Gagh",
+        "Hors d'oeuvre"
+      ],
+      "correct": "Hors d'oeuvre",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was the name of the teenage witch played by Melisa Joan Hart who lives with her witch aunts Hilda and Zelda?",
+      "answers": [
+        "Sabrina",
+        "Hermione",
+        "Dorothy",
+        "Dahlia"
+      ],
+      "correct": "Sabrina",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The \"Psycho\" series of videos on YouTube was created by which of the following?",
+      "answers": [
+        "Billy Familia",
+        "VeganGainz",
+        "Dan Bell",
+        "RiDGiD STUDiOS"
+      ],
+      "correct": "RiDGiD STUDiOS",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Star Trek race advances itself through assimilation?",
+      "answers": [
+        "Klingon",
+        "Betazoid",
+        "Borg",
+        "Vulcan"
+      ],
+      "correct": "Borg",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country does the YouTuber \"SinowBeats\" originate from?",
+      "answers": [
+        "Sweden",
+        "Scotland",
+        "Germany",
+        "England"
+      ],
+      "correct": "Scotland",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Guy's Grocery Games is hosted by which presenter?",
+      "answers": [
+        "Guy Fieri",
+        "Guy Ritchie",
+        "Ainsley Harriott",
+        "Guy Martin"
+      ],
+      "correct": "Guy Fieri",
+      "difficulty": "easy"
+    }
+  ]
+}

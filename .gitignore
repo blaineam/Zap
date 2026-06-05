@@ -24,3 +24,8 @@ Package.resolved
 
 ## Node
 node_modules/
+
+## iCloud conflict-copy duplicates (e.g. "general 2.json") — never commit these.
+## They appear when the content build rewrites files in an iCloud-synced folder.
+* [0-9].json
+* [0-9].png

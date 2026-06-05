@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "questions": [
     {
       "prompt": "Who was the first man in space?",
@@ -682,6 +682,3734 @@
       ],
       "correct": "1995",
       "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these theoretical phycisists first predicted the existence of antimatter?",
+      "answers": [
+        "Werner Heisenberg",
+        "Niels Bohr",
+        "Albert Einstein",
+        "Paul Dirac"
+      ],
+      "correct": "Paul Dirac",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the historical name of Sri Lanka?",
+      "answers": [
+        "Myanmar",
+        "Colombo",
+        "Badulla",
+        "Ceylon"
+      ],
+      "correct": "Ceylon",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the aim of the \"Umbrella Revolution\" in Hong Kong in 2014?",
+      "answers": [
+        "Gaining Independence",
+        "Go back under British Rule",
+        "Genuine universal suffrage",
+        "Lower taxes"
+      ],
+      "correct": "Genuine universal suffrage",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What did the abbreviation \"RMS\" stand for in the RMS Titanic in 1912?",
+      "answers": [
+        "Royal Majesty Service",
+        "Regular Maritime Schedule ",
+        "Regulated Maelstrom Sensor",
+        "Royal Mail Ship"
+      ],
+      "correct": "Royal Mail Ship",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Korean War started in what year?",
+      "answers": [
+        "1950",
+        "1912",
+        "1945",
+        "1960"
+      ],
+      "correct": "1950",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the first sport to have been played on the moon?",
+      "answers": [
+        "Tennis",
+        "Golf",
+        "Football",
+        "Soccer"
+      ],
+      "correct": "Golf",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is not in the Indo-European language family?",
+      "answers": [
+        "English",
+        "Russian",
+        "Hindi",
+        "Finnish"
+      ],
+      "correct": "Finnish",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What event marked the start of World War II?",
+      "answers": [
+        "Invasion of Poland (1939)",
+        "Battle of Britain (1940)",
+        "Invasion of Russia (1942)",
+        "Invasion of Normandy (1944)"
+      ],
+      "correct": "Invasion of Poland (1939)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When was the United States National Security Agency established?",
+      "answers": [
+        " July 1, 1973",
+        "November 4, 1952",
+        "July 26, 1908",
+        " November 25, 2002"
+      ],
+      "correct": "November 4, 1952",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was Genghis Khan's real name?",
+      "answers": [
+        "Möngke",
+        "Ögedei",
+        "Temür",
+        "Temüjin"
+      ],
+      "correct": "Temüjin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the Boeing B-29 that dropped the 'Little Boy' atomic bomb on Hiroshima?",
+      "answers": [
+        "Full House",
+        "The Great Artiste",
+        "Necessary Evil",
+        "Enola Gay"
+      ],
+      "correct": "Enola Gay",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what year did William the Conqueror take control of England?",
+      "answers": [
+        "901",
+        "1205",
+        "1123",
+        "1066"
+      ],
+      "correct": "1066",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following ancient peoples was NOT classified as Hellenic (Greek)?",
+      "answers": [
+        "Illyrians",
+        "Ionians",
+        "Achaeans",
+        "Dorians"
+      ],
+      "correct": "Illyrians",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which day did World War I begin?",
+      "answers": [
+        "June 28",
+        "January 28",
+        "July 28",
+        "April 28"
+      ],
+      "correct": "July 28",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the US Navy spy ship which was attacked and captured by North Korean forces in 1968?",
+      "answers": [
+        "USS Indianapolis",
+        "USS Constitution",
+        "USS North Carolina",
+        "USS Pueblo"
+      ],
+      "correct": "USS Pueblo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the planned invasion of Japan towards the end of World War II?",
+      "answers": [
+        "Operation Boarding Party",
+        "Operation Downfall",
+        "Operation Aflame",
+        "Operation Ironclad"
+      ],
+      "correct": "Operation Downfall",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Bohemian Revolt (1618-1620) started after Protestants in Prague did what to their Catholic Lords Regents?",
+      "answers": [
+        "Threw them out of a window",
+        "Locked them in stockades",
+        "Insulted their mothers",
+        "Hung them."
+      ],
+      "correct": "Threw them out of a window",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "List the following Iranic empires in chronological order:",
+      "answers": [
+        "Achaemenid, Median, Parthian, Sassanid",
+        "Achaemenid, Median, Sassanid, Parthian",
+        "Median, Achaemenid, Parthian, Sassanid",
+        "Median, Achaemenid, Sassanid, Parthian"
+      ],
+      "correct": "Median, Achaemenid, Parthian, Sassanid",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Spitfire L.F. Mk IX had what engine?",
+      "answers": [
+        "Merlin X",
+        "Griffon 65",
+        "Merlin 66",
+        "Merlin 50"
+      ],
+      "correct": "Merlin 66",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country attacked the USS Liberty on June 8, 1967?",
+      "answers": [
+        "Israel",
+        "Saudi Arabia",
+        "Syria",
+        "Iran"
+      ],
+      "correct": "Israel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following African countries was most successful in resisting colonization?",
+      "answers": [
+        "Namibia",
+        "Côte d’Ivoire",
+        "Congo",
+        "Ethiopia"
+      ],
+      "correct": "Ethiopia",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When Christopher Columbus sailed to America, what was the first region he arrived in?",
+      "answers": [
+        "Florida",
+        "Isthmus of Panama",
+        "The Bahamas Archipelago",
+        "Nicaragua"
+      ],
+      "correct": "The Bahamas Archipelago",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": " What Russian automatic gas-operated assault rifle was developed in the Soviet Union in 1947, and is still popularly used today?",
+      "answers": [
+        "AK-47",
+        "RPK",
+        "MG 42",
+        "M16"
+      ],
+      "correct": "AK-47",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which game was the Game of the Year in 2018?",
+      "answers": [
+        "Detroit: Become Human",
+        "Red Dead Redemption 2",
+        "God of War",
+        "A Way Out"
+      ],
+      "correct": "God of War",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the first mammal successfully launched into Earth's orbit?",
+      "answers": [
+        "Ham, the chimpanzee",
+        "Belka, the dog",
+        "Baker, the monkey",
+        "Laika, the dog"
+      ],
+      "correct": "Laika, the dog",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the mnemonic device for remembering the fates of the wives of Henry VIII?",
+      "answers": [
+        "Divorced, Beheaded, Died, Divorced, Beheaded, Survived",
+        "Beheaded, Died, Divorced, Divorced, Beheaded, Survived",
+        "Died, Beheaded, Divorced, Beheaded, Survived, Divorced",
+        "Survived, Beheaded, Died, Divorced, Divorced, Beheaded"
+      ],
+      "correct": "Divorced, Beheaded, Died, Divorced, Beheaded, Survived",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who rode on horseback to warn the Minutemen that the British were coming during the U.S. Revolutionary War?",
+      "answers": [
+        "Paul Revere",
+        "Henry Longfellow",
+        "Thomas Paine",
+        "Nathan Hale"
+      ],
+      "correct": "Paul Revere",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "With which Greek philosopher would you associate the phrase, \"I know that I know nothing\"?",
+      "answers": [
+        "Pythagoras",
+        "Plato",
+        "Aristotle",
+        "Socrates"
+      ],
+      "correct": "Socrates",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following snipers has the highest amount of confirmed kills?",
+      "answers": [
+        "Chris Kyle",
+        "Simo Häyhä",
+        "Craig Harrison",
+        "Vasily Zaytsev"
+      ],
+      "correct": "Simo Häyhä",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did the Battle of the Bulge end?",
+      "answers": [
+        "December 7, 1941",
+        "December 16, 1944",
+        "August 6, 1945",
+        "January 25, 1945"
+      ],
+      "correct": "January 25, 1945",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following battles is often considered as marking the beginning of the fall of the Western Roman Empire?",
+      "answers": [
+        "Battle of Pollentia",
+        "Battle of Thessalonica",
+        "Battle of Adrianople",
+        "Battle of Constantinople"
+      ],
+      "correct": "Battle of Adrianople",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Thirty Years War ended with which treaty?",
+      "answers": [
+        "Peace of Prague",
+        "Treaty of Versailles",
+        "Treaty of Paris",
+        "Peace of Westphalia"
+      ],
+      "correct": "Peace of Westphalia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In what year was the last natural case of smallpox documented?",
+      "answers": [
+        "1982",
+        "1980",
+        "1977",
+        "1990"
+      ],
+      "correct": "1977",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who crowned Charlemagne as Holy Roman Emperor on Christmas Day in 800?",
+      "answers": [
+        "Pope Valentine",
+        "Pope Urban IV",
+        "Pope Stephen V",
+        "Pope Leo III"
+      ],
+      "correct": "Pope Leo III",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When was the city of Rome, Italy founded?",
+      "answers": [
+        "902 BCE",
+        "753 BCE",
+        "524 BCE",
+        "697 BCE"
+      ],
+      "correct": "753 BCE",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The gunpowder plot was a well-known failed assassination attempt against which of England's then reigning monarchs?",
+      "answers": [
+        "Charles I",
+        "Elizabeth I",
+        "James I",
+        "Charles II"
+      ],
+      "correct": "James I",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "John Moses Browning, the designer of the M1918 BAR (Browning Automatic Rifle) was a part of which religion?",
+      "answers": [
+        "Catholic",
+        "Jewish",
+        "Mormon",
+        "Atheist"
+      ],
+      "correct": "Mormon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What war did George Orwell famously volunteer for and nearly died in?",
+      "answers": [
+        "Russian Civil War",
+        "World War II",
+        "World War I",
+        "Spanish Civil War"
+      ],
+      "correct": "Spanish Civil War",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the famous Apache leader who died in 1909 at the age of 70?",
+      "answers": [
+        "Geronimo",
+        "Red Cloud",
+        "Crazy Horse",
+        "Sitting Bull"
+      ],
+      "correct": "Geronimo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In 1453, which important city fell?",
+      "answers": [
+        "Athens",
+        "Hamburg",
+        "Rome",
+        "Constantinople"
+      ],
+      "correct": "Constantinople",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year did Neil Armstrong and Buzz Aldrin land on the moon?",
+      "answers": [
+        "1965",
+        "1973",
+        "1969",
+        "1966"
+      ],
+      "correct": "1969",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The fraudelent doctor John R. Brinkley acummulated great fame and wealth in the early 1900s offering what service?",
+      "answers": [
+        "Goat testicles transplant",
+        "Turkey breast implants",
+        "Pig blood transfusion",
+        "Cow liver transplant"
+      ],
+      "correct": "Goat testicles transplant",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the main developer of the Suez Canal?",
+      "answers": [
+        "Louis-Eugène Cavaignac",
+        "Ferdinand de Lesseps",
+        "John Milton",
+        "Johann Lukas von Hildebrandt"
+      ],
+      "correct": "Ferdinand de Lesseps",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What battle was the longest in World War I, lasting approximately 303 days?",
+      "answers": [
+        "Battle of Verdun ",
+        "Battle of Passchendaele",
+        "Battle of Stalingrad",
+        "Battle of Amiens"
+      ],
+      "correct": "Battle of Verdun ",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When was Adolf Hitler appointed as Chancellor of Germany?",
+      "answers": [
+        "January 30, 1933",
+        "February 27, 1933",
+        "September 1, 1939",
+        "October 6, 1939"
+      ],
+      "correct": "January 30, 1933",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When did the United States formally declare war on Japan, entering World War II?",
+      "answers": [
+        "December 8, 1941",
+        "June 22, 1941",
+        "June 6, 1944",
+        "September 1, 1939"
+      ],
+      "correct": "December 8, 1941",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During WWII, in 1945, the United States dropped atomic bombs on the two Japanese cities of Hiroshima and what other city?",
+      "answers": [
+        "Kawasaki",
+        "Kagoshima",
+        "Tokyo",
+        "Nagasaki"
+      ],
+      "correct": "Nagasaki",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The coat of arms of the King of Spain contains the arms from the monarchs of Castille, Leon, Aragon and which other former Iberian kingdom?",
+      "answers": [
+        "Galicia",
+        "Granada",
+        "Navarre",
+        "Catalonia"
+      ],
+      "correct": "Navarre",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What year is considered to be the year that the British Empire ended?",
+      "answers": [
+        "1986",
+        "1981",
+        "1997",
+        "1971"
+      ],
+      "correct": "1997",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the chemical that was dropped on Vietnam during the Vietnam war?",
+      "answers": [
+        "Agent Orange",
+        "Mustard Gas",
+        "Phosgene",
+        "Hydrogen Cyanide"
+      ],
+      "correct": "Agent Orange",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which countries participated in the Lobster War?",
+      "answers": [
+        "France and Brazil",
+        "Australia and New Zealand",
+        "Canada and Norway",
+        "United States and England"
+      ],
+      "correct": "France and Brazil",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which dictator killed the most people?",
+      "answers": [
+        "Joseph Stalin",
+        "Kim Il Sung",
+        "Mao Zedong",
+        "Adolf Hitler"
+      ],
+      "correct": "Mao Zedong",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Battle of Hastings was fought in which year?",
+      "answers": [
+        "1420",
+        "1204",
+        "911",
+        "1066"
+      ],
+      "correct": "1066",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The term Luddite originally applied to disgruntled workers in which industry?",
+      "answers": [
+        "Farming",
+        "Textile",
+        "Mining",
+        "Ceramics"
+      ],
+      "correct": "Textile",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following Presidents of the United States was assassinated?",
+      "answers": [
+        "Franklin Roosevelt",
+        "Chester Arthur",
+        "Lyndon Johnson",
+        "William McKinley"
+      ],
+      "correct": "William McKinley",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these countries remained neutral during World War II?",
+      "answers": [
+        "Switzerland",
+        "France",
+        "United Kingdom",
+        "Italy"
+      ],
+      "correct": "Switzerland",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year did the North American Video Game Crash occur?",
+      "answers": [
+        "1983",
+        "1970",
+        "1993",
+        "1982"
+      ],
+      "correct": "1983",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which King of England was faced with the Peasants' Revolt in 1381?",
+      "answers": [
+        "Henry IV",
+        "Edward II",
+        "Edward III",
+        "Richard II"
+      ],
+      "correct": "Richard II",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What micro-state is considered to have the oldest constitution still in effect?",
+      "answers": [
+        "Monaco",
+        "Saint Kitts and Nevis",
+        "San Marino",
+        "Andorra"
+      ],
+      "correct": "San Marino",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When did Jamaica receive its independence from England? ",
+      "answers": [
+        "1987",
+        "1963",
+        "1962",
+        "1492"
+      ],
+      "correct": "1962",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first president born in the independent United States?",
+      "answers": [
+        "George Washington",
+        "Martin Van Buren",
+        "James Monroe ",
+        "John Adams"
+      ],
+      "correct": "Martin Van Buren",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Fallingwater House, located in Pennsylvania, was designed by which architect?",
+      "answers": [
+        "Frank Lloyd Wright",
+        "Le Corbusier",
+        "Frank Gehry",
+        "Antoni Gaudi"
+      ],
+      "correct": "Frank Lloyd Wright",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did Vesuvius destroy the city of Pompeii? ",
+      "answers": [
+        "31 BC",
+        "62 AD",
+        "54 BC",
+        "79 AD"
+      ],
+      "correct": "79 AD",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first wife of King Henry VIII?",
+      "answers": [
+        "Catherine of Aragon",
+        "Anne of Cleves",
+        "Anne Boleyn",
+        "Jane Seymour"
+      ],
+      "correct": "Catherine of Aragon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was among those killed in the 2010 Smolensk, Russia plane crash tragedy?",
+      "answers": [
+        "Bang-Ding Ow",
+        "Albert Putin",
+        "Pope John Paul II",
+        "The Polish President"
+      ],
+      "correct": "The Polish President",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these 1900s tanks were designed and built BEFORE the others?",
+      "answers": [
+        " Panzer IV",
+        "Renault FT",
+        "Cromwell ",
+        "M4 Sherman"
+      ],
+      "correct": "Renault FT",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Seven Wonders of the World, which wonder is the only that has survived to this day?",
+      "answers": [
+        "Great Pyramid of Giza",
+        "Lighthouse of Alexandria",
+        "Statue of Zeus at Olympia",
+        "Colossus of Rhodes"
+      ],
+      "correct": "Great Pyramid of Giza",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who succeded Josef Stalin as the leader of the Soviet Union?",
+      "answers": [
+        "Nikita Krushchev",
+        "Lavrentiy Beria",
+        "Vyacheslav Molotov",
+        "Georgy Malenkov"
+      ],
+      "correct": "Nikita Krushchev",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who famously coined the phrase \"I think, therefore I am\"?",
+      "answers": [
+        "Descartes",
+        "Shakespeare",
+        "Aristotle",
+        "Plato"
+      ],
+      "correct": "Descartes",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the original name of New York City?",
+      "answers": [
+        "New Rome",
+        "New Paris",
+        "New Amsterdam",
+        "New London"
+      ],
+      "correct": "New Amsterdam",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was Napoleon Bonaparte crowned emperor of the French? ",
+      "answers": [
+        " December 2nd 1804",
+        " October 15th 1804",
+        " March 8th 1803",
+        " July 3rd 1802"
+      ],
+      "correct": " December 2nd 1804",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year was the United States Declaration of Independence signed?",
+      "answers": [
+        "1776",
+        "1775",
+        "1777",
+        "1774"
+      ],
+      "correct": "1776",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Against which country did the Dutch Republic fight the Eighty Years' War?",
+      "answers": [
+        "France",
+        "England",
+        "Spain",
+        "Portugal"
+      ],
+      "correct": "Spain",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name commonly given to the ancient trade routes that connected the East and West of Eurasia?",
+      "answers": [
+        "Spice Road",
+        "Salt Road",
+        "Clay Road",
+        "Silk Road"
+      ],
+      "correct": "Silk Road",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which American civilization is the source of the belief that the world would end or drastically change on December 21st, 2012?",
+      "answers": [
+        "The Aztecs",
+        "The Navajos",
+        "The Incas",
+        "The Mayans"
+      ],
+      "correct": "The Mayans",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did Norway become free from Sweden?",
+      "answers": [
+        "1814",
+        "1905",
+        "1834",
+        "1925"
+      ],
+      "correct": "1905",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was a military strategist in the Eastern Zhou period?",
+      "answers": [
+        "Genghis Khan",
+        "Sun Tzu",
+        "Vlad The Impaler",
+        "Lu Bu"
+      ],
+      "correct": "Sun Tzu",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year were the Marian Reforms instituted in the Roman Republic?",
+      "answers": [
+        "264 BCE",
+        "42 BCE",
+        "102 CE",
+        "107 BCE"
+      ],
+      "correct": "107 BCE",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During what war did the \"Cuban Missile Crisis\" occur?",
+      "answers": [
+        "Cold War",
+        "Revolutionary War",
+        "World War I",
+        "World War II"
+      ],
+      "correct": "Cold War",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the leader of Sweden in the Great Northern War?",
+      "answers": [
+        "Gustavus Adolphus",
+        "Per Albin Hansson",
+        "Peter the Great",
+        "Charles XII"
+      ],
+      "correct": "Charles XII",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During the Spanish Civil War (1936), Francisco Franco fought for which political faction?",
+      "answers": [
+        "Popular Front",
+        "Nationalist Spain",
+        "Republican Spain",
+        "Papal State"
+      ],
+      "correct": "Nationalist Spain",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Battle of the Somme in World War I took place in which country?",
+      "answers": [
+        "France",
+        "Italy",
+        "Austria",
+        "Germany"
+      ],
+      "correct": "France",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Second Boer War in 1899 was fought where?",
+      "answers": [
+        "Argentina",
+        "Nepal",
+        "Bulgaria",
+        "South Africa"
+      ],
+      "correct": "South Africa",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When did the French Revolution begin?",
+      "answers": [
+        "1756",
+        "1823",
+        "1789",
+        "1799"
+      ],
+      "correct": "1789",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was the real name of the Albanian national leader Skanderbeg?",
+      "answers": [
+        "Diturak Zhulati",
+        "Mirash Krasniki",
+        "Gjergj Kastrioti",
+        "Iskander Bejko"
+      ],
+      "correct": "Gjergj Kastrioti",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many women joined the United States Armed Services during World War II?",
+      "answers": [
+        "500,000",
+        "100,000",
+        "225,000",
+        "350,000"
+      ],
+      "correct": "350,000",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "After the 1516 Battle of Marj Dabiq, the Ottoman Empire took control of Jerusalem from which sultanate?",
+      "answers": [
+        "Mamluk",
+        "Ayyubid",
+        "Ummayyad",
+        "Seljuq"
+      ],
+      "correct": "Mamluk",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Joseph Stalin had a criminal past doing what?",
+      "answers": [
+        "Robbing Trains",
+        "Identity Fraud",
+        "Murder for Hire",
+        "Tax Evasion"
+      ],
+      "correct": "Robbing Trains",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Hong Kong was a part of which country's territory before Britain regained it in 1945?",
+      "answers": [
+        "China",
+        "French Indonesia",
+        "Japan",
+        "Phillipines"
+      ],
+      "correct": "Japan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first man to travel into outer space?",
+      "answers": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Virgil Ivan \"Gus\" Grissom",
+        "Yuri Gagarin"
+      ],
+      "correct": "Yuri Gagarin",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In 1547 who became the 1st Tsar of Russia",
+      "answers": [
+        "Ivan the Terrible",
+        "Alexis of Russia",
+        "Peter the Great",
+        "Mikhail Romanov"
+      ],
+      "correct": "Ivan the Terrible",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the first President of the People's Republic of China?",
+      "answers": [
+        "Dong Biwu",
+        "Li Xiannian",
+        "Mao Zedong",
+        "Liu Shaoqi"
+      ],
+      "correct": "Mao Zedong",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did construction of the Suez Canal finish?",
+      "answers": [
+        "1860",
+        "1859",
+        "1869",
+        "1850"
+      ],
+      "correct": "1869",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The collapse of the Soviet Union took place in which year?",
+      "answers": [
+        "1991",
+        "1990",
+        "1992",
+        "1891"
+      ],
+      "correct": "1991",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which English king was married to Eleanor of Aquitaine?",
+      "answers": [
+        "Richard I",
+        "Henry II",
+        "Henry I",
+        "Henry V"
+      ],
+      "correct": "Henry II",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the first president of Kenya?",
+      "answers": [
+        "Jomo Kenyatta",
+        "Daniel Moi",
+        "Oginga Odinga",
+        "Tom Mboya"
+      ],
+      "correct": "Jomo Kenyatta",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The assassination of which royal led to the start of World War I?",
+      "answers": [
+        "King Charles I",
+        "Archduke Franz Ferdinand",
+        "Nicholas II",
+        "Louis Mountbatten"
+      ],
+      "correct": "Archduke Franz Ferdinand",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Adolf Hitler was born on which date?",
+      "answers": [
+        "April 16, 1889",
+        "June 12, 1889",
+        "April 20, 1889",
+        "February 6, 1889"
+      ],
+      "correct": "April 20, 1889",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What does the United States of America celebrate during the 4th of July?",
+      "answers": [
+        "The anniversary of the Battle of Gettysburg",
+        "The crossing of the Delaware River",
+        "The ratification of the Constitution",
+        "The signing of the Declaration of Independence"
+      ],
+      "correct": "The signing of the Declaration of Independence",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which year did the Invasion of Kuwait by Iraq occur?",
+      "answers": [
+        "1986",
+        "1988",
+        "1990",
+        "1992"
+      ],
+      "correct": "1990",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year did the nuclear power plant in Chernobyl melt down?",
+      "answers": [
+        "1998",
+        "1986",
+        "1975",
+        "1991"
+      ],
+      "correct": "1986",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "America's Strategic Defense System during the Cold War was nicknamed after this famous movie.",
+      "answers": [
+        "Jaws",
+        "Alien",
+        "Blade Runner",
+        "Star Wars"
+      ],
+      "correct": "Star Wars",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Herero genocide was perpetrated in Africa by which of the following colonial nations?",
+      "answers": [
+        "Germany",
+        "Britain",
+        "France",
+        "Belgium"
+      ],
+      "correct": "Germany",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the total length of the Titanic?",
+      "answers": [
+        "1042 ft | 317.6 m",
+        "825 ft | 251.5 m",
+        "759 ft | 231.3 m",
+        "882 ft | 268.8 m"
+      ],
+      "correct": "882 ft | 268.8 m",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first emperor of Rome?",
+      "answers": [
+        "Claudius",
+        "Augustus ",
+        "Pompey Magnus",
+        "Julius Caesar"
+      ],
+      "correct": "Augustus ",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who tutored Alexander the Great?",
+      "answers": [
+        "Plato",
+        "King Philip",
+        "Aristotle",
+        "Socrates"
+      ],
+      "correct": "Aristotle",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did Norway get its constitution?",
+      "answers": [
+        "1814",
+        "1905",
+        "1854",
+        "1932"
+      ],
+      "correct": "1814",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In relation to the British Occupation in Ireland, what does the IRA stand for.",
+      "answers": [
+        "Irish-Royal Alliance",
+        "Irish Republican Army",
+        "Irish Rebel Alliance",
+        "Irish Reformation Army"
+      ],
+      "correct": "Irish Republican Army",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How old was Adolf Hitler when he died?",
+      "answers": [
+        "65",
+        "47",
+        "56",
+        "43"
+      ],
+      "correct": "56",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the capital of South Vietnam before the Vietnam War?",
+      "answers": [
+        "Saigon",
+        "Hanoi",
+        "Hue",
+        "Ho Chi Minh City"
+      ],
+      "correct": "Saigon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What Southeast Asian country was formerly known as 'Lan Xang'?",
+      "answers": [
+        "Vietnam",
+        "Laos",
+        "Thailand",
+        "Cambodia"
+      ],
+      "correct": "Laos",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When did Canada leave the confederation to become their own nation?",
+      "answers": [
+        "July 1st, 1763",
+        "July 1st, 1832",
+        "July 1st, 1902",
+        "July 1st, 1867"
+      ],
+      "correct": "July 1st, 1867",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the Confederate general in the American Civil War?",
+      "answers": [
+        "Robert E. Lee",
+        "Ulysses S. Grant",
+        "George A. Custer",
+        "George B. McClellan"
+      ],
+      "correct": "Robert E. Lee",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "During the Wars of the Roses (1455 - 1487) which Englishman was dubbed \"the Kingmaker\"?",
+      "answers": [
+        "Richard Neville",
+        "Thomas Warwick",
+        "Henry V",
+        "Richard III"
+      ],
+      "correct": "Richard Neville",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Ottoman Empire was dissolved after their loss in which war?",
+      "answers": [
+        "Second Balkan War",
+        "Serbian Revolution",
+        "World War I",
+        "Crimean War"
+      ],
+      "correct": "World War I",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Where was Portuguese explorer Ferdinand Magellan killed in 1521?",
+      "answers": [
+        "The Phillipines",
+        "Canary Islands",
+        "Guam",
+        "Argentina"
+      ],
+      "correct": "The Phillipines",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Nazi General was known as the \"Desert Fox\"?",
+      "answers": [
+        "Wilhelm Keitel",
+        "Gerd von Rundstadt",
+        "Heinz Guderian ",
+        "Erwin Rommel"
+      ],
+      "correct": "Erwin Rommel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The son of which pope supposedly held a lecherous fête involving 50 courtesans in the papal palace?",
+      "answers": [
+        "Alexander VI",
+        "Innocent V",
+        "Urban II",
+        "Pius III"
+      ],
+      "correct": "Alexander VI",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Abolitionist John Brown raided the arsenal in which Virginia Town?",
+      "answers": [
+        "Martinsburg",
+        "Harper's Ferry",
+        "Harrisonburg",
+        "Richmond"
+      ],
+      "correct": "Harper's Ferry",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was William Frederick Cody better known as?",
+      "answers": [
+        "Pawnee Bill",
+        "Buffalo Bill",
+        "Wild Bill Hickok",
+        "Billy the Kid"
+      ],
+      "correct": "Buffalo Bill",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which year was Constantinople conquered by the Turks?",
+      "answers": [
+        "1454",
+        "1435",
+        "1440",
+        "1453"
+      ],
+      "correct": "1453",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During World War I, which nation's monarchs were blood related?",
+      "answers": [
+        "Serbia, Russia, Croatia",
+        "Germany, Spain, Austria",
+        "France, Russia, Germany",
+        "England, Germany, Russia"
+      ],
+      "correct": "England, Germany, Russia",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many times was Albert Einstein married in his lifetime?",
+      "answers": [
+        "Thrice",
+        "Twice",
+        "Five",
+        "Once"
+      ],
+      "correct": "Twice",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which U.S. president took part in the Potsdam Conference, where the Allies reached a peace settlement with Germany?",
+      "answers": [
+        "Harry S. Truman",
+        "Herbert Hoover",
+        "Dwight D. Eisenhower",
+        "Franklin D. Roosevelt"
+      ],
+      "correct": "Harry S. Truman",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year did the Battle of Agincourt take place?",
+      "answers": [
+        "1422",
+        "1401",
+        "1463",
+        "1415"
+      ],
+      "correct": "1415",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The 15th century conflicts between the Houses of York and Lancaster are known as the Wars of the what?",
+      "answers": [
+        "Wars of the Lillies",
+        "Wars of the Roses",
+        "Wars of the Daffodils",
+        "Wars of the Tulips"
+      ],
+      "correct": "Wars of the Roses",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which is the hull NO. of the Fletcher class destroyer Fletcher?",
+      "answers": [
+        "DD-992",
+        "DD-444",
+        "DD-445",
+        "DD-446"
+      ],
+      "correct": "DD-445",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the first American in space?",
+      "answers": [
+        "Neil Armstrong",
+        "John Glenn",
+        "Jim Lovell",
+        "Alan Shephard"
+      ],
+      "correct": "Alan Shephard",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who invented the \"Flying Shuttle\" in 1738; one of the key developments in the industrialization of weaving?",
+      "answers": [
+        "John Deere",
+        "John Kay",
+        "James Hargreaves",
+        "Richard Arkwright"
+      ],
+      "correct": "John Kay",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The minigun was designed in 1960 by which manufacturer.",
+      "answers": [
+        "Colt Firearms",
+        "Sig Sauer",
+        "General Electric",
+        "Heckler & Koch"
+      ],
+      "correct": "General Electric",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the code name for the Allied invasion of Southern France on August 15th, 1944?",
+      "answers": [
+        "Operation Torch",
+        "Operation Market Garden",
+        "Operation Dragoon",
+        "Operation Overlord"
+      ],
+      "correct": "Operation Dragoon",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what prison was Adolf Hitler held in 1924?",
+      "answers": [
+        "Spandau Prison",
+        "Ebrach Abbey",
+        "Landsberg Prison",
+        "Hohenasperg"
+      ],
+      "correct": "Landsberg Prison",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On what street did the 1666 Great Fire of London start?",
+      "answers": [
+        "St Paul's Cathedral",
+        "Houses of Parliament",
+        "Baker Street",
+        "Pudding Lane"
+      ],
+      "correct": "Pudding Lane",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year was the M1911 pistol designed?",
+      "answers": [
+        "1911",
+        "1899",
+        "1907",
+        "1917"
+      ],
+      "correct": "1911",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which war did the atomic bombings of Hiroshima and Nagasaki occur?",
+      "answers": [
+        "First Sino-Japanese War",
+        "Russo-Japanese War",
+        "World War I",
+        "World War II"
+      ],
+      "correct": "World War II",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was Napoleon Bonaparte's name before he changed it?",
+      "answers": [
+        "Naapolion van Bonijpaart",
+        "Napoleão do Boaparte",
+        "Napoleona de Buenoparte",
+        "Napoleone di Buonaparte"
+      ],
+      "correct": "Napoleone di Buonaparte",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what year was the famous 45 foot tall Hollywood sign first erected?",
+      "answers": [
+        "1903",
+        "1913",
+        "1933",
+        "1923"
+      ],
+      "correct": "1923",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the leader of the Communist Party of Yugoslavia ?",
+      "answers": [
+        "Milos Obilic",
+        "Karadjordje Petrovic",
+        "Aleskandar Petrovic",
+        "Josip Broz Tito"
+      ],
+      "correct": "Josip Broz Tito",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When was the Grand Patriotic War in the USSR concluded?",
+      "answers": [
+        "August 9th, 1945",
+        "December 11th, 1945",
+        "September 2nd, 1945",
+        "May 9th, 1945"
+      ],
+      "correct": "May 9th, 1945",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following ancient Near Eastern peoples still exists as a modern ethnic group?",
+      "answers": [
+        "Babylonians",
+        "Hittites",
+        "Assyrians",
+        "Elamites"
+      ],
+      "correct": "Assyrians",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which WWII tank ace is credited with having destroyed the most tanks?",
+      "answers": [
+        "Walter Kniep",
+        "Otto Carius",
+        "Michael Wittmann",
+        "Kurt Knispel"
+      ],
+      "correct": "Kurt Knispel",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What did Albert Einstein win the Nobel Prize for in 1921?",
+      "answers": [
+        "Wave-Particle Duality",
+        "Photoelectric Effect",
+        "Relativity",
+        "Zero-Point Energy"
+      ],
+      "correct": "Photoelectric Effect",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these landmarks is not included in the original 'Seven Wonders of the Ancient World'?",
+      "answers": [
+        "Colossus of Rhodes",
+        "Great Pyramid of Giza",
+        "Hanging Gardens of Babylon",
+        "Great Wall of China"
+      ],
+      "correct": "Great Wall of China",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year was the Italian firearms manufacturer Beretta founded?",
+      "answers": [
+        "1776",
+        "1923",
+        "1526",
+        "1998"
+      ],
+      "correct": "1526",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On which aircraft carrier did the Doolitte Raid launch from on April 18, 1942 during World War II?",
+      "answers": [
+        "USS Saratoga",
+        "USS Hornet",
+        "USS Enterprise",
+        "USS Lexington"
+      ],
+      "correct": "USS Hornet",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these countries was sea charted in 1500 by the Portuguese maritime explorations?",
+      "answers": [
+        "Brazil",
+        "Madagascar",
+        "Mozambique",
+        "India"
+      ],
+      "correct": "Brazil",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What day did the Battle of Gettysburg begin?",
+      "answers": [
+        "Apr 30, 1863",
+        "September 17, 1862",
+        "July 1, 1863",
+        "July 21, 1861"
+      ],
+      "correct": "July 1, 1863",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is widely considered to be the oldest civilization known to mankind?",
+      "answers": [
+        "Sumeria",
+        "Babylon",
+        "Assyria",
+        "Phoenicia"
+      ],
+      "correct": "Sumeria",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the year 1900, what were the most popular first names given to boy and girl babies born in the United States?",
+      "answers": [
+        "Joseph and Catherine",
+        "John and Mary",
+        "George and Anne",
+        "William and Elizabeth"
+      ],
+      "correct": "John and Mary",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In which country was the Statue of Liberty built and exported to the United States of America?",
+      "answers": [
+        "France",
+        "Spain",
+        "England",
+        "Germany"
+      ],
+      "correct": "France",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In 1720, England was in massive debt and became involved in the South Sea Bubble. Who was the main mastermind behind it?",
+      "answers": [
+        "Daniel Defoe",
+        "Robert Harley",
+        "John Churchill",
+        "John Blunt"
+      ],
+      "correct": "John Blunt",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is NOT classified as a Semetic language?",
+      "answers": [
+        "Akkadian",
+        "Maltese",
+        "Sumerian",
+        "Mandaic"
+      ],
+      "correct": "Sumerian",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "As poverty and racial tensions pushed African-Americans out of the southern US, many of them moved north in an event known as what?",
+      "answers": [
+        "The Resettlement",
+        "The Great Migration",
+        "The Great Awakening",
+        "The Harlem Renaissance"
+      ],
+      "correct": "The Great Migration",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which one of these was not a beach landing site in the Invasion of Normandy?",
+      "answers": [
+        "Silver",
+        "Juno",
+        "Sword",
+        "Gold"
+      ],
+      "correct": "Silver",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The creator of the Enigma Cypher and Machine was of what nationality?",
+      "answers": [
+        "Polish",
+        "British",
+        "German",
+        "American"
+      ],
+      "correct": "German",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "To what political party did Abraham Lincoln belong when elected POTUS?",
+      "answers": [
+        "Republican",
+        "Independent",
+        "Democrat",
+        "Whig"
+      ],
+      "correct": "Republican",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How did the Vikings call their short-lived colony in today's Canada?",
+      "answers": [
+        "Hålogaland",
+        "Skåne",
+        "Vínland",
+        "Føroyar"
+      ],
+      "correct": "Vínland",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Pol Pot was the former dictator of which country?",
+      "answers": [
+        "Vietnam",
+        "North Korea",
+        "Cambodia",
+        "Laos"
+      ],
+      "correct": "Cambodia",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year did Skoal, a smokeless Tobacco company, release their first line of Pouches, known as \"Skoal Bandits\"?",
+      "answers": [
+        "1822",
+        "1983",
+        "1984",
+        "1934"
+      ],
+      "correct": "1983",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the last Roman emperor in the Year of Four Emperors (69 AD)?",
+      "answers": [
+        "Otho",
+        "Vitellius",
+        "Vespasian",
+        "Galba"
+      ],
+      "correct": "Vespasian",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What number does the Roman numeral \"D\" stand for?",
+      "answers": [
+        "1000",
+        "500",
+        "100",
+        "50"
+      ],
+      "correct": "500",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first prime minister of Canada?",
+      "answers": [
+        "Robert Borden",
+        "John Macdonald",
+        "John Abbott",
+        "Alexander Mackenzie"
+      ],
+      "correct": "John Macdonald",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country was an allied power in World War II?",
+      "answers": [
+        "Germany",
+        "Italy",
+        "Japan",
+        "Soviet Union"
+      ],
+      "correct": "Soviet Union",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "A collection of Sanskrit hymns and verses known as the Vedas are sacred texts in what religion?",
+      "answers": [
+        "Hinduism",
+        "Buddhism",
+        "Islam",
+        "Judaism"
+      ],
+      "correct": "Hinduism",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which year was Nelson Mandela released from prison",
+      "answers": [
+        "1990",
+        "1992",
+        "1980",
+        "1994"
+      ],
+      "correct": "1990",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year did Kentucky become the 15th state to join the union?",
+      "answers": [
+        "1788",
+        "1798",
+        "1782",
+        "1792"
+      ],
+      "correct": "1792",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country did the Eureka Rebellion, an 1856 battle against colonial rule, take place in?",
+      "answers": [
+        "Brazil",
+        "Canada",
+        "India",
+        "Australia"
+      ],
+      "correct": "Australia",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following physicists did NOT work on the Manhattan project?",
+      "answers": [
+        "John Von-Neumann",
+        "Richard Feynman",
+        "J. Robert Oppenheimer",
+        "Murray Gell-Mann"
+      ],
+      "correct": "Murray Gell-Mann",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What date was the first flight of the P-40 Warhawk?",
+      "answers": [
+        "October 14 1938",
+        "June 1 1939",
+        "January 12 1940",
+        "August 21 1939"
+      ],
+      "correct": "October 14 1938",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Roman Emperor led the Roman Empire to reach its maximum territorial extent?",
+      "answers": [
+        "Trajan",
+        "Constantine the Great",
+        "Julius Caesar",
+        "Claudius"
+      ],
+      "correct": "Trajan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did L. L. Zamenhof first publish \"Unua Libro\", the first publication describing his international language Esperanto?",
+      "answers": [
+        "1915",
+        "1887",
+        "1897",
+        "1905"
+      ],
+      "correct": "1887",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How long did World War II last?",
+      "answers": [
+        "6 years",
+        "4 years",
+        "7 years",
+        "5 years"
+      ],
+      "correct": "6 years",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year did the Great Northern War, between Russia and Sweden, end?",
+      "answers": [
+        "1727",
+        "1726",
+        "1724",
+        "1721"
+      ],
+      "correct": "1721",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the bloodiest single-day battle during the American Civil War?",
+      "answers": [
+        "The Battle of Antietam",
+        "The Siege of Vicksburg",
+        "The Battles of Chancellorsville",
+        "The Battle of Gettysburg"
+      ],
+      "correct": "The Battle of Antietam",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of one of the surviving palaces of Henry VIII located near Richmond, London?",
+      "answers": [
+        "Buckingham Palace",
+        "Hampton Court",
+        "Coughton Court",
+        "St James's Palace"
+      ],
+      "correct": "Hampton Court",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the ship which was only a few miles away from the RMS Titanic when it struck an iceberg on April 14, 1912?",
+      "answers": [
+        "Californian",
+        "Carpathia",
+        "Cristol",
+        "Commerce"
+      ],
+      "correct": "Californian",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these founding fathers of the United States of America later became president?",
+      "answers": [
+        "James Monroe",
+        "Roger Sherman",
+        "Alexander Hamilton",
+        "Samuel Adams"
+      ],
+      "correct": "James Monroe",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "According to scholarly estimates, what percentage of the world population at the time died due to Tamerlane's conquests?",
+      "answers": [
+        "<1%",
+        "5%",
+        "3%",
+        "1%"
+      ],
+      "correct": "5%",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During which American Civil War campaign did Union troops dig a tunnel beneath Confederate troops to detonate explosives underneath them?",
+      "answers": [
+        "Siege of Vicksburg",
+        "Siege of Petersburg",
+        "Antietam Campaign",
+        "Gettysburg Campagin"
+      ],
+      "correct": "Siege of Petersburg",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following countries was not an axis power during World War II?",
+      "answers": [
+        "Germany",
+        "Italy",
+        " Soviet Union",
+        "Japan"
+      ],
+      "correct": " Soviet Union",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many sonatas did Ludwig van Beethoven write?",
+      "answers": [
+        "31",
+        "21",
+        "32",
+        "50"
+      ],
+      "correct": "32",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the oldest US state?",
+      "answers": [
+        "Maine",
+        "Delaware",
+        "Virginia",
+        "Rhode Island"
+      ],
+      "correct": "Delaware",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During the Roman Triumvirate of 42 BCE, what region of the Roman Republic was given to Lepidus?",
+      "answers": [
+        "Hispania ",
+        "Gallia",
+        "Asia",
+        "Italia"
+      ],
+      "correct": "Hispania ",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "On which day did the attempted coup d'etat of 1991 in the Soviet Union begin?",
+      "answers": [
+        "December 26",
+        "December 24",
+        "August 19",
+        "August 21"
+      ],
+      "correct": "August 19",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many years did the Hundred Years' War last?",
+      "answers": [
+        "116",
+        "100",
+        "90",
+        "101"
+      ],
+      "correct": "116",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How long did the Warsaw Uprising during World War II last?",
+      "answers": [
+        "20 Days",
+        "224 Days",
+        "55 Days",
+        "63 Days"
+      ],
+      "correct": "63 Days",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What year did Australia become a federation?",
+      "answers": [
+        "1901",
+        "1911",
+        "1910",
+        "1899"
+      ],
+      "correct": "1901",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Las Vegas casino was originally constructed and operated by mobster Bugsy Siegel?",
+      "answers": [
+        "The Sahara",
+        "The MGM Grand",
+        "The Flamingo",
+        "The Sands"
+      ],
+      "correct": "The Flamingo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When is the Ides of March?",
+      "answers": [
+        "March 1",
+        "March 14",
+        "March 31",
+        "March 15"
+      ],
+      "correct": "March 15",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year did the Wall Street Crash take place?",
+      "answers": [
+        "1930",
+        "1929",
+        "1925",
+        "1932"
+      ],
+      "correct": "1929",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When was Google founded?",
+      "answers": [
+        "December 12, 1989",
+        "September 4, 1998",
+        "Feburary 7th, 2000",
+        "October 9, 1997"
+      ],
+      "correct": "September 4, 1998",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Apollo mission was the last one in NASA's Apollo program?",
+      "answers": [
+        "Apollo 15",
+        "Apollo 13",
+        "Apollo 17",
+        "Apollo 11"
+      ],
+      "correct": "Apollo 17",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the code name for the German invasion of the Soviet Union in WW2?",
+      "answers": [
+        "Operation Kaiserschlact",
+        "Operation Molotov",
+        "Operation Unthinkable",
+        "Operation Barbarossa"
+      ],
+      "correct": "Operation Barbarossa",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is attributed credit for recording the epic poem The Odyssey?",
+      "answers": [
+        "Homer",
+        "Odysseus",
+        "Socrates",
+        "Aristotle"
+      ],
+      "correct": "Homer",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the official German currency until 2002?",
+      "answers": [
+        "Frank",
+        "Mark",
+        "Reichtoken",
+        "Pound sterling"
+      ],
+      "correct": "Mark",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What disease crippled President Franklin D. Roosevelt and led him to help the nation find a cure? ",
+      "answers": [
+        "Polio",
+        "HIV",
+        "Meningitis",
+        "Cancer"
+      ],
+      "correct": "Polio",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In which one of these cities did the Great Stink of 1858 occur?",
+      "answers": [
+        "London",
+        "New York",
+        "Berlin",
+        "Moscow"
+      ],
+      "correct": "London",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How old was the famous King Tutankhamen (Tut) when he died?",
+      "answers": [
+        "21",
+        "19",
+        "15",
+        "30"
+      ],
+      "correct": "19",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On what day did Germany invade Poland?",
+      "answers": [
+        "July 7, 1937",
+        "December 7, 1941",
+        "June 22, 1941",
+        "September 1, 1939"
+      ],
+      "correct": "September 1, 1939",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Spain was formed in 1469 with the marriage of Isabella I of Castile and Ferdinand II of what other Iberian kingdom?",
+      "answers": [
+        "Navarre",
+        "Aragon",
+        "León",
+        "Galicia"
+      ],
+      "correct": "Aragon",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which U.S. President was famously 'attacked' by a swimming rabbit?",
+      "answers": [
+        "Ronald Reagan",
+        "Jimmy Carter",
+        "Gerald Ford",
+        "Lydon B. Johnson"
+      ],
+      "correct": "Jimmy Carter",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year was Canada founded in?",
+      "answers": [
+        "1798",
+        "1668",
+        "1859",
+        "1867"
+      ],
+      "correct": "1867",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What year did the Vietnam War end?",
+      "answers": [
+        "1969",
+        "1978",
+        "1967",
+        "1975"
+      ],
+      "correct": "1975",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which naval battle was considered the turning point of the Pacific Ocean Theater during World War 2?",
+      "answers": [
+        "Battle of Midway",
+        "Attack on Pearl Harbor",
+        "Battle of the Coral Sea",
+        "Attack on Truk Island"
+      ],
+      "correct": "Battle of Midway",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The ontological argument for the proof of God's existence is first attributed to whom?",
+      "answers": [
+        "Aristotle",
+        "Immanuel Kant",
+        "René Descartes",
+        "Anselm of Canterbury"
+      ],
+      "correct": "Anselm of Canterbury",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which U.S. president was said to have been too honest to lie to his father about chopping down a cherry tree?",
+      "answers": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Abraham Lincoln",
+        "James Monroe"
+      ],
+      "correct": "George Washington",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Pianist Frédéric Chopin was a composer of which musical era?",
+      "answers": [
+        "Baroque",
+        "Romantic",
+        "Classic",
+        "Renaissance"
+      ],
+      "correct": "Romantic",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was the Gregorian Calendar first adopted?",
+      "answers": [
+        "1501",
+        "1623",
+        "1582",
+        "1555"
+      ],
+      "correct": "1582",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was the \"Siege of Leningrad\" lifted during World War II?",
+      "answers": [
+        "March 1944",
+        "November 1943",
+        "January 1944",
+        "September 1943"
+      ],
+      "correct": "January 1944",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was the transfer of disease, crops, and people across the Atlantic shortly after the discovery of the Americas called?",
+      "answers": [
+        "The Columbian Exchange",
+        "Transatlantic Slave Trade",
+        "Triangle Trade",
+        "The Silk Road"
+      ],
+      "correct": "The Columbian Exchange",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The first Legoland park was opened in 1968 in which of these cities?",
+      "answers": [
+        "Nagoya, Japan",
+        "Billund, Denmark",
+        "Carlsbad, California",
+        "Winter Haven, Florida"
+      ],
+      "correct": "Billund, Denmark",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "These two countries held a commonwealth from the 16th to 18th century.",
+      "answers": [
+        "North Korea and South Korea",
+        "Bangladesh and Bhutan",
+        "Hutu and Rwanda",
+        "Poland and Lithuania"
+      ],
+      "correct": "Poland and Lithuania",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is believed to have been the first European to 'discover' the land of New Zealand?",
+      "answers": [
+        "Christopher Columbus",
+        "Abel Tasman",
+        "John Cabot ",
+        "Jeanne Baré"
+      ],
+      "correct": "Abel Tasman",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the Prime Minister of the United Kingdom for most of World War II?",
+      "answers": [
+        "Winston Churchill",
+        "Neville Chamberlain",
+        "Edward Heath",
+        "Harold Macmillan"
+      ],
+      "correct": "Winston Churchill",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The original Roman alphabet lacked the following letters EXCEPT:",
+      "answers": [
+        "U",
+        "X",
+        "W",
+        "J"
+      ],
+      "correct": "X",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following Assyrian kings did NOT rule during the Neo-Assyrian Empire?",
+      "answers": [
+        "Shalmaneser V",
+        "Esharhaddon",
+        "Shamshi-Adad III",
+        "Ashur-nasir-pal II"
+      ],
+      "correct": "Shamshi-Adad III",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Hagia Sophia was commissioned by which emperor of the Byzantine Empire?",
+      "answers": [
+        "Theodosius the Great",
+        "Constantine IV",
+        "Justinian I",
+        "Arcadius"
+      ],
+      "correct": "Justinian I",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In 1845, a series of wars named after which indigenous people began in New Zealand?",
+      "answers": [
+        "Māori",
+        "Papuans",
+        "Polynesians",
+        "Aborigines"
+      ],
+      "correct": "Māori",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What nationality was sultan Saladin?",
+      "answers": [
+        "Syrian",
+        "Kurdish",
+        "Egyptian",
+        "Arab"
+      ],
+      "correct": "Kurdish",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Louis was known as 'The Sun King of France'?",
+      "answers": [
+        "Louis XVI",
+        "Louis XV",
+        "Louis XIII",
+        "Louis XIV"
+      ],
+      "correct": "Louis XIV",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The \"Trail of Tears\" was a result of which United States President's Indian Removal Policy?",
+      "answers": [
+        "John Quincy Adams",
+        "Harry S. Truman",
+        "Andrew Jackson",
+        "Martin Van Buren"
+      ],
+      "correct": "Andrew Jackson",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which one of these rulers did not belong to the Habsburg dynasty?",
+      "answers": [
+        "Charles V",
+        "Philip V",
+        "Philip II",
+        "Francis Joseph"
+      ],
+      "correct": "Philip V",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was Finland's 100th year of being independent?",
+      "answers": [
+        "2018",
+        "2015",
+        "2017",
+        "2016"
+      ],
+      "correct": "2017",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When did the Byzantine Empire collapse?",
+      "answers": [
+        "1353",
+        "1453",
+        "1498",
+        "1299"
+      ],
+      "correct": "1453",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year did the Boxing Day earthquake & tsunami occur in the Indian Ocean?",
+      "answers": [
+        "2004",
+        "2002",
+        "2008",
+        "2006"
+      ],
+      "correct": "2004",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which modern day country is the region that was known as Phrygia in ancient times?",
+      "answers": [
+        "Greece",
+        "Syria",
+        "Egypt",
+        "Turkey"
+      ],
+      "correct": "Turkey",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who led France during the \"Reign of Terror\" ?",
+      "answers": [
+        "Napoleon Bonaparte",
+        "Maximilien Robespierre",
+        "Jean-Paul Marat",
+        "Louis XVI"
+      ],
+      "correct": "Maximilien Robespierre",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In which years did the Battle of Gallipoli take place?",
+      "answers": [
+        "1915 - 1918",
+        "1915 - 1916",
+        "1914 - 1918",
+        "1914 - 1915"
+      ],
+      "correct": "1915 - 1916",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which U.S. President was in office when the Gulf War began?",
+      "answers": [
+        "George H. W. Bush",
+        "Ronald Regan",
+        "George W. Bush ",
+        "Richard Nixon"
+      ],
+      "correct": "George H. W. Bush",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During the Mongolian invasions of Japan, what were the Mongol boats mostly stopped by?",
+      "answers": [
+        "Samurai",
+        "Tornados",
+        "Typhoons",
+        "Economic depression"
+      ],
+      "correct": "Typhoons",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the British Prime Minister at the outbreak of the Second World War in 1939?",
+      "answers": [
+        "Stanley Baldwin",
+        "Winston Churchill",
+        "Ramsay MacDonald",
+        "Neville Chamberlain"
+      ],
+      "correct": "Neville Chamberlain",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what year was the video game company Electronic Arts founded?",
+      "answers": [
+        "2005",
+        "1999",
+        "1981",
+        "1982"
+      ],
+      "correct": "1982",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On which day did ARPANET suffer a 4 hour long network crash?",
+      "answers": [
+        "October 29, 1969",
+        "October 27, 1980",
+        "December 9, 1991",
+        "November 21, 1969"
+      ],
+      "correct": "October 27, 1980",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what year did the First World War end?",
+      "answers": [
+        "1912",
+        "1918",
+        "1914",
+        "1916"
+      ],
+      "correct": "1918",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year did the Titanic sink?",
+      "answers": [
+        "1930",
+        "1917",
+        "1941",
+        "1912"
+      ],
+      "correct": "1912",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What happened on June 6, 1944?",
+      "answers": [
+        "Atomic bombings of Hiroshima and Nagasaki",
+        "D-Day",
+        "The Liberation of Paris",
+        "Attack on Pearl Harbor"
+      ],
+      "correct": "D-Day",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which German field marshal was known as the `Desert Fox`?",
+      "answers": [
+        "Ernst Busch",
+        "Wolfram Freiherr von Richthofen",
+        "Wilhelm List",
+        "Erwin Rommel"
+      ],
+      "correct": "Erwin Rommel",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the President of the United States during the signing of the Gadsden Purchase?",
+      "answers": [
+        "Andrew Johnson",
+        "Abraham Lincoln",
+        "James Polk",
+        "Franklin Pierce"
+      ],
+      "correct": "Franklin Pierce",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the first ruler of Haiti after the country had gained its independence?",
+      "answers": [
+        "Toussaint Louverture",
+        "Alexandre Petion",
+        "Henri Christophe",
+        "Jean-Jacques Dessalines"
+      ],
+      "correct": "Jean-Jacques Dessalines",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the Prime Minister of Japan when Japan declared war on the US?",
+      "answers": [
+        "Michinomiya Hirohito",
+        "Fumimaro Konoe",
+        "Hideki Tojo",
+        "Isoroku Yamamoto"
+      ],
+      "correct": "Hideki Tojo",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following was not one of Joseph Stalin's ten blows during World War II?",
+      "answers": [
+        "Operation Bagration",
+        "Leningrad-Novgorod Offensive",
+        "Vistula-Oder Offensive",
+        "Crimean Offensive"
+      ],
+      "correct": "Vistula-Oder Offensive",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which famous military commander marched an army, which included war elephants, over the Alps during the Second Punic War?",
+      "answers": [
+        "Tiberius",
+        "Alexander the Great",
+        "Garmanicus",
+        "Hannibal"
+      ],
+      "correct": "Hannibal",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What historical event was Tchaikovsky's 1812 Overture referencing?",
+      "answers": [
+        "The Charge of the Light Brigade (Crimean War)",
+        "The Napoleonic Wars",
+        "The Russian Revolution",
+        "The American War of 1812"
+      ],
+      "correct": "The Napoleonic Wars",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country was Josef Stalin born in?",
+      "answers": [
+        "Georgia",
+        "Germany",
+        "Poland",
+        "Russia"
+      ],
+      "correct": "Georgia",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When did O, Canada officially become the national anthem?",
+      "answers": [
+        "1950",
+        "1880",
+        "1980",
+        "1920"
+      ],
+      "correct": "1980",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the War of the Pacific (1879 - 1883), Bolivia lost its access to the Pacific Ocean after being defeated by which South American country?",
+      "answers": [
+        "Argentina",
+        "Peru",
+        "Brazil",
+        "Chile"
+      ],
+      "correct": "Chile",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the national hero of the Philippines who inspired and lead the Philippine Revolution against colonial Spain?",
+      "answers": [
+        "Simón Bolívar",
+        "José Rizal",
+        "José de San Martín",
+        "Benito Juárez"
+      ],
+      "correct": "José Rizal",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "After his loss at the Battle of Waterloo, Napoleon Bonaparte was exiled to which island?",
+      "answers": [
+        "Canary",
+        "Corsica",
+        "Elba",
+        "St. Helena"
+      ],
+      "correct": "St. Helena",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first explorer to sail to North America?",
+      "answers": [
+        "Ferdinand Magellan",
+        "Amerigo Vespucci",
+        "Leif Erikson",
+        "Christopher Columbus"
+      ],
+      "correct": "Leif Erikson",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of his six wives was Henry VIII married to the longest?",
+      "answers": [
+        "Catherine of Aragon",
+        "Anne Boleyn",
+        "Catherine Parr",
+        "Jane Seymour"
+      ],
+      "correct": "Catherine of Aragon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Joseph Smith was the founder of what religion?",
+      "answers": [
+        "Mormonism",
+        "Christianity",
+        "Buddhism",
+        "Hinduism"
+      ],
+      "correct": "Mormonism",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which modern country is known as \"The Graveyard of Empires\"?",
+      "answers": [
+        "China",
+        "Iraq",
+        "Afghanistan",
+        "Russia"
+      ],
+      "correct": "Afghanistan",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What age was King Henry V when he died?",
+      "answers": [
+        "35",
+        "62",
+        "73",
+        "87"
+      ],
+      "correct": "35",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Where did first known lesbian rights organization in the United States, Daughters of Bilitis, start?",
+      "answers": [
+        "Los Angeles",
+        "Chicago",
+        "San Francisco",
+        "New York"
+      ],
+      "correct": "San Francisco",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was Hannibal?",
+      "answers": [
+        "Carthaginian general",
+        "British serial killer",
+        "French explorer",
+        "Greek philosopher"
+      ],
+      "correct": "Carthaginian general",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The seed drill was invented by which British inventor?",
+      "answers": [
+        "Jethro Tull",
+        "Charles Babbage",
+        "J.J Thomson",
+        "Isaac Newton"
+      ],
+      "correct": "Jethro Tull",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When was the SS or Schutzstaffel established?",
+      "answers": [
+        "March 8th, 1935",
+        "September 1st, 1941",
+        "February 21st, 1926",
+        "April 4th, 1925"
+      ],
+      "correct": "April 4th, 1925",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which building was set aflame on August 24th, 1812?",
+      "answers": [
+        "The White House",
+        "Palace of the Nation",
+        "Parliament Building",
+        "Grand National Assembly Building"
+      ],
+      "correct": "The White House",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the African-American cultural explosion centered in upper Manhattan during the 1920s and 1930s?",
+      "answers": [
+        "Upper East Renaissance",
+        "Bed-Stuy Renaissance",
+        "Inwood Renaissance",
+        "Harlem Renaissance"
+      ],
+      "correct": "Harlem Renaissance",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Arab Spring was a series of protests and rebellions that began in which of these Arab nations?",
+      "answers": [
+        "Syria",
+        "Egypt",
+        "Tunisia",
+        "Morocco"
+      ],
+      "correct": "Tunisia",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When did Spanish Peninsular War start?",
+      "answers": [
+        "1806",
+        "1808",
+        "1810",
+        "1809"
+      ],
+      "correct": "1808",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which one of these tanks was designed and operated by the United Kingdom?",
+      "answers": [
+        "T-34",
+        "Tog II",
+        "M4 Sherman",
+        "Tiger H1"
+      ],
+      "correct": "Tog II",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year did World War I begin?",
+      "answers": [
+        "1919",
+        "1914",
+        "1925",
+        "1905"
+      ],
+      "correct": "1914",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What were the first states to break away from Yugoslavia?",
+      "answers": [
+        "Montenegro, Slovenia",
+        "Macedonia, Montenegro",
+        "Slovenia, Croatia",
+        "Slovenia, Macedonia"
+      ],
+      "correct": "Slovenia, Croatia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many manned moon landings have there been?",
+      "answers": [
+        "7",
+        "1",
+        "6",
+        "3"
+      ],
+      "correct": "6",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When did the Crisis of the Third Century begin?",
+      "answers": [
+        "210 AD",
+        "242 AD",
+        "235 AD",
+        "235 BC"
+      ],
+      "correct": "235 AD",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did the Battle of the Somme begin?",
+      "answers": [
+        "July 1st, 1916",
+        "June 30th, 1916",
+        "July 2nd, 1916",
+        "August 1st, 1916"
+      ],
+      "correct": "July 1st, 1916",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The crown of the Empire State Building was originally built for what purpose?",
+      "answers": [
+        "Lightning Rod",
+        "Airship Dock",
+        "Flag Pole",
+        "Antennae"
+      ],
+      "correct": "Airship Dock",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the German offensive operation in October 1941 to take Moscow before winter?",
+      "answers": [
+        "Operation Sunflower",
+        "Operation Typhoon",
+        "Case Blue",
+        "Operation Barbarossa"
+      ],
+      "correct": "Operation Typhoon",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "All of the following are names of the Seven Warring States EXCEPT:",
+      "answers": [
+        "Qi (齊)",
+        "Zhao (趙)",
+        "Zhai (翟)",
+        "Qin (秦)"
+      ],
+      "correct": "Zhai (翟)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who discovered Penicillin?",
+      "answers": [
+        "Alexander Flemming",
+        "Marie Curie",
+        "Alfred Nobel",
+        "Louis Pasteur"
+      ],
+      "correct": "Alexander Flemming",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the last colony the UK ceded marking the end of the British Empire?",
+      "answers": [
+        "India",
+        "Ireland",
+        "Australia",
+        "Hong Kong"
+      ],
+      "correct": "Hong Kong",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who assassinated President James A. Garfield?",
+      "answers": [
+        "John Wilkes Booth",
+        "Charles Guiteau",
+        "Leon Czolgosz",
+        "Sirhan Sirhan"
+      ],
+      "correct": "Charles Guiteau",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Where was Napoleon Bonaparte born?",
+      "answers": [
+        "Normandy",
+        "Brittany",
+        "Corsica",
+        "Paris"
+      ],
+      "correct": "Corsica",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which Nation did NOT have a Colony in modern-day North America?",
+      "answers": [
+        "Netherlands",
+        "Sweden",
+        "Spain",
+        "Portugal"
+      ],
+      "correct": "Portugal",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Greek god was the god of the Sun?",
+      "answers": [
+        "Helios",
+        "Poseidon",
+        "Hades",
+        "Zeus"
+      ],
+      "correct": "Helios",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Bohdan Khmelnytsky was which of the following?",
+      "answers": [
+        "Leader of the Ukrainian Cossacks",
+        "Grand Prince of Novgorod",
+        "General Secretary of the Communist Party of the USSR",
+        "Prince of Wallachia"
+      ],
+      "correct": "Leader of the Ukrainian Cossacks",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The RMS Titanic sunk during her maiden voyage from Southampton, England to which American city?",
+      "answers": [
+        "Washington",
+        "Boston ",
+        "Philadelphia",
+        "New York City"
+      ],
+      "correct": "New York City",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "One of the deadliest pandemics, the \"Spanish Flu\", killed off what percentage of the human world population at the time?",
+      "answers": [
+        "3 to 6 percent",
+        "less than 1 percent",
+        "1 to 3 percent",
+        "6 to 10 percent"
+      ],
+      "correct": "3 to 6 percent",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Toussaint Louverture led a successful slave revolt in which country?",
+      "answers": [
+        "United States",
+        "Cuba",
+        "France",
+        "Haiti"
+      ],
+      "correct": "Haiti",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the last emperor of Mexico?",
+      "answers": [
+        "Agustín de Iturbide",
+        "Andrés Manuel López Obrador",
+        "Ferdinand Maximilian",
+        "Napoleon III"
+      ],
+      "correct": "Ferdinand Maximilian",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Before the American colonies switched to the Gregorian calendar in 1752, on what date did their new year start?",
+      "answers": [
+        "June 1st",
+        "September 25th",
+        "March 25th",
+        "December 1st"
+      ],
+      "correct": "March 25th",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was the Canada's first capital?",
+      "answers": [
+        "Toronto",
+        "Montreal",
+        "Ottawa",
+        "Kingston"
+      ],
+      "correct": "Kingston",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was the People's Republic of China founded?",
+      "answers": [
+        "October 1, 1949",
+        "April 3, 1947",
+        "May 7, 1945",
+        "December 6, 1950"
+      ],
+      "correct": "October 1, 1949",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was Manfred von Richthofen's nickname?",
+      "answers": [
+        "The Blue Serpent ",
+        "The Red Baron",
+        "The Germany Gunner",
+        "The High Flying Ace"
+      ],
+      "correct": "The Red Baron",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Where and when was the first cardboard box made for industrial use?",
+      "answers": [
+        "England, 1817",
+        "United States, 1817",
+        "United States, 1917",
+        "England, 1917"
+      ],
+      "correct": "England, 1817",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The ancient city of Chichén Itzá was built by which civilization?",
+      "answers": [
+        "Incas",
+        "Toltecs",
+        "Aztecs",
+        "Mayans"
+      ],
+      "correct": "Mayans",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these positions did the astronomer and physicist Isaac Newton not hold?",
+      "answers": [
+        "Warden of the Royal Mint",
+        "Professor of Mathematics",
+        "Surveyor to the City of London",
+        "Member of Parliament"
+      ],
+      "correct": "Surveyor to the City of London",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When did the British hand-over sovereignty of Hong Kong back to China?",
+      "answers": [
+        "1841",
+        "1999",
+        "1900",
+        "1997"
+      ],
+      "correct": "1997",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many Sister Ships were related to the TItanic?",
+      "answers": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correct": "2",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When did Lithuania declare independence from the Soviet Union?",
+      "answers": [
+        "December 5th, 1991",
+        "March 11th, 1990",
+        "April 20th, 1989",
+        "December 25th, 1991"
+      ],
+      "correct": "March 11th, 1990",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How was Socrates executed?",
+      "answers": [
+        "Decapitation",
+        "Crucifixion ",
+        "Firing squad",
+        "Poison"
+      ],
+      "correct": "Poison",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which South American country fought Great Britain over the Falkland Islands in 1982?",
+      "answers": [
+        "Chile",
+        "Argentina",
+        "Brazil",
+        "Venezuela"
+      ],
+      "correct": "Argentina",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "King Henry VIII was the second monarch of which European royal house?",
+      "answers": [
+        "Lancaster",
+        "Tudor",
+        "Stuart",
+        "York"
+      ],
+      "correct": "Tudor",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In World War I, what was the name of the alliance of Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria?",
+      "answers": [
+        "The Federation of Empires",
+        "The Central Powers",
+        "Authoritarian Alliance",
+        "The Axis Powers"
+      ],
+      "correct": "The Central Powers",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who led the Communist Revolution of Russia?",
+      "answers": [
+        "Vladimir Lenin",
+        "Mikhail Gorbachev",
+        "Joseph Stalin",
+        "Vladimir Putin"
+      ],
+      "correct": "Vladimir Lenin",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the only US President to be elected four times?",
+      "answers": [
+        "Abraham Lincoln",
+        "Franklin Roosevelt",
+        "Theodore Roosevelt",
+        "George Washington"
+      ],
+      "correct": "Franklin Roosevelt",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The pantheon in Rome was used to worship what god?",
+      "answers": [
+        "Athena",
+        "Both Athena and Zeus",
+        "Zeus",
+        "Any god they wanted"
+      ],
+      "correct": "Any god they wanted",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Assyrian king Sennacherib's destruction of Babylon in 689 BCE was viewed as a triumph by other Assyrian citizens.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The two atomic bombs dropped on Japan by the United States in August 1945 were named 'Little Man' and 'Fat Boy'.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The first televised presidential debate was between Jimmy Carter and Gerald Ford.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Panama Canal was opened to traffic within 30 days of the beginning of World War I.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Brezhnev was the 5th leader of the USSR.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Thomas Crapper was a plumber who invented the flushing toilet.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Franz Joseph I was the last emperor of Austria.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The United States was a member of the League of Nations.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Adolf Hitler was accepted into the Vienna Academy of Fine Arts.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Oxford University is older than the Aztec Empire. ",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Spitfire originated from a racing plane.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The majority of people that lived under the Byzantine Empire called themselves Romans.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Fourth Crusade lasted from 1095-1099 AD.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "\"I disapprove of what you say, but I will defend to the death your right to say it\" is a quote from French philosopher Voltaire.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The United States of America declared their independence from the British Empire on July 4th, 1776.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In World War ll, Great Britian used inflatable tanks on the ports of Great Britain to divert Hitler away from Normandy/D-day landing.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Hundred Years' War was fought for more than a hundred years.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Kingdom of Prussia briefly held land in Estonia.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The fourth funnel of the RMS Titanic was fake designed to make the ship look more powerful and symmetrical.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Korean War ended in 1953 without any ceasefire.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Sir Issac Newton served as a Member of Parliament, but the only recorded time he spoke was to complain about a draft in the chambers.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Former United States Presidents John Adams and Thomas Jefferson died within hours of each other.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Adolf Hitler was a german soldier in World War I.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "If you grab the bladed end of a longsword in a specific way, you will not cut yourself.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Cold War ended with Joseph Stalin's death.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Abraham Lincoln was the first U.S. President to be born outside the borders of the thirteen original states. ",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Brazil used to be an empire.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "United States President John F. Kennedy was assassinated during his presidential motorcade in Atlanta, Georgia on November 22nd, 1963.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Battle of Trafalgar took place on October 23rd, 1805",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Joseph Stalin's real name was Ioseb Bessarionis dze Dzugashvili.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "There are 13 months in the Ethiopian calendar.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The man that shot Alexander Hamilton was named Aaron Burr.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In World War II, Hawker Typhoons served in the Pacific theater.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The M41 Walker Bulldog remains in service in some countries to this day.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Theodore Roosevelt Jr. was the only General involved in the initial assault on D-Day.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The United States Department of Homeland Security was formed in response to the September 11th attacks.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Tiananmen Square protests of 1989 were held in Hong Kong.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The USS Missouri (BB-63) last served in the Korean War.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The United States of America was the first country to launch a man into space.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Augustus was the cousin of Julius Caesar. ",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "False",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "During the Winter War, the amount of Soviet Union soliders that died or went missing was five times more than Finland's.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Enlightenment was an era of philosophies, advancements, and scientific theories to improve society.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Vikings were the first Europeans to discover North America.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The French Kingdom helped the United States gain their independence over Great Britain during the Revolutionary War.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Canada was ceded to Britain under the terms of the 1763 Treaty of Paris.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Martin Luther King Jr. and Anne Frank were born the same year. ",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "United States President Ronald Reagan was the first president to appoint a woman to the Supreme Court. ",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Japan was part of the Allied Powers during World War I.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In 1967, a magazine published a story about extracting hallucinogenic chemicals from bananas to raise moral questions about banning drugs.",
+      "answers": [
+        "True",
+        "False"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Ottoman Empire was created in 1299.",
+      "answers": [
+        "False",
+        "True"
+      ],
+      "correct": "True",
+      "difficulty": "medium"
     }
   ]
 }

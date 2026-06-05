@@ -160,6 +160,10 @@ export function buildAll(opts = {}) {
       continue;
     }
     const { pack, dropped } = built;
+    if (pack.questions.length === 0) {
+      console.warn(`· skip ${cat.id} (0 questions — not shipped)`);
+      continue; // never ship an empty/unplayable category
+    }
     const json = stableStringify(pack);
     const sha = sha256Hex(json);
     // Compiled pack for hosting/OTA.

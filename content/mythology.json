@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+      "answers": [
+        "Ishtar",
+        "Enkidu",
+        "Agga",
+        "Inanna"
+      ],
+      "correct": "Enkidu",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the first human being in Norse mythology?",
+      "answers": [
+        "Asmund",
+        "Ake",
+        "Asger",
+        "Ask"
+      ],
+      "correct": "Ask",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+      "answers": [
+        "Daedalus",
+        "Orpheus",
+        "Perseus",
+        "Hercules"
+      ],
+      "correct": "Orpheus",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What mythology did the god \"Apollo\" come from?",
+      "answers": [
+        "Roman and Spanish",
+        "Greek and Roman",
+        "Greek and Chinese",
+        "Greek, Roman and Norse"
+      ],
+      "correct": "Greek and Roman",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What mytological creatures have women's faces and vultures' bodies?",
+      "answers": [
+        "Lilith",
+        "Harpies",
+        "Mermaids",
+        "Nymph"
+      ],
+      "correct": "Harpies",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Greek mythology, Persephone must return to the underworld because she had eaten what kind of seeds?",
+      "answers": [
+        "Pomegranate",
+        "Sunflower",
+        "Fig",
+        "Orange"
+      ],
+      "correct": "Pomegranate",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Norse god Odin has two pet crows named \"Huginn\" and \"Muninn\".  What do their names mean?",
+      "answers": [
+        "Power & Peace",
+        "War & Learning",
+        "Sleeping & Waking",
+        "Thought & Memory"
+      ],
+      "correct": "Thought & Memory",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+      "answers": [
+        "Horse",
+        "Bull",
+        "Ox",
+        "Pig"
+      ],
+      "correct": "Bull",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is NOT a god in Norse Mythology.",
+      "answers": [
+        "Jens",
+        "Loki",
+        "Tyr",
+        "Snotra"
+      ],
+      "correct": "Jens",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the God Loki's son? ",
+      "answers": [
+        "Odin",
+        "Fenrir ",
+        "Sigyn",
+        "Hel"
+      ],
+      "correct": "Fenrir ",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the only god from Greece who did not get a name change in Rome?",
+      "answers": [
+        "Athena",
+        "Demeter",
+        "Zeus",
+        "Apollo"
+      ],
+      "correct": "Apollo",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In most traditions, who was the wife of Zeus?",
+      "answers": [
+        "Athena",
+        "Hera",
+        "Aphrodite",
+        "Hestia"
+      ],
+      "correct": "Hera",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What immense structure is referred to in Norse Mythology as the Yggdrasil.",
+      "answers": [
+        "Temple",
+        "Mountain",
+        "Tree",
+        "Castle"
+      ],
+      "correct": "Tree",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many heads does Cerberus have?",
+      "answers": [
+        "3",
+        "1",
+        "2",
+        "5"
+      ],
+      "correct": "3",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the Greek god of blacksmiths?",
+      "answers": [
+        "Dyntos",
+        "Artagatus",
+        "Hephaestus",
+        "Vulcan"
+      ],
+      "correct": "Hephaestus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the punishment for Sysiphus's craftiness?",
+      "answers": [
+        "Standing in a lake filled with water he could not drink.",
+        "Tied to a boulder for eternity, being pecked by birds.",
+        "To fell a tree that regenerated after every axe swing.",
+        "Cursed to roll a boulder up a hill for eternity."
+      ],
+      "correct": "Cursed to roll a boulder up a hill for eternity.",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "A minotaur is half human half what?",
+      "answers": [
+        "Eagle",
+        "Cow",
+        "Bull",
+        "Horse"
+      ],
+      "correct": "Bull",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is not one of the Greek Fates?",
+      "answers": [
+        "Clotho",
+        "Narcissus",
+        "Atropos",
+        "Lachesis"
+      ],
+      "correct": "Narcissus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+      "answers": [
+        "Dysnomia",
+        "Eris",
+        "Charon",
+        "Ceres"
+      ],
+      "correct": "Eris",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Norse God has a horse named Sleipnir?",
+      "answers": [
+        "Frigg",
+        "Odin",
+        "Balder",
+        "Thor"
+      ],
+      "correct": "Odin",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the Greek god of peaceful deaths?",
+      "answers": [
+        "Moros",
+        "Thanatos",
+        "Tartarus",
+        "Hades"
+      ],
+      "correct": "Thanatos",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+      "answers": [
+        "Yggdrasil",
+        "Tree of the Earth",
+        "Odin's Roots",
+        "Ymir"
+      ],
+      "correct": "Yggdrasil",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?",
+      "answers": [
+        "A Horse",
+        "A Dragon",
+        "A Lion",
+        "A Tiger"
+      ],
+      "correct": "A Horse",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Hel was the daughter of which Norse Mythological figure?",
+      "answers": [
+        "Balder",
+        "Thor",
+        "Odin",
+        "Loki"
+      ],
+      "correct": "Loki",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Greek mythology, who is the god of wine?",
+      "answers": [
+        "Dionysus",
+        "Demeter",
+        "Hephaestus",
+        "Apollo"
+      ],
+      "correct": "Dionysus",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Greek Mythology, who was the daughter of King Minos?",
+      "answers": [
+        "Ariel",
+        "Alana",
+        "Ariadne",
+        "Athena"
+      ],
+      "correct": "Ariadne",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who was the King of Gods in Ancient Greek mythology?",
+      "answers": [
+        "Poseidon",
+        "Zeus",
+        "Apollo",
+        "Hermes"
+      ],
+      "correct": "Zeus",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Greek Mythology, who killed Achilles?",
+      "answers": [
+        "Helen",
+        "Paris",
+        "Pericles",
+        "Hector"
+      ],
+      "correct": "Paris",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+      "answers": [
+        "Victory",
+        "Courage",
+        "Honor",
+        "Strength"
+      ],
+      "correct": "Victory",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "According to the Egyptian Myth of Osiris, who murdered Osiris?",
+      "answers": [
+        "Set",
+        "Anhur",
+        "Horus",
+        "Ra"
+      ],
+      "correct": "Set",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the god of war in Polynesian mythology?",
+      "answers": [
+        "'Oro",
+        "Māui",
+        "Hina",
+        "Kohara"
+      ],
+      "correct": "'Oro",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Hera is god of...",
+      "answers": [
+        "War",
+        "Sea",
+        "Marriage",
+        "Agriculture"
+      ],
+      "correct": "Marriage",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Neptune's greek name was...",
+      "answers": [
+        "Ares",
+        "Poseidon",
+        "Zeus",
+        "Apollo"
+      ],
+      "correct": "Poseidon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?",
+      "answers": [
+        "Buckthorn",
+        "Mistletoe",
+        "Wolf's Bane",
+        "Hemlock"
+      ],
+      "correct": "Mistletoe",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is not true about the life of Tiresias?",
+      "answers": [
+        "Revealed to Oedipus that Oedipus had married his own mother",
+        "Hera blinded him after he agreed with Zeus in an argument",
+        "Athena turned him into a woman, and then years later back into a man",
+        "Sailed with the Argonauts to find the golden fleece"
+      ],
+      "correct": "Sailed with the Argonauts to find the golden fleece",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+      "answers": [
+        "Vulcan",
+        "Janus",
+        "Juno",
+        "Mars"
+      ],
+      "correct": "Janus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The ancient Roman god of war was commonly known as which of the following?",
+      "answers": [
+        "Mars",
+        "Jupiter",
+        "Ares",
+        "Juno"
+      ],
+      "correct": "Mars",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "This Greek mythological figure is the god/goddess of battle strategy (among other things).",
+      "answers": [
+        "Artemis",
+        "Apollo",
+        "Athena",
+        "Ares"
+      ],
+      "correct": "Athena",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+      "answers": [
+        "Hades",
+        "Ares",
+        "Eris",
+        "Artemis"
+      ],
+      "correct": "Eris",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The greek god Poseidon was the god of what?",
+      "answers": [
+        "Sun",
+        "War",
+        "The Sea",
+        "Fire"
+      ],
+      "correct": "The Sea",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is a minor god that is protector and creator of various arts, such as cheese making and bee keeping.",
+      "answers": [
+        "Carme",
+        "Autonoe",
+        "Cephisso",
+        "Aristaeus"
+      ],
+      "correct": "Aristaeus",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the Egyptian god of reproduction and lettuce?",
+      "answers": [
+        "Mut",
+        "Menu",
+        "Min",
+        "Meret"
+      ],
+      "correct": "Min",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who is the father of Icarus, who flew too close to the sun?",
+      "answers": [
+        "Minos",
+        "Zeus",
+        "Daedalus",
+        "Perseus"
+      ],
+      "correct": "Daedalus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Maori hold that which island nation was founded by Kupe, who discovered it under a long white cloud?",
+      "answers": [
+        "Hawaii",
+        "Fiji",
+        "New Zealand",
+        "Vanuatu"
+      ],
+      "correct": "New Zealand",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "According to Japanese folklore, what is the favorite food of the Kappa.",
+      "answers": [
+        "Soba",
+        "Nasu",
+        "Kabocha",
+        "Cucumbers"
+      ],
+      "correct": "Cucumbers",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these mythological creatures is said to be half-man and half-horse?",
+      "answers": [
+        "Centaur",
+        "Minotaur",
+        "Gorgon",
+        "Pegasus"
+      ],
+      "correct": "Centaur",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+      "answers": [
+        "Neck",
+        "Back",
+        "Heel",
+        "Calf"
+      ],
+      "correct": "Heel",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+      "answers": [
+        "Daedalus",
+        "Jason",
+        "Odysseus",
+        "Castor"
+      ],
+      "correct": "Jason",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who was the Roman god of fire?",
+      "answers": [
+        "Apollo",
+        "Mercury",
+        "Vulcan",
+        "Jupiter"
+      ],
+      "correct": "Vulcan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "According to Algonquian folklore, how does one transform into a Wendigo?",
+      "answers": [
+        "Performing a ritual involving murder.",
+        "Drinking the blood of many slain animals.",
+        "Excessive mutilation of animal corpses.",
+        "Participating in cannibalism."
+      ],
+      "correct": "Participating in cannibalism.",
+      "difficulty": "hard"
+    }
+  ]
+}

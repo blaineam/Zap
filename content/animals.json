@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "What is the collective noun for bears?",
+      "answers": [
+        "Tribe",
+        "Drove",
+        "Husk",
+        "Sloth"
+      ],
+      "correct": "Sloth",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is another name for the \"Poecilotheria Metallica Tarantula\"?",
+      "answers": [
+        "Silver Stripe",
+        "Woebegone",
+        "Hopper",
+        "Gooty"
+      ],
+      "correct": "Gooty",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.",
+      "answers": [
+        "Bulldogs",
+        "Boxers",
+        "Chihuahua",
+        "Pugs"
+      ],
+      "correct": "Pugs",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which animal was part of an Russian domestication experiment in 1959?",
+      "answers": [
+        "Alligators",
+        "Bears",
+        "Foxes",
+        "Pigeons"
+      ],
+      "correct": "Foxes",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What color is a Steller's Jay?",
+      "answers": [
+        "blue and grey",
+        "blue and white",
+        "grey and black",
+        "blue and black"
+      ],
+      "correct": "blue and black",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the collective noun for a group of crows?",
+      "answers": [
+        "Gaggle",
+        "Murder",
+        "Herd",
+        "Pack"
+      ],
+      "correct": "Murder",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is Grumpy Cat's real name?",
+      "answers": [
+        "Minnie",
+        "Tardar Sauce",
+        "Sauce",
+        "Broccoli"
+      ],
+      "correct": "Tardar Sauce",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "To which biological phylum do all mammals, birds and reptiles belong?",
+      "answers": [
+        "Chordata",
+        "Echinodermata",
+        "Annelida",
+        "Placazoa"
+      ],
+      "correct": "Chordata",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of a rabbit's abode?",
+      "answers": [
+        "Burrow",
+        "Nest",
+        "Dray",
+        "Den"
+      ],
+      "correct": "Burrow",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What bird is born with claws on its wing digits?",
+      "answers": [
+        "Cormorant",
+        "Cassowary",
+        "Hoatzin",
+        "Secretary bird"
+      ],
+      "correct": "Hoatzin",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What does \"hippopotamus\" mean and in what langauge?",
+      "answers": [
+        "Fat Pig (Latin)",
+        "Fat Pig (Greek)",
+        "River Horse (Latin)",
+        "River Horse (Greek)"
+      ],
+      "correct": "River Horse (Greek)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What type of creature is a Bonobo?",
+      "answers": [
+        "Wildcat",
+        "Parrot",
+        "Ape",
+        "Lion"
+      ],
+      "correct": "Ape",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What are the scales on all snakes and most lizards are made of?",
+      "answers": [
+        "Epidermis",
+        "Ecdysis",
+        "Keratin",
+        "Ankyloglossia"
+      ],
+      "correct": "Keratin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which species is a \"mountain chicken\"?",
+      "answers": [
+        "Fly",
+        "Frog",
+        "Horse",
+        "Chicken"
+      ],
+      "correct": "Frog",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the scientific name of the Budgerigar?",
+      "answers": [
+        "Pyrrhura molinae",
+        "Melopsittacus undulatus",
+        "Nymphicus hollandicus",
+        "Ara macao"
+      ],
+      "correct": "Melopsittacus undulatus",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What scientific suborder does the family Hyaenidae belong to?",
+      "answers": [
+        "Haplorhini",
+        "Feliformia",
+        "Ciconiiformes",
+        "Caniformia"
+      ],
+      "correct": "Feliformia",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following is true when alligators are behaving territorially?",
+      "answers": [
+        "Open their jaws while making a clicking noise",
+        "They bellow while showing their tail and neck",
+        "They run full force at the threat",
+        "Slap their tails on the ground"
+      ],
+      "correct": "They bellow while showing their tail and neck",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the name of the Ethiopian Wolf before they knew it was related to wolves?",
+      "answers": [
+        "Canis Simiensis",
+        "Ethiopian Coyote",
+        "Simien Jackel",
+        "Amharic Fox"
+      ],
+      "correct": "Simien Jackel",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the fastest  land animal?",
+      "answers": [
+        "Pronghorn Antelope",
+        "Lion",
+        "Cheetah",
+        "Thomson’s Gazelle"
+      ],
+      "correct": "Cheetah",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which is the national animal of India?",
+      "answers": [
+        "Tiger",
+        "Horse",
+        "Camel",
+        "Lion"
+      ],
+      "correct": "Tiger",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the world's longest venomous snake?",
+      "answers": [
+        "Yellow Bellied Sea Snake",
+        "King Cobra",
+        "Inland Taipan",
+        "Green Anaconda"
+      ],
+      "correct": "King Cobra",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the national bird of Bahrain?",
+      "answers": [
+        "Falcon",
+        "Hummingbird",
+        "Sparrow",
+        "Bulbul"
+      ],
+      "correct": "Bulbul",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the average amount of chinchillas born into a single litter?",
+      "answers": [
+        "10-15",
+        "5-8",
+        "2-3",
+        "15-18"
+      ],
+      "correct": "2-3",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following is NOT a venomous snake?",
+      "answers": [
+        "Yellow bellied sea snake",
+        "Black mamba",
+        "Malayan Krait",
+        "Reticulated python"
+      ],
+      "correct": "Reticulated python",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the scientific name for the \"Polar Bear\"?",
+      "answers": [
+        "Ursus Arctos",
+        "Ursus Spelaeus",
+        "Polar Bear",
+        "Ursus Maritimus"
+      ],
+      "correct": "Ursus Maritimus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What do you call a baby bat?",
+      "answers": [
+        "Kid",
+        "Chick",
+        "Pup",
+        "Cub"
+      ],
+      "correct": "Pup",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these animals is NOT a lizard?",
+      "answers": [
+        "Komodo Dragon",
+        "Gila Monster",
+        "Green Iguana",
+        "Tuatara"
+      ],
+      "correct": "Tuatara",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Wombats are native to which Country?",
+      "answers": [
+        "Australia",
+        "New Zealand",
+        "Palau",
+        "Papua New Guinea"
+      ],
+      "correct": "Australia",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The dish Fugu, is made from what family of fish?",
+      "answers": [
+        "Mackerel",
+        "Pufferfish",
+        "Bass",
+        "Salmon"
+      ],
+      "correct": "Pufferfish",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Cashmere is the wool from which kind of animal?",
+      "answers": [
+        "Camel",
+        "Goat",
+        "Llama",
+        "Sheep"
+      ],
+      "correct": "Goat",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What color/colour is a polar bear's skin?",
+      "answers": [
+        "White",
+        "Black",
+        "Green",
+        "Pink"
+      ],
+      "correct": "Black",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the family that the domestic cat is a member of?",
+      "answers": [
+        "Cat",
+        "Felinae",
+        "Felidae",
+        "Felis"
+      ],
+      "correct": "Felidae",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What type of animal is a natterjack?",
+      "answers": [
+        "Fish",
+        "Toad",
+        "Insect",
+        "Bird"
+      ],
+      "correct": "Toad",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which class of animals are newts members of?",
+      "answers": [
+        "Fish",
+        "Amphibian",
+        "Reptiles",
+        "Mammals"
+      ],
+      "correct": "Amphibian",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The now extinct species \"Thylacine\" was native to where?",
+      "answers": [
+        "Oregon, United States",
+        "Wallachia, Romania",
+        "Tasmania, Australia",
+        "Baluchistan, Pakistan"
+      ],
+      "correct": "Tasmania, Australia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the collective noun for vultures?",
+      "answers": [
+        "Ambush",
+        "Building",
+        "Gaze",
+        "Wake"
+      ],
+      "correct": "Wake",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Hippocampus is the Latin name for which marine creature?",
+      "answers": [
+        "Octopus",
+        "Dolphin",
+        "Seahorse",
+        "Whale"
+      ],
+      "correct": "Seahorse",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What colour is the female blackbird?",
+      "answers": [
+        "Black",
+        "Brown",
+        "Yellow",
+        "White"
+      ],
+      "correct": "Brown",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What are rhino's horn made of?",
+      "answers": [
+        "Bone",
+        "Ivory",
+        "Skin",
+        "Keratin"
+      ],
+      "correct": "Keratin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these species is not extinct?",
+      "answers": [
+        "Tasmanian tiger",
+        "Komodo dragon",
+        "Japanese sea lion",
+        "Saudi gazelle"
+      ],
+      "correct": "Komodo dragon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the Gray Wolf's scientific name?",
+      "answers": [
+        "Canis Aureus",
+        "Canis Latrans",
+        "Canis Lupus",
+        "Canis Lupus Lycaon"
+      ],
+      "correct": "Canis Lupus",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Chronic Wasting Disease (CWD) exclusively infects members of which family of animals?",
+      "answers": [
+        "Canids",
+        "Cervids",
+        "Hominids",
+        "Felids"
+      ],
+      "correct": "Cervids",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the copper-rich protein that creates the blue blood in the Antarctic octopus?",
+      "answers": [
+        "Hemocyanin",
+        "Methionine",
+        "Cytochrome",
+        "Iron"
+      ],
+      "correct": "Hemocyanin",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "\"Decapods\" are an order of ten-footed crustaceans.  Which of these are NOT decapods?",
+      "answers": [
+        "Lobsters",
+        "Shrimp",
+        "Crabs",
+        "Krill"
+      ],
+      "correct": "Krill",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the scientific name of the cheetah?",
+      "answers": [
+        "Panthera onca",
+        "Acinonyx jubatus",
+        "Lynx rufus",
+        "Felis catus"
+      ],
+      "correct": "Acinonyx jubatus",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many known living species of hyenas are there?",
+      "answers": [
+        "6",
+        "2",
+        "8",
+        "4"
+      ],
+      "correct": "4",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "For what reason would a spotted hyena \"laugh\"?",
+      "answers": [
+        "Nervousness",
+        "Excitement",
+        "Aggression",
+        "Exhaustion"
+      ],
+      "correct": "Nervousness",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Kākāpō is a large, flightless, nocturnal parrot native to which country?",
+      "answers": [
+        "New Zealand",
+        "Madagascar",
+        "Australia",
+        "South Africa"
+      ],
+      "correct": "New Zealand",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What scientific family does the Aardwolf belong to?",
+      "answers": [
+        "Eupleridae",
+        "Felidae",
+        "Hyaenidae",
+        "Canidae"
+      ],
+      "correct": "Hyaenidae",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which breed of dog is traditionally associated with firefighters?",
+      "answers": [
+        "Mastiff",
+        "Great Dane",
+        "Dalmatians",
+        "German Shepard"
+      ],
+      "correct": "Dalmatians",
+      "difficulty": "easy"
+    }
+  ]
+}

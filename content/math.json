@@ -1,0 +1,544 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "What is the first Mersenne prime exponent over 1000?",
+      "answers": [
+        "1279",
+        "1009",
+        "1069",
+        "2203"
+      ],
+      "correct": "1279",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many square faces does a cube have?",
+      "answers": [
+        "10",
+        "8",
+        "4",
+        "6"
+      ],
+      "correct": "6",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is a polygon with eight sides called?",
+      "answers": [
+        "Heptagon",
+        "Nanagon",
+        "Octagon",
+        "Hexagon"
+      ],
+      "correct": "Octagon",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many sides does a heptagon have?",
+      "answers": [
+        "8",
+        "6",
+        "7",
+        "5"
+      ],
+      "correct": "7",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What type of angle is greater than 90°?",
+      "answers": [
+        "Straight",
+        "Acute",
+        "Right",
+        "Obtuse"
+      ],
+      "correct": "Obtuse",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many zeptometres are inside one femtometre?",
+      "answers": [
+        "1,000,000",
+        "1000",
+        "10",
+        "1,000,000,000"
+      ],
+      "correct": "1,000,000",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following mathematicians made major contributions to game theory?",
+      "answers": [
+        "Stefan Banach",
+        "John Von Neumann",
+        "Leonhard Euler",
+        "Carl Friedrich Gauss"
+      ],
+      "correct": "John Von Neumann",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In a normal distribution, 95% of the data lies within how many standard deviations of the mean?",
+      "answers": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correct": "2",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the area of a circle with a diameter of 20 inches if π= 3.1415?",
+      "answers": [
+        "3141.5 Inches",
+        "314.15 Inches",
+        "380.1215 Inches",
+        "1256.6 Inches"
+      ],
+      "correct": "314.15 Inches",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the derivative of sin(x)",
+      "answers": [
+        "csc(x)",
+        "-sin(x)",
+        "cos(x)",
+        "-cos(x)"
+      ],
+      "correct": "cos(x)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the derivative of Acceleration with respect to time?",
+      "answers": [
+        "Slide",
+        "Shift",
+        "Jerk",
+        "Bump"
+      ],
+      "correct": "Jerk",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What shape does sin(x) or cos(x) make on a graph?",
+      "answers": [
+        "Zig-Zags",
+        "Waves",
+        "A Straight Line",
+        "A Parabola"
+      ],
+      "correct": "Waves",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What's the square root of 49?",
+      "answers": [
+        "7",
+        "4",
+        "9",
+        "12"
+      ],
+      "correct": "7",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "A mathematical constant, known as \"The Golden Ratio\", is most commonly represented by which greek letter?",
+      "answers": [
+        "π (pi)",
+        "Φ (phi)",
+        "Ψ (psi)",
+        "Τ (tau)"
+      ],
+      "correct": "Φ (phi)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the Roman numeral for 500?",
+      "answers": [
+        "C",
+        "L",
+        "D",
+        "X"
+      ],
+      "correct": "D",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which mathematician refused the Fields Medal?",
+      "answers": [
+        "Andrew Wiles",
+        "Terence Tao",
+        "Edward Witten",
+        "Grigori Perelman"
+      ],
+      "correct": "Grigori Perelman",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The notion of a \"set that contains all sets which do not contain themselves\" is a paradoxical idea attributed to which English philosopher?",
+      "answers": [
+        "Alfred North Whitehead",
+        "Bertrand Russel",
+        "Francis Bacon",
+        "John Locke"
+      ],
+      "correct": "Bertrand Russel",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the hexadecimal system, what number comes after 9?",
+      "answers": [
+        "16",
+        "10",
+        "The Number 0",
+        "The Letter A"
+      ],
+      "correct": "The Letter A",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What type of function is x²+2x+1?",
+      "answers": [
+        "Linear",
+        "Quadratic",
+        "Exponential",
+        "Rational"
+      ],
+      "correct": "Quadratic",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many books are in Euclid's Elements of Geometry?",
+      "answers": [
+        "8",
+        "10",
+        "13",
+        "17"
+      ],
+      "correct": "13",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the correct order of operations for solving equations?",
+      "answers": [
+        "The order in which the operations are written.",
+        "Parentheses, Exponents, Multiplication, Division, Addition, Subtraction",
+        "Addition, Multiplication, Division, Subtraction, Addition, Parentheses",
+        "Parentheses, Exponents, Addition, Substraction, Multiplication, Division"
+      ],
+      "correct": "Parentheses, Exponents, Multiplication, Division, Addition, Subtraction",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many degrees make a full circle?",
+      "answers": [
+        "180",
+        "90",
+        "720",
+        "360"
+      ],
+      "correct": "360",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following dice is not a platonic solid?",
+      "answers": [
+        "10-sided die",
+        "12-sided die",
+        "8-sided die",
+        "20-sided die"
+      ],
+      "correct": "10-sided die",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The metric prefix \"atto-\" makes a measurement how much smaller than the base unit?",
+      "answers": [
+        "One Quintillionth",
+        "One Billionth",
+        "One Septillionth",
+        "One Quadrillionth"
+      ],
+      "correct": "One Quintillionth",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which two men are credited with independently discovering differential calculus? ",
+      "answers": [
+        "Newton and Leibnitz",
+        "Asiimov and Rutherford",
+        "Plato and Aristotle",
+        "Dvorak and Smith"
+      ],
+      "correct": "Newton and Leibnitz",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who proved Fermat's Last Theorem?",
+      "answers": [
+        "Carl Friedrich Gauss",
+        "Srinivasa Ramanujan",
+        "Leonhard Euler",
+        "Andrew Wiles"
+      ],
+      "correct": "Andrew Wiles",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the smallest number that can be expressed as the sum of two positive cubes in two different ways?",
+      "answers": [
+        "91",
+        "561",
+        "1729",
+        "4104"
+      ],
+      "correct": "1729",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which greek mathematician ran through the streets of Syracuse naked while shouting \"Eureka\" after discovering the principle of displacement?",
+      "answers": [
+        "Euclid",
+        "Archimedes",
+        "Homer",
+        "Eratosthenes"
+      ],
+      "correct": "Archimedes",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many sides does a pentagon have?",
+      "answers": [
+        "4",
+        "5",
+        "6",
+        "9"
+      ],
+      "correct": "5",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the alphanumeric representation of the imaginary number?",
+      "answers": [
+        "n",
+        "e",
+        "i",
+        "x"
+      ],
+      "correct": "i",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The French mathematician Évariste Galois is primarily known for his work in which?",
+      "answers": [
+        "Abelian Integration",
+        "Galois Theory",
+        "Galois' Continued Fractions",
+        "Galois' Method for PDE's "
+      ],
+      "correct": "Galois Theory",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these did mathematician Leonhard Euler NOT develop?",
+      "answers": [
+        "A formula linking vertices, edges and faces on a graph",
+        "An improvement to the Fast Fourier Transform",
+        "A method of solving first-order differential equations",
+        "An identity linking the numbers e, pi and i"
+      ],
+      "correct": "An improvement to the Fast Fourier Transform",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What comes after a Million, a Billion, and a Trillion?",
+      "answers": [
+        "Sextillion",
+        "Quadrillion",
+        "Quintillion",
+        "Septillion"
+      ],
+      "correct": "Quadrillion",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many sides does a Möbius strip have?",
+      "answers": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correct": "1",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these probability distributions is NOT discrete?",
+      "answers": [
+        "Hyper-geometric",
+        "Normal",
+        "Poisson",
+        "Binomial"
+      ],
+      "correct": "Normal",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these numbers is closest to the total number of possible states for an army standard Enigma Machine?",
+      "answers": [
+        "1.58 x 10^20",
+        "1.58 x 10^24",
+        "1.58 x 10^22",
+        "1.58 x  10^18"
+      ],
+      "correct": "1.58 x 10^20",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What Greek letter is used to signify summation?",
+      "answers": [
+        "Alpha",
+        "Delta",
+        "Sigma",
+        "Omega"
+      ],
+      "correct": "Sigma",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the complex plane, multiplying a given function by i rotates it anti-clockwise by how many degrees?",
+      "answers": [
+        "270",
+        "90",
+        "180",
+        "0"
+      ],
+      "correct": "90",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "At what temperature does temp in °C equal temp in °F?",
+      "answers": [
+        "-40",
+        "0",
+        "+40",
+        "+100"
+      ],
+      "correct": "-40",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What prime number comes next after 19?",
+      "answers": [
+        "21",
+        "27",
+        "23",
+        "25"
+      ],
+      "correct": "23",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the symbol for Displacement?",
+      "answers": [
+        "Dp",
+        "r",
+        "Δr",
+        "dr"
+      ],
+      "correct": "Δr",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Roman Numerals, what does XL equate to?",
+      "answers": [
+        "15",
+        "90",
+        "40",
+        "60"
+      ],
+      "correct": "40",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The decimal number 31 in hexadecimal would be what?",
+      "answers": [
+        "3D",
+        "1B",
+        "1F",
+        "2E"
+      ],
+      "correct": "1F",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What numbers are in the 5th row of Pascal's Triangle?",
+      "answers": [
+        "1 5 10 10 5 1",
+        "1 3 3 1",
+        "1 6 15 20 15 6 1",
+        "1 4 6 4 1"
+      ],
+      "correct": "1 4 6 4 1",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following famous mathematicians died in a duel at the age of 20?",
+      "answers": [
+        "Galois",
+        "Abel",
+        "Euler",
+        "Gauss"
+      ],
+      "correct": "Galois",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What are the first 6 digits of the number \"Pi\"?",
+      "answers": [
+        "3.25812",
+        "3.14159",
+        "3.12423",
+        "3.14169"
+      ],
+      "correct": "3.14159",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Integration is the reverse of what mathematical operation?",
+      "answers": [
+        "Derivation",
+        "Standard Deviation",
+        "Division",
+        "Multiplication"
+      ],
+      "correct": "Derivation",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the fourth digit of π?",
+      "answers": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "correct": "1",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of a nine sided polygon?",
+      "answers": [
+        "Heptagon",
+        "Hexagon",
+        "Octagon",
+        "Nonagon"
+      ],
+      "correct": "Nonagon",
+      "difficulty": "easy"
+    }
+  ]
+}

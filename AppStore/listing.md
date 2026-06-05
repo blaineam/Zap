@@ -36,6 +36,9 @@ every right answer satisfying.
 Both players always get the same questions in the same order, so every duel is
 fair. Answer fast. Stay sharp. Zap your friends.
 
+Some trivia questions are provided by the Open Trivia Database (opentdb.com),
+licensed under CC BY-SA 4.0.
+
 ## Keywords (100 max, comma-separated)
 trivia,quiz,game center,imessage,multiplayer,friends,questions,duel,brain,party
 
@@ -67,6 +70,19 @@ Leaderboards (IDs must match GameCenterManager):
 - `zap.global.wins` — Wins (high score, integer)
 - `zap.global.bestScore` — Best Match Score (high score, integer)
 - `zap.global.streak` — Best Streak (high score, integer)
+
+## Credits
+- Branding: Marty Buck
+- Sound design & original inspiration: Austin Buck
+- Development & theme music: Blaine Miller
+
+## Attribution (required — CC BY-SA 4.0)
+A large portion of the trivia questions come from the Open Trivia Database
+(opentdb.com), licensed CC BY-SA 4.0. Attribution is shown in-app under
+Settings → Credits and on the marketing page. Consider adding to the App Store
+description footer:
+> Some trivia questions are provided by the Open Trivia Database (opentdb.com),
+> licensed under CC BY-SA 4.0.
 
 ## Bundle IDs
 - App: `com.blainemiller.zap`

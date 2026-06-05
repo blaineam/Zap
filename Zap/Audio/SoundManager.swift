@@ -41,9 +41,11 @@ final class SoundManager: ObservableObject {
     }
 
     private func configureSession() {
-        // .ambient so we mix with (and duck under) the user's own music and
-        // honor the ringer switch — correct for a casual game's SFX.
-        try? AVAudioSession.sharedInstance().setCategory(.ambient, options: [.mixWithOthers])
+        // .soloAmbient: Zap's own music + SFX are the only audio while it's
+        // active (any other app's audio is paused), and the hardware mute
+        // switch is honored. This is what stops a previously-playing app's
+        // music (e.g. another game) from bleeding through under Zap.
+        try? AVAudioSession.sharedInstance().setCategory(.soloAmbient)
         try? AVAudioSession.sharedInstance().setActive(true)
     }
 

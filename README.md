@@ -71,5 +71,14 @@ packs and verifies sha256. **Updating content needs no App Store release.**
 ## App Store
 See `AppStore/listing.md` (metadata) and `AppStore/release-checklist.md`.
 
-## Credits
-Original Zap concept, art direction, and the 2014 sound effects by Blaine Miller.
+## Credits & licensing
+- **Branding** — Marty Buck.
+- **Sound design & original inspiration** — Austin Buck (including the original
+  2014 Zap sound effects, preserved in this rebuild).
+- **Development & theme music** — Blaine Miller.
+- A large portion of the trivia questions are from the **Open Trivia Database**
+  (https://opentdb.com), licensed **CC BY-SA 4.0**. Attribution appears in-app
+  (Settings → Credits) and on the app's web page. Because of ShareAlike, the
+  question packs in `content/` are distributed under CC BY-SA 4.0 — see
+  [`content/ATTRIBUTION.md`](content/ATTRIBUTION.md). This applies to the
+  question content only, not the app source code.

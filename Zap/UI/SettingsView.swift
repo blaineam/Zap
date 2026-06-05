@@ -52,6 +52,28 @@ struct SettingsView: View {
                     }
                     .listRowBackground(Color.white.opacity(0.06))
 
+                    Section("Credits") {
+                        VStack(alignment: .leading, spacing: 8) {
+                            creditRow(role: "Branding", name: "Marty Buck")
+                            creditRow(role: "Sound design & original inspiration", name: "Austin Buck")
+                            creditRow(role: "Development & music", name: "Blaine Miller")
+                        }
+                        .padding(.vertical, 2)
+
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text("Trivia questions")
+                                .font(.subheadline.weight(.semibold))
+                            Text("Provided by the Open Trivia Database, licensed under CC BY-SA 4.0.")
+                                .font(.caption).foregroundStyle(ZapTheme.inkDim)
+                            Link("opentdb.com", destination: URL(string: "https://opentdb.com")!)
+                                .font(.caption.weight(.semibold)).foregroundStyle(ZapTheme.voltBlue)
+                            Link("CC BY-SA 4.0 license", destination: URL(string: "https://creativecommons.org/licenses/by-sa/4.0/")!)
+                                .font(.caption2).foregroundStyle(ZapTheme.inkDim)
+                        }
+                        .padding(.vertical, 2)
+                    }
+                    .listRowBackground(Color.white.opacity(0.06))
+
                     Section {
                         Text("Zap — Electric Trivia")
                         Text("Version \(appVersion)").foregroundStyle(ZapTheme.inkDim)
@@ -68,6 +90,14 @@ struct SettingsView: View {
                     Button("Done") { dismiss() }
                 }
             }
+        }
+    }
+
+    private func creditRow(role: String, name: String) -> some View {
+        HStack(alignment: .firstTextBaseline) {
+            Text(role).font(.caption).foregroundStyle(ZapTheme.inkDim)
+            Spacer(minLength: 8)
+            Text(name).font(.subheadline.weight(.semibold)).foregroundStyle(ZapTheme.ink)
         }
     }
 
