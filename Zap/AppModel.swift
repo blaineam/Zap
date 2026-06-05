@@ -29,7 +29,7 @@ final class AppModel: ObservableObject {
         // flattens Zap/Resources/content/*.json into the bundle). ContentStore
         // skips any non-pack JSON, so scanning the bundle root is safe.
         let bundled = Bundle.main.resourceURL
-        let manifest = URL(string: "https://wemiller.com/zap-content/manifest.json")
+        let manifest = URL(string: "https://wemiller.com/apps/zap/content/manifest.json")
         store = ContentStore(config: .init(manifestURL: manifest, bundledPacksDirectory: bundled))
 
         // An accepted Game Center invite resolved into a live match → jump

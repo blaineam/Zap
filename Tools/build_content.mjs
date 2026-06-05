@@ -35,8 +35,9 @@ const APP_BUNDLED = join(ROOT, "Zap/Resources/content");
 
 const args = process.argv.slice(2);
 const manifestVersion = Number(getArg("--manifest-version", "1"));
-// Default OTA base: portfolio domain. Override with --base-url for GitHub raw.
-const baseURL = getArg("--base-url", "https://wemiller.com/zap-content/");
+// Default OTA base: hosted under the Zap app's own dir on the portfolio (kept
+// off the site root). Override with --base-url for GitHub raw.
+const baseURL = getArg("--base-url", "https://wemiller.com/apps/zap/content/");
 
 function getArg(flag, dflt) {
   const i = args.indexOf(flag);
