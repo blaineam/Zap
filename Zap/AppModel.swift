@@ -18,6 +18,7 @@ final class AppModel: ObservableObject {
         case category(GameMode)
         case game(GameConfig)
         case online
+        case results(Match)   // screenshot/demo route
     }
 
     init() {
@@ -55,8 +56,22 @@ final class AppModel: ObservableObject {
                 route = .game(GameConfig(categoryID: first.id, mode: .solo, seed: 0xCAFE))
             }
         case "online": route = .online
+        case "results": route = .results(Self.demoResultMatch(bank: bank))
         default: break
         }
+    }
+
+    /// A believable finished solo match for the results screenshot scene.
+    static func demoResultMatch(bank: QuestionBank) -> Match {
+        let cat = bank.categories.first?.id ?? "general"
+        var m = Match(categoryID: cat, totalRounds: 7, player1: .localGuest, player2: .localGuest, rangeSeed: 0xCAFE)
+        let pts = [200, 180, 160, 0, 190, 150, 170] // 6 correct, 1 missed → 1050
+        for (i, p) in pts.enumerated() {
+            m.answersByPlayer[.one]?.append(.init(questionID: UUID(), roundIndex: i,
+                chosenIndex: p > 0 ? 0 : 1, correct: p > 0, secondsTaken: 2, pointsAwarded: p))
+        }
+        m.outcome = .player1Won
+        return m
     }
 }
 

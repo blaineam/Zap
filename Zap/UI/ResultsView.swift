@@ -65,9 +65,12 @@ struct ResultsView: View {
 
     private var scoreSummary: some View {
         VStack(spacing: 14) {
-            playerRow(slot: .one)
-            if isPassAndPlay { playerRow(slot: .two) }
-            else { soloDetail }
+            if isPassAndPlay {
+                playerRow(slot: .one)
+                playerRow(slot: .two)
+            } else {
+                soloDetail
+            }
         }
         .padding(.horizontal, 28)
     }

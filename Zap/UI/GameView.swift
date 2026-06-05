@@ -1,10 +1,12 @@
 import SwiftUI
+import SpriteKit
 import ZapCore
 
 struct GameView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var sound: SoundManager
     @StateObject private var vm: GameViewModel
+    private let ambiance = MenuAmbianceScene(size: CGSize(width: 400, height: 860))
 
     init(config: GameConfig, bank: QuestionBank) {
         // Build the session synchronously from the bank RootView passes in
@@ -14,6 +16,11 @@ struct GameView: View {
 
     var body: some View {
         ZStack {
+            // Subtle electric ambience behind the question (drifting sparks +
+            // the occasional distant bolt). The correct-answer burst is separate.
+            SpriteView(scene: ambiance, options: [.allowsTransparency])
+                .ignoresSafeArea()
+                .allowsHitTesting(false)
             content
             ZapEffectsView(controller: vm.effects)
         }
