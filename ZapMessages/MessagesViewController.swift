@@ -115,9 +115,19 @@ final class MessagesViewController: MSMessagesAppViewController {
 
     /// The originator is always slot one; everyone else is slot two.
     private func viewerSlot(for match: Match) -> PlayerSlot {
+        #if targetEnvironment(simulator)
+        // The Simulator's Messages test harness gives BOTH conversation sides
+        // the SAME localParticipantIdentifier, so identity can't distinguish the
+        // players — both resolve to the originator and each sees "waiting"
+        // (deadlock). For testability, treat whoever opens the bubble as the
+        // current responder so you can alternate turns by switching sides.
+        // Real devices have distinct identifiers and use the identity path.
+        return match.currentResponder
+        #else
         guard let originator = match.iMessageOriginatorId,
               let local = activeConversation?.localParticipantIdentifier.uuidString else { return .two }
         return originator == local ? .one : .two
+        #endif
     }
 
     // MARK: - Actions
