@@ -41,6 +41,9 @@ struct CardDrawView: View {
     @State private var shake = false
     @State private var floaters: [Floater] = []  // rising "+N" chips
     @State private var floaterSeq = 0
+    @State private var cardFrames: [Int: CGRect] = [:]  // global frames for the strike target
+    @State private var zapSlot: Int? = nil
+    @State private var zapFlash = false
 
     private let sound = SoundManager.shared
     private var safeRemaining: Int { CardGrid.safeCount - order.filter { !grid.card(at: $0).isZap }.count }
@@ -89,6 +92,7 @@ struct CardDrawView: View {
                     .opacity(f.opacity)
             }
         }
+        .onPreferenceChange(CardFrameKey.self) { cardFrames = $0 }
     }
 
     private func cardCell(_ slot: Int) -> some View {
@@ -103,6 +107,17 @@ struct CardDrawView: View {
         .rotation3DEffect(.degrees(isUp ? 180 : 0), axis: (x: 0, y: 1, z: 0))
         .scaleEffect(grew == slot ? 1.18 : (isUp ? 0.96 : 1))
         .opacity(isUp && grew != slot ? 0.82 : 1)
+        // Capture the cell's on-screen frame so the bolt can land on it.
+        .background(GeometryReader { g in
+            Color.clear.preference(key: CardFrameKey.self, value: [slot: g.frame(in: .global)])
+        })
+        // White impact flash on the card that got Zapped.
+        .overlay(
+            RoundedRectangle(cornerRadius: 16, style: .continuous)
+                .fill(.white)
+                .opacity(zapSlot == slot && zapFlash ? 0.85 : 0)
+                .allowsHitTesting(false)
+        )
         .onTapGesture { flip(slot) }
         .disabled(isUp || done)
         .allowsHitTesting(!isUp && !done)
@@ -182,7 +197,7 @@ struct CardDrawView: View {
         }
 
         if card.isZap {
-            zapHit()
+            zapHit(slot)
         } else {
             sound.play(.correct); sound.haptic(success: true)
             withAnimation(.spring(response: 0.4, dampingFraction: 0.7)) { pot += card.value }
@@ -194,10 +209,20 @@ struct CardDrawView: View {
         }
     }
 
-    private func zapHit() {
+    private func zapHit(_ slot: Int) {
         busted = true
         sound.play(.zap); sound.haptic(success: false)
-        effects?.zap(color: ZapTheme.voltYellow)   // call down the lightning
+        // Land the bolt directly ON the Zap card (its on-screen position),
+        // not just a generic strike behind the grid.
+        if let frame = cardFrames[slot] {
+            effects?.zapStrike(atGlobal: CGPoint(x: frame.midX, y: frame.midY))
+        } else {
+            effects?.zap(color: ZapTheme.voltYellow)
+        }
+        // White impact flash on the struck card.
+        zapSlot = slot
+        zapFlash = true
+        withAnimation(.easeOut(duration: 0.5)) { zapFlash = false }
         withAnimation(.default) { pot = 0 }
         withAnimation(.easeInOut(duration: 0.08).repeatCount(5, autoreverses: true)) { shake.toggle() }
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.1) { finish(busted: true) }
@@ -237,6 +262,15 @@ struct CardDrawView: View {
         let value: Int
         var offset: CGSize = .zero
         var opacity: Double = 1
+    }
+}
+
+/// Collects each card cell's on-screen (global) frame so the lightning can
+/// strike the exact card that was drawn.
+private struct CardFrameKey: PreferenceKey {
+    static var defaultValue: [Int: CGRect] = [:]
+    static func reduce(value: inout [Int: CGRect], nextValue: () -> [Int: CGRect]) {
+        value.merge(nextValue(), uniquingKeysWith: { _, new in new })
     }
 }
 

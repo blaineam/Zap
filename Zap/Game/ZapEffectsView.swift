@@ -27,6 +27,15 @@ final class ZapEffectsController: ObservableObject {
         scene.strike(to: center, color: SKColor(color))
     }
 
+    /// Strike a SPECIFIC point given in SwiftUI global (screen) coordinates —
+    /// used to land the bolt directly on the Zap card the player drew. Converts
+    /// to the scene's bottom-left origin and adds an impact burst at the hit.
+    func zapStrike(atGlobal point: CGPoint, color: Color = ZapTheme.voltYellow) {
+        let p = CGPoint(x: point.x, y: scene.size.height - point.y)
+        scene.strike(to: p, color: SKColor(color))
+        scene.correct(at: p, color: SKColor(color))
+    }
+
     /// Dramatic multi-fork strike aimed at the logo (upper third) for the
     /// tap-the-bolt easter egg. Randomized each call, so every tap differs.
     func strikeLogo() {
