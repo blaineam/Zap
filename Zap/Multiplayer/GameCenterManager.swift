@@ -9,10 +9,14 @@ import ZapCore
 @MainActor
 final class GameCenterManager: ObservableObject {
 
-    // Leaderboard IDs — must match what's configured in App Store Connect.
-    static let winsLeaderboardID      = "zap.global.wins"
-    static let bestScoreLeaderboardID = "zap.global.bestScore"
-    static let streakLeaderboardID    = "zap.global.streak"
+    // Leaderboard IDs — single source of truth lives in ZapCore so the app +
+    // ASC config can't drift. The four boards for the press-your-luck design:
+    // head-to-head wins, solo high score, biggest single round, longest lucky
+    // streak (cards flipped in a round without a Zap).
+    static let winsLeaderboardID        = AchievementEngine.Leaderboard.wins
+    static let soloHighLeaderboardID    = AchievementEngine.Leaderboard.soloHigh
+    static let bigRoundLeaderboardID    = AchievementEngine.Leaderboard.bigRound
+    static let luckyStreakLeaderboardID = AchievementEngine.Leaderboard.luckyStreak
 
     @Published var isAuthenticated = false
     @Published var localPlayer: Player?
@@ -107,10 +111,24 @@ final class GameCenterManager: ObservableObject {
                                              leaderboardIDs: [Self.winsLeaderboardID])
     }
 
-    func submitBestScore(_ score: Int) async {
+    /// Solo high-score board (solo mode only — versus games go to `submitWin`).
+    func submitSoloHigh(_ score: Int) async {
         guard isAuthenticated else { return }
         try? await GKLeaderboard.submitScore(score, context: 0, player: GKLocalPlayer.local,
-                                             leaderboardIDs: [Self.bestScoreLeaderboardID])
+                                             leaderboardIDs: [Self.soloHighLeaderboardID])
+    }
+
+    /// Press-your-luck boards, fed by the card engine after a match.
+    func submitBigRound(_ points: Int) async {
+        guard isAuthenticated, points > 0 else { return }
+        try? await GKLeaderboard.submitScore(points, context: 0, player: GKLocalPlayer.local,
+                                             leaderboardIDs: [Self.bigRoundLeaderboardID])
+    }
+
+    func submitLuckyStreak(_ cards: Int) async {
+        guard isAuthenticated, cards > 0 else { return }
+        try? await GKLeaderboard.submitScore(cards, context: 0, player: GKLocalPlayer.local,
+                                             leaderboardIDs: [Self.luckyStreakLeaderboardID])
     }
 
     enum TurnEvent {

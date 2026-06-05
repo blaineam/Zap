@@ -151,15 +151,11 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         AchievementsManager.shared.recordCompletedMatch(localSlot: localSlot, match: match, isVersus: true)
         let won = (match.outcome == .player1Won && localSlot == .one)
                || (match.outcome == .player2Won && localSlot == .two)
-        let score = localScore
         Task {
-            guard GKLocalPlayer.local.isAuthenticated else { return }
-            try? await GKLeaderboard.submitScore(score, context: 0, player: GKLocalPlayer.local,
-                                                 leaderboardIDs: [GameCenterManager.bestScoreLeaderboardID])
-            if won {
-                try? await GKLeaderboard.submitScore(1, context: 0, player: GKLocalPlayer.local,
-                                                     leaderboardIDs: [GameCenterManager.winsLeaderboardID])
-            }
+            guard GKLocalPlayer.local.isAuthenticated, won else { return }
+            // Realtime is head-to-head → a win goes to the Most Wins board.
+            try? await GKLeaderboard.submitScore(1, context: 0, player: GKLocalPlayer.local,
+                                                 leaderboardIDs: [GameCenterManager.winsLeaderboardID])
         }
     }
 

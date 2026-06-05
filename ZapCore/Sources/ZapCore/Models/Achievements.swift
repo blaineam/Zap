@@ -1,18 +1,66 @@
 import Foundation
 
 /// Persisted lifetime stats for the local player, used to drive Game Center
-/// achievements. Pure value type — the app owns persistence (UserDefaults).
+/// achievements + leaderboards. Pure value type — the app owns persistence
+/// (UserDefaults). Tolerant Codable so new fields can be added without wiping
+/// a player's saved stats.
+///
+/// Zap is "press-your-luck trivia": win the trivia race, then flip cards from a
+/// shared 3×3 grid (1/2/3 points, 2 Zaps) — keep flipping to grow your round
+/// pot or lock it in; a Zap busts the round. Several stats below are produced by
+/// that card phase (`biggestRound`, `longestLuckyStreak`, `everZapped`, …) and
+/// are fed in by the game engine via `recordPlay`.
 public struct StatsSnapshot: Codable, Sendable, Equatable {
     public var matchesPlayed: Int = 0
     public var wins: Int = 0               // versus wins only (online / realtime / pass)
-    public var bestStreak: Int = 0         // longest consecutive-correct run, any match
     public var totalCorrect: Int = 0
-    public var fastAnswers: Int = 0        // correct answers under 3s
-    public var perfectGames: Int = 0       // all answers correct in a match
-    public var bestMatchScore: Int = 0
     public var categoriesPlayed: Set<String> = []
+    public var raceWins: Int = 0           // versus rounds where you answered correct + faster
+    public var soloHighScore: Int = 0      // best single solo game total
+    public var biggestRound: Int = 0       // most points banked in one round (press-your-luck)
+    public var longestLuckyStreak: Int = 0 // most cards flipped in a round without a Zap
+    public var everZapped: Bool = false    // have you ever been Zapped
+    public var clearedBoard: Bool = false  // flipped every safe card before a reshuffle
+    public var comebackWin: Bool = false   // won a match after being Zapped in it
+    public var untouchableWin: Bool = false// won a match without ever being Zapped
 
     public init() {}
+
+    // Tolerant decode: every field defaults, so older/newer saves still load.
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        func i(_ k: CodingKeys) -> Int { (try? c.decodeIfPresent(Int.self, forKey: k)) ?? 0 }
+        func b(_ k: CodingKeys) -> Bool { (try? c.decodeIfPresent(Bool.self, forKey: k)) ?? false }
+        matchesPlayed = i(.matchesPlayed)
+        wins = i(.wins)
+        totalCorrect = i(.totalCorrect)
+        categoriesPlayed = (try? c.decodeIfPresent(Set<String>.self, forKey: .categoriesPlayed)) ?? []
+        raceWins = i(.raceWins)
+        soloHighScore = i(.soloHighScore)
+        biggestRound = i(.biggestRound)
+        longestLuckyStreak = i(.longestLuckyStreak)
+        everZapped = b(.everZapped)
+        clearedBoard = b(.clearedBoard)
+        comebackWin = b(.comebackWin)
+        untouchableWin = b(.untouchableWin)
+    }
+}
+
+/// Per-match summary produced by the press-your-luck card phase, folded into the
+/// lifetime stats by `AchievementEngine.recordPlay`. The trivia `Match` itself
+/// only carries banked points (in `pointsAwarded`); these richer card details
+/// live here so achievements can read them without bloating the bubble payload.
+public struct MatchPlayResult: Sendable, Equatable {
+    public var biggestRound: Int = 0
+    public var longestLuckyStreak: Int = 0
+    public var wasZapped: Bool = false
+    public var clearedBoard: Bool = false
+    public init(biggestRound: Int = 0, longestLuckyStreak: Int = 0, wasZapped: Bool = false, clearedBoard: Bool = false) {
+        self.biggestRound = biggestRound
+        self.longestLuckyStreak = longestLuckyStreak
+        self.wasZapped = wasZapped
+        self.clearedBoard = clearedBoard
+    }
 }
 
 /// One achievement's metadata. Mirror these IDs in App Store Connect.
@@ -42,61 +90,102 @@ public enum AchievementEngine {
 
     // MARK: - IDs (must match App Store Connect)
     public enum ID {
-        public static let firstWin   = "zap.ach.firstWin"
-        public static let win10      = "zap.ach.win10"
-        public static let win25      = "zap.ach.win25"
-        public static let perfect    = "zap.ach.perfectGame"
-        public static let streak5    = "zap.ach.streak5"
-        public static let streak10   = "zap.ach.streak10"
-        public static let speedster  = "zap.ach.speedster"
-        public static let highScorer = "zap.ach.highScorer"
-        public static let explorer   = "zap.ach.explorer"
-        public static let master     = "zap.ach.categoryMaster"
-        public static let dedicated  = "zap.ach.dedicated"
-        public static let brainiac   = "zap.ach.brainiac"
+        public static let firstWin    = "zap.ach.firstWin"
+        public static let win10       = "zap.ach.win10"
+        public static let win25       = "zap.ach.win25"
+        public static let quickDraw   = "zap.ach.quickDraw"     // win the trivia race 25×
+        public static let highRoller  = "zap.ach.highRoller"    // bank 9+ in one round
+        public static let liveWire    = "zap.ach.liveWire"      // flip 5 cards, no Zap
+        public static let cleanBoard  = "zap.ach.cleanBoard"    // clear every safe card
+        public static let zapped      = "zap.ach.zapped"        // get Zapped
+        public static let comeback    = "zap.ach.comeback"      // win after being Zapped
+        public static let untouchable = "zap.ach.untouchable"   // win with zero Zaps
+        public static let master      = "zap.ach.categoryMaster"
+        public static let brainiac    = "zap.ach.brainiac"
     }
 
-    /// Full catalogue — also the source for the ASC setup list.
+    /// Leaderboard IDs (must match App Store Connect). Kept here so ZapCore is the
+    /// single source of truth; the app layer submits scores with these.
+    public enum Leaderboard {
+        public static let wins        = "zap.lb.wins"
+        public static let soloHigh    = "zap.lb.soloHigh"
+        public static let bigRound    = "zap.lb.bigRound"
+        public static let luckyStreak = "zap.lb.luckyStreak"
+    }
+
+    /// Full catalogue — also a handy source for any in-app achievements list.
     public static let catalogue: [Achievement] = [
-        .init(id: ID.firstWin,   title: "First Spark",       detail: "Win your first match.", isIncremental: false, target: 1),
-        .init(id: ID.win10,      title: "Charged Up",        detail: "Win 10 matches.", isIncremental: true, target: 10),
-        .init(id: ID.win25,      title: "Overloaded",        detail: "Win 25 matches.", isIncremental: true, target: 25),
-        .init(id: ID.perfect,    title: "Flawless",          detail: "Answer every question correctly in a match.", isIncremental: false, target: 1),
-        .init(id: ID.streak5,    title: "On a Roll",         detail: "Get 5 correct answers in a row.", isIncremental: false, target: 1),
-        .init(id: ID.streak10,   title: "Unstoppable",       detail: "Get 10 correct answers in a row.", isIncremental: false, target: 1),
-        .init(id: ID.speedster,  title: "Quick Draw",        detail: "Answer 25 questions correctly in under 3 seconds.", isIncremental: true, target: 25),
-        .init(id: ID.highScorer, title: "High Voltage",      detail: "Score 1,200+ in a single match.", isIncremental: false, target: 1),
-        .init(id: ID.explorer,   title: "Explorer",          detail: "Play 10 different categories.", isIncremental: true, target: 10),
-        .init(id: ID.master,     title: "Category Master",   detail: "Play all 19 categories.", isIncremental: false, target: 1),
-        .init(id: ID.dedicated,  title: "Dedicated",         detail: "Play 50 matches.", isIncremental: true, target: 50),
-        .init(id: ID.brainiac,   title: "Brainiac",          detail: "Answer 500 questions correctly.", isIncremental: true, target: 500),
+        .init(id: ID.firstWin,    title: "First Spark",     detail: "Win your first match.", isIncremental: false, target: 1),
+        .init(id: ID.win10,       title: "Charged Up",      detail: "Win 10 matches.", isIncremental: true, target: 10),
+        .init(id: ID.win25,       title: "Overloaded",      detail: "Win 25 matches.", isIncremental: true, target: 25),
+        .init(id: ID.quickDraw,   title: "Quick Draw",      detail: "Win the trivia race 25 times.", isIncremental: true, target: 25),
+        .init(id: ID.highRoller,  title: "High Roller",     detail: "Bank 9+ points in a single round.", isIncremental: false, target: 1),
+        .init(id: ID.liveWire,    title: "Live Wire",       detail: "Flip 5 cards in one round without getting Zapped.", isIncremental: false, target: 1),
+        .init(id: ID.cleanBoard,  title: "Clear the Board", detail: "Flip every safe card before the grid reshuffles.", isIncremental: false, target: 1),
+        .init(id: ID.zapped,      title: "Zapped!",         detail: "Get Zapped. It happens to everyone.", isIncremental: false, target: 1),
+        .init(id: ID.comeback,    title: "Comeback Kid",    detail: "Win a match after getting Zapped during it.", isIncremental: false, target: 1),
+        .init(id: ID.untouchable, title: "Untouchable",     detail: "Win a match without ever getting Zapped.", isIncremental: false, target: 1),
+        .init(id: ID.master,      title: "Category Master", detail: "Play all 20 categories.", isIncremental: false, target: 1),
+        .init(id: ID.brainiac,    title: "Brainiac",        detail: "Answer 500 questions correctly.", isIncremental: true, target: 500),
     ]
+
+    /// Number of trivia categories (used for Category Master).
+    public static let totalCategories = 20
 
     // MARK: - Evaluation
 
     /// Fold a finished match into `stats` (mutated in place) and return the
     /// achievement reports to send to Game Center. `isVersus` is true for
-    /// online / realtime / pass-and-play (so only those count toward wins).
-    public static func evaluate(localSlot: PlayerSlot, match: Match, isVersus: Bool, stats: inout StatsSnapshot) -> [AchievementReport] {
-        let answers = match.answersByPlayer[localSlot] ?? []
-        let correct = answers.filter(\.correct).count
-        let fast = answers.filter { $0.correct && $0.secondsTaken < 3 }.count
-        let streak = longestStreak(answers)
+    /// online / realtime / pass-and-play (so only those count toward wins +
+    /// race wins). `play` carries the press-your-luck card details for this
+    /// match (defaults to empty — pass a real one once the card engine runs).
+    @discardableResult
+    public static func evaluate(localSlot: PlayerSlot, match: Match, isVersus: Bool,
+                                play: MatchPlayResult = MatchPlayResult(),
+                                stats: inout StatsSnapshot) -> [AchievementReport] {
+        let mine = match.answersByPlayer[localSlot] ?? []
+        let correct = mine.filter(\.correct).count
         let score = match.score(for: localSlot)
         let won = (match.outcome == .player1Won && localSlot == .one)
                || (match.outcome == .player2Won && localSlot == .two)
-        let perfect = !answers.isEmpty && correct == answers.count && answers.count >= match.totalRounds
 
         stats.matchesPlayed += 1
         stats.totalCorrect += correct
-        stats.fastAnswers += fast
-        stats.bestStreak = max(stats.bestStreak, streak)
-        stats.bestMatchScore = max(stats.bestMatchScore, score)
         stats.categoriesPlayed.insert(match.categoryID)
-        if perfect { stats.perfectGames += 1 }
-        if isVersus && won { stats.wins += 1 }
+        if isVersus {
+            if won { stats.wins += 1 }
+            stats.raceWins += raceWins(localSlot: localSlot, match: match)
+        } else {
+            stats.soloHighScore = max(stats.soloHighScore, score)
+        }
+
+        // Press-your-luck card details (fed by the game engine).
+        stats.biggestRound = max(stats.biggestRound, play.biggestRound)
+        stats.longestLuckyStreak = max(stats.longestLuckyStreak, play.longestLuckyStreak)
+        if play.wasZapped { stats.everZapped = true }
+        if play.clearedBoard { stats.clearedBoard = true }
+        if isVersus && won {
+            if play.wasZapped { stats.comebackWin = true } else { stats.untouchableWin = true }
+        }
 
         return reports(for: stats)
+    }
+
+    /// Rounds the local player won the trivia race: answered correctly and either
+    /// the opponent missed it or the local player was faster. Versus-only.
+    static func raceWins(localSlot: PlayerSlot, match: Match) -> Int {
+        let mine = match.answersByPlayer[localSlot] ?? []
+        let theirs = match.answersByPlayer[localSlot.opponent] ?? []
+        var n = 0
+        for (i, a) in mine.enumerated() where a.correct {
+            if i < theirs.count {
+                let opp = theirs[i]
+                if !opp.correct || a.secondsTaken < opp.secondsTaken { n += 1 }
+            } else {
+                n += 1
+            }
+        }
+        return n
     }
 
     /// Map a stats snapshot to the current percent-complete of every achievement
@@ -106,26 +195,18 @@ public enum AchievementEngine {
         func pct(_ v: Int, _ target: Int) -> Double { min(100, Double(v) / Double(target) * 100) }
         var out: [AchievementReport] = []
         func add(_ id: String, _ p: Double) { if p > 0 { out.append(.init(id: id, percentComplete: p)) } }
-        add(ID.firstWin,   s.wins >= 1 ? 100 : 0)
-        add(ID.win10,      pct(s.wins, 10))
-        add(ID.win25,      pct(s.wins, 25))
-        add(ID.perfect,    s.perfectGames >= 1 ? 100 : 0)
-        add(ID.streak5,    s.bestStreak >= 5 ? 100 : 0)
-        add(ID.streak10,   s.bestStreak >= 10 ? 100 : 0)
-        add(ID.speedster,  pct(s.fastAnswers, 25))
-        add(ID.highScorer, s.bestMatchScore >= 1200 ? 100 : 0)
-        add(ID.explorer,   pct(s.categoriesPlayed.count, 10))
-        add(ID.master,     s.categoriesPlayed.count >= 19 ? 100 : 0)
-        add(ID.dedicated,  pct(s.matchesPlayed, 50))
-        add(ID.brainiac,   pct(s.totalCorrect, 500))
+        add(ID.firstWin,    s.wins >= 1 ? 100 : 0)
+        add(ID.win10,       pct(s.wins, 10))
+        add(ID.win25,       pct(s.wins, 25))
+        add(ID.quickDraw,   pct(s.raceWins, 25))
+        add(ID.highRoller,  s.biggestRound >= 9 ? 100 : 0)
+        add(ID.liveWire,    s.longestLuckyStreak >= 5 ? 100 : 0)
+        add(ID.cleanBoard,  s.clearedBoard ? 100 : 0)
+        add(ID.zapped,      s.everZapped ? 100 : 0)
+        add(ID.comeback,    s.comebackWin ? 100 : 0)
+        add(ID.untouchable, s.untouchableWin ? 100 : 0)
+        add(ID.master,      s.categoriesPlayed.count >= totalCategories ? 100 : 0)
+        add(ID.brainiac,    pct(s.totalCorrect, 500))
         return out
-    }
-
-    static func longestStreak(_ answers: [AnsweredQuestion]) -> Int {
-        var best = 0, cur = 0
-        for a in answers {
-            if a.correct { cur += 1; best = max(best, cur) } else { cur = 0 }
-        }
-        return best
     }
 }

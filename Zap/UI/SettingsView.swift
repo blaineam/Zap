@@ -54,7 +54,7 @@ struct SettingsView: View {
 
                     Section("Credits") {
                         VStack(alignment: .leading, spacing: 8) {
-                            creditRow(role: "Branding", name: "Marty Buck")
+                            creditRow(role: "Game design & branding", name: "Marty Buck")
                             creditRow(role: "Sound design & original inspiration", name: "Austin Buck")
                             creditRow(role: "Development & music", name: "Blaine Miller")
                         }

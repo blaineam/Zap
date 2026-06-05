@@ -199,28 +199,31 @@ final class ZapCoreTests: XCTestCase {
 
     // MARK: - Achievements
 
-    func testPerfectVersusWinUnlocksExpectedAchievements() {
+    func testVersusWinUnlocksExpectedAchievements() {
         var match = Match(categoryID: "science", totalRounds: 3,
                           player1: Player(id: "me", displayName: "Me"),
                           player2: Player(id: "op", displayName: "Op"))
-        // Local (slot one) answers all 3 correct & fast; opponent all wrong.
+        // Local (slot one) wins the trivia race every round; opponent all wrong.
         for r in 0..<3 {
             match.answersByPlayer[.one]?.append(
-                AnsweredQuestion(questionID: UUID(), roundIndex: r, chosenIndex: 0, correct: true, secondsTaken: 1.0, pointsAwarded: 200))
+                AnsweredQuestion(questionID: UUID(), roundIndex: r, chosenIndex: 0, correct: true, secondsTaken: 1.0, pointsAwarded: 6))
             match.answersByPlayer[.two]?.append(
                 AnsweredQuestion(questionID: UUID(), roundIndex: r, chosenIndex: 1, correct: false, secondsTaken: 5.0, pointsAwarded: 0))
         }
         match.outcome = .player1Won
         var stats = StatsSnapshot()
-        let reports = AchievementEngine.evaluate(localSlot: .one, match: match, isVersus: true, stats: &stats)
+        // Untouchable win (no Zap) banking 6 in a round, flipping 3 safe cards.
+        let play = MatchPlayResult(biggestRound: 6, longestLuckyStreak: 3, wasZapped: false, clearedBoard: false)
+        let reports = AchievementEngine.evaluate(localSlot: .one, match: match, isVersus: true, play: play, stats: &stats)
         let ids = Set(reports.map(\.id))
         XCTAssertTrue(ids.contains(AchievementEngine.ID.firstWin))
-        XCTAssertTrue(ids.contains(AchievementEngine.ID.perfect))
+        XCTAssertTrue(ids.contains(AchievementEngine.ID.untouchable))
         XCTAssertEqual(stats.wins, 1)
-        XCTAssertEqual(stats.perfectGames, 1)
-        XCTAssertEqual(stats.bestStreak, 3)
-        XCTAssertEqual(stats.fastAnswers, 3)
+        XCTAssertEqual(stats.raceWins, 3, "won the race all 3 rounds")
         XCTAssertEqual(stats.totalCorrect, 3)
+        XCTAssertEqual(stats.biggestRound, 6)
+        XCTAssertTrue(stats.untouchableWin)
+        XCTAssertFalse(stats.everZapped)
         // firstWin should be fully complete.
         XCTAssertEqual(reports.first { $0.id == AchievementEngine.ID.firstWin }?.percentComplete, 100)
     }

@@ -113,7 +113,7 @@ final class OnlineGameViewModel: ObservableObject {
             do {
                 try await gameCenter.endTurn(gkMatch, match: match)
                 if match.isComplete {
-                    await gameCenter.submitBestScore(localScore)
+                    // Turn-based online is head-to-head → a win goes to Most Wins.
                     if (match.outcome == .player1Won && localSlot == .one) ||
                        (match.outcome == .player2Won && localSlot == .two) {
                         await gameCenter.submitWin()
