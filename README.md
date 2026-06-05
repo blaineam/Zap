@@ -68,6 +68,17 @@ and refreshes the bundled snapshot in `ZapCore` + `Zap/Resources`. Host
 `content/` at the OTA base (`wemiller.com/zap-content/`); the app fetches newer
 packs and verifies sha256. **Updating content needs no App Store release.**
 
+### Local OpenTDB mirror (offline / disaster-proof)
+`opentdb-mirror/` holds a **complete local copy of the Open Trivia Database** in
+its native format (CC BY-SA 4.0 — see `opentdb-mirror/README.md`), so the whole
+pipeline survives OpenTDB going away.
+```sh
+node Tools/mirror_opentdb.mjs               # refresh the full mirror (all categories)
+node Tools/update_content.mjs --from-mirror # rebuild Zap's packs OFFLINE from the mirror
+```
+The full chain — **mirror → build packs → host at wemiller.com/zap-content/ →
+app OTA** — is entirely self-hostable.
+
 ## CI & screenshots
 - **Xcode Cloud** — `ci_scripts/ci_post_clone.sh` installs XcodeGen + generates the project.
 - **Local CI** — `../_shared/local-ci-archive.sh` (config in `.local-ci.conf`).

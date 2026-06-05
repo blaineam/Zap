@@ -9,6 +9,7 @@
 //   node Tools/update_content.mjs --max 200       # cap big categories at 200 Qs
 //   node Tools/update_content.mjs --fresh         # REPLACE each category (don't merge)
 //   node Tools/update_content.mjs --category music # just one category
+//   node Tools/update_content.mjs --from-mirror     # rebuild from local mirror (OFFLINE)
 //   node Tools/update_content.mjs --base-url https://raw.githubusercontent.com/blaineam/zap-content/main/
 //
 // Uses an OpenTDB session token to page each category with no repeats, pulling
@@ -17,7 +18,7 @@
 //
 // content/<id>.json stays a plain, hand-editable file — edit it directly any
 // time and re-run `node Tools/build_content.mjs` if you'd rather not touch OpenTDB.
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { CATEGORIES, categoryById } from "./categories.mjs";
@@ -33,6 +34,10 @@ const max = Number(getArg("--max", "0"));
 const fresh = args.includes("--fresh");
 const only = getArg("--category", null);
 const baseURL = getArg("--base-url", null); // null → build_content default
+// Regenerate from the committed local OpenTDB mirror instead of the live API —
+// fully offline, works even if opentdb.com is gone.
+const fromMirror = args.includes("--from-mirror");
+const MIRROR_Q = join(ROOT, "opentdb-mirror", "questions");
 
 function getArg(flag, dflt) {
   const i = args.indexOf(flag);
@@ -62,6 +67,24 @@ async function requestToken() {
     const d = await throttledJSON("https://opentdb.com/api_token.php?command=request");
     return d.response_code === 0 ? d.token : null;
   } catch { return null; }
+}
+
+// Read a category's questions from the committed local OpenTDB mirror
+// (opentdb-mirror/questions/<opentdbId>-*.json) — no network needed.
+function fetchCategoryFromMirror(meta) {
+  if (!existsSync(MIRROR_Q)) throw new Error("no opentdb-mirror/ (run Tools/mirror_opentdb.mjs first)");
+  const file = readdirSync(MIRROR_Q).find((f) => f.startsWith(`${meta.opentdb}-`));
+  if (!file) throw new Error(`category ${meta.opentdb} not in mirror`);
+  const data = JSON.parse(readFileSync(join(MIRROR_Q, file), "utf8"));
+  return (data.questions || []).map((r) => {
+    const answers = [r.correct_answer, ...(r.incorrect_answers || [])];
+    for (let i = answers.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [answers[i], answers[j]] = [answers[j], answers[i]];
+    }
+    const difficulty = ["easy", "medium", "hard"].includes(r.difficulty) ? r.difficulty : "medium";
+    return { prompt: r.question, answers, correct: r.correct_answer, difficulty };
+  });
 }
 
 function mapResults(results) {
@@ -127,16 +150,21 @@ async function main() {
   const cats = only ? [categoryById(only)].filter(Boolean) : CATEGORIES;
   if (!cats.length) { console.error(`No category "${only}"`); process.exit(1); }
 
-  console.log(`Requesting OpenTDB session token (no-repeat paging)…`);
-  const token = await requestToken();
-  console.log(token ? `Token acquired. ${max > 0 ? `Capping at ${max}/category.` : "Exhausting each category fully."}\n`
-                    : `No token (continuing without no-repeat guarantee).\n`);
+  let token = null;
+  if (fromMirror) {
+    console.log(`Source: local OpenTDB mirror (offline) — opentdb-mirror/\n`);
+  } else {
+    console.log(`Requesting OpenTDB session token (no-repeat paging)…`);
+    token = await requestToken();
+    console.log(token ? `Token acquired. ${max > 0 ? `Capping at ${max}/category.` : "Exhausting each category fully."}\n`
+                      : `No token (continuing without no-repeat guarantee).\n`);
+  }
 
   let touched = 0;
   for (const meta of cats) {
     const existing = loadExisting(meta.id);
     try {
-      const incoming = await fetchCategory(meta, token);
+      const incoming = fromMirror ? fetchCategoryFromMirror(meta) : await fetchCategory(meta, token);
       let questions, added;
       if (fresh) {
         questions = incoming;
