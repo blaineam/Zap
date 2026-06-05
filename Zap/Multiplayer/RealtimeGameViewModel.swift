@@ -61,6 +61,10 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     private var localDraws: [Int: (slots: [Int], busted: Bool)] = [:]
     private var remoteDraws: [Int: (slots: [Int], busted: Bool)] = [:]
     private var decided: Set<Int> = []
+    /// If the opponent already answered correctly this round, the reaction time
+    /// you must beat. Once your own clock passes it you've lost the race, so your
+    /// turn ends immediately rather than waiting out the full answer window.
+    private var raceDeadline: Double?
 
     private let sound = SoundManager.shared
     private var ticker: AnyCancellable?
@@ -158,6 +162,7 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         opponentDrawSummary = nil
         liveOpponentDraw = []
         opponentBusted = false
+        raceDeadline = nil
         timeRemaining = Scoring.answerWindowSeconds
         questionStart = Date()
         phase = .answering
@@ -173,7 +178,11 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
 
     private func tick() {
         guard phase == .answering else { return }
-        timeRemaining = max(0, Scoring.answerWindowSeconds - Date().timeIntervalSince(questionStart))
+        let elapsed = Date().timeIntervalSince(questionStart)
+        timeRemaining = max(0, Scoring.answerWindowSeconds - elapsed)
+        // You've run past the opponent's winning reaction time — you can no
+        // longer win the race, so your turn ends now (you don't get to draw).
+        if let deadline = raceDeadline, elapsed >= deadline { loseRace(); return }
         if timeRemaining <= 0 { answer(index: -1) }
     }
 
@@ -196,6 +205,18 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         // has more network latency.
         if remoteAnswers[currentRound] != nil { adjudicate(currentRound) }
         else { phase = .waitingOpponent }
+    }
+
+    /// You ran out of race time — the opponent answered correctly faster than
+    /// you can now. End your turn (count it as not winning the race) and let the
+    /// shared adjudication hand the draw to the opponent.
+    private func loseRace() {
+        guard phase == .answering, !decided.contains(currentRound) else { return }
+        stopTicker()
+        let elapsed = Date().timeIntervalSince(questionStart)
+        localAnswers[currentRound] = (correct: false, seconds: elapsed)
+        send(.answer(round: currentRound, correct: false, points: 0, seconds: elapsed))
+        adjudicate(currentRound)
     }
 
     /// Both players have answered round `r`. The faster CORRECT reaction wins the
@@ -310,8 +331,16 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         case .answer(let round, let correct, _, let seconds):
             remoteAnswers[round] = (correct, seconds)
             if round == currentRound { opponentAnsweredThisRound = true }
-            // Decide as soon as we have both answers for the round.
-            if localAnswers[round] != nil { adjudicate(round) }
+            if localAnswers[round] != nil {
+                // We both answered → decide now.
+                adjudicate(round)
+            } else if round == currentRound, correct, phase == .answering {
+                // Opponent got it right first. You can still win only by
+                // answering correctly FASTER than their reaction time; the
+                // moment your clock passes it, you've lost.
+                raceDeadline = seconds
+                if Date().timeIntervalSince(questionStart) >= seconds { loseRace() }
+            }
         case .flip(let round, let slot):
             // Live: reveal the opponent's pick as they make it.
             if round == currentRound, !liveOpponentDraw.contains(slot) {
