@@ -109,7 +109,13 @@ final class MessagesViewController: MSMessagesAppViewController {
         let slot = viewerSlot(for: match)
         // One question per bubble: it's your turn only when you're the current
         // responder. Otherwise you've answered and it's the opponent's move.
-        if match.currentResponder == slot { return .takeTurn(match, slot) }
+        if match.currentResponder == slot {
+            // If the opponent just made a card draw, replay it before your turn.
+            if let last = match.answersByPlayer[slot.opponent]?.last, last.drawSeed != nil, !last.drawnSlots.isEmpty {
+                return .watchOpponent(match, slot, slot.opponent)
+            }
+            return .takeTurn(match, slot)
+        }
         return .waiting(match)
     }
 

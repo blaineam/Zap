@@ -7,6 +7,7 @@ import ZapCore
 struct IMessageLandingView: View {
     enum State {
         case newChallenge
+        case watchOpponent(Match, PlayerSlot, PlayerSlot)  // (match, yourSlot, oppSlot) — replay their draw
         case takeTurn(Match, PlayerSlot)
         case sendTurn(Match)       // played but not yet sent (or composed msg deleted)
         case waiting(Match)
@@ -21,6 +22,7 @@ struct IMessageLandingView: View {
     let onRematch: (Match) -> Void
 
     private let ambiance = MenuAmbianceScene(size: CGSize(width: 360, height: 760))
+    @StateObject private var effects = ZapEffectsController()
 
     var body: some View {
         ZStack {
@@ -29,12 +31,31 @@ struct IMessageLandingView: View {
                 .ignoresSafeArea().allowsHitTesting(false)
             switch state {
             case .newChallenge: newChallenge
+            case .watchOpponent(let m, let you, let opp): watchOpponent(m, you, opp)
             case .takeTurn(let m, let slot): takeTurn(m, slot)
             case .sendTurn(let m): sendTurn(m)
             case .waiting(let m): waiting(m)
             case .complete(let m): complete(m)
             }
+            ZapEffectsView(controller: effects)
         }
+    }
+
+    /// Replay the opponent's winning draw before you take your turn.
+    private func watchOpponent(_ match: Match, _ you: PlayerSlot, _ opp: PlayerSlot) -> some View {
+        let last = match.answersByPlayer[opp]?.last
+        let seed = last?.drawSeed ?? match.gridSeed(round: 0)
+        let slots = last?.drawnSlots ?? []
+        let busted = last?.drawOutcome?.busted ?? false
+        let oppColor = Color(hex: match.player(at: opp).colorHex)
+        return VStack(spacing: 14) {
+            header
+            CardSpectatorView(grid: CardGrid(seed: seed), accent: oppColor,
+                              revealed: slots, busted: busted,
+                              bannerName: match.player(at: opp).displayName, live: false, effects: effects)
+            Button("Play My Turn") { onTakeTurn(match, you) }
+                .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow)).padding(.horizontal, 30)
+        }.padding(.vertical, 12)
     }
 
     private var header: some View {

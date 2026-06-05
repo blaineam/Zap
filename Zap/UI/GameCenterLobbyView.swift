@@ -194,6 +194,8 @@ struct OnlineGameView: View {
                 finished
             case .waitingForOpponent:
                 waiting
+            case .drawing(let grid):
+                drawing(grid)
             default:
                 play
             }
@@ -232,6 +234,30 @@ struct OnlineGameView: View {
                     answerTile(i, text)
                 }
             }.padding(.horizontal, 20).padding(.bottom, 16)
+        }
+    }
+
+    /// The press-your-luck card phase, earned by a correct answer.
+    private func drawing(_ grid: CardGrid) -> some View {
+        VStack(spacing: 16) {
+            HStack {
+                Button { onExit() } label: { Image(systemName: "xmark").foregroundStyle(ZapTheme.inkDim).padding(8) }
+                Spacer()
+                Text("Your turn · \(min(vm.localRound + 1, vm.match.totalRounds))/\(vm.match.totalRounds)")
+                    .font(.callout.weight(.bold)).foregroundStyle(ZapTheme.ink)
+                Spacer()
+                Color.clear.frame(width: 28, height: 28)
+            }.padding(.horizontal, 20)
+            HStack {
+                Text("You \(vm.localScore)").foregroundStyle(vm.localColor)
+                Spacer()
+                Text("\(vm.opponentName) \(vm.opponentScore)").foregroundStyle(ZapTheme.inkDim)
+            }.font(.subheadline.weight(.bold)).padding(.horizontal, 24)
+            Spacer(minLength: 0)
+            CardDrawView(grid: grid, accent: vm.localColor,
+                         onComplete: { s, b, p in vm.completeDraw(slots: s, busted: b, pot: p) },
+                         effects: vm.effects)
+            Spacer(minLength: 0)
         }
     }
 

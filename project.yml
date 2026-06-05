@@ -76,7 +76,9 @@ targets:
       - path: Zap/Game/ZapEffectsScene.swift
       - path: Zap/Game/ZapEffectsView.swift
       - path: Zap/Game/MenuAmbianceScene.swift
+      - path: Zap/UI/CardVisuals.swift
       - path: Zap/UI/CardDrawView.swift
+      - path: Zap/UI/CardSpectatorView.swift
       - path: Zap/Audio/SoundManager.swift
       - path: Zap/Audio/Zapzap.wav
       - path: Zap/Audio/ZapCorrectAnswer.wav

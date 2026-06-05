@@ -136,24 +136,29 @@ struct RealtimeGameView: View {
                 grid: grid,
                 accent: vm.accentColor,
                 onComplete: { slots, busted, pot in vm.completeDraw(slots: slots, busted: busted, pot: pot) },
-                effects: vm.effects
+                effects: vm.effects,
+                onFlip: { slot in vm.broadcastFlip(slot) }   // let the opponent watch live
             )
             Spacer(minLength: 0)
         }
     }
 
-    /// Opponent won the race — watch them sweat the cards.
+    /// Opponent won the race — watch them sweat the cards live.
     private var watching: some View {
-        VStack(spacing: 18) {
+        VStack(spacing: 16) {
             liveTopBar
-            Spacer()
-            Image(systemName: "hourglass")
-                .font(.system(size: 44)).foregroundStyle(ZapTheme.voltYellow)
-                .symbolEffect(.pulse)
-            Text(vm.opponentDrawSummary ?? "\(vm.opponentDisplayName) is pressing their luck…")
-                .font(.title3.weight(.heavy)).foregroundStyle(ZapTheme.ink)
-                .multilineTextAlignment(.center).padding(.horizontal, 30)
-            Spacer()
+            Spacer(minLength: 0)
+            CardSpectatorView(
+                grid: vm.watchGrid,
+                accent: vm.opponentColor,
+                revealed: vm.liveOpponentDraw,
+                busted: vm.opponentBusted,
+                bannerName: vm.opponentDisplayName,
+                live: true,
+                effects: vm.effects
+            )
+            .id(vm.currentRound)   // fresh spectator state each round
+            Spacer(minLength: 0)
         }
     }
 

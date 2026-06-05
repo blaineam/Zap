@@ -13,9 +13,12 @@ final class OnlineGameViewModel: ObservableObject {
     enum Phase: Equatable {
         case answering
         case revealing(AnsweredQuestion)
+        case drawing(CardGrid)        // press-your-luck after a correct answer
         case waitingForOpponent
         case finished
     }
+
+    private var pending: (question: Question, chosen: Int, correct: Bool, seconds: Double, round: Int)?
 
     @Published private(set) var phase: Phase = .answering
     @Published private(set) var match: Match
@@ -83,25 +86,39 @@ final class OnlineGameViewModel: ObservableObject {
         selectedIndex = index >= 0 ? index : nil
         let elapsed = Date().timeIntervalSince(questionStart)
         let correct = index == q.correctIndex
-        let pts = Scoring.points(correct: correct, difficulty: q.difficulty, secondsTaken: elapsed)
-        let answer = AnsweredQuestion(questionID: q.id, roundIndex: localRound, chosenIndex: index,
-                                      correct: correct, secondsTaken: elapsed, pointsAwarded: pts)
-        if correct { sound.play(.correct); sound.haptic(success: true); effects.correct(color: localColor) }
+        pending = (q, index, correct, elapsed, localRound)
+        // No lightning for a correct answer — it just earns a draw.
+        if correct { sound.play(.correct); sound.haptic(success: true) }
         else { sound.play(.wrong); sound.haptic(success: false); effects.wrong() }
 
-        // Record AFTER the reveal — recording advances `localRound`, which
-        // `currentQuestion` derives from, so recording now would flip the tiles
-        // to the next question mid-reveal and mis-highlight it.
-        phase = .revealing(answer)
+        let prelim = AnsweredQuestion(questionID: q.id, roundIndex: localRound, chosenIndex: index,
+                                      correct: correct, secondsTaken: elapsed, pointsAwarded: 0)
+        phase = .revealing(prelim)
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) { [weak self] in
             guard let self else { return }
-            self.match.recordAnswer(answer, by: self.localSlot)
-            if self.match.answersGiven(by: self.localSlot) >= self.match.totalRounds {
-                self.endLocalTurn()
+            if correct {
+                self.phase = .drawing(CardGrid(seed: self.match.gridSeed(round: self.localRound)))
             } else {
-                self.startQuestion()
+                self.commit(pointsAwarded: 0, drawSeed: nil, slots: [])
             }
         }
+    }
+
+    /// Called by `CardDrawView` when the player locks or busts.
+    func completeDraw(slots: [Int], busted: Bool, pot: Int) {
+        guard case .drawing(let grid) = phase else { return }
+        commit(pointsAwarded: pot, drawSeed: grid.seed, slots: slots)
+    }
+
+    private func commit(pointsAwarded: Int, drawSeed: UInt64?, slots: [Int]) {
+        guard let p = pending else { return }
+        pending = nil
+        let answer = AnsweredQuestion(questionID: p.question.id, roundIndex: p.round, chosenIndex: p.chosen,
+                                      correct: p.correct, secondsTaken: p.seconds, pointsAwarded: pointsAwarded,
+                                      drawSeed: drawSeed, drawnSlots: slots)
+        match.recordAnswer(answer, by: localSlot)
+        if match.answersGiven(by: localSlot) >= match.totalRounds { endLocalTurn() }
+        else { startQuestion() }
     }
 
     private func endLocalTurn() {

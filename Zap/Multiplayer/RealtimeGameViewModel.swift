@@ -31,6 +31,9 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     @Published private(set) var opponentAnsweredThisRound = false
     /// Last opponent draw result, for the watcher panel.
     @Published private(set) var opponentDrawSummary: String?
+    /// Slots the opponent has flipped this round (live), for the spectator view.
+    @Published private(set) var liveOpponentDraw: [Int] = []
+    @Published private(set) var opponentBusted = false
 
     let effects = ZapEffectsController()
 
@@ -85,8 +88,14 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     var opponentDisplayName: String { opponentName }
     var localColor: Color { isHost ? ZapTheme.voltYellow : ZapTheme.voltBlue }
     var accentColor: Color { localColor }
+    var opponentColor: Color { isHost ? ZapTheme.voltBlue : ZapTheme.voltYellow }
     var isRevealing: Bool { phase == .revealing }
     var roundLabel: String { "\(min(currentRound + 1, totalRounds)) / \(totalRounds)" }
+    /// The shared grid for the round currently being watched.
+    var watchGrid: CardGrid { CardGrid(seed: Match.gridSeed(rangeSeed: seed, round: currentRound)) }
+
+    /// Broadcast a card flip so the watching opponent sees it live.
+    func broadcastFlip(_ slot: Int) { send(.flip(round: currentRound, slot: slot)) }
 
     // MARK: - Game flow
 
@@ -101,6 +110,8 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         selectedIndex = nil
         opponentAnsweredThisRound = (remoteAnswers[r] != nil)
         opponentDrawSummary = nil
+        liveOpponentDraw = []
+        opponentBusted = false
         timeRemaining = Scoring.answerWindowSeconds
         questionStart = Date()
         phase = .answering
@@ -245,13 +256,25 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
             remoteAnswers[round] = (correct, seconds)
             if round == currentRound { opponentAnsweredThisRound = true }
             if localAnswers[round] != nil { adjudicate(round) }
+        case .flip(let round, let slot):
+            // Live: reveal the opponent's pick as they make it.
+            if round == currentRound, !liveOpponentDraw.contains(slot) {
+                liveOpponentDraw.append(slot)
+            }
         case .draw(let round, let slots, let busted, let pot):
             remotePoints[round] = pot
             remoteDraws[round] = (slots, busted)
             opponentScore = remotePoints.values.reduce(0, +)
-            if busted { effects.zap(color: ZapTheme.voltYellow); sound.play(.zap) }
+            opponentBusted = busted
+            if round == currentRound { liveOpponentDraw = slots } // reconcile to the authoritative list
             opponentDrawSummary = busted ? "\(opponentName) got ZAPPED!" : "\(opponentName) banked \(pot)"
-            if phase == .watchingDraw, round == currentRound { goReveal() }
+            // Hold a beat so the final card (and any bust) lands before reveal.
+            if phase == .watchingDraw, round == currentRound {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) { [weak self] in
+                    guard let self, self.phase == .watchingDraw else { return }
+                    self.goReveal()
+                }
+            }
         case .rematch, .hello:
             break
         }
