@@ -5,6 +5,12 @@ All notable changes to Zap are documented here.
 ## [1.0.0] — Unreleased
 First spark. Complete modern rebuild of the 2014 trivia game.
 
+### Added (latest)
+- **Real-time multiplayer** ("Live"): GKMatch duels where both players answer
+  the same seeded question against a shared clock, in lockstep, with live scores.
+- **12 Game Center achievements** (`AchievementEngine` + `AchievementsManager`),
+  persisted lifetime stats, and an in-app Game Center dashboard button.
+
 ### Added
 - **Gameplay**: speed-scored trivia across 8 categories (General, Science,
   History, Geography, Film & TV, Music, Sports, Video Games).

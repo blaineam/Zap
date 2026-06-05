@@ -19,15 +19,16 @@ spark. Miss and the screen crackles red. Every correct answer fires a bolt of
 lightning.
 
 PLAY YOUR WAY
-• Solo — sharpen up across eight categories.
+• Solo — sharpen up across 19 categories.
 • Pass N' Play — hand the phone back and forth for a local duel.
-• Game Center — challenge friends to async turn-based matches.
+• Live — real-time Game Center matches: same question, racing the clock.
+• Turn-Based — async Game Center matches at your own pace.
 • iMessage — start a match and take your turn right in the conversation.
 
-EIGHT CATEGORIES (AND GROWING)
-General Knowledge, Science & Nature, History, Geography, Film & TV, Music,
-Sports, and Video Games. New questions arrive automatically — no app update
-required.
+19 CATEGORIES, 4,000+ QUESTIONS (AND GROWING)
+General Knowledge, Science, History, Geography, Film & TV, Television, Music,
+Sports, Video Games, Anime, and more. New questions arrive automatically — no
+app update required. Climb the leaderboards and unlock 12 achievements.
 
 BUILT TO FEEL GREAT
 Electric bolt effects, snappy haptics, and the original Zap sound design make
@@ -70,6 +71,25 @@ Leaderboards (IDs must match GameCenterManager):
 - `zap.global.wins` — Wins (high score, integer)
 - `zap.global.bestScore` — Best Match Score (high score, integer)
 - `zap.global.streak` — Best Streak (high score, integer)
+
+Achievements (IDs must match AchievementEngine.ID; create each in ASC):
+| ID | Title | Description | Points | Hidden |
+|---|---|---|---|---|
+| `zap.ach.firstWin` | First Spark | Win your first match. | 10 | No |
+| `zap.ach.win10` | Charged Up | Win 10 matches. | 20 | No |
+| `zap.ach.win25` | Overloaded | Win 25 matches. | 30 | No |
+| `zap.ach.perfectGame` | Flawless | Answer every question correctly in a match. | 25 | No |
+| `zap.ach.streak5` | On a Roll | Get 5 correct answers in a row. | 10 | No |
+| `zap.ach.streak10` | Unstoppable | Get 10 correct answers in a row. | 20 | No |
+| `zap.ach.speedster` | Quick Draw | Answer 25 questions correctly in under 3 seconds. | 20 | No |
+| `zap.ach.highScorer` | High Voltage | Score 1,200+ in a single match. | 15 | No |
+| `zap.ach.explorer` | Explorer | Play 10 different categories. | 15 | No |
+| `zap.ach.categoryMaster` | Category Master | Play all 19 categories. | 30 | No |
+| `zap.ach.dedicated` | Dedicated | Play 50 matches. | 20 | No |
+| `zap.ach.brainiac` | Brainiac | Answer 500 questions correctly. | 30 | No |
+
+Note: real-time "Live" matches use GKMatch (online matchmaking) — no extra
+entitlement beyond Game Center. Turn-based uses GKTurnBasedMatch.
 
 ## Credits
 - Branding: Marty Buck

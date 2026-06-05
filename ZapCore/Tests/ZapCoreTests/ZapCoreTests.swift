@@ -197,6 +197,66 @@ final class ZapCoreTests: XCTestCase {
         XCTAssertEqual(bank.questions(in: "x").first?.prompt, "new")
     }
 
+    // MARK: - Achievements
+
+    func testPerfectVersusWinUnlocksExpectedAchievements() {
+        var match = Match(categoryID: "science", totalRounds: 3,
+                          player1: Player(id: "me", displayName: "Me"),
+                          player2: Player(id: "op", displayName: "Op"))
+        // Local (slot one) answers all 3 correct & fast; opponent all wrong.
+        for r in 0..<3 {
+            match.answersByPlayer[.one]?.append(
+                AnsweredQuestion(questionID: UUID(), roundIndex: r, chosenIndex: 0, correct: true, secondsTaken: 1.0, pointsAwarded: 200))
+            match.answersByPlayer[.two]?.append(
+                AnsweredQuestion(questionID: UUID(), roundIndex: r, chosenIndex: 1, correct: false, secondsTaken: 5.0, pointsAwarded: 0))
+        }
+        match.outcome = .player1Won
+        var stats = StatsSnapshot()
+        let reports = AchievementEngine.evaluate(localSlot: .one, match: match, isVersus: true, stats: &stats)
+        let ids = Set(reports.map(\.id))
+        XCTAssertTrue(ids.contains(AchievementEngine.ID.firstWin))
+        XCTAssertTrue(ids.contains(AchievementEngine.ID.perfect))
+        XCTAssertEqual(stats.wins, 1)
+        XCTAssertEqual(stats.perfectGames, 1)
+        XCTAssertEqual(stats.bestStreak, 3)
+        XCTAssertEqual(stats.fastAnswers, 3)
+        XCTAssertEqual(stats.totalCorrect, 3)
+        // firstWin should be fully complete.
+        XCTAssertEqual(reports.first { $0.id == AchievementEngine.ID.firstWin }?.percentComplete, 100)
+    }
+
+    func testSoloDoesNotCountAsVersusWin() {
+        var match = Match(categoryID: "general", totalRounds: 2,
+                          player1: .localGuest, player2: .localGuest)
+        match.answersByPlayer[.one] = [
+            AnsweredQuestion(questionID: UUID(), roundIndex: 0, chosenIndex: 0, correct: true, secondsTaken: 1, pointsAwarded: 100),
+            AnsweredQuestion(questionID: UUID(), roundIndex: 1, chosenIndex: 1, correct: false, secondsTaken: 4, pointsAwarded: 0),
+        ]
+        match.outcome = .player1Won
+        var stats = StatsSnapshot()
+        _ = AchievementEngine.evaluate(localSlot: .one, match: match, isVersus: false, stats: &stats)
+        XCTAssertEqual(stats.wins, 0, "Solo must not count as a versus win")
+        XCTAssertEqual(stats.matchesPlayed, 1)
+    }
+
+    func testIncrementalPercent() {
+        var stats = StatsSnapshot()
+        stats.wins = 5
+        let reports = AchievementEngine.reports(for: stats)
+        XCTAssertEqual(reports.first { $0.id == AchievementEngine.ID.win10 }?.percentComplete, 50)
+    }
+
+    func testRealtimeMessageRoundTrips() {
+        let msgs: [RealtimeMessage] = [
+            .config(categoryID: "music", seed: 0xABCDEF, totalRounds: 7),
+            .answer(round: 3, correct: true, points: 180, seconds: 2.4),
+            .rematch, .hello(name: "Zoe"),
+        ]
+        for m in msgs {
+            XCTAssertEqual(RealtimeMessage.decode(m.encoded()), m)
+        }
+    }
+
     // MARK: - Helpers
 
     private func answer(correct: Bool, pts: Int) -> AnsweredQuestion {

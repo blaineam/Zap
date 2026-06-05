@@ -1,0 +1,154 @@
+import SwiftUI
+import GameKit
+import ZapCore
+
+/// Presents the real-time matchmaker (GKMatchmakerViewController) and returns a
+/// connected `GKMatch`.
+struct RealtimeMatchmakerView: UIViewControllerRepresentable {
+    let onMatch: (GKMatch) -> Void
+    let onCancel: () -> Void
+    let onError: (String) -> Void
+
+    func makeCoordinator() -> Coordinator { Coordinator(self) }
+
+    func makeUIViewController(context: Context) -> GKMatchmakerViewController {
+        let request = GKMatchRequest()
+        request.minPlayers = 2
+        request.maxPlayers = 2
+        // Failable only if the request is malformed; ours is a fixed 2-player
+        // request, so this is safe to unwrap.
+        let vc = GKMatchmakerViewController(matchRequest: request)!
+        vc.matchmakerDelegate = context.coordinator
+        return vc
+    }
+    func updateUIViewController(_ vc: GKMatchmakerViewController, context: Context) {}
+
+    final class Coordinator: NSObject, GKMatchmakerViewControllerDelegate {
+        let parent: RealtimeMatchmakerView
+        init(_ parent: RealtimeMatchmakerView) { self.parent = parent }
+        func matchmakerViewControllerWasCancelled(_ vc: GKMatchmakerViewController) {
+            vc.dismiss(animated: true); parent.onCancel()
+        }
+        func matchmakerViewController(_ vc: GKMatchmakerViewController, didFailWithError error: Error) {
+            vc.dismiss(animated: true); parent.onError(error.localizedDescription)
+        }
+        func matchmakerViewController(_ vc: GKMatchmakerViewController, didFind match: GKMatch) {
+            vc.dismiss(animated: true); parent.onMatch(match)
+        }
+    }
+}
+
+/// Live real-time duel UI.
+struct RealtimeGameView: View {
+    @ObservedObject var vm: RealtimeGameViewModel
+    let category: TriviaCategory?
+    let onExit: () -> Void
+
+    var body: some View {
+        ZStack {
+            ZapTheme.background.ignoresSafeArea()
+            switch vm.phase {
+            case .connecting: connecting
+            case .finished: finished
+            case .opponentLeft: opponentLeft
+            default: play
+            }
+            ZapEffectsView(controller: vm.effects)
+        }
+    }
+
+    private var connecting: some View {
+        VStack(spacing: 16) {
+            Image(systemName: "bolt.horizontal.circle.fill").font(.system(size: 54)).foregroundStyle(ZapTheme.voltYellow)
+            Text("Connecting…").font(.title3.weight(.heavy)).foregroundStyle(ZapTheme.ink)
+            ProgressView().tint(ZapTheme.voltYellow)
+        }
+    }
+
+    private var play: some View {
+        VStack(spacing: 14) {
+            HStack {
+                Button { vm.leave(); onExit() } label: {
+                    Image(systemName: "xmark").foregroundStyle(ZapTheme.inkDim).padding(8)
+                }
+                Spacer()
+                Text("LIVE · \(vm.roundLabel)").font(.callout.weight(.heavy)).foregroundStyle(ZapTheme.wrong)
+                Spacer()
+                Text("\(Int(ceil(vm.timeRemaining)))s")
+                    .font(.callout.weight(.heavy))
+                    .foregroundStyle(vm.timeRemaining <= 4 ? ZapTheme.wrong : ZapTheme.voltYellow)
+            }.padding(.horizontal, 20)
+
+            HStack {
+                liveScore("You", vm.localScore, vm.localColor, active: vm.phase == .answering)
+                liveScore(vm.opponentDisplayName, vm.opponentScore, ZapTheme.inkDim,
+                          active: vm.opponentAnsweredThisRound)
+            }.padding(.horizontal, 18)
+
+            Spacer()
+            Text(vm.currentQuestion?.prompt ?? "")
+                .font(.system(size: 23, weight: .heavy, design: .rounded))
+                .foregroundStyle(ZapTheme.ink).multilineTextAlignment(.center)
+                .padding(20)
+                .background(RoundedRectangle(cornerRadius: 22).fill(Color.white.opacity(0.06)))
+                .padding(.horizontal, 20)
+            if vm.phase == .waitingOpponent {
+                Label("Waiting for \(vm.opponentDisplayName)…", systemImage: "hourglass")
+                    .font(.footnote.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
+            }
+            Spacer()
+            VStack(spacing: 12) {
+                ForEach(Array((vm.currentQuestion?.answers ?? []).enumerated()), id: \.offset) { i, text in
+                    tile(i, text)
+                }
+            }.padding(.horizontal, 20).padding(.bottom, 16)
+        }
+    }
+
+    private func liveScore(_ name: String, _ score: Int, _ color: Color, active: Bool) -> some View {
+        HStack {
+            Circle().fill(active ? ZapTheme.correct : Color.white.opacity(0.2)).frame(width: 8, height: 8)
+            Text(name).font(.subheadline.weight(.bold)).foregroundStyle(ZapTheme.ink).lineLimit(1)
+            Spacer()
+            Text("\(score)").font(.system(size: 18, weight: .heavy, design: .rounded)).foregroundStyle(color)
+        }
+        .padding(.horizontal, 12).padding(.vertical, 8)
+        .background(RoundedRectangle(cornerRadius: 12).fill(Color.white.opacity(0.05)))
+    }
+
+    private func tile(_ index: Int, _ text: String) -> some View {
+        let correctIndex = vm.currentQuestion?.correctIndex
+        let isCorrect = vm.isRevealing && index == correctIndex
+        let isWrong = vm.isRevealing && index == vm.selectedIndex && index != correctIndex
+        let fill: Color = isCorrect ? ZapTheme.correct.opacity(0.85)
+            : isWrong ? ZapTheme.wrong.opacity(0.85) : Color.white.opacity(0.07)
+        return Button { vm.answer(index: index) } label: {
+            HStack { Text(text).font(.system(size: 17, weight: .semibold, design: .rounded)).foregroundStyle(ZapTheme.ink); Spacer() }
+                .padding(.horizontal, 18).padding(.vertical, 16).frame(maxWidth: .infinity)
+                .background(RoundedRectangle(cornerRadius: 16).fill(fill))
+        }
+        .buttonStyle(.plain)
+        .disabled(vm.phase != .answering)
+    }
+
+    private var finished: some View {
+        Group {
+            if let match = vm.resultMatch {
+                ResultsView(match: match, category: category, onAgain: onExit, onMenu: onExit)
+            } else {
+                ProgressView().tint(ZapTheme.voltYellow)
+            }
+        }
+    }
+
+    private var opponentLeft: some View {
+        VStack(spacing: 16) {
+            Image(systemName: "wifi.slash").font(.system(size: 48)).foregroundStyle(ZapTheme.wrong)
+            Text("Opponent left").font(.title2.weight(.heavy)).foregroundStyle(ZapTheme.ink)
+            Text("The match ended early. Your score: \(vm.localScore).")
+                .foregroundStyle(ZapTheme.inkDim).multilineTextAlignment(.center)
+            Button("Back to Menu", action: onExit)
+                .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow)).padding(.horizontal, 50)
+        }.padding()
+    }
+}

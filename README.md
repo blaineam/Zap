@@ -6,10 +6,15 @@ points, fire lightning on every correct answer, and challenge friends over
 air. A modern SwiftUI + SpriteKit rebuild of a game first started in 2014.
 
 ## Play modes
-- **Solo** — sharpen up across eight categories.
+- **Solo** — sharpen up across 19 categories (4,000+ questions).
 - **Pass N' Play** — local two-player with a privacy handoff between turns.
-- **Game Center** — async turn-based matches + leaderboards.
-- **iMessage** — start a match and take your turn inside the conversation.
+- **Live** — real-time Game Center duels: both players answer the same question
+  against a shared clock, in lockstep over `GKMatch`.
+- **Turn-Based** — async Game Center matches at your own pace.
+- **iMessage** — one question per bubble, back and forth in the conversation.
+
+Plus Game Center **leaderboards** (wins, best score, streak) and **12
+achievements** (`AchievementEngine` in `ZapCore`, reported by `AchievementsManager`).
 
 ## Architecture
 ```

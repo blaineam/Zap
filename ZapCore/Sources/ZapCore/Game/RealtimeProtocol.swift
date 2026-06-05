@@ -1,0 +1,24 @@
+import Foundation
+
+/// Messages exchanged over a real-time `GKMatch` data channel. The host (the
+/// player with the lexically-smaller game id) picks the category + seed and
+/// sends `.config`; both clients then derive the identical seeded question
+/// order and play in lockstep, exchanging one `.answer` per round.
+public enum RealtimeMessage: Codable, Sendable, Equatable {
+    /// Host → guest at match start: the agreed game parameters.
+    case config(categoryID: String, seed: UInt64, totalRounds: Int)
+    /// Either player → other after answering (or timing out) round `round`.
+    case answer(round: Int, correct: Bool, points: Int, seconds: Double)
+    /// Sent to request a rematch with the same opponent.
+    case rematch
+    /// Heartbeat / presence (sent once on connect).
+    case hello(name: String)
+
+    public func encoded() -> Data {
+        (try? JSONEncoder().encode(self)) ?? Data()
+    }
+
+    public static func decode(_ data: Data) -> RealtimeMessage? {
+        try? JSONDecoder().decode(RealtimeMessage.self, from: data)
+    }
+}

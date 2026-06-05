@@ -118,6 +118,8 @@ final class OnlineGameViewModel: ObservableObject {
                        (match.outcome == .player2Won && localSlot == .two) {
                         await gameCenter.submitWin()
                     }
+                    AchievementsManager.shared.recordCompletedMatch(
+                        localSlot: localSlot, match: match, isVersus: true)
                 }
             } catch {
                 // Surface minimally; the match stays recoverable from GC state.

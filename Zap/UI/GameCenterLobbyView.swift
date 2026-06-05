@@ -6,9 +6,14 @@ struct GameCenterLobbyView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var sound: SoundManager
 
+    enum Mode: String, CaseIterable { case live = "Live", turnBased = "Turn-Based" }
+
+    @State private var mode: Mode = .live
     @State private var selectedCategory: String?
     @State private var showMatchmaker = false
+    @State private var showRealtimeMatchmaker = false
     @State private var online: OnlineGameViewModel?
+    @State private var realtime: RealtimeGameViewModel?
     @State private var errorText: String?
 
     var body: some View {
@@ -16,6 +21,9 @@ struct GameCenterLobbyView: View {
             if let online {
                 OnlineGameView(vm: online, category: model.bank.category(online.match.categoryID),
                                onExit: { self.online = nil; model.route = .menu })
+            } else if let realtime {
+                RealtimeGameView(vm: realtime, category: model.bank.category(selectedCategory ?? ""),
+                                 onExit: { self.realtime = nil; model.route = .menu })
             } else {
                 lobby
             }
@@ -28,12 +36,23 @@ struct GameCenterLobbyView: View {
             if !model.gameCenter.isAuthenticated {
                 signedOut
             } else {
-                categoryGrid
-                Button("Find a Match") {
-                    sound.tap()
-                    showMatchmaker = true
+                Picker("Mode", selection: $mode) {
+                    ForEach(Mode.allCases, id: \.self) { Text($0.rawValue).tag($0) }
                 }
-                .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltPurple))
+                .pickerStyle(.segmented)
+                .padding(.horizontal, 36)
+                Text(mode == .live
+                     ? "Both players answer the same question live, racing the clock."
+                     : "Take turns at your own pace — answer your set, then pass.")
+                    .font(.caption).foregroundStyle(ZapTheme.inkDim)
+                    .multilineTextAlignment(.center).padding(.horizontal, 30)
+
+                categoryGrid
+                Button(mode == .live ? "Find Live Match" : "Find a Match") {
+                    sound.tap()
+                    if mode == .live { showRealtimeMatchmaker = true } else { showMatchmaker = true }
+                }
+                .buttonStyle(ZapButtonStyle(tint: mode == .live ? ZapTheme.wrong : ZapTheme.voltPurple))
                 .disabled(selectedCategory == nil)
                 .opacity(selectedCategory == nil ? 0.5 : 1)
                 .padding(.horizontal, 36)
@@ -46,6 +65,12 @@ struct GameCenterLobbyView: View {
         .padding(.top, 8)
         .sheet(isPresented: $showMatchmaker) {
             MatchmakerView(onMatch: handleMatch, onError: { errorText = $0 })
+                .ignoresSafeArea()
+        }
+        .sheet(isPresented: $showRealtimeMatchmaker) {
+            RealtimeMatchmakerView(onMatch: handleRealtimeMatch,
+                                   onCancel: {},
+                                   onError: { errorText = $0 })
                 .ignoresSafeArea()
         }
     }
@@ -96,6 +121,13 @@ struct GameCenterLobbyView: View {
                 }
             }.padding(.horizontal, 20)
         }
+    }
+
+    private func handleRealtimeMatch(_ gkMatch: GKMatch) {
+        showRealtimeMatchmaker = false
+        guard let category = selectedCategory, let local = model.gameCenter.localPlayer else { return }
+        realtime = RealtimeGameViewModel(match: gkMatch, bank: model.bank,
+                                         localPlayerId: local.id, preferredCategory: category)
     }
 
     private func handleMatch(_ gkMatch: GKTurnBasedMatch) {

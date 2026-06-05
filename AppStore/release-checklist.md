@@ -7,6 +7,7 @@
 - [ ] Re-issue provisioning profiles so the App Group + Game Center entitlements sign.
 - [ ] Create the app record in App Store Connect (bundle `com.blainemiller.zap`).
 - [ ] Create the three leaderboards (see listing.md) with matching IDs.
+- [ ] Create the 12 achievements (see listing.md table) with matching IDs.
 - [ ] Enable the iMessage app for the extension bundle.
 - [ ] Set up ASC API key (.p8) + `ASC_API_KEY_ID` / `ASC_API_ISSUER_ID` env for CI + screenshots.
 

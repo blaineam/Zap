@@ -147,6 +147,9 @@ final class GameViewModel: ObservableObject {
         }
         phase = .finished
         sound.play(.zap)
+        // Record stats + Game Center achievements for the device owner (slot one).
+        AchievementsManager.shared.recordCompletedMatch(
+            localSlot: .one, match: match, isVersus: config.mode == .passAndPlay)
     }
 
     /// Called from the handoff screen's "I'm ready" button.

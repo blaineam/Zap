@@ -42,6 +42,16 @@ struct MainMenuView: View {
                     .padding()
             }
         }
+        .overlay(alignment: .topLeading) {
+            if model.gameCenter.isAuthenticated {
+                Button { sound.tap(); AchievementsManager.shared.showDashboard() } label: {
+                    Image(systemName: "trophy.fill")
+                        .font(.title2)
+                        .foregroundStyle(ZapTheme.voltYellow)
+                        .padding()
+                }
+            }
+        }
     }
 
     private var logo: some View {
