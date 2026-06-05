@@ -10,7 +10,9 @@ struct MainMenuView: View {
     @State private var shimmer = false
     @State private var appear = false
     @State private var flash = false
+    @State private var tapBounce = false
 
+    @StateObject private var effects = ZapEffectsController()
     private let ambiance = MenuAmbianceScene(size: CGSize(width: 400, height: 860))
     private let flashTimer = Timer.publish(every: 3.4, on: .main, in: .common).autoconnect()
 
@@ -32,6 +34,9 @@ struct MainMenuView: View {
                 Spacer()
                 footer
             }
+
+            // Lightning overlay for the tap-the-bolt easter egg (taps pass through).
+            ZapEffectsView(controller: effects)
         }
         .sheet(isPresented: $showSettings) { SettingsView() }
         .overlay(alignment: .topTrailing) {
@@ -85,10 +90,13 @@ struct MainMenuView: View {
                         Image(systemName: "bolt.fill").font(.system(size: 88, weight: .black))
                             .foregroundStyle(.white).opacity(flash ? 0.85 : 0)
                     )
-                    .scaleEffect((boltPulse ? 1.05 : 1.0) * (flash ? 1.06 : 1.0))
+                    .scaleEffect((boltPulse ? 1.05 : 1.0) * (flash ? 1.06 : 1.0) * (tapBounce ? 1.2 : 1.0))
                     .animation(.easeInOut(duration: 1.1).repeatForever(autoreverses: true), value: boltPulse)
+                    .animation(.spring(response: 0.22, dampingFraction: 0.45), value: tapBounce)
             }
             .frame(height: 180)
+            .contentShape(Rectangle())
+            .onTapGesture { fireBolt() }
 
             zapTitle
             Text("ELECTRIC TRIVIA")
@@ -164,5 +172,14 @@ struct MainMenuView: View {
 
     private var totalQuestions: Int {
         model.bank.categories.reduce(0) { $0 + model.bank.questions(in: $1.id).count }
+    }
+
+    /// Easter egg: tap the logo bolt to shoot down lightning. Fires on every tap.
+    private func fireBolt() {
+        sound.play(.zap)
+        sound.tap()
+        effects.strikeLogo()
+        tapBounce = true
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.18) { tapBounce = false }
     }
 }

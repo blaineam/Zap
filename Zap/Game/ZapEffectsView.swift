@@ -26,6 +26,14 @@ final class ZapEffectsController: ObservableObject {
     func zap(color: Color = ZapTheme.voltBlue) {
         scene.strike(to: center, color: SKColor(color))
     }
+
+    /// Dramatic multi-fork strike aimed at the logo (upper third) for the
+    /// tap-the-bolt easter egg. Randomized each call, so every tap differs.
+    func strikeLogo() {
+        let pt = CGPoint(x: scene.size.width / 2, y: scene.size.height * 0.74)
+        scene.correct(at: pt, color: SKColor(ZapTheme.voltYellow))
+        scene.strike(to: pt, color: SKColor(ZapTheme.voltBlue))
+    }
 }
 
 struct ZapEffectsView: View {
