@@ -28,6 +28,14 @@ struct GameCenterLobbyView: View {
                 lobby
             }
         }
+        // An accepted invite resolved into a live match — start it.
+        .onReceive(model.gameCenter.$pendingRealtimeMatch.compactMap { $0 }) { gkMatch in
+            guard realtime == nil, let local = model.gameCenter.localPlayer else { return }
+            let category = selectedCategory ?? model.bank.categories.first?.id ?? "general"
+            realtime = RealtimeGameViewModel(match: gkMatch, bank: model.bank,
+                                             localPlayerId: local.id, preferredCategory: category)
+            model.gameCenter.pendingRealtimeMatch = nil
+        }
     }
 
     private var lobby: some View {

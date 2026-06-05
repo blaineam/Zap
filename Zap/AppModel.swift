@@ -1,4 +1,5 @@
 import SwiftUI
+import Combine
 import ZapCore
 
 /// Root app state: the question bank (bundled + OTA), Game Center, and the
@@ -12,6 +13,7 @@ final class AppModel: ObservableObject {
 
     let store: ContentStore
     let gameCenter = GameCenterManager()
+    private var cancellables = Set<AnyCancellable>()
 
     enum Route: Equatable {
         case menu
@@ -29,6 +31,14 @@ final class AppModel: ObservableObject {
         let bundled = Bundle.main.resourceURL
         let manifest = URL(string: "https://wemiller.com/zap-content/manifest.json")
         store = ContentStore(config: .init(manifestURL: manifest, bundledPacksDirectory: bundled))
+
+        // An accepted Game Center invite resolved into a live match → jump
+        // straight to the online screen, which builds the realtime game.
+        gameCenter.$pendingRealtimeMatch
+            .compactMap { $0 }
+            .receive(on: RunLoop.main)
+            .sink { [weak self] _ in self?.route = .online }
+            .store(in: &cancellables)
     }
 
     /// Load offline immediately so the user can play within a frame, then kick

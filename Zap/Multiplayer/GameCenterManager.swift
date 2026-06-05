@@ -21,6 +21,8 @@ final class GameCenterManager: ObservableObject {
     @Published var isAuthenticated = false
     @Published var localPlayer: Player?
     @Published var lastError: String?
+    /// A live match resolved from an accepted invite — the UI navigates to it.
+    @Published var pendingRealtimeMatch: GKMatch?
 
     init() {}
 
@@ -29,6 +31,7 @@ final class GameCenterManager: ObservableObject {
             isAuthenticated = true
             localPlayer = Player(id: GKLocalPlayer.local.gamePlayerID,
                                  displayName: GKLocalPlayer.local.displayName)
+            registerListenerIfNeeded()
             return
         }
         await withCheckedContinuation { (cont: CheckedContinuation<Void, Never>) in
@@ -43,6 +46,7 @@ final class GameCenterManager: ObservableObject {
                     self.isAuthenticated = true
                     self.localPlayer = Player(id: GKLocalPlayer.local.gamePlayerID,
                                               displayName: GKLocalPlayer.local.displayName)
+                    self.registerListenerIfNeeded()
                 } else {
                     self.lastError = error?.localizedDescription
                 }
@@ -139,15 +143,52 @@ final class GameCenterManager: ObservableObject {
 
     func registerTurnListener(onEvent: @escaping @MainActor (TurnEvent) async -> Void) {
         self.onTurnEvent = onEvent
-        if turnListener == nil {
-            let listener = TurnListener(owner: self)
-            turnListener = listener
-            GKLocalPlayer.local.register(listener)
+        registerListenerIfNeeded()
+    }
+
+    /// Register the Game Center listener once authenticated. THIS is what makes
+    /// incoming invites work — without it, accepting a friend's invite (or
+    /// tapping its notification, which launches the app) goes nowhere.
+    func registerListenerIfNeeded() {
+        guard listener == nil, GKLocalPlayer.local.isAuthenticated else { return }
+        let l = GameCenterListener(owner: self)
+        listener = l
+        GKLocalPlayer.local.register(l)
+    }
+
+    /// A friend's real-time invite was accepted (often by tapping its
+    /// notification). Resolve it into a live `GKMatch` and hand it to the UI.
+    @MainActor func acceptInvite(_ invite: GKInvite) {
+        GKMatchmaker.shared().match(for: invite) { [weak self] match, error in
+            Task { @MainActor in
+                if let match { self?.pendingRealtimeMatch = match }
+                else { self?.lastError = error?.localizedDescription ?? "Couldn't join the match." }
+            }
         }
     }
 
+    /// The player chose friends to play in the Game Center UI — present the
+    /// matchmaker preloaded with them.
+    @MainActor func startMatch(withRecipients recipients: [GKPlayer]) {
+        let request = GKMatchRequest()
+        request.minPlayers = 2; request.maxPlayers = 2
+        request.recipients = recipients
+        guard let vc = GKMatchmakerViewController(matchRequest: request) else { return }
+        let delegate = InviteMatchDelegate(owner: self)
+        inviteDelegate = delegate
+        vc.matchmakerDelegate = delegate
+        topViewController()?.present(vc, animated: true)
+    }
+
+    @MainActor private func topViewController() -> UIViewController? {
+        var top = UIApplication.shared.firstKeyWindow?.rootViewController
+        while let p = top?.presentedViewController { top = p }
+        return top
+    }
+
     @MainActor fileprivate var onTurnEvent: ((TurnEvent) async -> Void)?
-    private var turnListener: TurnListener?
+    private var listener: GameCenterListener?
+    private var inviteDelegate: InviteMatchDelegate?
 
     enum GameCenterError: LocalizedError {
         case notAuthenticated
@@ -172,9 +213,19 @@ private final class ResumeOnce {
     }
 }
 
-private final class TurnListener: NSObject, GKLocalPlayerListener {
+private final class GameCenterListener: NSObject, GKLocalPlayerListener {
     weak var owner: GameCenterManager?
     init(owner: GameCenterManager) { self.owner = owner; super.init() }
+
+    // MARK: Invites (real-time + recipient picks)
+    func player(_ player: GKPlayer, didAccept invite: GKInvite) {
+        Task { @MainActor in self.owner?.acceptInvite(invite) }
+    }
+    func player(_ player: GKPlayer, didRequestMatchWithRecipients recipientPlayers: [GKPlayer]) {
+        Task { @MainActor in self.owner?.startMatch(withRecipients: recipientPlayers) }
+    }
+
+    // MARK: Turn-based events
     func player(_ player: GKPlayer, receivedTurnEventFor match: GKTurnBasedMatch, didBecomeActive: Bool) {
         let owner = self.owner
         Task { @MainActor in await owner?.onTurnEvent?(.turnEnded(match)) }
@@ -186,5 +237,19 @@ private final class TurnListener: NSObject, GKLocalPlayerListener {
     func player(_ player: GKPlayer, wantsToQuitMatch match: GKTurnBasedMatch) {
         let owner = self.owner
         Task { @MainActor in await owner?.onTurnEvent?(.matchRemoved) }
+    }
+}
+
+/// Presents the GKMatchmaker UI when starting a match with chosen recipients,
+/// handing the resolved live match back to the manager.
+private final class InviteMatchDelegate: NSObject, GKMatchmakerViewControllerDelegate {
+    weak var owner: GameCenterManager?
+    init(owner: GameCenterManager) { self.owner = owner }
+    func matchmakerViewControllerWasCancelled(_ vc: GKMatchmakerViewController) { vc.dismiss(animated: true) }
+    func matchmakerViewController(_ vc: GKMatchmakerViewController, didFailWithError error: Error) {
+        vc.dismiss(animated: true); Task { @MainActor in self.owner?.lastError = error.localizedDescription }
+    }
+    func matchmakerViewController(_ vc: GKMatchmakerViewController, didFind match: GKMatch) {
+        vc.dismiss(animated: true); Task { @MainActor in self.owner?.pendingRealtimeMatch = match }
     }
 }
