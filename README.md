@@ -41,17 +41,27 @@ xcodebuild build -scheme Zap -destination 'platform=iOS Simulator,name=iPhone 17
 ```
 
 ## Content (over-the-air)
-Questions are curated in `content/<category>.json` (a simple authoring format),
-seeded from the Open Trivia Database, then compiled:
+**The simple path — one command** pulls fresh questions from the Open Trivia
+Database and ships them:
 ```sh
-node Tools/seed_from_opentdb.mjs        # pull drafts → content/_drafts/ (review)
-node Tools/build_content.mjs            # compile packs + manifest + bundled snapshot
+node Tools/update_content.mjs            # pull from OpenTDB, merge, compile everything
 ```
-`build_content.mjs` stamps deterministic UUIDs, computes sha256 per pack,
-regenerates `content/manifest.json`, and refreshes the bundled offline snapshot
-in `ZapCore` + `Zap/Resources`. Host `content/` at the OTA base
-(`wemiller.com/zap-content/`); the app fetches newer packs and verifies sha256.
-**Updating content needs no App Store release.**
+That fetches questions per category, merges them into `content/<category>.json`
+(de-duplicated, keeping anything already there), bumps changed pack versions,
+then compiles packs + `manifest.json` + the bundled offline snapshot. Flags:
+`--amount 50` (more per category), `--fresh` (replace instead of merge),
+`--category music` (just one), `--base-url <url>` (OTA host).
+
+**Want to hand-tweak instead?** `content/<category>.json` is a plain, editable
+file (`{ "version", "questions": [{ "prompt", "answers", "correct", "difficulty" }] }`
+— `correct` is the index *or* the answer text). Edit it and run:
+```sh
+node Tools/build_content.mjs             # compile only, no OpenTDB
+```
+Either way the compiler stamps deterministic UUIDs, computes sha256 per pack,
+and refreshes the bundled snapshot in `ZapCore` + `Zap/Resources`. Host
+`content/` at the OTA base (`wemiller.com/zap-content/`); the app fetches newer
+packs and verifies sha256. **Updating content needs no App Store release.**
 
 ## CI & screenshots
 - **Xcode Cloud** — `ci_scripts/ci_post_clone.sh` installs XcodeGen + generates the project.

@@ -139,7 +139,9 @@ function stableStringify(value) {
   return JSON.stringify(value);
 }
 
-function main() {
+export function buildAll(opts = {}) {
+  const mVersion = opts.manifestVersion ?? manifestVersion;
+  const base = opts.baseURL ?? baseURL;
   mkdirSync(BUNDLED, { recursive: true });
   mkdirSync(APP_BUNDLED, { recursive: true });
   // Clean stale bundled packs.
@@ -177,16 +179,20 @@ function main() {
   }
 
   const manifest = {
-    version: manifestVersion,
+    version: mVersion,
     generatedAt: new Date().toISOString().replace(/\.\d+Z$/, "Z"),
     packs: packRefs,
   };
   // Note: manifest URLs are relative to the manifest's own directory; the host
   // serves content/ at baseURL so relative pack URLs resolve correctly.
-  manifest.baseURL = baseURL;
+  manifest.baseURL = base;
   writeFileSync(join(CONTENT, "manifest.json"), JSON.stringify(manifest, null, 2));
-  console.log(`\nManifest v${manifestVersion}: ${packRefs.length} packs, ${total} questions → content/manifest.json`);
-  console.log(`Bundled snapshot → ZapCore + Zap/Resources. OTA base: ${baseURL}`);
+  console.log(`\nManifest v${mVersion}: ${packRefs.length} packs, ${total} questions → content/manifest.json`);
+  console.log(`Bundled snapshot → ZapCore + Zap/Resources. OTA base: ${base}`);
+  return { packs: packRefs.length, questions: total };
 }
 
-main();
+// Run directly (node Tools/build_content.mjs) but stay importable.
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  buildAll();
+}

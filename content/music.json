@@ -1,17 +1,687 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
-    { "prompt": "Carl and the Passions changed their band name to what?", "answers": ["Beach Boys", "Beatles", "Rolling Stones", "The Who"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "Whose band was The Quarrymen?", "answers": ["John Lennon", "Mick Jagger", "Elvis Presley", "Bob Dylan"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "How many strings does a standard guitar have?", "answers": ["Six", "Four", "Five", "Seven"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which artist is known as the 'King of Pop'?", "answers": ["Michael Jackson", "Elvis Presley", "Prince", "Freddie Mercury"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What instrument did Louis Armstrong famously play?", "answers": ["Trumpet", "Saxophone", "Piano", "Clarinet"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Which band released the album 'The Dark Side of the Moon'?", "answers": ["Pink Floyd", "Led Zeppelin", "The Doors", "Queen"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "How many keys are on a standard full-size piano?", "answers": ["88", "76", "61", "92"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Who is the lead singer of the band Queen?", "answers": ["Freddie Mercury", "Brian May", "Roger Taylor", "John Deacon"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which classical composer became deaf later in life?", "answers": ["Ludwig van Beethoven", "Wolfgang Mozart", "Johann Bach", "Frederic Chopin"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "What does the musical term 'forte' mean?", "answers": ["Loud", "Soft", "Fast", "Slow"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which singer released the album '21' in 2011?", "answers": ["Adele", "Taylor Swift", "Beyoncé", "Lady Gaga"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "How many lines are in a musical staff?", "answers": ["Five", "Four", "Six", "Seven"], "correct": 0, "difficulty": "medium" }
+    {
+      "prompt": "Carl and the Passions changed their band name to what?",
+      "answers": [
+        "Beach Boys",
+        "Beatles",
+        "Rolling Stones",
+        "The Who"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Whose band was The Quarrymen?",
+      "answers": [
+        "John Lennon",
+        "Mick Jagger",
+        "Elvis Presley",
+        "Bob Dylan"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many strings does a standard guitar have?",
+      "answers": [
+        "Six",
+        "Four",
+        "Five",
+        "Seven"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which artist is known as the 'King of Pop'?",
+      "answers": [
+        "Michael Jackson",
+        "Elvis Presley",
+        "Prince",
+        "Freddie Mercury"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What instrument did Louis Armstrong famously play?",
+      "answers": [
+        "Trumpet",
+        "Saxophone",
+        "Piano",
+        "Clarinet"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which band released the album 'The Dark Side of the Moon'?",
+      "answers": [
+        "Pink Floyd",
+        "Led Zeppelin",
+        "The Doors",
+        "Queen"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many keys are on a standard full-size piano?",
+      "answers": [
+        "88",
+        "76",
+        "61",
+        "92"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the lead singer of the band Queen?",
+      "answers": [
+        "Freddie Mercury",
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which classical composer became deaf later in life?",
+      "answers": [
+        "Ludwig van Beethoven",
+        "Wolfgang Mozart",
+        "Johann Bach",
+        "Frederic Chopin"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What does the musical term 'forte' mean?",
+      "answers": [
+        "Loud",
+        "Soft",
+        "Fast",
+        "Slow"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which singer released the album '21' in 2011?",
+      "answers": [
+        "Adele",
+        "Taylor Swift",
+        "Beyoncé",
+        "Lady Gaga"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many lines are in a musical staff?",
+      "answers": [
+        "Five",
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which brass instrument has the lowest pitch in an orchestra?",
+      "answers": [
+        "Tuba",
+        "Trumpet",
+        "Saxophone",
+        "Trombone"
+      ],
+      "correct": "Tuba",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the last Aphex Twin album released before his decade-long hiatus?",
+      "answers": [
+        "Windowlicker",
+        "Syro",
+        "Drukqs",
+        "Collected Ambient Works 85-92"
+      ],
+      "correct": "Drukqs",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which genre of Hip Hop does MC Frontalot rap?",
+      "answers": [
+        "Nerdcore",
+        "Christian",
+        "Crunk",
+        "Horrorcore"
+      ],
+      "correct": "Nerdcore",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is NOT a real song from the band Thousand Foot Krutch?",
+      "answers": [
+        "Down",
+        "Let The Sparks Fly",
+        "Limitless Fury",
+        "Give Up The Ghost"
+      ],
+      "correct": "Limitless Fury",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which singer was featured in Jack Ü (Skrillex & Diplo)'s 2015 song 'Where Are Ü Now'?",
+      "answers": [
+        "Ellie Goulding",
+        "The Weeknd",
+        "Selena Gomez",
+        "Justin Bieber"
+      ],
+      "correct": "Justin Bieber",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these women is not a member of the Korean girl group TWICE?",
+      "answers": [
+        "Kang Seulgi",
+        "Kim Dahyun",
+        "Hirai Momo",
+        "Myoui Mina"
+      ],
+      "correct": "Kang Seulgi",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the vocalist and frontman of rock band \"Guns N' Roses\"?",
+      "answers": [
+        "Slash",
+        "Axl Rose",
+        "Bono",
+        "Kurt Cobain"
+      ],
+      "correct": "Axl Rose",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the progressive rock band Rush's first single?",
+      "answers": [
+        "Owner of a Lonely Heart",
+        "Working Man",
+        "Tom Sawyer",
+        "Not Fade Away"
+      ],
+      "correct": "Not Fade Away",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Red Hot Chili Pepper song \"Give It Away\" is from what album?",
+      "answers": [
+        "Stadium Arcadium",
+        "Blood Sugar Sex Magik",
+        "By the Way",
+        "One Hot Minute"
+      ],
+      "correct": "Blood Sugar Sex Magik",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Band Aid's 'Do They Know It's Christmas' was recorded to raise awareness of which issue in Ethiopia?",
+      "answers": [
+        "Human rights violations",
+        "Famine",
+        "Pollution",
+        "Terrorism"
+      ],
+      "correct": "Famine",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT the name of an album released by American rapper Viper?",
+      "answers": [
+        "The Life of Pablo",
+        "Kill Urself My Man",
+        "Yo Wife Handcuffin' Me",
+        "You'll Cowards Don't Even Smoke Crack"
+      ],
+      "correct": "The Life of Pablo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country is singer Kyary Pamyu Pamyu from?",
+      "answers": [
+        "Vietnam",
+        "South Korea",
+        "Japan",
+        "China"
+      ],
+      "correct": "Japan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which musical instrument is nicknamed 'the clown of the orchestra'?",
+      "answers": [
+        "Tuba",
+        "Bassoon",
+        "Piccolo",
+        "Flute"
+      ],
+      "correct": "Bassoon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What's the most common time signature for rock songs?",
+      "answers": [
+        "8/12",
+        "1/2",
+        "4/4",
+        "2/4"
+      ],
+      "correct": "4/4",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is NOT a song in BROCKHAMPTON's SATURATION album series?",
+      "answers": [
+        "LAMB",
+        "SWAMP",
+        "BUMP",
+        "HOTTIE"
+      ],
+      "correct": "LAMB",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was George Michael's chart-topping 1987 debut studio album?",
+      "answers": [
+        "Songs from the Last Century",
+        "Patience",
+        "Older",
+        "Faith"
+      ],
+      "correct": "Faith",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "When did the rapper Eazy-E die?",
+      "answers": [
+        "March 26, 1995",
+        "October 21, 1994",
+        "February 14, 1993",
+        "July 11, 1992"
+      ],
+      "correct": "March 26, 1995",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of the following guitarists recorded an album as a member of the Red Hot Chili Peppers?",
+      "answers": [
+        "Tom Morello ",
+        "Billy Corgan",
+        "Dave Navarro",
+        "Ed O'Brien"
+      ],
+      "correct": "Dave Navarro",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the 2016 mixtape released by Venezuelan electronic producer Arca?",
+      "answers": [
+        "Sheep",
+        "Entrañas",
+        "Xen",
+        "&&&&&&"
+      ],
+      "correct": "Entrañas",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Sting, the lead vocalist of The Police, primarily plays what instrument?",
+      "answers": [
+        "Guitar",
+        "Bass Guitar",
+        "Keyboards",
+        "Drums"
+      ],
+      "correct": "Bass Guitar",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these songs was released in 1996?",
+      "answers": [
+        "David Bowie - \"1984\"",
+        "Prince - \"1999\"",
+        "The Smashing Pumpkins - \"1979\"",
+        "James Blunt - \"1973\""
+      ],
+      "correct": "The Smashing Pumpkins - \"1979\"",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "From which album is the Gorillaz song, \"On Melancholy Hill\" featured in?",
+      "answers": [
+        "Plastic Beach",
+        "Demon Days",
+        "Humanz",
+        "The Fall"
+      ],
+      "correct": "Plastic Beach",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who had a US and UK number 1 hit in 1962 with the instrumental, 'Telstar'?",
+      "answers": [
+        "The Tornados",
+        "The Tremeloes",
+        "The Ventures",
+        "The Spotnicks"
+      ],
+      "correct": "The Tornados",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the stage name of English female rapper Mathangi Arulpragasam, who is known for the song \"Paper Planes\"?",
+      "answers": [
+        "M.I.A.",
+        "A.I.A.",
+        "K.I.A.",
+        "C.I.A."
+      ],
+      "correct": "M.I.A.",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Where did the British Boy Band \"Bros\" come from?",
+      "answers": [
+        "Bagshot",
+        "Aldershot",
+        "Guildford",
+        "Camberley"
+      ],
+      "correct": "Camberley",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the frontman's name of the metal band Megadeth?",
+      "answers": [
+        "Rob Halford",
+        "James Hetfield",
+        "Dave Mustaine",
+        "Vince Neil"
+      ],
+      "correct": "Dave Mustaine",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year was Tchaikovsky's 1812 Overture composed?",
+      "answers": [
+        "1812",
+        "1790",
+        "1840",
+        "1880"
+      ],
+      "correct": "1880",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which band released the album \"Sonic Highways\" in 2014?",
+      "answers": [
+        "Foo Fighters",
+        "The Flaming Lips",
+        "Coldplay",
+        "Nickelback"
+      ],
+      "correct": "Foo Fighters",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Iron Maiden album did the song \"Dream of Mirrors\" feature in?",
+      "answers": [
+        "Dance of Death",
+        "Brave New World",
+        "Somewhere in Time",
+        "A Matter of Life and Death"
+      ],
+      "correct": "Brave New World",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the British term for a 64th note?",
+      "answers": [
+        "Hemidemisemiquaver",
+        "Semihemidemisemiquaver",
+        "Semiquaver",
+        "Demisemiquaver"
+      ],
+      "correct": "Hemidemisemiquaver",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which Beatles album does NOT feature any of the band members on it's cover?",
+      "answers": [
+        "Rubber Soul",
+        "Magical Mystery Tour",
+        "The Beatles (White Album)",
+        "Abbey Road"
+      ],
+      "correct": "The Beatles (White Album)",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "\"The Genius\" is the original and secondary name of which Wu-Tang Clan member?",
+      "answers": [
+        "GZA",
+        "Ghostface Killah",
+        "Raekwon the Chef",
+        "Ol' Dirty Bastard"
+      ],
+      "correct": "GZA",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which member of the English band \"The xx\" released their solo album \"In Colour\" in 2015?",
+      "answers": [
+        "Oliver Sim",
+        "Baria Qureshi",
+        "Jamie xx",
+        "Romy Madley Croft"
+      ],
+      "correct": "Jamie xx",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which Aerosmith album featured \"Walk This Way\"?",
+      "answers": [
+        "Rocks",
+        "Get Your Wings",
+        "Toys in the Attic",
+        "Draw the Line"
+      ],
+      "correct": "Toys in the Attic",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many studio albums have the duo Daft Punk released?",
+      "answers": [
+        "1",
+        "5",
+        "4",
+        "2"
+      ],
+      "correct": "4",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the English title of the vaporwave track \"リサフランク420 / 現代のコンピュー\" by Macintosh Plus (Vektroid)?",
+      "answers": [
+        "Make Your Move 420 / My Mind",
+        "It's All In Your Head 420 / Understand",
+        "Lisa Frank 420 / Modern Computing",
+        "Smoke Weed 420 / Everyday"
+      ],
+      "correct": "Lisa Frank 420 / Modern Computing",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Pink Floyd made this song for their previous lead singer Syd Barrett.",
+      "answers": [
+        "Welcome to the Machine",
+        "Shine On You Crazy Diamond",
+        "Wish You Were Here",
+        "Have A Cigar"
+      ],
+      "correct": "Shine On You Crazy Diamond",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these Queen songs were sampled for the baseline in Vanilla \"Ice's Ice Ice Baby?\"",
+      "answers": [
+        "Don't Stop Me Now",
+        "Lazing On A Sunday Afternoon",
+        "Under Pressure",
+        "Brighton Rock"
+      ],
+      "correct": "Under Pressure",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these artists did NOT feature in the fitfh studio album \"Humanz\" by British virtual band Gorillaz?",
+      "answers": [
+        "Pusha T",
+        "Snoop Dogg",
+        "Vince Staples",
+        "Danny Brown"
+      ],
+      "correct": "Snoop Dogg",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What animal is featured on the cover of English electronic music group The Prodigy's album, \"The Fat of the Land\"?",
+      "answers": [
+        "Tiger",
+        "Crab",
+        "Elephant",
+        "Fox"
+      ],
+      "correct": "Crab",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which song is not by TheFatRat?",
+      "answers": [
+        "Ascent",
+        "Infinite Power!",
+        "Windfall",
+        "Monody"
+      ],
+      "correct": "Ascent",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is Pink Floyd's first album?",
+      "answers": [
+        "Meddle",
+        "The Piper at the Gates of Dawn",
+        "Wish You Were Here",
+        "The Dark Side of the Moon"
+      ],
+      "correct": "The Piper at the Gates of Dawn",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The 1952 musical composition 4'33\", composed by prolific American composer John Cage, is mainly comprised of what sound?",
+      "answers": [
+        "Silence",
+        "People talking",
+        "Farts",
+        "Cricket chirps"
+      ],
+      "correct": "Silence",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "African-American performer Sammy Davis Jr. was known for losing which part of his body in a car accident?",
+      "answers": [
+        "Right Ear",
+        "Right Middle Finger",
+        "Nose",
+        "Left Eye"
+      ],
+      "correct": "Left Eye",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which member of \"The Beatles\" narrated episodes of \"Thomas the Tank Engine\"?",
+      "answers": [
+        "Paul McCartney",
+        "George Harrison",
+        "Ringo Starr",
+        "John Lennon"
+      ],
+      "correct": "Ringo Starr",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the main character from the music video of \"Shelter\" by Porter Robinson and A-1 Studios?",
+      "answers": [
+        "Rem",
+        "Rin",
+        "Ram",
+        "Ren"
+      ],
+      "correct": "Rin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Finish these lyrics from the 2016 song \"Panda\" by Desiigner: \"I got broads in _______\".",
+      "answers": [
+        "Marietta",
+        "Savannah",
+        "Atlanta",
+        "Augusta"
+      ],
+      "correct": "Atlanta",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When did The Beatles release the LP \"Please Please Me\"?",
+      "answers": [
+        "1960",
+        "1970",
+        "1969",
+        "1963"
+      ],
+      "correct": "1963",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In an orchestra, what is the lowest member of the brass family?",
+      "answers": [
+        "Bassoon",
+        "Contrabass",
+        "Trombone",
+        "Tuba"
+      ],
+      "correct": "Tuba",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Kanye West's \"Gold Digger\" featured which Oscar-winning actor?",
+      "answers": [
+        "Alec Baldwin",
+        "Jamie Foxx",
+        "Dwayne Johnson",
+        " Bruce Willis"
+      ],
+      "correct": "Jamie Foxx",
+      "difficulty": "easy"
+    }
   ]
 }

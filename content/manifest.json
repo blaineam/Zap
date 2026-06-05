@@ -1,62 +1,62 @@
 {
-  "version": 1,
-  "generatedAt": "2026-06-05T01:20:14Z",
+  "version": 2,
+  "generatedAt": "2026-06-05T01:48:10Z",
   "packs": [
     {
       "categoryID": "general",
-      "version": 1,
+      "version": 2,
       "url": "general.pack.json",
-      "sha256": "75a1e11ad53be0b05873deef4afc054077e524183dca8668b57f54531f04037a",
-      "questionCount": 12
+      "sha256": "686e7787f7abe28e34a62c279f5d65fc8ccefcd7682ce12064a9eb507c6c1de4",
+      "questionCount": 62
     },
     {
       "categoryID": "science",
-      "version": 1,
+      "version": 2,
       "url": "science.pack.json",
-      "sha256": "92ffd987fb9ec7e3f9e2878fdedc48e79198d2361209dbc850769ec7b9c2a0d9",
-      "questionCount": 12
+      "sha256": "5395231b1346ccac421d13d2e3665f3373593cd57bfe4bb2cac5e509fef5c3ce",
+      "questionCount": 62
     },
     {
       "categoryID": "history",
-      "version": 1,
+      "version": 2,
       "url": "history.pack.json",
-      "sha256": "20af757c54759450d857f09c05f2e1ad9bd72f89400e19f3186db9fa7672835f",
-      "questionCount": 12
+      "sha256": "c0d261a87032f05108b54614208282f0f348e157464928660c6019f81b21313b",
+      "questionCount": 62
     },
     {
       "categoryID": "geography",
-      "version": 1,
+      "version": 2,
       "url": "geography.pack.json",
-      "sha256": "34a1717d36ef557a624af804211363d245baa702c6ca7c9dd1dda89e1684fb75",
-      "questionCount": 12
+      "sha256": "a396cdc94b63a5eb23a5fa63b7954548c2ed2630e69e7381a5f2a760ea7bd550",
+      "questionCount": 62
     },
     {
       "categoryID": "entertainment",
-      "version": 1,
+      "version": 2,
       "url": "entertainment.pack.json",
-      "sha256": "466de6525c70c23d20d3d9f5cfc5b44d86ab2344abdb62763ef03d6f377b3e42",
-      "questionCount": 12
+      "sha256": "faeca19f55161b23cc87dec16987c151b0ae2d3e798f2b8d23e7c53b0d5753a7",
+      "questionCount": 62
     },
     {
       "categoryID": "music",
-      "version": 1,
+      "version": 2,
       "url": "music.pack.json",
-      "sha256": "f370766121b8d4fd48db38506c5f540a7843ad61aa406f4681b08039aa78f2b6",
-      "questionCount": 12
+      "sha256": "067b65303e242a62e4df16639d10f12aa3b0c124ef1d6e1dd73374881a21c64c",
+      "questionCount": 62
     },
     {
       "categoryID": "sports",
-      "version": 1,
+      "version": 2,
       "url": "sports.pack.json",
-      "sha256": "5fbb8ad8018c38b32a195dd216c256e80bbb461ad21dc5a84f13dcdb4cf73369",
-      "questionCount": 12
+      "sha256": "c729e0f2d11e40512de372df5ea956d0be3ec7f6e208327bc16049827a332170",
+      "questionCount": 62
     },
     {
       "categoryID": "videogames",
-      "version": 1,
+      "version": 2,
       "url": "videogames.pack.json",
-      "sha256": "4bfdd78f4819fdd544588fdaa17e549bb132da11109e1536598ac6aa4db4f252",
-      "questionCount": 12
+      "sha256": "c8450d92363061fb7442e587db2982fc3fc13c101f6a1075fc5d05666e5686c3",
+      "questionCount": 62
     }
   ],
   "baseURL": "https://wemiller.com/zap-content/"

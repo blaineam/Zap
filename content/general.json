@@ -1,17 +1,687 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
-    { "prompt": "How many rings are on the Olympic flag?", "answers": ["Five", "Four", "Six", "Three"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What color is vermilion a shade of?", "answers": ["Red", "Blue", "Green", "Yellow"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Where in your body is your patella?", "answers": ["Knee", "Elbow", "Shoulder", "Wrist"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What would you do with a yashmak?", "answers": ["Wear it", "Eat it", "Play it", "Drive it"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "How many sides does a heptagon have?", "answers": ["Seven", "Six", "Eight", "Nine"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What is the most abundant gas in Earth's atmosphere?", "answers": ["Nitrogen", "Oxygen", "Carbon dioxide", "Argon"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Which language has the most native speakers worldwide?", "answers": ["Mandarin Chinese", "English", "Spanish", "Hindi"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "What is the standard unit of electrical resistance?", "answers": ["Ohm", "Volt", "Watt", "Ampere"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "How many minutes are in a full day?", "answers": ["1440", "1240", "960", "2400"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "What is the largest internal organ in the human body?", "answers": ["Liver", "Brain", "Lungs", "Stomach"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which metal is liquid at room temperature?", "answers": ["Mercury", "Lead", "Tin", "Zinc"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What is the only letter not in any U.S. state name?", "answers": ["Q", "Z", "X", "J"], "correct": 0, "difficulty": "hard" }
+    {
+      "prompt": "How many rings are on the Olympic flag?",
+      "answers": [
+        "Five",
+        "Four",
+        "Six",
+        "Three"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What color is vermilion a shade of?",
+      "answers": [
+        "Red",
+        "Blue",
+        "Green",
+        "Yellow"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Where in your body is your patella?",
+      "answers": [
+        "Knee",
+        "Elbow",
+        "Shoulder",
+        "Wrist"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What would you do with a yashmak?",
+      "answers": [
+        "Wear it",
+        "Eat it",
+        "Play it",
+        "Drive it"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many sides does a heptagon have?",
+      "answers": [
+        "Seven",
+        "Six",
+        "Eight",
+        "Nine"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the most abundant gas in Earth's atmosphere?",
+      "answers": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which language has the most native speakers worldwide?",
+      "answers": [
+        "Mandarin Chinese",
+        "English",
+        "Spanish",
+        "Hindi"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the standard unit of electrical resistance?",
+      "answers": [
+        "Ohm",
+        "Volt",
+        "Watt",
+        "Ampere"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many minutes are in a full day?",
+      "answers": [
+        "1440",
+        "1240",
+        "960",
+        "2400"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the largest internal organ in the human body?",
+      "answers": [
+        "Liver",
+        "Brain",
+        "Lungs",
+        "Stomach"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which metal is liquid at room temperature?",
+      "answers": [
+        "Mercury",
+        "Lead",
+        "Tin",
+        "Zinc"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the only letter not in any U.S. state name?",
+      "answers": [
+        "Q",
+        "Z",
+        "X",
+        "J"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which country has the most Trappist breweries?",
+      "answers": [
+        "USA",
+        "Netherlands",
+        "Belgium",
+        "France"
+      ],
+      "correct": "Belgium",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is not the host of a program on NPR?",
+      "answers": [
+        "Peter Sagal",
+        "Ira Glass",
+        "Terry Gross",
+        "Ben Shapiro"
+      ],
+      "correct": "Ben Shapiro",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Sciophobia is the fear of what?",
+      "answers": [
+        "Eating",
+        "Transportation",
+        "Shadows",
+        "Bright lights"
+      ],
+      "correct": "Shadows",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Half-Life, what is the name of the alien that attaches to heads?",
+      "answers": [
+        "Bullsquid",
+        "Headcrab",
+        "Facehugger",
+        "Vortigaunt"
+      ],
+      "correct": "Headcrab",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the unit of currency in Laos?",
+      "answers": [
+        "Dollar",
+        "Konra",
+        "Kip",
+        "Ruble"
+      ],
+      "correct": "Kip",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the first book of the Old Testament?",
+      "answers": [
+        "Leviticus",
+        "Exodus",
+        "Numbers",
+        "Genesis"
+      ],
+      "correct": "Genesis",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The words \"bungalow\" and \"shampoo\" originate from the languages of which country?",
+      "answers": [
+        "Papua New Guinea",
+        "China",
+        "India",
+        "Ethiopia"
+      ],
+      "correct": "India",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is a Burgee?",
+      "answers": [
+        "A window",
+        "A flag",
+        "A rope",
+        "A type of food"
+      ],
+      "correct": "A flag",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the Italian word for \"tomato\"?",
+      "answers": [
+        "Peperoncino",
+        "Cipolla",
+        "Aglio",
+        "Pomodoro"
+      ],
+      "correct": "Pomodoro",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Electronic music producer Kygo's popularity skyrocketed after a certain remix. Which song did he remix?",
+      "answers": [
+        "Coldplay - Midnight",
+        "Ed Sheeran - I See Fire",
+        "Marvin Gaye - Sexual Healing",
+        "a-ha - Take On Me"
+      ],
+      "correct": "Ed Sheeran - I See Fire",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When one is \"envious\", they are said to be what color?",
+      "answers": [
+        "Yellow",
+        "Green",
+        "Red",
+        "Blue"
+      ],
+      "correct": "Green",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The likeness of which president is featured on the rare $2 bill of USA currency?",
+      "answers": [
+        "Thomas Jefferson",
+        "Martin Van Buren",
+        "Ulysses Grant",
+        "John Quincy Adams"
+      ],
+      "correct": "Thomas Jefferson",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is \"dabbing\"?",
+      "answers": [
+        "A medical procedure",
+        "A sport",
+        "A language",
+        "A dance"
+      ],
+      "correct": "A dance",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the currency of India and Pakistan as well as a few other Asian countries?",
+      "answers": [
+        "Peso",
+        "Riyal",
+        "Dinar",
+        "Rupee"
+      ],
+      "correct": "Rupee",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name given to Indian food cooked over charcoal in a clay oven?",
+      "answers": [
+        "Pani puri",
+        "Tandoori",
+        "Tiki masala",
+        "Biryani"
+      ],
+      "correct": "Tandoori",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The drug cartel run by Pablo Escobar originated in which South American city?",
+      "answers": [
+        "Bogotá",
+        "Medellín",
+        "Cali",
+        "Quito"
+      ],
+      "correct": "Medellín",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Coleslaw originated from which European country?",
+      "answers": [
+        "The Netherlands",
+        "Germany",
+        "Denmark",
+        "United Kingdom"
+      ],
+      "correct": "The Netherlands",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following blood component forms a plug at the site of injuries?",
+      "answers": [
+        "Red blood cells",
+        "Platelets",
+        "White blood cells",
+        "Blood plasma"
+      ],
+      "correct": "Platelets",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who founded the Khan Academy?",
+      "answers": [
+        "Sal Khan",
+        "Ben Khan",
+        "Adel Khan",
+        "Kitt Khan"
+      ],
+      "correct": "Sal Khan",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is Cuba's official, most widely spoken language?",
+      "answers": [
+        "Spanish",
+        "Portuguese",
+        "French",
+        "Italian"
+      ],
+      "correct": "Spanish",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What zodiac sign is represented by a pair of scales?",
+      "answers": [
+        "Libra",
+        "Aries",
+        "Sagittarius",
+        "Capricorn"
+      ],
+      "correct": "Libra",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Quadrangularis Reversum is best described as which of the following?",
+      "answers": [
+        "A chess move",
+        "A geometric theorem",
+        "A percussion instrument",
+        "A building in Oxford University"
+      ],
+      "correct": "A percussion instrument",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What does the Latin phrase \"Veni, vidi, vici\" translate into English?",
+      "answers": [
+        "Past, present, and future",
+        "See no evil, hear no evil, speak no evil",
+        "Life, liberty, and happiness",
+        "I came, I saw, I conquered"
+      ],
+      "correct": "I came, I saw, I conquered",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was Bank of America originally established as?",
+      "answers": [
+        "Bank of Charlotte",
+        "Bank of Pennsylvania",
+        "Bank of Long Island",
+        "Bank of Italy"
+      ],
+      "correct": "Bank of Italy",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many colors are there in a rainbow?",
+      "answers": [
+        "8",
+        "9",
+        "10",
+        "7"
+      ],
+      "correct": "7",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year was Queen Elizabeth II born?",
+      "answers": [
+        "1926",
+        "1930",
+        "1923",
+        "1929"
+      ],
+      "correct": "1926",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who played General Aladeen in The Dictator?",
+      "answers": [
+        "James Franco",
+        "Johnny Depp",
+        "Sacha Baron Cohen",
+        "Leonardo Dicaprio"
+      ],
+      "correct": "Sacha Baron Cohen",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which American president appears on a one dollar bill?",
+      "answers": [
+        "Thomas Jefferson",
+        "Benjamin Franklin",
+        "George Washington",
+        "Abraham Lincoln"
+      ],
+      "correct": "George Washington",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is the IATA code for Manchester Airport?",
+      "answers": [
+        "MAN",
+        "EGCC",
+        "LHR",
+        "EGLL"
+      ],
+      "correct": "MAN",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these American singers and songwriters won a Nobel Prize in Literature?",
+      "answers": [
+        "Buddy Holly",
+        "Bob Dylan",
+        "Johnny Cash",
+        "Alice Cooper"
+      ],
+      "correct": "Bob Dylan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Directly between the Washington Monument and the Reflecting Pool is a memorial to which war?",
+      "answers": [
+        "World War II",
+        "Vietnam War",
+        "American Civil War",
+        "American Revolutionary War"
+      ],
+      "correct": "World War II",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The new One World Trade Center in Manhattan, New York City was designed by which architect? ",
+      "answers": [
+        "Michael Arad",
+        "Bjarke Ingels",
+        "David Childs",
+        "Fumihiko Maki"
+      ],
+      "correct": "David Childs",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Chartreuse is a color between yellow and what?",
+      "answers": [
+        "Black",
+        "Purple",
+        "Green",
+        "Red"
+      ],
+      "correct": "Green",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What do the letters of the fast food chain KFC stand for?",
+      "answers": [
+        "Kentucky Fresh Cheese",
+        "Kentucky Fried Chicken",
+        "Kibbled Freaky Cow",
+        "Kiwi Food Cut"
+      ],
+      "correct": "Kentucky Fried Chicken",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Foie gras is a French delicacy typically made from what part of a duck or goose?",
+      "answers": [
+        "Stomach",
+        "Heart",
+        "Intestines",
+        "Liver"
+      ],
+      "correct": "Liver",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What does the 'S' stand for in the abbreviation SIM, as in SIM card? ",
+      "answers": [
+        "Subscriber",
+        "Secure",
+        "Solid",
+        "Single"
+      ],
+      "correct": "Subscriber",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Computer manufacturer Compaq was acquired for $25 billion dollars in 2002 by which company?",
+      "answers": [
+        "Toshiba",
+        "Hewlett-Packard",
+        "Asus",
+        "Dell"
+      ],
+      "correct": "Hewlett-Packard",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In a 1994 CBS interview, Microsoft co-founder Bill Gates performed what unusual trick on camera?",
+      "answers": [
+        "Jumping backwards over a desk",
+        "Typing on a keyboard during a handstand",
+        "Jumping over an office chair",
+        "Standing on his head"
+      ],
+      "correct": "Jumping over an office chair",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the fictional SCP universe what “Object Class” is given to SCP’s that cannot be contained.",
+      "answers": [
+        "Keter-Thaumiel",
+        "Esoteric/Narrative Classes",
+        "Thaumiel",
+        "Apollyon"
+      ],
+      "correct": "Apollyon",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Out of these four buildings, which one is the tallest, with a height of 1,483 ft (451.9 m)?",
+      "answers": [
+        "Zifeng Tower, China",
+        "Trump Intl. Hotel & Tower, United States",
+        "Petronas Twin Towers, Malaysia",
+        "Al Hamra Tower, Kuwait"
+      ],
+      "correct": "Petronas Twin Towers, Malaysia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following nations was NOT a belligerent in World War I?",
+      "answers": [
+        "Denmark",
+        "Portugal",
+        "Romania",
+        "Greece"
+      ],
+      "correct": "Denmark",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In a standard Gregorian calendar, how many months begin with the letter 'J'?",
+      "answers": [
+        "Two",
+        "Four",
+        "Three",
+        "Five"
+      ],
+      "correct": "Three",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "A criminal who has “cooked the books” has engaged in what kind of illegal behavior?",
+      "answers": [
+        "Extortion",
+        "Accounting Fraud",
+        "Blackmail",
+        "Money Laundering"
+      ],
+      "correct": "Accounting Fraud",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year was the RoboSapien toy robot released?",
+      "answers": [
+        "2006",
+        "2000",
+        "2001",
+        "2004"
+      ],
+      "correct": "2004",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which church's interior in Vatican City was designed in 1503 by renaissance architects including Bramante, Michelangelo and Bernini?",
+      "answers": [
+        "St. Peter's Basilica",
+        "Catania Cathedral",
+        "The Duomo of Florence",
+        "St. Mark’s Basilica"
+      ],
+      "correct": "St. Peter's Basilica",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is a \"dakimakura\"?",
+      "answers": [
+        "A body pillow",
+        "A yoga posture",
+        "A word used to describe two people who truly love each other",
+        "A Chinese meal, essentially composed of fish"
+      ],
+      "correct": "A body pillow",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which month is Black History Month in the US?",
+      "answers": [
+        "November",
+        "August",
+        "February",
+        "May"
+      ],
+      "correct": "February",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "If a person's hair is described as 'Titian', what colour is it?",
+      "answers": [
+        "Brunette",
+        "Blonde",
+        "Black",
+        "Red"
+      ],
+      "correct": "Red",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Quran is the holy book of which Abrahamic religion?",
+      "answers": [
+        "Judaism",
+        "Christianity",
+        "Rastafarianism",
+        "Islam"
+      ],
+      "correct": "Islam",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is considered the \"Father of Modern Philosophy\"?",
+      "answers": [
+        "Antoine Lavoiser",
+        "Albert Einstein",
+        "René Descartes",
+        "Plato"
+      ],
+      "correct": "René Descartes",
+      "difficulty": "easy"
+    }
   ]
 }

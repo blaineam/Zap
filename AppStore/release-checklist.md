@@ -11,8 +11,7 @@
 - [ ] Set up ASC API key (.p8) + `ASC_API_KEY_ID` / `ASC_API_ISSUER_ID` env for CI + screenshots.
 
 ## Content
-- [ ] `node Tools/seed_from_opentdb.mjs` → review drafts → merge into `content/<id>.json`.
-- [ ] `node Tools/build_content.mjs` → packs + manifest + bundled snapshot regenerated.
+- [ ] `node Tools/update_content.mjs` → pulls OpenTDB, merges, compiles packs + manifest + bundled snapshot (one command). Or hand-edit `content/<id>.json` and run `node Tools/build_content.mjs`.
 - [ ] Host `content/manifest.json` + `*.pack.json` at the OTA base (wemiller.com/zap-content/).
 - [ ] Confirm in-app "Check for new questions" fetches + verifies sha256.
 

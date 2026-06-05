@@ -1,17 +1,687 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
-    { "prompt": "What is the chemical symbol for gold?", "answers": ["Au", "Ag", "Gd", "Go"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "How many bones are in the adult human body?", "answers": ["206", "201", "230", "187"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "What planet is known as the Red Planet?", "answers": ["Mars", "Venus", "Jupiter", "Mercury"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What gas do plants primarily absorb for photosynthesis?", "answers": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What is the powerhouse of the cell?", "answers": ["Mitochondria", "Nucleus", "Ribosome", "Golgi body"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What is the speed of light in a vacuum, approximately?", "answers": ["300,000 km/s", "150,000 km/s", "1,080 km/s", "30,000 km/s"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Which element has the atomic number 1?", "answers": ["Hydrogen", "Helium", "Oxygen", "Carbon"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What force keeps planets in orbit around the Sun?", "answers": ["Gravity", "Magnetism", "Friction", "Tension"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What is the hardest known natural material?", "answers": ["Diamond", "Quartz", "Titanium", "Granite"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "What blood type is the universal donor?", "answers": ["O negative", "AB positive", "A positive", "B negative"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Which scientist proposed the three laws of motion?", "answers": ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Nikola Tesla"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What part of the atom carries a negative charge?", "answers": ["Electron", "Proton", "Neutron", "Nucleus"], "correct": 0, "difficulty": "easy" }
+    {
+      "prompt": "What is the chemical symbol for gold?",
+      "answers": [
+        "Au",
+        "Ag",
+        "Gd",
+        "Go"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many bones are in the adult human body?",
+      "answers": [
+        "206",
+        "201",
+        "230",
+        "187"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What planet is known as the Red Planet?",
+      "answers": [
+        "Mars",
+        "Venus",
+        "Jupiter",
+        "Mercury"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What gas do plants primarily absorb for photosynthesis?",
+      "answers": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the powerhouse of the cell?",
+      "answers": [
+        "Mitochondria",
+        "Nucleus",
+        "Ribosome",
+        "Golgi body"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the speed of light in a vacuum, approximately?",
+      "answers": [
+        "300,000 km/s",
+        "150,000 km/s",
+        "1,080 km/s",
+        "30,000 km/s"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which element has the atomic number 1?",
+      "answers": [
+        "Hydrogen",
+        "Helium",
+        "Oxygen",
+        "Carbon"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What force keeps planets in orbit around the Sun?",
+      "answers": [
+        "Gravity",
+        "Magnetism",
+        "Friction",
+        "Tension"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the hardest known natural material?",
+      "answers": [
+        "Diamond",
+        "Quartz",
+        "Titanium",
+        "Granite"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What blood type is the universal donor?",
+      "answers": [
+        "O negative",
+        "AB positive",
+        "A positive",
+        "B negative"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which scientist proposed the three laws of motion?",
+      "answers": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Nikola Tesla"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What part of the atom carries a negative charge?",
+      "answers": [
+        "Electron",
+        "Proton",
+        "Neutron",
+        "Nucleus"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is NOT a word used to describe an earthquake?",
+      "answers": [
+        "Strike-slip",
+        "Drop-slide",
+        "Foreshock",
+        "Temblor"
+      ],
+      "correct": "Drop-slide",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What part of the body produces insulin?",
+      "answers": [
+        "Kidney",
+        "Pancreas",
+        "Liver",
+        "Stomach"
+      ],
+      "correct": "Pancreas",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many chromosomes are in your body cells?",
+      "answers": [
+        "23",
+        "21",
+        "22",
+        "24"
+      ],
+      "correct": "23",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "On which mission did the Space Shuttle Columbia break up upon re-entry?",
+      "answers": [
+        "STS-61-C",
+        "STS-107",
+        "STS-51-L",
+        "STS-109"
+      ],
+      "correct": "STS-107",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which psychological term refers to the stress of holding contrasting beliefs?",
+      "answers": [
+        "Blind Sight",
+        "Flip-Flop Syndrome",
+        "Split-Brain",
+        "Cognitive Dissonance"
+      ],
+      "correct": "Cognitive Dissonance",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the chemical formula for ammonia?",
+      "answers": [
+        "NO3",
+        "CO2",
+        "CH4",
+        "NH3"
+      ],
+      "correct": "NH3",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In aeronautics, flaps and slats are used to control what on an aircraft?",
+      "answers": [
+        "Drag",
+        "Weight ",
+        "Lift",
+        "Thrust"
+      ],
+      "correct": "Lift",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "About what percentage of the Earth's surface is water? ",
+      "answers": [
+        "50%",
+        "90%",
+        "30%",
+        "70%"
+      ],
+      "correct": "70%",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following plastic is commonly used for window frames, gutters and drain pipes?",
+      "answers": [
+        "Polyvinylchloride (PVC) ",
+        "Polypropylene (PP)",
+        "Polyethylene (PE)",
+        "Polystyrene (PS)"
+      ],
+      "correct": "Polyvinylchloride (PVC) ",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which planet in the Solar System is the closest to the Sun?",
+      "answers": [
+        "Venus",
+        "Earth",
+        "Mercury",
+        "Mars"
+      ],
+      "correct": "Mercury",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which constellation contains the center of the Milky Way?",
+      "answers": [
+        "Ophiuchus",
+        "Sagittarius",
+        "Scorpius",
+        "Capricornus"
+      ],
+      "correct": "Sagittarius",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the standard SI unit for mass?",
+      "answers": [
+        "Tonne",
+        "Kilogram",
+        "Gram",
+        "Pound"
+      ],
+      "correct": "Kilogram",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is a type of stretch/deep tendon reflex?",
+      "answers": [
+        "Ankle jerk reflex",
+        "Scratch reflex",
+        "Pupillary light reflex",
+        "Gag reflex"
+      ],
+      "correct": "Ankle jerk reflex",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "If you planted the seeds of Quercus robur what would grow?",
+      "answers": [
+        "Trees",
+        "Vegtables",
+        "Flowers",
+        "Grains"
+      ],
+      "correct": "Trees",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the standard SI unit for distance?",
+      "answers": [
+        "Metre",
+        "Foot",
+        "Fathom",
+        "Angstrom"
+      ],
+      "correct": "Metre",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the colour of unoxidized blood?",
+      "answers": [
+        "Purple",
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "correct": "Red",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the largest living organism currently known to man?",
+      "answers": [
+        "Blue Whale",
+        "Honey Fungus",
+        "Redwood Tree",
+        "The Coral Reef"
+      ],
+      "correct": "Honey Fungus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who developed the first successful polio vaccine in the 1950s?",
+      "answers": [
+        "Frederick Robbins",
+        "John F. Enders",
+        "Jonas Salk",
+        "Thomas Weller"
+      ],
+      "correct": "Jonas Salk",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What lies at the center of our galaxy?",
+      "answers": [
+        "A supernova",
+        "A quasar",
+        "A black hole",
+        "A wormhole"
+      ],
+      "correct": "A black hole",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is Hypernatremia?",
+      "answers": [
+        "Increase in blood sodium",
+        "Decrease in blood iron",
+        "Increase in blood glucose",
+        "Decrease in blood potassium"
+      ],
+      "correct": "Increase in blood sodium",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Alzheimer's disease primarily affects which part of the human body?",
+      "answers": [
+        "Heart",
+        "Brain",
+        "Skin",
+        "Lungs"
+      ],
+      "correct": "Brain",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the medical term for low blood sugar?",
+      "answers": [
+        "Hypothyroidism",
+        "Hypothermia",
+        "Hypoglycemia",
+        "Hypoxia"
+      ],
+      "correct": "Hypoglycemia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What causes the sound of a heartbeat?",
+      "answers": [
+        "Closure of the heart valves",
+        "Blood exiting the heart",
+        "Contraction of the heart chambers",
+        "Relaxation of the heart chambers"
+      ],
+      "correct": "Closure of the heart valves",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the unit of electrical resistance?",
+      "answers": [
+        "Ohm",
+        "Mho",
+        "Joule",
+        "Tesla"
+      ],
+      "correct": "Ohm",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which gas forms about 78% of the Earth’s atmosphere?",
+      "answers": [
+        "Argon",
+        "Oxygen",
+        "Nitrogen",
+        "Carbon Dioxide"
+      ],
+      "correct": "Nitrogen",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many objects are equivalent to one mole?",
+      "answers": [
+        "6.002 x 10^23",
+        "6.002 x 10^22",
+        "6.022 x 10^22",
+        "6.022 x 10^23"
+      ],
+      "correct": "6.022 x 10^23",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which planet did the \"Viking 1\" spacecraft send surface images of, starting in 1976?",
+      "answers": [
+        "Mars",
+        "Saturn",
+        "Venus",
+        "Jupiter"
+      ],
+      "correct": "Mars",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In human biology, a circadium rhythm relates to a period of roughly how many hours?",
+      "answers": [
+        "16",
+        "8",
+        "32",
+        "24"
+      ],
+      "correct": "24",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What are human nails made of?",
+      "answers": [
+        "Calcium",
+        "Bone",
+        "Keratin",
+        "Chitin"
+      ],
+      "correct": "Keratin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which is the most abundant element in the universe?",
+      "answers": [
+        "Hydrogen",
+        "Helium",
+        "Lithium",
+        "Oxygen"
+      ],
+      "correct": "Hydrogen",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Rhinoplasty is a surgical procedure on what part of the human body?",
+      "answers": [
+        "Ears",
+        "Nose",
+        "Chin",
+        "Neck"
+      ],
+      "correct": "Nose",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What are the smallest blood vessels in the human body?",
+      "answers": [
+        "Arterioles",
+        "Lymphatics",
+        "Capillaries",
+        "Veinules"
+      ],
+      "correct": "Capillaries",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Approximately how long is a year on Uranus?",
+      "answers": [
+        "84 Earth years",
+        "62 Earth years",
+        "47 Earth years",
+        "109 Earth years"
+      ],
+      "correct": "84 Earth years",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many planets are there in the Solar System?",
+      "answers": [
+        "8",
+        "11",
+        "9",
+        "10"
+      ],
+      "correct": "8",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the elemental symbol for mercury?",
+      "answers": [
+        "Me",
+        "Hg",
+        "Mc",
+        "Hy"
+      ],
+      "correct": "Hg",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the name of the first artificial Earth satellite, launched by the Soviet Union in 1957?",
+      "answers": [
+        "Zenit-2",
+        "Sputnik 1",
+        "Soyuz 7K-OK",
+        "Voskhod 3KV"
+      ],
+      "correct": "Sputnik 1",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is radiation measured in?",
+      "answers": [
+        "Watt",
+        "Kelvin",
+        "Decibel",
+        "Gray "
+      ],
+      "correct": "Gray ",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following elements is typically used in the doping of the semiconductor silicon?",
+      "answers": [
+        "Oxygen",
+        "Carbon",
+        "Boron",
+        "Iron"
+      ],
+      "correct": "Boron",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What mineral has the lowest number on the Mohs scale?",
+      "answers": [
+        "Quartz",
+        "Talc",
+        "Gypsum",
+        "Diamond"
+      ],
+      "correct": "Talc",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What does the yellow diamond on the NFPA 704 fire diamond represent?",
+      "answers": [
+        "Radioactivity",
+        "Reactivity",
+        "Flammability",
+        "Health"
+      ],
+      "correct": "Reactivity",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who discovered the Law of Gravity?",
+      "answers": [
+        "Galileo Galilei",
+        "Sir Isaac Newton",
+        "Albert Einstein",
+        "Charles Darwin"
+      ],
+      "correct": "Sir Isaac Newton",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What does LASER stand for?",
+      "answers": [
+        "Light amplifier by standby energy of radio",
+        "Lite analysing by stereo ecorazer",
+        "Light amplification by stimulated emission of radiation",
+        "Life antimatter by standing entry of range"
+      ],
+      "correct": "Light amplification by stimulated emission of radiation",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Sun consists of mostly which two elements?",
+      "answers": [
+        "Carbon & Helium",
+        "Hydrogen & Nitrogen",
+        "Carbon & Nitrogen",
+        "Hydrogen & Helium"
+      ],
+      "correct": "Hydrogen & Helium",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Swiss psychologist is synonymous with the concepts of introvert and extrovert personalities?",
+      "answers": [
+        "Hermann Rorschach",
+        "Carl Jung",
+        "Alice Miller",
+        "Jean Piaget"
+      ],
+      "correct": "Carl Jung",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT a bone found in the human arm?",
+      "answers": [
+        "Tibia",
+        "Ulna",
+        "Humerus",
+        "Radius"
+      ],
+      "correct": "Tibia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the scientific term for 'taste'?",
+      "answers": [
+        "Olfaction",
+        "Somatosensation",
+        "Auditory Perception",
+        "Gustatory Perception"
+      ],
+      "correct": "Gustatory Perception",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the molecular formula of the active component of chili peppers(Capsaicin)?",
+      "answers": [
+        "C21H23NO3",
+        "C18H27NO3",
+        "C13H25NO4",
+        "C6H4Cl2"
+      ],
+      "correct": "C18H27NO3",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Landsat Satellite failed to reach orbit?",
+      "answers": [
+        "Landsat 5",
+        "Landsat 3",
+        "Landsat 4",
+        "Landsat 6"
+      ],
+      "correct": "Landsat 6",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the largest animal currently on Earth?",
+      "answers": [
+        "Colossal Squid",
+        "Orca",
+        "Blue Whale",
+        "Giraffe"
+      ],
+      "correct": "Blue Whale",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The core of the Sun can reach which temperature?",
+      "answers": [
+        "27° Million F (15° Million C)",
+        "Absolute Zero (Both F and C)",
+        "8° Billion F (°4.4 Billion C)",
+        "938,000° F (521093.3° C)"
+      ],
+      "correct": "27° Million F (15° Million C)",
+      "difficulty": "hard"
+    }
   ]
 }

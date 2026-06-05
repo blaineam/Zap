@@ -1,17 +1,687 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
-    { "prompt": "On television, what kind of animal was Flipper?", "answers": ["Dolphin", "Whale", "Shark", "Seal"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which film features a character named Forrest Gump?", "answers": ["Forrest Gump", "Cast Away", "The Green Mile", "Big"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Who directed the movie 'Jaws'?", "answers": ["Steven Spielberg", "George Lucas", "Martin Scorsese", "Ridley Scott"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "What is the highest-grossing film franchise of all time?", "answers": ["Marvel Cinematic Universe", "Star Wars", "Harry Potter", "James Bond"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "In 'The Wizard of Oz', what color is the brick road?", "answers": ["Yellow", "Red", "Green", "Gold"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which TV series is set in the fictional town of Hawkins, Indiana?", "answers": ["Stranger Things", "Riverdale", "Twin Peaks", "Dark"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Who played the character Jack Sparrow?", "answers": ["Johnny Depp", "Orlando Bloom", "Brad Pitt", "Russell Crowe"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What animated studio created 'Toy Story'?", "answers": ["Pixar", "DreamWorks", "Studio Ghibli", "Blue Sky"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which actor starred as the Six Million Dollar Man?", "answers": ["Lee Majors", "David Hasselhoff", "Burt Reynolds", "Tom Selleck"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "What is the name of the coffee shop in the sitcom 'Friends'?", "answers": ["Central Perk", "The Grind", "Cafe Nervosa", "Luke's Diner"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Which movie won the first Academy Award for Best Picture?", "answers": ["Wings", "Gone with the Wind", "Ben-Hur", "Casablanca"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "What superhero is also known as the Caped Crusader?", "answers": ["Batman", "Superman", "Spider-Man", "Iron Man"], "correct": 0, "difficulty": "easy" }
+    {
+      "prompt": "On television, what kind of animal was Flipper?",
+      "answers": [
+        "Dolphin",
+        "Whale",
+        "Shark",
+        "Seal"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which film features a character named Forrest Gump?",
+      "answers": [
+        "Forrest Gump",
+        "Cast Away",
+        "The Green Mile",
+        "Big"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who directed the movie 'Jaws'?",
+      "answers": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Martin Scorsese",
+        "Ridley Scott"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the highest-grossing film franchise of all time?",
+      "answers": [
+        "Marvel Cinematic Universe",
+        "Star Wars",
+        "Harry Potter",
+        "James Bond"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In 'The Wizard of Oz', what color is the brick road?",
+      "answers": [
+        "Yellow",
+        "Red",
+        "Green",
+        "Gold"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which TV series is set in the fictional town of Hawkins, Indiana?",
+      "answers": [
+        "Stranger Things",
+        "Riverdale",
+        "Twin Peaks",
+        "Dark"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who played the character Jack Sparrow?",
+      "answers": [
+        "Johnny Depp",
+        "Orlando Bloom",
+        "Brad Pitt",
+        "Russell Crowe"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What animated studio created 'Toy Story'?",
+      "answers": [
+        "Pixar",
+        "DreamWorks",
+        "Studio Ghibli",
+        "Blue Sky"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which actor starred as the Six Million Dollar Man?",
+      "answers": [
+        "Lee Majors",
+        "David Hasselhoff",
+        "Burt Reynolds",
+        "Tom Selleck"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the coffee shop in the sitcom 'Friends'?",
+      "answers": [
+        "Central Perk",
+        "The Grind",
+        "Cafe Nervosa",
+        "Luke's Diner"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which movie won the first Academy Award for Best Picture?",
+      "answers": [
+        "Wings",
+        "Gone with the Wind",
+        "Ben-Hur",
+        "Casablanca"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What superhero is also known as the Caped Crusader?",
+      "answers": [
+        "Batman",
+        "Superman",
+        "Spider-Man",
+        "Iron Man"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which one of these action movies are shot entirely in one take?",
+      "answers": [
+        "Ip Man 2",
+        "Léon: The Professional",
+        "The Bourne Legacy",
+        "Victoria"
+      ],
+      "correct": "Victoria",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Jurassic World\", what is the name of the dinosaur that is a genetic hybrid?",
+      "answers": [
+        "Mosasaurus",
+        "Tyrannosaurus Rex ",
+        "Pteranodon",
+        "Indominus Rex"
+      ],
+      "correct": "Indominus Rex",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was Humphrey Bogart's middle name?",
+      "answers": [
+        "Steven",
+        "DeWinter",
+        "Bryce",
+        "DeForest"
+      ],
+      "correct": "DeForest",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Back to the Future Part II, Marty and Dr. Emmett Brown go to which future date?",
+      "answers": [
+        "July 20, 2015",
+        "January 25, 2015",
+        "October 21, 2015",
+        "August 28, 2015"
+      ],
+      "correct": "October 21, 2015",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "This movie contains the quote, \"I feel the need ... the need for speed!\"",
+      "answers": [
+        "Top Gun",
+        "The Color of Money",
+        "Days of Thunder",
+        "Cocktail"
+      ],
+      "correct": "Top Gun",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the 2012 film, \"The Lorax\", who is the antagonist?",
+      "answers": [
+        "Ted Wiggins",
+        "Aloysius O'Hare",
+        "Grammy Norma",
+        "The Once-Ler"
+      ],
+      "correct": "Aloysius O'Hare",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the \"Jurassic Park\" universe, what is the name of the island that contains InGen's Site B?",
+      "answers": [
+        "Isla Pena",
+        "Isla Muerta",
+        "Isla Sorna",
+        "Isla Nublar"
+      ],
+      "correct": "Isla Sorna",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "According to the Star Wars lore, what is Han Solo's home planet?",
+      "answers": [
+        "Tatooine",
+        "Corellia",
+        "Naboo",
+        "Coruscant"
+      ],
+      "correct": "Corellia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In The Lord of the Rings: The Fellowship of the Ring, which one of the following characters from the book was left out of the film?",
+      "answers": [
+        "Strider",
+        "Tom Bombadil",
+        "Celeborn",
+        "Barliman Butterbur"
+      ],
+      "correct": "Tom Bombadil",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the Artificial Intelligence system in the 1983 film, \"WarGames\"?",
+      "answers": [
+        "War Operation Plan Response",
+        "Master Control Program",
+        "Self Evolving Thought Helix",
+        "West Campus Analog Computer"
+      ],
+      "correct": "War Operation Plan Response",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the 2002 film \"Kung Pow! Enter the Fist\", Master Pain changes his name to what?",
+      "answers": [
+        "Betty",
+        "Kitty",
+        "Sally",
+        "Amy"
+      ],
+      "correct": "Betty",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Before \"Jurassic Park III\" was finalized and the Spinosaurus was chosen, which dinosaur was going to be the star?",
+      "answers": [
+        "Suchomimus",
+        "Velociraptor",
+        "Tyrannosaurus Rex",
+        "Baryonyx"
+      ],
+      "correct": "Baryonyx",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How much money did the 2019 Marvel movie \"Avengers: Endgame\" gross for it's record-breaking worldwide opening weekend?",
+      "answers": [
+        "456 million USD",
+        "392 million USD",
+        "1.2 billion USD",
+        "640 million USD"
+      ],
+      "correct": "1.2 billion USD",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "This movie contains the quote, \"Nobody puts Baby in a corner.\"",
+      "answers": [
+        "Three Men and a Baby",
+        "Pretty in Pink",
+        "Dirty Dancing",
+        "Ferris Bueller's Day Off"
+      ],
+      "correct": "Dirty Dancing",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who plays Alice in the Resident Evil movies?",
+      "answers": [
+        "Milla Jovovich",
+        "Milla Johnson",
+        "Madison Derpe",
+        "Kim Demp"
+      ],
+      "correct": "Milla Jovovich",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the supercomputer located in the control room in \"Jurassic Park\" (1993)?",
+      "answers": [
+        "IBM Blue Gene/Q",
+        "Thinking Machines CM-5",
+        "Cray X-MP",
+        "Cray XK7"
+      ],
+      "correct": "Thinking Machines CM-5",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who plays protagonist Ethan Hunt in the \"Mission: Impossible\" film-series?",
+      "answers": [
+        "Tom Cruise",
+        "Pierce Brosnan",
+        "Johnny Depp",
+        "Sean Connery"
+      ],
+      "correct": "Tom Cruise",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who directed the 2017 movie \"The Shape of Water\"?",
+      "answers": [
+        "Steven Spielberg",
+        "Guillermo del Toro",
+        "James Cameron",
+        "Martin Scorsese"
+      ],
+      "correct": "Guillermo del Toro",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these movies did Jeff Bridges not star in?",
+      "answers": [
+        "The Giver",
+        "The Hateful Eight",
+        "True Grit",
+        "Tron: Legacy"
+      ],
+      "correct": "The Hateful Eight",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year did the James Cameron film \"Titanic\" come out in theaters?",
+      "answers": [
+        "1996",
+        "1999",
+        "1997",
+        "1998"
+      ],
+      "correct": "1997",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What did Alfred Hitchcock use as blood in the film \"Psycho\"? ",
+      "answers": [
+        "Ketchup",
+        "Maple syrup",
+        "Red food coloring",
+        "Chocolate syrup"
+      ],
+      "correct": "Chocolate syrup",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Queen song `A Kind Of Magic` is featured in which 1986 film?",
+      "answers": [
+        "Labyrinth",
+        "Highlander",
+        "Flash Gordon",
+        "Howard the Duck"
+      ],
+      "correct": "Highlander",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the name of the actor who played Leatherface in the 1974 horror film, The Texas Chainsaw Massacre?",
+      "answers": [
+        "Gunnar Hansen",
+        "John Dugan",
+        "Edwin Neal",
+        "Joe Bill Hogan"
+      ],
+      "correct": "Gunnar Hansen",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who Voices the Devil on Devil's Flight in Final Destination 3?",
+      "answers": [
+        "Tony Todd",
+        "Kevin Fischer",
+        "Ian McKinley",
+        "Wendy Christensen"
+      ],
+      "correct": "Tony Todd",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was the wifi password given to Stephen Strange in Doctor Strange?",
+      "answers": [
+        "Ancient",
+        "Peace",
+        "Chakra",
+        "Shambala"
+      ],
+      "correct": "Shambala",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who played Thanos in Avengers: Infinity War and Avengers: End Game?",
+      "answers": [
+        "Sean Gunn",
+        "Adam Sandler",
+        "Tom Hiddleston",
+        "Josh Brolin"
+      ],
+      "correct": "Josh Brolin",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which stand-up comedian voiced the talking parrot \"Iago\" in Disney's 1992 adaptation of Aladdin?",
+      "answers": [
+        "Robin Williams",
+        "Jonathan Freeman",
+        "Pauly Shore",
+        "Gilbert Gottfried"
+      ],
+      "correct": "Gilbert Gottfried",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which James Bond film had the theme song written and performed by English singer-songwriter Adele?",
+      "answers": [
+        "Spectre",
+        "Skyfall",
+        "Casino Royale",
+        "Quantum Solace"
+      ],
+      "correct": "Skyfall",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who plays Jack Burton in the movie \"Big Trouble in Little China?\"",
+      "answers": [
+        "Harrison Ford",
+        "Kurt Russell",
+        "Patrick Swayze",
+        "John Cusack"
+      ],
+      "correct": "Kurt Russell",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What superhero has been played in film by actors Michael Keaton, Val Kilmer, George Clooney and Christian Bale?",
+      "answers": [
+        "Batman",
+        "Spiderman",
+        "Superman",
+        "Iron Man"
+      ],
+      "correct": "Batman",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who directed the 2015 movie \"The Revenant\"?",
+      "answers": [
+        "Christopher Nolan",
+        "David Fincher",
+        "Wes Anderson",
+        "Alejandro G. Iñárritu"
+      ],
+      "correct": "Alejandro G. Iñárritu",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which 1973 film does Yul Brynner play a robotic cowboy who malfunctions and goes on a killing spree?",
+      "answers": [
+        "Android",
+        "The Terminators",
+        "Runaway",
+        "Westworld"
+      ],
+      "correct": "Westworld",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Finding Nemo, what was the name of Nemo's mom?",
+      "answers": [
+        "Pearl",
+        "Coral",
+        "Shelly",
+        "Sandy"
+      ],
+      "correct": "Coral",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following movies was not based on a novel by Stephen King? ",
+      "answers": [
+        "Carrie",
+        "The Green Mile",
+        "The Thing",
+        "Misery"
+      ],
+      "correct": "The Thing",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who played Deputy Marshal Samuel Gerard in the 1993 film \"The Fugitive\"?",
+      "answers": [
+        "Martin Landau",
+        "Harvey Keitel",
+        "Harrison Ford",
+        "Tommy Lee Jones"
+      ],
+      "correct": "Tommy Lee Jones",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the first feature-length computer-animated movie?",
+      "answers": [
+        "101 Dalmatians",
+        "Toy Story",
+        "Tron",
+        "Lion king"
+      ],
+      "correct": "Toy Story",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which actor played the main character in the 1990 film \"Edward Scissorhands\"?",
+      "answers": [
+        " Clint Eastwood",
+        "Leonardo DiCaprio",
+        "Johnny Depp",
+        "Ben Stiller"
+      ],
+      "correct": "Johnny Depp",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Daniel Radcliffe became a global star in the film industry due to his performance in which film franchise?",
+      "answers": [
+        "Spy Kids",
+        "Pirates of the Caribbean ",
+        "Harry Potter",
+        "Ted"
+      ],
+      "correct": "Harry Potter",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which animated film did Steven Lisberger direct in 1980 before going on to direct Tron?",
+      "answers": [
+        "The Great Mouse Detecive",
+        "The Fox and the Hound",
+        "The Black Cauldron",
+        "Animalympics"
+      ],
+      "correct": "Animalympics",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the 1992 film \"Army of Darkness\", what name does Ash give to his double-barreled shotgun?",
+      "answers": [
+        "2-Pump Chump",
+        "Bloomstick",
+        "Blastbranch",
+        "Boomstick"
+      ],
+      "correct": "Boomstick",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the main antagonist of Christopher Nolan's 2012 film \"The Dark Knight Rises\"?",
+      "answers": [
+        "CIA",
+        "Bane",
+        "The Riddler",
+        "The Joker"
+      ],
+      "correct": "Bane",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is NOT a quote from the 1942 film Casablanca? ",
+      "answers": [
+        "\"Here's lookin' at you, kid.\"",
+        "“Of all the gin joints, in all the towns, in all the world, she walks into mine…”",
+        "\"Round up the usual suspects.\"",
+        "\"Frankly, my dear, I don't give a damn.\""
+      ],
+      "correct": "\"Frankly, my dear, I don't give a damn.\"",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Lord of the Rings: The Two Towers, where are the party of orcs taking the hobbits?",
+      "answers": [
+        "Moria",
+        "Isengard",
+        "Mordor",
+        "Rivendell"
+      ],
+      "correct": "Isengard",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Peter Jackson's film series \"The Lord of the Rings\" was shot entirely in which country?",
+      "answers": [
+        "Iceland",
+        "New Zealand",
+        "Scotland",
+        "Canada"
+      ],
+      "correct": "New Zealand",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What city did the monster attack in the film, \"Cloverfield\"?",
+      "answers": [
+        "Chicago, Illinois",
+        "Las Vegas, Nevada",
+        "Orlando, Florida",
+        "New York, New York"
+      ],
+      "correct": "New York, New York",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the villian in the 2015 Russian-American Sci-Fi Movie \"Hardcore Henry\"?",
+      "answers": [
+        "Estelle",
+        "Akan",
+        "Jimmy",
+        "Henry"
+      ],
+      "correct": "Akan",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "This movie contains the quote, \"What we've got here is a failure to communicate.\"",
+      "answers": [
+        "The Graduate",
+        "Cool Hand Luke",
+        "Bonnie and Clyde",
+        "In the Heat of the Night"
+      ],
+      "correct": "Cool Hand Luke",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which director directed the movie \"Pan's Labyrinth\"?",
+      "answers": [
+        "Alfonso Cuarón",
+        "Alejandro González Iñárritu",
+        "Guillermo Del Toro",
+        " Alejandro Jodorowsky"
+      ],
+      "correct": "Guillermo Del Toro",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which movie contains the quote, \"Say hello to my little friend!\"?",
+      "answers": [
+        "Heat",
+        "Scarface",
+        "Goodfellas",
+        "Reservoir Dogs"
+      ],
+      "correct": "Scarface",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which singer is portrayed by Bruce Campbell in the 2002 film 'Bubba Ho-Tep'?",
+      "answers": [
+        "Johnny Cash",
+        "Hank Williams, Sr.",
+        "Buddy Holly",
+        "Elvis Presley"
+      ],
+      "correct": "Elvis Presley",
+      "difficulty": "hard"
+    }
   ]
 }

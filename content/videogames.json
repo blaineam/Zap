@@ -1,17 +1,687 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
-    { "prompt": "What is the name of the plumber in Nintendo's most famous franchise?", "answers": ["Mario", "Luigi", "Wario", "Toad"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "In which game series would you collect Pokémon?", "answers": ["Pokémon", "Digimon", "Yo-kai Watch", "Monster Rancher"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What block-building sandbox game was created by Markus Persson?", "answers": ["Minecraft", "Terraria", "Roblox", "Lego Worlds"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What is the best-selling video game console of all time?", "answers": ["PlayStation 2", "Nintendo Switch", "Game Boy", "Xbox 360"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "Which company developed the game 'Halo'?", "answers": ["Bungie", "Infinity Ward", "Valve", "Epic Games"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "What is the name of the hero in 'The Legend of Zelda'?", "answers": ["Link", "Zelda", "Ganon", "Navi"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "In 'Pac-Man', what do the ghosts turn into when you eat a power pellet?", "answers": ["Vulnerable blue ghosts", "Cherries", "Walls", "Extra lives"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Which game popularized the battle royale genre in 2017?", "answers": ["PUBG", "Fortnite", "Apex Legends", "Call of Duty"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "What is the highest rank in the original 'Tetris'?", "answers": ["Level reached by clearing lines", "King", "Grandmaster", "Champion"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "What does 'RPG' stand for in gaming?", "answers": ["Role-Playing Game", "Rapid Play Gaming", "Random Player Generator", "Real Player Group"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which blue hedgehog is a SEGA mascot?", "answers": ["Sonic", "Knuckles", "Tails", "Shadow"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "In 'Among Us', what is the antagonist role called?", "answers": ["Impostor", "Traitor", "Saboteur", "Ghost"], "correct": 0, "difficulty": "easy" }
+    {
+      "prompt": "What is the name of the plumber in Nintendo's most famous franchise?",
+      "answers": [
+        "Mario",
+        "Luigi",
+        "Wario",
+        "Toad"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which game series would you collect Pokémon?",
+      "answers": [
+        "Pokémon",
+        "Digimon",
+        "Yo-kai Watch",
+        "Monster Rancher"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What block-building sandbox game was created by Markus Persson?",
+      "answers": [
+        "Minecraft",
+        "Terraria",
+        "Roblox",
+        "Lego Worlds"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the best-selling video game console of all time?",
+      "answers": [
+        "PlayStation 2",
+        "Nintendo Switch",
+        "Game Boy",
+        "Xbox 360"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which company developed the game 'Halo'?",
+      "answers": [
+        "Bungie",
+        "Infinity Ward",
+        "Valve",
+        "Epic Games"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the hero in 'The Legend of Zelda'?",
+      "answers": [
+        "Link",
+        "Zelda",
+        "Ganon",
+        "Navi"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In 'Pac-Man', what do the ghosts turn into when you eat a power pellet?",
+      "answers": [
+        "Vulnerable blue ghosts",
+        "Cherries",
+        "Walls",
+        "Extra lives"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which game popularized the battle royale genre in 2017?",
+      "answers": [
+        "PUBG",
+        "Fortnite",
+        "Apex Legends",
+        "Call of Duty"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the highest rank in the original 'Tetris'?",
+      "answers": [
+        "Level reached by clearing lines",
+        "King",
+        "Grandmaster",
+        "Champion"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What does 'RPG' stand for in gaming?",
+      "answers": [
+        "Role-Playing Game",
+        "Rapid Play Gaming",
+        "Random Player Generator",
+        "Real Player Group"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which blue hedgehog is a SEGA mascot?",
+      "answers": [
+        "Sonic",
+        "Knuckles",
+        "Tails",
+        "Shadow"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In 'Among Us', what is the antagonist role called?",
+      "answers": [
+        "Impostor",
+        "Traitor",
+        "Saboteur",
+        "Ghost"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is NOT a name of a city in the main island of PLAYERUNKNOWN'S BATTLEGROUNDS?",
+      "answers": [
+        "Yasnaya Polyana",
+        "Georgopol",
+        "Belushya Guba",
+        "Pochinki"
+      ],
+      "correct": "Belushya Guba",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the first video game in the Batman \"Arkham\" series?",
+      "answers": [
+        "Arkham Origins",
+        "Arkham Asylum",
+        "Arkham City",
+        "Arkham Knight"
+      ],
+      "correct": "Arkham Asylum",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the main villain in Bendy and the ink machine?",
+      "answers": [
+        "Alice",
+        "Joey Drew",
+        "Bendy",
+        "Boris"
+      ],
+      "correct": "Bendy",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following Zelda games did not feature Ganon as a final boss?",
+      "answers": [
+        "Breath of the Wild",
+        "Ocarina of Time",
+        "Skyward Sword",
+        "Majora's Mask"
+      ],
+      "correct": "Majora's Mask",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is the creator of Touhou project?",
+      "answers": [
+        "Twilight Frontier",
+        "Jun",
+        "Tasofro",
+        "Zun"
+      ],
+      "correct": "Zun",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these is NOT a main playable character in \"Grand Theft Auto V\"?",
+      "answers": [
+        "Michael",
+        "Franklin",
+        "Trevor",
+        "Lamar"
+      ],
+      "correct": "Lamar",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Why were only only 300,000 copies of Uniracers were produced?",
+      "answers": [
+        "There was a disagreement between DMA Designs and Nintendo",
+        "DMA Designs was sued by Pixar, preventing more copies from being produced",
+        "It didn't sell well due to poor review scores",
+        "No public information is available"
+      ],
+      "correct": "DMA Designs was sued by Pixar, preventing more copies from being produced",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is the main villain of the Crash Bandicoot series?",
+      "answers": [
+        "Dr. Evo-Cortex",
+        "Dr. Cortox",
+        "Sir Cartex",
+        "Dr. Neo Cortex"
+      ],
+      "correct": "Dr. Neo Cortex",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Pokemon Red & Blue, what is the name of HM05?",
+      "answers": [
+        "Fly",
+        "Flash",
+        "Strength",
+        "Cut"
+      ],
+      "correct": "Flash",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year were achivements added to Steam?",
+      "answers": [
+        "2006",
+        "2007",
+        "2009",
+        "2008"
+      ],
+      "correct": "2007",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which gaming series includes \"The Diabolical Box\" and \"The Curious Village\"?",
+      "answers": [
+        "Persona",
+        "Sam & Max",
+        "Professor Layton",
+        "Etrian Odyssey"
+      ],
+      "correct": "Professor Layton",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the game \"Dead By Daylight,\" which character starts with the perk \"Bond\".",
+      "answers": [
+        "Jake Park",
+        "Meg Thomas",
+        "Claudette Morell",
+        "Dwight Fairfield"
+      ],
+      "correct": "Dwight Fairfield",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who voices GLaDOS in the Portal games?",
+      "answers": [
+        "Michelle Forbes ",
+        "Mary Kae Irvin ",
+        "Ellen McLain",
+        "Natasha Radski"
+      ],
+      "correct": "Ellen McLain",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"The Binding of Isaac\", which item instantly kills Mom and Mom's Heart?",
+      "answers": [
+        "Book of Shadows",
+        "Brimstone",
+        "The Halo",
+        "The Bible"
+      ],
+      "correct": "The Bible",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Sid Meier's Civilization V, which World Wonder can only be built in cities on or next to a desert?",
+      "answers": [
+        "The Pyramids",
+        "Mausoleum of Maussollos",
+        "Petra",
+        "Alhambra"
+      ],
+      "correct": "Petra",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Prior to his appearance in Super Smash Bros. Ultimate, What was King K. Rool's last appearance in any game?",
+      "answers": [
+        "Donkey Kong: King Of Swing",
+        "Mario Super Sluggers",
+        "Donkey Kong Country 3",
+        "Donkey Kong 64"
+      ],
+      "correct": "Mario Super Sluggers",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the Pokémon series, what is Palkia's hidden ability?",
+      "answers": [
+        "Hydration",
+        "Pressure",
+        "Telepathy",
+        "Water Bubble"
+      ],
+      "correct": "Telepathy",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which company made the Japanese RPG \"Dragon Quest\"?",
+      "answers": [
+        "Capcom",
+        "Konami",
+        "Square Enix",
+        "Blizzard"
+      ],
+      "correct": "Square Enix",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What ingredients are required to make a cake in Minecraft?",
+      "answers": [
+        "Milk, Sugar, and Wheat",
+        "Milk, Sugar, Egg, and Wheat",
+        "Milk, Sugar Cane, Egg, and Wheat",
+        "Milk, Bread, Egg, and Wheat"
+      ],
+      "correct": "Milk, Sugar, Egg, and Wheat",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What does the D stand for in D-pad, found on most video game controllers?",
+      "answers": [
+        "Dial-up",
+        "Dynamic",
+        "Design",
+        "Directional"
+      ],
+      "correct": "Directional",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In \"Overwatch,\" what is the hero McCree's full name?",
+      "answers": [
+        "Gabriel Reyes",
+        "Jamison \"Deadeye\" Fawkes",
+        "Jesse McCree",
+        "Jack \"McCree\" Morrison"
+      ],
+      "correct": "Jesse McCree",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is not a playable race in the MMORPG Guild Wars 2? ",
+      "answers": [
+        "Charr",
+        "Asura ",
+        "Tengu",
+        "Sylvari"
+      ],
+      "correct": "Tengu",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the Fallout series, on which date did The Great War happen?",
+      "answers": [
+        "December 14th, 2069",
+        "November 5th, 2076",
+        "May 15th, 2058",
+        "October 23rd, 2077"
+      ],
+      "correct": "October 23rd, 2077",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In the title of the game \"Luigi's Mansion\", what is the only letter to not appear with a pair of eyes in it?",
+      "answers": [
+        "s",
+        "i",
+        "m",
+        "n"
+      ],
+      "correct": "s",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was the first Super Mario game ever released in North America for the 3DS?",
+      "answers": [
+        "Super Mario 3D Land",
+        "Super Mario Maker",
+        "Mario Kart 7",
+        "New Super Mario Bros. 2"
+      ],
+      "correct": "Super Mario 3D Land",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In what year was the game \"Eliminator\" released?",
+      "answers": [
+        "2001",
+        "2000",
+        "1998",
+        "1999"
+      ],
+      "correct": "1998",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Terraria, which debuff does the ankh charm not provide immunity to?",
+      "answers": [
+        "Bleeding",
+        "Cursed",
+        "Slow",
+        "Venom"
+      ],
+      "correct": "Venom",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which member of the Velvet Room is not a playable character in Persona 4 Arena Ultimax?",
+      "answers": [
+        "Marie",
+        "Margaret",
+        "Elizabeth",
+        "Theodore"
+      ],
+      "correct": "Theodore",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What engine did the original \"Half-Life\" run on?",
+      "answers": [
+        "Unreal",
+        "Quake",
+        "Source",
+        "GoldSrc"
+      ],
+      "correct": "GoldSrc",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which Kingdom Hearts game featured the cast of \"The World Ends With You\"?",
+      "answers": [
+        "Dream Drop Distance",
+        "Birth By Sleep",
+        "Re:Chain of Memories",
+        "365/2 Days"
+      ],
+      "correct": "Dream Drop Distance",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these characters does not appear in \"Nier: Automata\"?",
+      "answers": [
+        "A2",
+        "9S",
+        "A1",
+        "2B"
+      ],
+      "correct": "A1",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the main antagonist of Max Payne 3 (2012)?",
+      "answers": [
+        "Álvaro Neves",
+        "Milo Rego",
+        "Armando Becker",
+        "Victor Branco"
+      ],
+      "correct": "Victor Branco",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Grand Theft Auto: V, what wanted level does the player receive if they enter Zancudo Army Base north of Los Santos?",
+      "answers": [
+        "5",
+        "4",
+        "1",
+        "3"
+      ],
+      "correct": "4",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is Sora's Nobody in Kingdom Hearts?",
+      "answers": [
+        "Roxas",
+        "Mickey",
+        "Riku",
+        "Kairi"
+      ],
+      "correct": "Roxas",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following is not a faction in Tom Clancy's The Division?",
+      "answers": [
+        "Rikers",
+        "Cleaners",
+        "CDC",
+        "Last Man Batallion"
+      ],
+      "correct": "CDC",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In PROTOTYPE 2. who is referred to as \"Tango Primary\"?",
+      "answers": [
+        "Alex Mercer",
+        "James Heller",
+        "Dana Mercer",
+        "Any Goliaths roaming around"
+      ],
+      "correct": "James Heller",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What programming language does the Source Engine use?",
+      "answers": [
+        "Python",
+        "C++ ",
+        "Lua",
+        "Java"
+      ],
+      "correct": "C++ ",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In Need for Speed: Underground, what car does Eddie drive?",
+      "answers": [
+        "Acura Integra Type R",
+        "Subaru Impreza 2.5 RS",
+        "Nissan Skyline GT-R (R34)",
+        "Mazda RX-7 FD3S"
+      ],
+      "correct": "Nissan Skyline GT-R (R34)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In \"Final Fantasy VI\", what is the name of (summoned) Gilgamesh's weakest attack?",
+      "answers": [
+        "Excalibore",
+        "Excalipoor",
+        "Excalisnore",
+        "Excalisore"
+      ],
+      "correct": "Excalipoor",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which car did not appear in the 2002 Lego Game: Drome Racers?",
+      "answers": [
+        "Hornet",
+        "Wasp",
+        "Raptor",
+        "Behemoth"
+      ],
+      "correct": "Wasp",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In \"A Hat in Time\", what must Hat Kid collect to finish a level",
+      "answers": [
+        "A heart fragment",
+        "A time piece",
+        "A relic fragment",
+        "A hat"
+      ],
+      "correct": "A time piece",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these games was NOT developed by Markus Persson?",
+      "answers": [
+        "Minecraft",
+        "Dwarf Fortress",
+        "0x10c",
+        "Wurm Online"
+      ],
+      "correct": "Dwarf Fortress",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the canonical name of the Persona 4 protagonist?",
+      "answers": [
+        "Soji Seta",
+        "Yu Narukami",
+        "Nagito Komaeda",
+        "Minato Arisato"
+      ],
+      "correct": "Yu Narukami",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In what Half-Life expansion can you find Gordon's picture in an \"Employee of the Month\" picture frame?",
+      "answers": [
+        "Half-Life: Decay",
+        "Half-Life: Blue Shift",
+        "They Hunger",
+        "Half-Life: Opposing Force"
+      ],
+      "correct": "Half-Life: Opposing Force",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many playable characters are there in Yakuza 5?",
+      "answers": [
+        "5",
+        "3",
+        "2",
+        "1"
+      ],
+      "correct": "5",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following is a character in the video game Destiny?",
+      "answers": [
+        "Mordecai the Hunter",
+        "Ostrava of Boletaria",
+        "Cayde-6",
+        "Leon S. Kennedy"
+      ],
+      "correct": "Cayde-6",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Ellen McLain, the voice of GLaDOS in the Portal game series, is married to the voice actor for which Team Fortress 2 character?",
+      "answers": [
+        "Scout",
+        "Heavy",
+        "Soldier",
+        "Sniper"
+      ],
+      "correct": "Sniper",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT a player class in Team Fortress 2?",
+      "answers": [
+        "Spy",
+        "Demoman",
+        "Pyro",
+        "Healer"
+      ],
+      "correct": "Healer",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the video game series \"Disgaea\", what word does the character Prinny have to include in all sentences they speak?",
+      "answers": [
+        "\"Master\"",
+        "\"Dood\"",
+        "\"Boom\"",
+        "\"Plip\""
+      ],
+      "correct": "\"Dood\"",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In the \"Halo\" franchise, in what country is New Mombasa?",
+      "answers": [
+        "Slovakia",
+        "India",
+        "Turkey",
+        "Kenya"
+      ],
+      "correct": "Kenya",
+      "difficulty": "medium"
+    }
   ]
 }

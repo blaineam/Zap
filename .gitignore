@@ -22,8 +22,5 @@ Package.resolved
 *.xcarchive
 .build-screenshots-*/
 
-## Content drafts (raw OpenTDB pulls — only curated packs are committed)
-content/_drafts/
-
 ## Node
 node_modules/

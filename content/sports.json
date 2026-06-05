@@ -1,17 +1,687 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
-    { "prompt": "Which was the most successful Grand National racehorse?", "answers": ["Red Rum", "Seabiscuit", "Secretariat", "Aldaniti"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "How many players are on a soccer team on the field?", "answers": ["Eleven", "Ten", "Nine", "Twelve"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "In which sport would you perform a slam dunk?", "answers": ["Basketball", "Volleyball", "Tennis", "Hockey"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "How often are the Summer Olympic Games held?", "answers": ["Every 4 years", "Every 2 years", "Every 3 years", "Every 5 years"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What sport is associated with Wimbledon?", "answers": ["Tennis", "Golf", "Cricket", "Rugby"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "How many points is a touchdown worth in American football?", "answers": ["Six", "Seven", "Three", "Five"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Which country has won the most FIFA World Cups?", "answers": ["Brazil", "Germany", "Italy", "Argentina"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "In golf, what is one stroke under par called?", "answers": ["Birdie", "Eagle", "Bogey", "Par"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "How many rings are used in Olympic boxing scoring? (number of judges)", "answers": ["Five", "Three", "Seven", "Two"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "What is the maximum break in snooker?", "answers": ["147", "155", "100", "180"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "Which sport uses a shuttlecock?", "answers": ["Badminton", "Squash", "Table tennis", "Lacrosse"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "How many bases are there on a baseball diamond?", "answers": ["Four", "Three", "Five", "Two"], "correct": 0, "difficulty": "easy" }
+    {
+      "prompt": "Which was the most successful Grand National racehorse?",
+      "answers": [
+        "Red Rum",
+        "Seabiscuit",
+        "Secretariat",
+        "Aldaniti"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many players are on a soccer team on the field?",
+      "answers": [
+        "Eleven",
+        "Ten",
+        "Nine",
+        "Twelve"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In which sport would you perform a slam dunk?",
+      "answers": [
+        "Basketball",
+        "Volleyball",
+        "Tennis",
+        "Hockey"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How often are the Summer Olympic Games held?",
+      "answers": [
+        "Every 4 years",
+        "Every 2 years",
+        "Every 3 years",
+        "Every 5 years"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What sport is associated with Wimbledon?",
+      "answers": [
+        "Tennis",
+        "Golf",
+        "Cricket",
+        "Rugby"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many points is a touchdown worth in American football?",
+      "answers": [
+        "Six",
+        "Seven",
+        "Three",
+        "Five"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country has won the most FIFA World Cups?",
+      "answers": [
+        "Brazil",
+        "Germany",
+        "Italy",
+        "Argentina"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In golf, what is one stroke under par called?",
+      "answers": [
+        "Birdie",
+        "Eagle",
+        "Bogey",
+        "Par"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many rings are used in Olympic boxing scoring? (number of judges)",
+      "answers": [
+        "Five",
+        "Three",
+        "Seven",
+        "Two"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the maximum break in snooker?",
+      "answers": [
+        "147",
+        "155",
+        "100",
+        "180"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which sport uses a shuttlecock?",
+      "answers": [
+        "Badminton",
+        "Squash",
+        "Table tennis",
+        "Lacrosse"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many bases are there on a baseball diamond?",
+      "answers": [
+        "Four",
+        "Three",
+        "Five",
+        "Two"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which wrestler won the 2019 Men’s Royal Rumble?",
+      "answers": [
+        "AJ Styles",
+        "Braun Strowman",
+        "Andrade",
+        "Seth Rollins"
+      ],
+      "correct": "Seth Rollins",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the exact length of one non-curved part in Lane 1 of an Olympic Track?",
+      "answers": [
+        "100m",
+        "100yd",
+        "84.39m",
+        "109.36yd"
+      ],
+      "correct": "84.39m",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the topscorer for England national football team?",
+      "answers": [
+        "Steven Gerrard",
+        "Michael Owen",
+        "Wayne Rooney",
+        "David Beckham"
+      ],
+      "correct": "Wayne Rooney",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who has played the most tournaments on the Brazilian national soccer team?",
+      "answers": [
+        "Roberto Carlos",
+        "Ronaldo",
+        "Kaká",
+        "Cafu"
+      ],
+      "correct": "Cafu",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which year did Jenson Button won his first ever Formula One World Drivers' Championship?",
+      "answers": [
+        "2010",
+        "2006",
+        "2009",
+        "2007"
+      ],
+      "correct": "2009",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these countries' national teams qualified for the 2018 FIFA World Cup in Russia?",
+      "answers": [
+        "United States of America",
+        "Netherlands",
+        "Tunisia",
+        "Italy"
+      ],
+      "correct": "Tunisia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which sport is NOT traditionally played during the Mongolian Naadam festival?",
+      "answers": [
+        "Wrestling",
+        "American Football",
+        "Horse-Racing",
+        "Archery"
+      ],
+      "correct": "American Football",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What sport features the terms love, deuce, match and volley?",
+      "answers": [
+        "Basketball",
+        "Tennis",
+        "Curling",
+        "Cricket"
+      ],
+      "correct": "Tennis",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many premier league trophies did Sir Alex Ferguson win during his time at Manchester United?",
+      "answers": [
+        "13",
+        "22",
+        "20",
+        "11"
+      ],
+      "correct": "13",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?",
+      "answers": [
+        "Evander Holyfield",
+        "Mike Tyson",
+        "Lennox Lewis",
+        "Roy Jones Jr."
+      ],
+      "correct": "Mike Tyson",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country hosted the 2022 FIFA World Cup?",
+      "answers": [
+        "Switzerland",
+        "USA",
+        "Qatar",
+        "Japan"
+      ],
+      "correct": "Qatar",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?",
+      "answers": [
+        "2-6",
+        "1-7",
+        "1-6",
+        "1-5"
+      ],
+      "correct": "1-7",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Where was the Games of the XXII Olympiad held?",
+      "answers": [
+        "Moscow",
+        "Barcelona",
+        "Los Angeles",
+        "Tokyo"
+      ],
+      "correct": "Moscow",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which soccer team won the Copa América Centenario 2016?",
+      "answers": [
+        "Colombia",
+        "Chile",
+        "Argentina",
+        "Brazil"
+      ],
+      "correct": "Chile",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many games did Arsenal FC go unbeaten during the 2003-2004 season of the English Premier League",
+      "answers": [
+        "49",
+        "51",
+        "38",
+        "22"
+      ],
+      "correct": "38",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which team won 2014 FIFA World Cup in Brazil?",
+      "answers": [
+        "Germany",
+        "Netherlands",
+        "Argentina",
+        "Brazil"
+      ],
+      "correct": "Germany",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Formula 1, the Virtual Safety Car was introduced following the fatal crash of which driver?",
+      "answers": [
+        "Ronald Ratzenberger",
+        "Gilles Villeneuve",
+        "Ayrton Senna",
+        "Jules Bianchi"
+      ],
+      "correct": "Jules Bianchi",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year was hockey legend Wayne Gretzky born?",
+      "answers": [
+        "1965",
+        "1959",
+        "1963",
+        "1961"
+      ],
+      "correct": "1961",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which team was the 2014-2015 NBA Champions?",
+      "answers": [
+        "Golden State Warriors",
+        "Houston Rockets",
+        "Cleveland Cavaliers",
+        "Atlanta Hawks"
+      ],
+      "correct": "Golden State Warriors",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the 1994 San Marino Grand Prix, the race in which Ayrton Senna was killed?",
+      "answers": [
+        "Nicola Larini",
+        "Michael Schumacher",
+        "Gerhard Berger",
+        "Mika Häkkinen"
+      ],
+      "correct": "Michael Schumacher",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which city features all of their professional sports teams' jersey's with the same color scheme?",
+      "answers": [
+        "Tampa Bay",
+        "Pittsburgh",
+        "Seattle",
+        "New York"
+      ],
+      "correct": "Pittsburgh",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which NFL team plays for New England?",
+      "answers": [
+        "49ers",
+        "Patriots",
+        "Dolphins",
+        "Chiefs"
+      ],
+      "correct": "Patriots",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country hosted the 2020 Summer Olympics?",
+      "answers": [
+        "Germany",
+        "Japan",
+        "Australia",
+        "China"
+      ],
+      "correct": "Japan",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What tool lends it's name to a last-stone advantage in an end in Curling?",
+      "answers": [
+        "Drill",
+        "Wrench",
+        "Hammer",
+        "Screwdriver"
+      ],
+      "correct": "Hammer",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which German sportswear company's logo is the 'Formstripe'?",
+      "answers": [
+        "Puma",
+        "Adidas",
+        "Nike",
+        "Reebok"
+      ],
+      "correct": "Puma",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the UEFA Champions League in 2016?",
+      "answers": [
+        "FC Bayern Munich",
+        "Atletico Madrid",
+        "Real Madrid C.F.",
+        "Manchester City F.C."
+      ],
+      "correct": "Real Madrid C.F.",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?",
+      "answers": [
+        "Brazilian Grand Prix",
+        "Japanese Grand Prix",
+        "Monaco Grand Prix",
+        "Italian Grand Prix"
+      ],
+      "correct": "Italian Grand Prix",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In what year did Steaua București win the European Cup, actual UEFA Champions League, against FC Barcelona?",
+      "answers": [
+        "1990",
+        "1986",
+        "1982",
+        "1989"
+      ],
+      "correct": "1986",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country hosted the 2018 FIFA World Cup?",
+      "answers": [
+        "Saudi Arabia",
+        "United States",
+        "Russia",
+        "Germany"
+      ],
+      "correct": "Russia",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which darts player has won the most World Championship titles?",
+      "answers": [
+        "Michael van Gerwen",
+        "Raymond van Barneveld",
+        "Phil Taylor",
+        "Eric Bristow"
+      ],
+      "correct": "Phil Taylor",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the 2017 Formula One World Drivers' Championship?",
+      "answers": [
+        "Lewis Hamilton",
+        "Nico Rosberg",
+        "Max Verstappen",
+        "Sebastian Vettel"
+      ],
+      "correct": "Lewis Hamilton",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who has played the most tournaments in the German national soccer team?",
+      "answers": [
+        "Miroslav Klose",
+        "Oliver Kahn",
+        "Philipp Lahm",
+        "Lothar Matthäus"
+      ],
+      "correct": "Lothar Matthäus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which professional wrestler fell from the rafters to his death during a live Pay-Per-View event in 1999?",
+      "answers": [
+        "Lex Luger",
+        "Owen Hart",
+        "Chris Benoit",
+        "Al Snow"
+      ],
+      "correct": "Owen Hart",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Why was The Green Monster at Fenway Park was originally built?",
+      "answers": [
+        "To display advertisements.",
+        "To provide extra seating.",
+        "To make getting home runs harder.",
+        "To prevent viewing games from outside the park."
+      ],
+      "correct": "To prevent viewing games from outside the park.",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Rio 2016 Summer Olympics held it's closing ceremony on what date?",
+      "answers": [
+        "August 19",
+        "August 23",
+        "August 17",
+        "August 21"
+      ],
+      "correct": "August 21",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "When was the first official international game played?",
+      "answers": [
+        "1865",
+        "1872",
+        "1880",
+        "1863"
+      ],
+      "correct": "1872",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which nation hosted the FIFA World Cup in 2006?",
+      "answers": [
+        "Brazil",
+        "Germany",
+        "United Kingdom",
+        "South Africa"
+      ],
+      "correct": "Germany",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
+      "answers": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correct": "4",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In Canadian football, scoring a rouge is worth how many points?",
+      "answers": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correct": "1",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "At which bridge does the annual Oxford and Cambridge boat race start?",
+      "answers": [
+        "Putney",
+        "Battersea",
+        "Hammersmith",
+        "Vauxhall "
+      ],
+      "correct": "Putney",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "At which race was the 2018 F1 Drivers Championship won?",
+      "answers": [
+        "United States",
+        "Mexico",
+        "Belgium",
+        "Abu Dhabi"
+      ],
+      "correct": "Mexico",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many points did LeBron James score in his first NBA game?",
+      "answers": [
+        "41",
+        "69",
+        "25",
+        "19"
+      ],
+      "correct": "25",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who won the 1998 Daytona 500?",
+      "answers": [
+        "Jeff Gordon",
+        "John Anderson",
+        "Michael Walltrip",
+        "Dale Earnhardt"
+      ],
+      "correct": "Dale Earnhardt",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What team won the 2016 MLS Cup?",
+      "answers": [
+        "Montreal Impact",
+        "Colorado Rapids",
+        "Seattle Sounders",
+        "Toronto FC"
+      ],
+      "correct": "Seattle Sounders",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which player holds the NHL record of 2,857 points?",
+      "answers": [
+        "Gordie Howe",
+        "Mario Lemieux ",
+        "Sidney Crosby",
+        "Wayne Gretzky"
+      ],
+      "correct": "Wayne Gretzky",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In bowling, what is the term used for getting three consecutive strikes?",
+      "answers": [
+        "Flamingo",
+        "Turkey",
+        "Birdie",
+        "Eagle"
+      ],
+      "correct": "Turkey",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is often called \"the Maestro\" in the men's tennis circuit?",
+      "answers": [
+        "Boris Becker",
+        "Pete Sampras",
+        "Roger Federer",
+        "Bill Tilden"
+      ],
+      "correct": "Roger Federer",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is Manchester United's top premier league goal scorer?",
+      "answers": [
+        "David Beckham",
+        "Sir Bobby Charlton",
+        "Ryan Giggs",
+        "Wayne Rooney"
+      ],
+      "correct": "Wayne Rooney",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which female player won the gold medal of table tennis singles in 2016 Olympics Games?",
+      "answers": [
+        "Song KIM (North Korea)",
+        "Ai FUKUHARA (Japan)",
+        "LI Xiaoxia (China)",
+        "DING Ning (China)"
+      ],
+      "correct": "DING Ning (China)",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these NHL teams originally played in Atlanta?",
+      "answers": [
+        "Minnesota Wild",
+        "Calgary Flames",
+        "St. Louis Blues",
+        "Vancouver Canucks"
+      ],
+      "correct": "Calgary Flames",
+      "difficulty": "easy"
+    }
   ]
 }

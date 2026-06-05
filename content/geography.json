@@ -1,17 +1,687 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
-    { "prompt": "What is the capital of Australia?", "answers": ["Canberra", "Sydney", "Melbourne", "Perth"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Which is the longest river in the world?", "answers": ["Nile", "Amazon", "Yangtze", "Mississippi"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Mount Everest sits on the border of Nepal and which country?", "answers": ["China", "India", "Bhutan", "Pakistan"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "What is the largest country by land area?", "answers": ["Russia", "Canada", "China", "United States"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which desert is the largest hot desert on Earth?", "answers": ["Sahara", "Gobi", "Kalahari", "Mojave"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "The Great Barrier Reef lies off the coast of which country?", "answers": ["Australia", "Brazil", "Mexico", "Indonesia"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "What is the smallest country in the world?", "answers": ["Vatican City", "Monaco", "Nauru", "San Marino"], "correct": 0, "difficulty": "medium" },
-    { "prompt": "Which continent is the driest on Earth?", "answers": ["Antarctica", "Africa", "Australia", "Asia"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "Where can you find the London Bridge built in 1831 today?", "answers": ["Arizona, USA", "London, England", "Sydney, Australia", "Paris, France"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "Which country has the most natural lakes?", "answers": ["Canada", "Russia", "Finland", "United States"], "correct": 0, "difficulty": "hard" },
-    { "prompt": "What line divides Earth into Northern and Southern hemispheres?", "answers": ["Equator", "Prime Meridian", "Tropic of Cancer", "Arctic Circle"], "correct": 0, "difficulty": "easy" },
-    { "prompt": "Which ocean is the largest?", "answers": ["Pacific", "Atlantic", "Indian", "Arctic"], "correct": 0, "difficulty": "easy" }
+    {
+      "prompt": "What is the capital of Australia?",
+      "answers": [
+        "Canberra",
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which is the longest river in the world?",
+      "answers": [
+        "Nile",
+        "Amazon",
+        "Yangtze",
+        "Mississippi"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Mount Everest sits on the border of Nepal and which country?",
+      "answers": [
+        "China",
+        "India",
+        "Bhutan",
+        "Pakistan"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the largest country by land area?",
+      "answers": [
+        "Russia",
+        "Canada",
+        "China",
+        "United States"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which desert is the largest hot desert on Earth?",
+      "answers": [
+        "Sahara",
+        "Gobi",
+        "Kalahari",
+        "Mojave"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Great Barrier Reef lies off the coast of which country?",
+      "answers": [
+        "Australia",
+        "Brazil",
+        "Mexico",
+        "Indonesia"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the smallest country in the world?",
+      "answers": [
+        "Vatican City",
+        "Monaco",
+        "Nauru",
+        "San Marino"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which continent is the driest on Earth?",
+      "answers": [
+        "Antarctica",
+        "Africa",
+        "Australia",
+        "Asia"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Where can you find the London Bridge built in 1831 today?",
+      "answers": [
+        "Arizona, USA",
+        "London, England",
+        "Sydney, Australia",
+        "Paris, France"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which country has the most natural lakes?",
+      "answers": [
+        "Canada",
+        "Russia",
+        "Finland",
+        "United States"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What line divides Earth into Northern and Southern hemispheres?",
+      "answers": [
+        "Equator",
+        "Prime Meridian",
+        "Tropic of Cancer",
+        "Arctic Circle"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which ocean is the largest?",
+      "answers": [
+        "Pacific",
+        "Atlantic",
+        "Indian",
+        "Arctic"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Canadian province has Charlottetown as its capital?",
+      "answers": [
+        "Northwest Terrirories",
+        "Saskachewan",
+        "Ontario",
+        "Prince Edward Island"
+      ],
+      "correct": "Prince Edward Island",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the official German name of the Swiss Federal Railways?",
+      "answers": [
+        "Schweizerische Nationalbahnen",
+        "Bundesbahnen der Schweiz",
+        "Schweizerische Bundesbahnen",
+        "Schweizerische Staatsbahnen"
+      ],
+      "correct": "Schweizerische Bundesbahnen",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many sovereign states are members of the United Nations?",
+      "answers": [
+        "178",
+        "201",
+        "153",
+        "195"
+      ],
+      "correct": "195",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "All of the following are classified as Finno-Ugric languages EXCEPT:",
+      "answers": [
+        "Samoyedic",
+        "Hungarian",
+        "Estonian",
+        "Finnish"
+      ],
+      "correct": "Samoyedic",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which one of these archipelagos are NOT a part of the United Kingdom?",
+      "answers": [
+        "Shetland Islands ",
+        "The Channel Islands ",
+        "Orkney Islands",
+        "Isles of Scilly"
+      ],
+      "correct": "The Channel Islands ",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these countries is not written in its native language?",
+      "answers": [
+        "Schweiz",
+        "Slovaško",
+        "Suomi",
+        "Elláda"
+      ],
+      "correct": "Slovaško",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the only remaining Grand Duchy in the world ?",
+      "answers": [
+        "Luxembourg",
+        "Montenegro",
+        "Liechtenstein",
+        "Andorra"
+      ],
+      "correct": "Luxembourg",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Hunua Ranges is located in...",
+      "answers": [
+        "Mexico",
+        "China",
+        "New Zealand",
+        "Nepal"
+      ],
+      "correct": "New Zealand",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is special about Lake Titicaca?",
+      "answers": [
+        "Highest navigable lake",
+        "Longest lake in the world",
+        "Deepest lake in the world",
+        "Remains frozen all year round"
+      ],
+      "correct": "Highest navigable lake",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of New Zealand's indigenous people?",
+      "answers": [
+        "Vikings",
+        "Samoans",
+        "Maori",
+        "Polynesians"
+      ],
+      "correct": "Maori",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What national museum will you find in Cooperstown, New York?",
+      "answers": [
+        "Museum of Modern Art",
+        "National Toy Hall of Fame",
+        "Metropolitan Museum of Art",
+        "National Baseball Hall of Fame"
+      ],
+      "correct": "National Baseball Hall of Fame",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Bir Tawil, an uninhabited track of land claimed by no country, is located along the border of which two countries?",
+      "answers": [
+        "Israel and Jordan",
+        "Egypt and Sudan",
+        "Chad and Libya",
+        "Iraq and Saudi Arabia"
+      ],
+      "correct": "Egypt and Sudan",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What was the original name of Ho Chi Minh City?",
+      "answers": [
+        "Angkor Wat",
+        "Hanoi",
+        "Saigon",
+        "Dar Es Salaam"
+      ],
+      "correct": "Saigon",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of rocky region that spans most of eastern Canada?",
+      "answers": [
+        "Canadian Shield",
+        "Appalachian Mountains",
+        "Himalayas",
+        "Rocky Mountains"
+      ],
+      "correct": "Canadian Shield",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The longest shared border in the world can be found between which two nations?",
+      "answers": [
+        "Russia and China",
+        "Chile and Argentina",
+        "India and Pakistan",
+        "Canada and the United States"
+      ],
+      "correct": "Canada and the United States",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following Inuit languages was the FIRST to use a unique writing system not based on the Latin alphabet?",
+      "answers": [
+        "Greenlandic",
+        "Inuktitut",
+        "Inuinnaqtun",
+        "Inupiat"
+      ],
+      "correct": "Inuktitut",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the area of Vatican City?",
+      "answers": [
+        "12.00km^2",
+        "0.44km^2",
+        "0.86km^2",
+        "0.10km^2"
+      ],
+      "correct": "0.44km^2",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the largest lake in the African continent?",
+      "answers": [
+        "Lake Tanganyika",
+        "Lake Turkana",
+        "Lake Victoria",
+        "Lake Malawi"
+      ],
+      "correct": "Lake Victoria",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of one of the Neo-Aramaic languages spoken by the Jewish population from Northwestern Iraq?",
+      "answers": [
+        "Chaldean Neo-Aramaic",
+        "Lishana Deni",
+        "Lishan Didan",
+        "Hulaulá"
+      ],
+      "correct": "Lishana Deni",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Where is the \"Sonoran Desert\" located?",
+      "answers": [
+        "Africa",
+        "South America",
+        "Asia",
+        "North America"
+      ],
+      "correct": "North America",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Where is the Volga River?",
+      "answers": [
+        "Russia",
+        "India",
+        "Sweden",
+        "Bulgaria"
+      ],
+      "correct": "Russia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What are the four corner states of the US?",
+      "answers": [
+        "Oregon, Idaho, Nevada, Utah",
+        "Kansas, Oklahoma, Arkansas, Louisiana",
+        "Utah, Colorado, Arizona, New Mexico",
+        "South Dakota, Minnesota, Nebraska, Iowa"
+      ],
+      "correct": "Utah, Colorado, Arizona, New Mexico",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Bikini Atoll is in which country?",
+      "answers": [
+        "Marshall Islands",
+        "Christmas Islands",
+        "Fiji",
+        "Bahamas"
+      ],
+      "correct": "Marshall Islands",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following Arab countries does NOT have a flag containing only Pan-Arab colours?",
+      "answers": [
+        "Qatar",
+        "Kuwait",
+        "United Arab Emirates",
+        "Jordan"
+      ],
+      "correct": "Qatar",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the capital city of New Zealand?",
+      "answers": [
+        "Melbourne",
+        "Christchurch",
+        "Wellington",
+        "Auckland"
+      ],
+      "correct": "Wellington",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "On a London Underground map, what colour is the Circle Line?",
+      "answers": [
+        "Green",
+        "Yellow",
+        "Blue",
+        "Red"
+      ],
+      "correct": "Yellow",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the region conjoining Pakistan, India, and China with unknown leadership called?",
+      "answers": [
+        "Gibraltar",
+        "Quin",
+        "Kashmir",
+        "Andorra"
+      ],
+      "correct": "Kashmir",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many provinces are in the Netherlands?",
+      "answers": [
+        "12",
+        "10",
+        "13",
+        "14"
+      ],
+      "correct": "12",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these is NOT an Australian state or territory?",
+      "answers": [
+        "Victoria",
+        "New South Wales",
+        "Queensland",
+        "Alberta"
+      ],
+      "correct": "Alberta",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many independent countries are there within the continent of South America?",
+      "answers": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "correct": "12",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many islands does Kuwait have?",
+      "answers": [
+        "6",
+        "3",
+        "2",
+        "9"
+      ],
+      "correct": "9",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these Mediterranian islands is under the sovereign rule of France?",
+      "answers": [
+        "Malta",
+        "Sardinia",
+        "Corsica",
+        "Majorca"
+      ],
+      "correct": "Corsica",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country has the abbreviation \"CH\"?",
+      "answers": [
+        "Canada",
+        "Switzerland",
+        "No Country",
+        "China"
+      ],
+      "correct": "Switzerland",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the right way to spell the capital of Hungary?",
+      "answers": [
+        "Bhudapest",
+        "Boodapest",
+        "Budapast",
+        "Budapest"
+      ],
+      "correct": "Budapest",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which nation claims ownership of Antarctica?",
+      "answers": [
+        "United Nations",
+        "United States of America",
+        "No one, but there are claims.",
+        "Australia"
+      ],
+      "correct": "No one, but there are claims.",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the Canadian national anthem?",
+      "answers": [
+        "O Red Maple",
+        "March of the Puck Drop",
+        "O Canada",
+        "Leaf-Spangled Banner"
+      ],
+      "correct": "O Canada",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the former country that was succeeded by countries such as Serbia, Croatia and Slovenia?",
+      "answers": [
+        "Abkhazia",
+        "South Ossetia",
+        "Yugoslavia",
+        "Czechoslovakia"
+      ],
+      "correct": "Yugoslavia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the capital city of Bermuda?",
+      "answers": [
+        "San Juan",
+        "Hamilton",
+        "Santo Dominigo",
+        "Havana"
+      ],
+      "correct": "Hamilton",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these African countries displays a gun on their flag?",
+      "answers": [
+        "Nigeria",
+        "Mozambique",
+        "Ethiopia",
+        "Uganda"
+      ],
+      "correct": "Mozambique",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these country's capitals starts with the letter B?",
+      "answers": [
+        "Qatar",
+        "Lebanon",
+        "Kuwait",
+        "Jordan"
+      ],
+      "correct": "Lebanon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the most populous city in the Americas in 2015?",
+      "answers": [
+        "São Paulo",
+        "Mexico City",
+        "New York",
+        "Los Angeles"
+      ],
+      "correct": "São Paulo",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The land of Gotland is located in which European country?",
+      "answers": [
+        "Norway",
+        "Sweden",
+        "Denmark",
+        "Germany"
+      ],
+      "correct": "Sweden",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the official language of Bhutan?",
+      "answers": [
+        "Ladakhi",
+        "Groma",
+        "Karen",
+        "Dzongkha"
+      ],
+      "correct": "Dzongkha",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the name of the capital of Turkey?",
+      "answers": [
+        "Istanbul",
+        "Izmir",
+        "Ankara",
+        "Bursa"
+      ],
+      "correct": "Ankara",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Gambia is a nation found on which continent?",
+      "answers": [
+        "Asia",
+        "South America",
+        "Africa",
+        "Europe"
+      ],
+      "correct": "Africa",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What island in the Canary Islands was the scene of one of the worst air disasters in history with the collision of two jumbo jets?",
+      "answers": [
+        "Gran Canaria",
+        "Tenerife",
+        "Maui",
+        "Fuerteventura"
+      ],
+      "correct": "Tenerife",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the largest city and commercial capital of Sri Lanka?",
+      "answers": [
+        "Colombo",
+        "Negombo",
+        "Moratuwa",
+        "Kandy"
+      ],
+      "correct": "Colombo",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Harvard University is located in which city?",
+      "answers": [
+        "Washington D.C.",
+        "Cambridge",
+        "New York",
+        "Providence"
+      ],
+      "correct": "Cambridge",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the capital of Lithuania?",
+      "answers": [
+        "Helsinki",
+        "Riga",
+        "Tallinn",
+        "Vilnius"
+      ],
+      "correct": "Vilnius",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which islands below have been claimed by both Japan and Russia?",
+      "answers": [
+        "Chagos Islands",
+        "Spratly Islands",
+        "Paracel Islands",
+        "Kuril Islands"
+      ],
+      "correct": "Kuril Islands",
+      "difficulty": "medium"
+    }
   ]
 }
