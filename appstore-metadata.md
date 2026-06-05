@@ -1,8 +1,8 @@
 ## name
-Zap Trivia
+Zap! - Electric Trivia
 
 ## subtitle
-Quiz duels with friends
+Duels with Friends
 
 ## description
 Zap is fast, electric trivia built for head-to-head play.

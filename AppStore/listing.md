@@ -4,8 +4,8 @@ Copy/paste-ready metadata for App Store Connect. Keep within the character
 limits noted. Screenshots are produced by `../_shared/update-screenshots.sh`.
 
 ## Names
-- **App Name** (30 max): `Zap — Electric Trivia`
-- **Subtitle** (30 max): `Quiz duels with friends`
+- **App Name** (30 max): `Zap! - Electric Trivia`
+- **Subtitle** (30 max): `Duels with Friends`
 
 ## Promotional Text (170 max)
 Spark up a trivia duel! Answer fast, chain electric streaks, and challenge
