@@ -125,18 +125,12 @@ struct IMessageLandingView: View {
     }
 
     private func complete(_ match: Match) -> some View {
-        let winner: String = {
-            switch match.outcome {
-            case .player1Won: return "\(match.player1.displayName) wins!"
-            case .player2Won: return "\(match.player2.displayName) wins!"
-            default: return "It's a tie!"
-            }
-        }()
-        return VStack(spacing: 12) {
+        VStack(spacing: 14) {
             header
-            Image(systemName: "crown.fill").font(.largeTitle).foregroundStyle(ZapTheme.voltYellow)
-            Text(winner).font(.title3.weight(.heavy)).foregroundStyle(ZapTheme.ink)
-            Text("\(match.score(for: .one)) – \(match.score(for: .two))").font(.headline).foregroundStyle(ZapTheme.inkDim)
+            // Same animated head-to-head reveal as the app — winner crown +
+            // both scores, with the bolt striking the loser's row. Uses the
+            // landing's effects overlay so the strike lands in the drawer.
+            MatchResultView(match: match, categoryTitle: nil, effects: effects, compact: true)
             Button("Rematch") { onRematch(match) }
                 .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltPurple)).padding(.horizontal, 40)
         }.padding()
