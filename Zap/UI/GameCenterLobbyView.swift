@@ -15,6 +15,7 @@ struct GameCenterLobbyView: View {
     @State private var online: OnlineGameViewModel?
     @State private var realtime: RealtimeGameViewModel?
     @State private var errorText: String?
+    @State private var searching = false
 
     var body: some View {
         Group {
@@ -23,7 +24,7 @@ struct GameCenterLobbyView: View {
                                onExit: { self.online = nil; model.route = .menu })
             } else if let realtime {
                 RealtimeGameView(vm: realtime, category: model.bank.category(selectedCategory ?? ""),
-                                 onExit: { self.realtime = nil; model.route = .menu })
+                                 onExit: { self.realtime = nil })   // back to the lobby to find someone else
             } else {
                 lobby
             }
@@ -57,14 +58,26 @@ struct GameCenterLobbyView: View {
                     .multilineTextAlignment(.center).padding(.horizontal, 30)
 
                 categoryGrid
-                Button(mode == .live ? "Find Live Match" : "Find a Match") {
-                    sound.tap()
-                    if mode == .live { showRealtimeMatchmaker = true } else { showMatchmaker = true }
+                if searching {
+                    VStack(spacing: 10) {
+                        ProgressView().tint(ZapTheme.voltYellow)
+                        Text("Finding an opponent…").font(.subheadline).foregroundStyle(ZapTheme.inkDim)
+                        Button("Cancel") { sound.tap(); cancelQuickMatch() }
+                            .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue)).padding(.horizontal, 60)
+                    }
+                } else if mode == .live {
+                    VStack(spacing: 10) {
+                        Button("Quick Match") { sound.tap(); startQuickMatch() }
+                            .buttonStyle(ZapButtonStyle(tint: ZapTheme.wrong))
+                        Button("Invite a Friend") { sound.tap(); showRealtimeMatchmaker = true }
+                            .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow))
+                    }
+                    .disabled(selectedCategory == nil).opacity(selectedCategory == nil ? 0.5 : 1).padding(.horizontal, 36)
+                } else {
+                    Button("Find a Match") { sound.tap(); showMatchmaker = true }
+                        .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltPurple))
+                        .disabled(selectedCategory == nil).opacity(selectedCategory == nil ? 0.5 : 1).padding(.horizontal, 36)
                 }
-                .buttonStyle(ZapButtonStyle(tint: mode == .live ? ZapTheme.wrong : ZapTheme.voltPurple))
-                .disabled(selectedCategory == nil)
-                .opacity(selectedCategory == nil ? 0.5 : 1)
-                .padding(.horizontal, 36)
             }
             if let errorText {
                 Text(errorText).font(.caption).foregroundStyle(ZapTheme.wrong).padding(.horizontal)
@@ -130,6 +143,22 @@ struct GameCenterLobbyView: View {
                 }
             }.padding(.horizontal, 20)
         }
+    }
+
+    /// Programmatic auto-match — no matchmaker UI, just drops you into a game
+    /// with the next available player.
+    private func startQuickMatch() {
+        guard selectedCategory != nil, model.gameCenter.localPlayer != nil else { return }
+        searching = true; errorText = nil
+        model.gameCenter.quickMatch { gkMatch in
+            searching = false
+            if let gkMatch { handleRealtimeMatch(gkMatch) }
+        }
+    }
+
+    private func cancelQuickMatch() {
+        model.gameCenter.cancelMatchmaking()
+        searching = false
     }
 
     private func handleRealtimeMatch(_ gkMatch: GKMatch) {

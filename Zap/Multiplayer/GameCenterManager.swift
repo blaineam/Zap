@@ -156,6 +156,20 @@ final class GameCenterManager: ObservableObject {
         GKLocalPlayer.local.register(l)
     }
 
+    /// Auto-match into a live game with no matchmaker UI — the fastest way in.
+    @MainActor func quickMatch(completion: @escaping (GKMatch?) -> Void) {
+        let request = GKMatchRequest()
+        request.minPlayers = 2; request.maxPlayers = 2
+        GKMatchmaker.shared().findMatch(for: request) { match, error in
+            Task { @MainActor in
+                if let error { self.lastError = error.localizedDescription }
+                completion(match)
+            }
+        }
+    }
+
+    @MainActor func cancelMatchmaking() { GKMatchmaker.shared().cancel() }
+
     /// A friend's real-time invite was accepted (often by tapping its
     /// notification). Resolve it into a live `GKMatch` and hand it to the UI.
     @MainActor func acceptInvite(_ invite: GKInvite) {

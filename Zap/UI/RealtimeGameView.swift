@@ -224,11 +224,49 @@ struct RealtimeGameView: View {
     private var finished: some View {
         Group {
             if let match = vm.resultMatch {
-                ResultsView(match: match, category: category, onAgain: onExit, onMenu: onExit)
+                VStack(spacing: 18) {
+                    Spacer(minLength: 0)
+                    MatchResultView(match: match, categoryTitle: category?.title, effects: vm.effects)
+                        .id(match.id)   // re-animate each (re)match
+                    rematchControls
+                    Spacer(minLength: 0)
+                }
             } else {
                 ProgressView().tint(ZapTheme.voltYellow)
             }
         }
+    }
+
+    /// After a live match: rematch the SAME opponent instantly (reuses the
+    /// connection) or go find someone else.
+    private var rematchControls: some View {
+        VStack(spacing: 12) {
+            if vm.opponentDidLeave {
+                Text("\(vm.opponentDisplayName) left").font(.footnote.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
+                Button("Find New Opponent") { onExit() }
+                    .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow))
+            } else if vm.localWantsRematch {
+                Label("Waiting for \(vm.opponentDisplayName) to accept…", systemImage: "hourglass")
+                    .font(.footnote.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
+                    .multilineTextAlignment(.center)
+                Button("Cancel") { vm.leaveAfterMatch(); onExit() }
+                    .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue))
+            } else if vm.opponentWantsRematch {
+                Label("\(vm.opponentDisplayName) wants a rematch!", systemImage: "bolt.fill")
+                    .font(.subheadline.weight(.bold)).foregroundStyle(ZapTheme.correct)
+                    .multilineTextAlignment(.center)
+                Button("Accept Rematch") { vm.requestRematch() }
+                    .buttonStyle(ZapButtonStyle(tint: ZapTheme.correct))
+                Button("Find New Opponent") { vm.leaveAfterMatch(); onExit() }
+                    .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue))
+            } else {
+                Button("Rematch \(vm.opponentDisplayName)") { vm.requestRematch() }
+                    .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow))
+                Button("Find New Opponent") { vm.leaveAfterMatch(); onExit() }
+                    .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue))
+            }
+        }
+        .padding(.horizontal, 36)
     }
 
     private var opponentLeft: some View {

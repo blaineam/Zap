@@ -34,6 +34,10 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     /// Slots the opponent has flipped this round (live), for the spectator view.
     @Published private(set) var liveOpponentDraw: [Int] = []
     @Published private(set) var opponentBusted = false
+    /// Rematch handshake (reuses the live connection — no re-matchmaking).
+    @Published private(set) var localWantsRematch = false
+    @Published private(set) var opponentWantsRematch = false
+    @Published private(set) var opponentDidLeave = false   // disconnected (rematch impossible)
 
     let effects = ZapEffectsController()
 
@@ -281,6 +285,40 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         }
     }
 
+    // MARK: - Rematch (reuse the live connection — instant, no matchmaking)
+
+    /// Offer / accept a rematch with the same opponent. When both sides want it,
+    /// the game restarts immediately on the existing GKMatch.
+    func requestRematch() {
+        guard phase == .finished, !localWantsRematch else { return }
+        localWantsRematch = true
+        send(.rematch)
+        if opponentWantsRematch { startRematch() }
+    }
+
+    /// Decline / leave — disconnect and let the UI return to the lobby.
+    func leaveAfterMatch() { leave() }
+
+    private func startRematch() {
+        // Fresh match state on the same connection.
+        localAnswers.removeAll(); remoteAnswers.removeAll()
+        localPoints.removeAll(); remotePoints.removeAll()
+        localDraws.removeAll(); remoteDraws.removeAll()
+        decided.removeAll()
+        resultMatch = nil
+        gameBegun = false
+        localScore = 0; opponentScore = 0; currentRound = 0
+        localWantsRematch = false; opponentWantsRematch = false
+        // Same host + category as before; host re-seeds and broadcasts config.
+        if isHost {
+            seed = UInt64.random(in: .min ... .max)
+            sendConfig()
+            beginGame()
+        } else {
+            phase = .connecting   // wait for the host's new .config
+        }
+    }
+
     @Published private(set) var resultMatch: Match?
 
     private func buildResultMatch() -> Match {
@@ -370,7 +408,11 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
                 if gameBegun { sendConfig() } else { tryStartHost() }
             }
         case .rematch:
-            break
+            // The opponent wants a rematch. If we already asked, restart now;
+            // otherwise surface the offer. Ignore once a new game has begun.
+            guard phase == .finished else { break }
+            opponentWantsRematch = true
+            if localWantsRematch { startRematch() }
         }
     }
 }
@@ -388,7 +430,8 @@ extension RealtimeGameViewModel: GKMatchDelegate {
                 // Now that everyone's connected, run the deferred handshake.
                 self.maybeStart()
             case .disconnected:
-                guard self.phase != .finished else { return }
+                self.opponentDidLeave = true   // a rematch is no longer possible
+                guard self.phase != .finished else { return }   // keep the results screen
                 self.stopTicker()
                 self.phase = .opponentLeft
             default:
