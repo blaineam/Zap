@@ -73,14 +73,24 @@ final class AppModel: ObservableObject {
         }
     }
 
-    /// A believable finished solo match for the results screenshot scene.
+    /// A believable finished head-to-head match for the results scene — two
+    /// named players, card-pot scores, and a clear winner (so the screen shows
+    /// the winner glow + loser zap).
     static func demoResultMatch(bank: QuestionBank) -> Match {
         let cat = bank.categories.first?.id ?? "general"
-        var m = Match(categoryID: cat, totalRounds: 7, player1: .localGuest, player2: .localGuest, rangeSeed: 0xCAFE)
-        let pts = [200, 180, 160, 0, 190, 150, 170] // 6 correct, 1 missed → 1050
-        for (i, p) in pts.enumerated() {
+        var p1 = Player(id: "demo.win", displayName: "Riley", colorHex: "FFD400")
+        var p2 = Player(id: "demo.lose", displayName: "Casey", colorHex: "1FB6FF")
+        Player.stampDistinctColors(p1: &p1, p2: &p2)
+        var m = Match(categoryID: cat, totalRounds: 7, player1: p1, player2: p2, rangeSeed: 0xCAFE)
+        let mine =   [3, 2, 0, 3, 1, 2, 3] // 14
+        let theirs = [1, 0, 2, 3, 0, 2, 1] // 9
+        for (i, p) in mine.enumerated() {
             m.answersByPlayer[.one]?.append(.init(questionID: UUID(), roundIndex: i,
-                chosenIndex: p > 0 ? 0 : 1, correct: p > 0, secondsTaken: 2, pointsAwarded: p))
+                chosenIndex: 0, correct: p > 0, secondsTaken: 2, pointsAwarded: p))
+        }
+        for (i, p) in theirs.enumerated() {
+            m.answersByPlayer[.two]?.append(.init(questionID: UUID(), roundIndex: i,
+                chosenIndex: 0, correct: p > 0, secondsTaken: 2, pointsAwarded: p))
         }
         m.outcome = .player1Won
         return m
