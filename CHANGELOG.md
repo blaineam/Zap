@@ -5,6 +5,21 @@ All notable changes to Zap are documented here.
 ## [1.1.0] — Unreleased
 OS 26 adoption pass.
 
+### Added
+- **Code-coverage gate**: `scripts/coverage-check.sh` runs the hermetic
+  ZapCore suite (`swift test --enable-code-coverage`) and fails CI if
+  Sources line coverage drops below 76% (measured 76.9%; ratchet — raise
+  as coverage grows, never lower). Wired into `.local-ci.conf`
+  (`PREBUILD_CMD`, after xcodegen) and Xcode Cloud
+  (`ci_scripts/ci_pre_xcodebuild.sh`). The SwiftUI app shell and
+  ZapMessages chrome are excluded by construction (all game logic lives
+  in ZapCore); ContentStore's network/cache paths are a known counted gap.
+- **GameSession tests**: 6 hermetic tests for the shared match driver
+  (deterministic question derivation, resume init, scoring hand-off,
+  timeout submissions, full alternating playthrough to completion, and a
+  ContentManifest public-init Codable roundtrip) — GameSession was 0%
+  covered, now 100% (package: 68.3% → 76.9%).
+
 ### Changed
 - **Menu ambiance follows window resizes.** The main-menu spark field was
   spanned for the window size it launched at; it now re-spans on every scene
