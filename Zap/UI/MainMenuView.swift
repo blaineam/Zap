@@ -23,16 +23,11 @@ struct MainMenuView: View {
                 .ignoresSafeArea()
                 .allowsHitTesting(false)
 
-            VStack(spacing: 26) {
-                Spacer(minLength: 24)
-                logo
-                Spacer(minLength: 4)
-                buttons
-                if !model.contentReady {
-                    ProgressView().tint(ZapTheme.voltYellow)
-                }
-                Spacer()
-                footer
+            // Small resizable windows (iPadOS) can be shorter than the menu's
+            // fixed content — fall back to scrolling instead of clipping.
+            ViewThatFits(in: .vertical) {
+                menuStack(spaced: true)
+                ScrollView(showsIndicators: false) { menuStack(spaced: false) }
             }
 
             // Lightning overlay for the tap-the-bolt easter egg (taps pass through).
@@ -64,6 +59,24 @@ struct MainMenuView: View {
                 withAnimation(.easeIn(duration: 0.5)) { flash = false }
             }
         }
+    }
+
+    /// `spaced: true` centers with Spacers (normal full-size layout);
+    /// `spaced: false` is the compact scrolling variant where Spacers would
+    /// collapse anyway — fixed padding keeps it tidy.
+    private func menuStack(spaced: Bool) -> some View {
+        VStack(spacing: 26) {
+            if spaced { Spacer(minLength: 24) }
+            logo
+            if spaced { Spacer(minLength: 4) }
+            buttons
+            if !model.contentReady {
+                ProgressView().tint(ZapTheme.voltYellow)
+            }
+            if spaced { Spacer() }
+            footer
+        }
+        .padding(.vertical, spaced ? 0 : 20)
     }
 
     // MARK: - Logo
