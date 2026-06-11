@@ -6,6 +6,10 @@ All notable changes to Zap are documented here.
 First spark. Complete modern rebuild of the 2014 trivia game.
 
 ### Added (latest)
+- **iPad free resizing + all orientations** (build 24). Dropped
+  `UIRequiresFullScreen` and unlocked all four iPad orientations, so the app
+  resizes freely in Split View / Stage Manager / iPadOS 26 windowing.
+  iPhone remains portrait-only.
 - **Real-time multiplayer** ("Live"): GKMatch duels where both players answer
   the same seeded question against a shared clock, in lockstep, with live scores.
 - **12 Game Center achievements** (`AchievementEngine` + `AchievementsManager`),

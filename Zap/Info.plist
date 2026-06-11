@@ -32,16 +32,19 @@
         <key>UIColorName</key>
         <string>LaunchBackground</string>
     </dict>
-    <key>UIRequiresFullScreen</key>
-    <true/>
     <key>UISupportedInterfaceOrientations</key>
     <array>
         <string>UIInterfaceOrientationPortrait</string>
     </array>
+    <!-- iPad: all four orientations + no UIRequiresFullScreen = freely
+         resizable (Split View / Stage Manager / iPadOS 26 windowing).
+         iPhone remains portrait-only above. -->
     <key>UISupportedInterfaceOrientations~ipad</key>
     <array>
         <string>UIInterfaceOrientationPortrait</string>
         <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
     </array>
     <key>ITSAppUsesNonExemptEncryption</key>
     <false/>

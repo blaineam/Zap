@@ -1,6 +1,7 @@
 # Zap — Electric Trivia ⚡
 
-Fast, electric trivia duels for iPhone & iPad. Answer quickly to bank bigger
+Fast, electric trivia duels for iPhone & iPad — freely resizable on iPadOS
+(Split View, Stage Manager, windowing). Answer quickly to bank bigger
 points, fire lightning on every correct answer, and challenge friends over
 **Game Center** or right inside **iMessage**. Eight categories, updated over the
 air. A modern SwiftUI + SpriteKit rebuild of a game first started in 2014.
