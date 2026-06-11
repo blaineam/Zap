@@ -6,6 +6,8 @@ import UIKit
 /// decorative; runs behind the menu content.
 final class MenuAmbianceScene: SKScene {
 
+    private var sparkEmitters: [SKEmitterNode] = []
+
     override init(size: CGSize) {
         super.init(size: size)
         scaleMode = .resizeFill
@@ -18,9 +20,21 @@ final class MenuAmbianceScene: SKScene {
         backgroundColor = .clear
         isUserInteractionEnabled = false
         removeAllChildren()
+        sparkEmitters.removeAll()
         addSparks(color: SKColor(red: 1.0, green: 0.83, blue: 0.1, alpha: 1), rate: 3.5)   // gold
         addSparks(color: SKColor(red: 0.12, green: 0.71, blue: 1.0, alpha: 1), rate: 3.0)  // blue
         scheduleBolts()
+    }
+
+    /// With `.resizeFill` the scene size tracks the hosting view (Split View /
+    /// Stage Manager / iPadOS windowing). The spark emitters were positioned
+    /// for the original size, so re-span them across the new width.
+    override func didChangeSize(_ oldSize: CGSize) {
+        super.didChangeSize(oldSize)
+        for e in sparkEmitters {
+            e.position = CGPoint(x: size.width / 2, y: -20)
+            e.particlePositionRange = CGVector(dx: size.width * 1.1, dy: 0)
+        }
     }
 
     private func addSparks(color: SKColor, rate: CGFloat) {
@@ -47,6 +61,7 @@ final class MenuAmbianceScene: SKScene {
         e.particleBlendMode = .add
         e.advanceSimulationTime(8) // start with a populated field, not empty
         addChild(e)
+        sparkEmitters.append(e)
     }
 
     private func scheduleBolts() {
