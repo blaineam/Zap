@@ -2,7 +2,29 @@
 
 All notable changes to Zap are documented here.
 
-## [1.0.0] — Unreleased
+## [1.1.0] — Unreleased
+OS 26 adoption pass.
+
+### Changed
+- **Menu ambiance follows window resizes.** The main-menu spark field was
+  spanned for the window size it launched at; it now re-spans on every scene
+  resize (Split View / Stage Manager / iPadOS windowing), matching the rest
+  of the app's free-resize behavior shipped in 1.0.0.
+
+### Notes
+- **PermissionKit not needed: no custom communication surface.** All
+  matchmaking goes through system GameKit UI (`GKMatchmakerViewController`,
+  `GKTurnBasedMatchmakerViewController`, `GKMatchmaker` auto-match) and the
+  iMessage extension only rides existing conversations — Apple's
+  parental-controls flows cover those surfaces; there is no in-app chat or
+  custom invite UI to gate.
+- **Liquid Glass**: the app has never set `UIDesignRequiresCompatibility`,
+  so it adopts the system appearance as-is when built with the 26 SDK.
+- **Age rating**: content audit found no age-sensitive modes (trivia packs
+  are general-knowledge categories; no hunting/violence/gambling content) —
+  no Declared Age Range gate required.
+
+## [1.0.0] — Submitted to App Review 2026-06-10
 First spark. Complete modern rebuild of the 2014 trivia game.
 
 ### Added (latest)
