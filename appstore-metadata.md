@@ -34,7 +34,10 @@ quiz,press your luck,card game,blackjack,trivia game,game center,imessage,multip
 Trivia meets press-your-luck! Win the race, then flip cards to bank points — but don't draw a Zap. Duel friends over Game Center or right inside iMessage.
 
 ## whats_new
-First spark! Trivia-meets-blackjack: win the race, then press your luck on a card grid without drawing a Zap. Solo, Pass N' Play, live + turn-based Game Center, and iMessage duels across 21 categories and 5,000+ questions, with leaderboards, 12 achievements, and over-the-air updates.
+• The lightning now fills your window — resize and rotate freely on iPad
+• Game Center polish and fresh leaderboard artwork
+• Small fixes for smoother duels
+
 
 ## marketing_url
 https://wemiller.com/apps/zap/
