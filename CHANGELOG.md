@@ -2,9 +2,7 @@
 
 All notable changes to Zap are documented here.
 
-## [1.1.0] — Unreleased
-OS 26 adoption pass.
-
+## [1.1.1] — Unreleased
 ### Fixed
 - **Game Center badge artwork**: every asymmetric badge glyph (the Most Wins
   trophy, crown, hare, flame, …) rendered upside down because
@@ -13,6 +11,9 @@ OS 26 adoption pass.
   (4 leaderboards + 12 achievements) upright via a reproducible driver
   (`Tools/generate_gc_images.sh`); re-uploaded to App Store Connect with
   `scripts/upload-gc-art.py`.
+
+## [1.1.0]
+OS 26 adoption pass.
 
 ### Added
 - **Code-coverage gate**: `scripts/coverage-check.sh` runs the hermetic
