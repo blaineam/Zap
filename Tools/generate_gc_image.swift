@@ -81,8 +81,10 @@ func drawSymbol(_ name: String) -> Bool {
 
     ctx.saveGState()
     ctx.setShadow(offset: .zero, blur: d * 0.06, color: accent.copy(alpha: 0.95)!)
-    // Flip into a top-left coordinate space so asymmetric glyphs render upright.
-    ctx.translateBy(x: 0, y: d); ctx.scaleBy(x: 1, y: -1)
+    // The bitmap context is already bottom-left origin, where `ctx.draw` renders
+    // a CGImage UPRIGHT. The previous extra y-flip here inverted every
+    // asymmetric glyph (trophy/crown/hare/flame all came out upside down), so
+    // draw without it. `yTop` is vertically centred, so position is unchanged.
     ctx.draw(cg, in: CGRect(x: x, y: yTop, width: w, height: h))
     ctx.restoreGState()
     return true
