@@ -71,6 +71,50 @@ final class ZapCoreTests: XCTestCase {
         XCTAssertEqual(Set(seenPrompts).count, 7, "Solo run must show 7 distinct questions")
     }
 
+    func testExcludingPrioritizesFreshQuestionsFirst() {
+        // Build a pool of 10 questions. Mark 8 of them as "recently seen".
+        // The 2 fresh ones should appear in the first 2 slots of the result.
+        let cat = TriviaCategory(id: "ex", title: "Ex", symbol: "star", accentHex: "FFF")
+        let qs = (0..<10).map {
+            Question(categoryID: "ex", prompt: "Q\($0)", answers: ["a", "b"], correctIndex: 0)
+        }
+        let bank = QuestionBank(packs: [QuestionPack(category: cat, version: 1, questions: qs)])
+        let drawn = bank.matchQuestions(categoryID: "ex", seed: 42, count: 10)
+        // Mark all but the first two drawn as seen.
+        let seenIDs = Set(drawn.dropFirst(2).map(\.id))
+        let fresh = bank.matchQuestions(categoryID: "ex", seed: 99, count: 7, excluding: seenIDs)
+        // The two unseen questions must appear in the first two slots.
+        let unseenInResult = fresh.prefix(2).map(\.id)
+        let freshIDs = Set(qs.map(\.id)).subtracting(seenIDs)
+        XCTAssertEqual(Set(unseenInResult), freshIDs, "fresh questions must fill the leading slots")
+        XCTAssertEqual(fresh.count, 7)
+    }
+
+    func testExcludingWithEmptySetBehavesNormally() {
+        // Passing an empty set must be identical to calling without the parameter.
+        let cat = TriviaCategory(id: "eq", title: "Eq", symbol: "star", accentHex: "FFF")
+        let qs = (0..<20).map {
+            Question(categoryID: "eq", prompt: "Q\($0)", answers: ["a", "b"], correctIndex: 0)
+        }
+        let bank = QuestionBank(packs: [QuestionPack(category: cat, version: 1, questions: qs)])
+        let withEmpty = bank.matchQuestions(categoryID: "eq", seed: 7, count: 7, excluding: [])
+        let withoutParam = bank.matchQuestions(categoryID: "eq", seed: 7, count: 7)
+        XCTAssertEqual(withEmpty.map(\.id), withoutParam.map(\.id))
+    }
+
+    func testExcludingAllQuestionsStillReturnsResults() {
+        // If every question is in the seen set, fall back to the stale pool so
+        // the match is still playable.
+        let cat = TriviaCategory(id: "all", title: "All", symbol: "star", accentHex: "FFF")
+        let qs = (0..<5).map {
+            Question(categoryID: "all", prompt: "Q\($0)", answers: ["a", "b"], correctIndex: 0)
+        }
+        let bank = QuestionBank(packs: [QuestionPack(category: cat, version: 1, questions: qs)])
+        let allIDs = Set(qs.map(\.id))
+        let result = bank.matchQuestions(categoryID: "all", seed: 1, count: 5, excluding: allIDs)
+        XCTAssertEqual(result.count, 5, "must still return questions even when all are excluded")
+    }
+
     func testMatchQuestionsWrapWhenPackTooSmall() {
         let bank = makeBank()
         let cat = bank.categories.first!.id
