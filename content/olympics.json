@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "How often are the Summer Olympic Games held?",
@@ -14,21 +14,39 @@
       "difficulty": "easy"
     },
     {
-      "prompt": "Where was the Games of the XXII Olympiad held?",
-      "answers": ["Moscow", "Barcelona", "Los Angeles", "Tokyo"],
-      "correct": "Moscow",
-      "difficulty": "hard"
+      "prompt": "In which city were the first modern Olympic Games held in 1896?",
+      "answers": ["Rome", "London", "Athens", "Paris"],
+      "correct": "Athens",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country has won the most Olympic gold medals in history?",
+      "answers": ["Russia", "China", "United States", "Germany"],
+      "correct": "United States",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In the Olympics, what is the order of medals from highest to lowest?",
+      "answers": ["Gold, Silver, Bronze", "Platinum, Gold, Silver", "Gold, Bronze, Silver", "Silver, Gold, Bronze"],
+      "correct": "Gold, Silver, Bronze",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which legendary sprinter is known as 'The Fastest Man Alive' after winning the 100m at consecutive Olympics?",
+      "answers": ["Carl Lewis", "Justin Gatlin", "Usain Bolt", "Michael Johnson"],
+      "correct": "Usain Bolt",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country hosted the 2008 Summer Olympics?",
+      "answers": ["Japan", "South Korea", "China", "Australia"],
+      "correct": "China",
+      "difficulty": "easy"
     },
     {
       "prompt": "Which country hosted the 2020 Summer Olympics?",
       "answers": ["Germany", "Japan", "Australia", "China"],
       "correct": "Japan",
-      "difficulty": "easy"
-    },
-    {
-      "prompt": "The Rio 2016 Summer Olympics held its closing ceremony on what date?",
-      "answers": ["August 19", "August 23", "August 17", "August 21"],
-      "correct": "August 21",
       "difficulty": "easy"
     },
     {
@@ -38,10 +56,10 @@
       "difficulty": "medium"
     },
     {
-      "prompt": "Which of these track-and-field events is NOT included in the Olympic men's decathlon?",
-      "answers": ["Shot put", "Hammer throw", "Pole vault", "Long jump"],
-      "correct": "Hammer throw",
-      "difficulty": "medium"
+      "prompt": "Where was the Games of the XXII Olympiad held?",
+      "answers": ["Moscow", "Barcelona", "Los Angeles", "Tokyo"],
+      "correct": "Moscow",
+      "difficulty": "hard"
     },
     {
       "prompt": "Which of these European cities was the first to host the modern Summer Olympic Games three times?",
@@ -50,35 +68,25 @@
       "difficulty": "hard"
     },
     {
-      "prompt": "What is the exact length of one non-curved part in Lane 1 of an Olympic Track?",
-      "answers": ["100m", "100yd", "84.39m", "109.36yd"],
-      "correct": "84.39m",
+      "prompt": "The Rio 2016 Summer Olympics held its closing ceremony on what date?",
+      "answers": ["August 19", "August 23", "August 17", "August 21"],
+      "correct": "August 21",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many sports were contested at the first modern Olympic Games in 1896?",
+      "answers": ["9", "5", "14", "20"],
+      "correct": "9",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these track-and-field events is NOT included in the Olympic men's decathlon?",
+      "answers": ["Shot put", "Hammer throw", "Pole vault", "Long jump"],
+      "correct": "Hammer throw",
       "difficulty": "medium"
     },
     {
-      "prompt": "Which female player won the gold medal of table tennis singles in the 2016 Olympic Games?",
-      "answers": [
-        "Song KIM (North Korea)",
-        "Ai FUKUHARA (Japan)",
-        "LI Xiaoxia (China)",
-        "DING Ning (China)"
-      ],
-      "correct": "DING Ning (China)",
-      "difficulty": "hard"
-    },
-    {
-      "prompt": "Which male player won the gold medal of table tennis singles in the 2016 Olympic Games?",
-      "answers": [
-        "Zhang Jike (China)",
-        "Jun Mizutani (Japan)",
-        "Ma Long (China)",
-        "Vladimir Samsonov (Belarus)"
-      ],
-      "correct": "Ma Long (China)",
-      "difficulty": "hard"
-    },
-    {
-      "prompt": "Skateboarding was included in the 2020 Summer Olympics in Tokyo.",
+      "prompt": "Skateboarding was included in the 2020 Summer Olympics in Tokyo for the first time.",
       "answers": ["True", "False"],
       "correct": "True",
       "difficulty": "medium"
@@ -96,45 +104,268 @@
       "difficulty": "medium"
     },
     {
-      "prompt": "In which city were the first modern Olympic Games held in 1896?",
-      "answers": ["Rome", "London", "Athens", "Paris"],
+      "prompt": "Which female player won the gold medal of table tennis singles in the 2016 Olympic Games?",
+      "answers": ["Song KIM (North Korea)", "Ai FUKUHARA (Japan)", "LI Xiaoxia (China)", "DING Ning (China)"],
+      "correct": "DING Ning (China)",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which male player won the gold medal of table tennis singles in the 2016 Olympic Games?",
+      "answers": ["Zhang Jike (China)", "Jun Mizutani (Japan)", "Ma Long (China)", "Vladimir Samsonov (Belarus)"],
+      "correct": "Ma Long (China)",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the exact length of one non-curved straightaway (Lane 1) of an Olympic track?",
+      "answers": ["100m", "100yd", "84.39m", "109.36yd"],
+      "correct": "84.39m",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which swimmer holds the record for the most Olympic gold medals ever won by an individual with 23?",
+      "answers": ["Mark Spitz", "Ian Thorpe", "Michael Phelps", "Ryan Lochte"],
+      "correct": "Michael Phelps",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which city hosted the 1996 Summer Olympics, also known as the Centennial Olympics?",
+      "answers": ["Los Angeles", "Atlanta", "Barcelona", "Seoul"],
+      "correct": "Atlanta",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who lit the Olympic cauldron at the 1996 Atlanta Games, surprising the world?",
+      "answers": ["Carl Lewis", "Jesse Owens", "Muhammad Ali", "Michael Jordan"],
+      "correct": "Muhammad Ali",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In what year were women first allowed to compete in the Olympic Games?",
+      "answers": ["1896", "1900", "1912", "1924"],
+      "correct": "1900",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which city hosted the 2012 Summer Olympics?",
+      "answers": ["Paris", "Rome", "London", "Berlin"],
+      "correct": "London",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Olympic motto is 'Citius, Altius, Fortius'. What does this mean in English?",
+      "answers": ["Peace, Unity, Joy", "Swifter, Higher, Stronger", "Honor, Courage, Respect", "Faster, Better, Higher"],
+      "correct": "Swifter, Higher, Stronger",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which gymnast won a record seven gold medals at the 1972 Munich Olympics?",
+      "answers": ["Nadia Comaneci", "Larisa Latynina", "Mark Spitz", "Olga Korbut"],
+      "correct": "Mark Spitz",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Nadia Comaneci famously scored the first perfect 10.0 in Olympic gymnastics at which Games?",
+      "answers": ["1972 Munich", "1976 Montreal", "1980 Moscow", "1984 Los Angeles"],
+      "correct": "1976 Montreal",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "At the 1980 Winter Olympics, the US ice hockey team's upset victory over the Soviet Union became known as what?",
+      "answers": ["The Golden Goal", "The Miracle on Ice", "The Impossible Win", "The Frozen Upset"],
+      "correct": "The Miracle on Ice",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country hosted the 2016 Summer Olympics?",
+      "answers": ["Argentina", "Colombia", "Chile", "Brazil"],
+      "correct": "Brazil",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which city will host the 2028 Summer Olympics?",
+      "answers": ["Paris", "Los Angeles", "Brisbane", "Tokyo"],
+      "correct": "Los Angeles",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Jesse Owens won four gold medals at the 1936 Olympics in which German city?",
+      "answers": ["Munich", "Hamburg", "Frankfurt", "Berlin"],
+      "correct": "Berlin",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Olympic torch relay tradition was introduced at which Games?",
+      "answers": ["1896 Athens", "1936 Berlin", "1952 Helsinki", "1964 Tokyo"],
+      "correct": "1936 Berlin",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which country won the most medals overall at the 2020 Tokyo Olympics?",
+      "answers": ["China", "Russia", "United States", "Great Britain"],
+      "correct": "United States",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What sport was added to the Olympics for the first time at the 2016 Rio Games?",
+      "answers": ["Rugby Sevens", "Surfing", "Karate", "Baseball"],
+      "correct": "Rugby Sevens",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which gymnast is widely considered the greatest of all time, having won the most World Championship medals?",
+      "answers": ["Nadia Comaneci", "Simone Biles", "Larisa Latynina", "Shannon Miller"],
+      "correct": "Simone Biles",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The 1972 Munich Olympics were tragically marked by what event?",
+      "answers": ["A major flood", "A terrorist attack on Israeli athletes", "A doping scandal", "An earthquake"],
+      "correct": "A terrorist attack on Israeli athletes",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country boycotted the 1980 Moscow Summer Olympics, leading to a retaliatory boycott of the 1984 Los Angeles Games?",
+      "answers": ["Great Britain", "France", "United States", "West Germany"],
+      "correct": "United States",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many colors make up the five Olympic rings?",
+      "answers": ["3", "4", "5", "6"],
+      "correct": "5",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which sprinter won the 100m gold at both the 1984 and 1988 Summer Olympics?",
+      "answers": ["Ben Johnson", "Carl Lewis", "Donovan Bailey", "Linford Christie"],
+      "correct": "Carl Lewis",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In which year were the Winter Olympics first held separately from the Summer Olympics?",
+      "answers": ["1924", "1932", "1948", "1952"],
+      "correct": "1924",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which decathlete was named 'World's Greatest Athlete' after winning gold at the 1976 Montreal Olympics?",
+      "answers": ["Daley Thompson", "Bruce Jenner (Caitlyn Jenner)", "Dan O'Brien", "Bill Toomey"],
+      "correct": "Bruce Jenner (Caitlyn Jenner)",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "At the 2008 Beijing Olympics, Usain Bolt set a world record in the 100m. What was his record time?",
+      "answers": ["9.58 seconds", "9.69 seconds", "9.72 seconds", "9.81 seconds"],
+      "correct": "9.69 seconds",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which country has won the most Winter Olympics gold medals in history?",
+      "answers": ["Russia", "Norway", "United States", "Germany"],
+      "correct": "Norway",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The ancient Olympic Games were held in honor of which Greek god?",
+      "answers": ["Poseidon", "Ares", "Zeus", "Apollo"],
+      "correct": "Zeus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What city hosted the 2004 Summer Olympics, returning the Games to the country where they began?",
+      "answers": ["Rome", "Athens", "Istanbul", "Thessaloniki"],
       "correct": "Athens",
       "difficulty": "easy"
     },
     {
-      "prompt": "Which country has won the most Olympic gold medals in history?",
-      "answers": ["Russia", "China", "United States", "Germany"],
+      "prompt": "At the 1968 Mexico City Olympics, Tommie Smith and John Carlos raised their fists on the podium. What was this a protest of?",
+      "answers": ["Olympic corruption", "Vietnam War", "Racial inequality in the United States", "Political oppression in Mexico"],
+      "correct": "Racial inequality in the United States",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many sports events were included in the Tokyo 2020 Olympics?",
+      "answers": ["206", "339", "400", "285"],
+      "correct": "339",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which figure skater became famous for the 'Biellmann spin' at the 1984 Winter Olympics?",
+      "answers": ["Katarina Witt", "Denise Biellmann", "Peggy Fleming", "Dorothy Hamill"],
+      "correct": "Denise Biellmann",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The 2024 Summer Olympics were held in which city?",
+      "answers": ["Rome", "Los Angeles", "Paris", "Brisbane"],
+      "correct": "Paris",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Olympic swimming event covers the longest distance?",
+      "answers": ["800m Freestyle", "1500m Freestyle", "400m Individual Medley", "200m Butterfly"],
+      "correct": "1500m Freestyle",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The biathlon Olympic event combines cross-country skiing with which other sport?",
+      "answers": ["Archery", "Shooting a rifle", "Snowboarding", "Speed skating"],
+      "correct": "Shooting a rifle",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country won the 2024 Paris Olympics overall gold medal count?",
+      "answers": ["China", "Great Britain", "United States", "France"],
+      "correct": "United States",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Gold medals at the modern Olympics are made mostly of which metal?",
+      "answers": ["Pure gold", "Silver with gold plating", "Bronze with gold plating", "Brass with gold coating"],
+      "correct": "Silver with gold plating",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The marathon distance of 26.2 miles commemorates a legendary run from which ancient Greek city?",
+      "answers": ["Athens", "Sparta", "Marathon", "Olympia"],
+      "correct": "Marathon",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Olympic swimmer dominated the 1972 Munich Games, winning seven gold medals?",
+      "answers": ["Shane Gould", "Mark Spitz", "John Naber", "Don Schollander"],
+      "correct": "Mark Spitz",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the maximum number of athletes a country can enter in an individual Olympic event?",
+      "answers": ["2", "3", "4", "5"],
+      "correct": "3",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which country won the men's basketball gold at every Olympics from 1936 to 1972?",
+      "answers": ["Soviet Union", "Yugoslavia", "United States", "Canada"],
+      "correct": "United States",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Speed skating is a sport at the Winter Olympics. How many Olympic speed skating events are held indoors?",
+      "answers": ["All of them", "None — they're all outdoors", "Only short track events", "Only long track events"],
+      "correct": "All of them",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "At the 1992 Barcelona Olympics, which basketball team made up of professional NBA players was known as the 'Dream Team'?",
+      "answers": ["Great Britain", "Yugoslavia", "United States", "Soviet Union"],
       "correct": "United States",
       "difficulty": "easy"
     },
     {
-      "prompt": "How many sports were contested at the first modern Olympic Games in 1896?",
-      "answers": ["9", "5", "14", "20"],
-      "correct": "9",
-      "difficulty": "hard"
-    },
-    {
-      "prompt": "In the Olympics, what is the order of medals from highest to lowest?",
-      "answers": [
-        "Gold, Silver, Bronze",
-        "Platinum, Gold, Silver",
-        "Gold, Bronze, Silver",
-        "Silver, Gold, Bronze"
-      ],
-      "correct": "Gold, Silver, Bronze",
-      "difficulty": "easy"
-    },
-    {
-      "prompt": "Which country hosted the 2008 Summer Olympics?",
-      "answers": ["Japan", "South Korea", "China", "Australia"],
-      "correct": "China",
-      "difficulty": "easy"
-    },
-    {
-      "prompt": "Which legendary sprinter is known as 'The Fastest Man Alive' after winning the 100m at consecutive Olympics?",
-      "answers": ["Carl Lewis", "Justin Gatlin", "Usain Bolt", "Michael Johnson"],
-      "correct": "Usain Bolt",
-      "difficulty": "easy"
+      "prompt": "Which host city saw Michael Phelps win a record eight gold medals in a single Olympic Games?",
+      "answers": ["Sydney 2000", "Athens 2004", "Beijing 2008", "London 2012"],
+      "correct": "Beijing 2008",
+      "difficulty": "medium"
     }
   ]
 }
