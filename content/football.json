@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "questions": [
     {
       "prompt": "How many points is a touchdown worth in American football?",
@@ -8,13 +8,67 @@
       "difficulty": "easy"
     },
     {
-      "prompt": "Which NFL team plays for New England?",
-      "answers": ["49ers", "Patriots", "Dolphins", "Chiefs"],
-      "correct": "Patriots",
+      "prompt": "How many points is a field goal worth in American football?",
+      "answers": ["3", "6", "2", "1"],
+      "correct": "3",
       "difficulty": "easy"
     },
     {
-      "prompt": "Who won NFL Super Bowl LI? (51)",
+      "prompt": "How many points is a safety worth in American football?",
+      "answers": ["2", "3", "1", "6"],
+      "correct": "2",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many yards must an offense gain in four downs to earn a new first down?",
+      "answers": ["10", "15", "5", "20"],
+      "correct": "10",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many players are on the field per team in American football?",
+      "answers": ["11", "10", "12", "9"],
+      "correct": "11",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What does 'NFL' stand for?",
+      "answers": ["National Football League", "National Federation of Leagues", "North Football League", "National Finals League"],
+      "correct": "National Football League",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the trophy awarded to the winner of the Super Bowl?",
+      "answers": ["Vince Lombardi Trophy", "Stanley Cup", "Larry O'Brien Trophy", "Commissioner's Trophy"],
+      "correct": "Vince Lombardi Trophy",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what city is the Pro Football Hall of Fame located?",
+      "answers": ["Canton, Ohio", "Dallas, Texas", "New York, New York", "Green Bay, Wisconsin"],
+      "correct": "Canton, Ohio",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which NFL team has won the most Super Bowls?",
+      "answers": ["Dallas Cowboys", "San Francisco 49ers", "New England Patriots", "Pittsburgh Steelers"],
+      "correct": "New England Patriots",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the oldest team in the NFL?",
+      "answers": ["New York Giants", "Arizona Cardinals", "Chicago Bears", "Green Bay Packers"],
+      "correct": "Arizona Cardinals",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which NFL team plays their home games at Lambeau Field?",
+      "answers": ["Chicago Bears", "Minnesota Vikings", "Green Bay Packers", "Detroit Lions"],
+      "correct": "Green Bay Packers",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who won NFL Super Bowl LI (51), overcoming a 28-3 deficit?",
       "answers": ["Eagles", "Broncos", "Falcons", "Patriots"],
       "correct": "Patriots",
       "difficulty": "medium"
@@ -22,37 +76,25 @@
     {
       "prompt": "Which two teams played in Super Bowl XLII?",
       "answers": [
-        "The Philadelphia Eagles & The New England Patriots",
-        "The New York Giants & The New England Patriots",
-        "The Seattle Seahawks & The Denver Broncos",
-        "The Green Bay Packers & The Pittsburgh Steelers"
+        "Philadelphia Eagles & New England Patriots",
+        "New York Giants & New England Patriots",
+        "Seattle Seahawks & Denver Broncos",
+        "Green Bay Packers & Pittsburgh Steelers"
       ],
-      "correct": "The New York Giants & The New England Patriots",
-      "difficulty": "easy"
+      "correct": "New York Giants & New England Patriots",
+      "difficulty": "medium"
     },
     {
-      "prompt": "What year did the New Orleans Saints win the Super Bowl?",
+      "prompt": "What year did the New Orleans Saints win their first Super Bowl?",
       "answers": ["2008", "2009", "2010", "2011"],
       "correct": "2010",
       "difficulty": "easy"
     },
     {
-      "prompt": "Which year was the third Super Bowl held?",
-      "answers": ["1971", "1969", "1970", "1968"],
-      "correct": "1969",
-      "difficulty": "hard"
-    },
-    {
-      "prompt": "Who did Drew Brees pass in all time NFL passing yards in 2018?",
+      "prompt": "Who did Drew Brees surpass as the all-time NFL passing yards leader in 2018?",
       "answers": ["Joe Montana", "Tom Brady", "Peyton Manning", "Dan Marino"],
       "correct": "Peyton Manning",
       "difficulty": "hard"
-    },
-    {
-      "prompt": "What is the oldest team in the NFL?",
-      "answers": ["New York Giants", "Arizona Cardinals", "Chicago Bears", "Green Bay Packers"],
-      "correct": "Arizona Cardinals",
-      "difficulty": "medium"
     },
     {
       "prompt": "Who won the 2015 College Football Playoff (CFP) National Championship?",
@@ -67,64 +109,274 @@
       "difficulty": "hard"
     },
     {
-      "prompt": "Which city features all of their professional sports teams' jerseys with the same color scheme?",
+      "prompt": "Which city's professional sports teams all share the same color scheme of black and gold?",
       "answers": ["Tampa Bay", "Pittsburgh", "Seattle", "New York"],
       "correct": "Pittsburgh",
       "difficulty": "hard"
     },
     {
-      "prompt": "Which sport is NOT traditionally played during the Mongolian Naadam festival?",
-      "answers": ["Wrestling", "American Football", "Horse-Racing", "Archery"],
-      "correct": "American Football",
+      "prompt": "Which year was the third Super Bowl held?",
+      "answers": ["1971", "1969", "1970", "1968"],
+      "correct": "1969",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Tom Brady played for the New England Patriots for how many seasons before joining the Buccaneers?",
+      "answers": ["18", "19", "20", "21"],
+      "correct": "20",
       "difficulty": "medium"
     },
     {
-      "prompt": "How many players are on the field per team in American football?",
-      "answers": ["11", "10", "12", "9"],
-      "correct": "11",
-      "difficulty": "easy"
+      "prompt": "Which quarterback was nicknamed 'The Golden Boy' and played for the Green Bay Packers?",
+      "answers": ["Johnny Unitas", "Bart Starr", "Brett Favre", "Aaron Rodgers"],
+      "correct": "Bart Starr",
+      "difficulty": "hard"
     },
     {
-      "prompt": "How many points is a field goal worth in American football?",
-      "answers": ["3", "6", "2", "1"],
-      "correct": "3",
-      "difficulty": "easy"
-    },
-    {
-      "prompt": "What is the name of the trophy awarded to the winner of the Super Bowl?",
-      "answers": ["Vince Lombardi Trophy", "Stanley Cup", "Larry O'Brien Trophy", "Commissioner's Trophy"],
-      "correct": "Vince Lombardi Trophy",
-      "difficulty": "easy"
-    },
-    {
-      "prompt": "How many yards must an offense gain in four downs to earn a new first down?",
-      "answers": ["10", "15", "5", "20"],
-      "correct": "10",
-      "difficulty": "easy"
-    },
-    {
-      "prompt": "Which NFL team has won the most Super Bowls?",
-      "answers": ["Dallas Cowboys", "San Francisco 49ers", "New England Patriots", "Pittsburgh Steelers"],
-      "correct": "New England Patriots",
+      "prompt": "What is the maximum time on the play clock after the ball is spotted at the line of scrimmage?",
+      "answers": ["30 seconds", "40 seconds", "35 seconds", "45 seconds"],
+      "correct": "40 seconds",
       "difficulty": "medium"
     },
     {
-      "prompt": "What does 'NFL' stand for?",
-      "answers": ["National Football League", "National Federation of Leagues", "North Football League", "National Finals League"],
-      "correct": "National Football League",
-      "difficulty": "easy"
-    },
-    {
-      "prompt": "In what city is the Pro Football Hall of Fame located?",
-      "answers": ["Canton, Ohio", "Dallas, Texas", "New York, New York", "Green Bay, Wisconsin"],
-      "correct": "Canton, Ohio",
+      "prompt": "Which NFL team was formerly known as the Houston Oilers?",
+      "answers": ["Jacksonville Jaguars", "Tennessee Titans", "Indianapolis Colts", "Carolina Panthers"],
+      "correct": "Tennessee Titans",
       "difficulty": "medium"
     },
     {
-      "prompt": "How many points is a safety worth in American football?",
-      "answers": ["2", "3", "1", "6"],
+      "prompt": "Who holds the NFL record for career touchdown passes?",
+      "answers": ["Peyton Manning", "Brett Favre", "Tom Brady", "Drew Brees"],
+      "correct": "Tom Brady",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which wide receiver holds the NFL record for most career receiving yards?",
+      "answers": ["Randy Moss", "Jerry Rice", "Terrell Owens", "Larry Fitzgerald"],
+      "correct": "Jerry Rice",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The NFL's annual draft is held in which month?",
+      "answers": ["March", "May", "April", "June"],
+      "correct": "April",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How long is a standard NFL game divided into?",
+      "answers": ["Two halves of 30 minutes", "Four quarters of 15 minutes", "Three periods of 20 minutes", "Four quarters of 12 minutes"],
+      "correct": "Four quarters of 15 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which team did the Baltimore Ravens defeat to win Super Bowl XLVII?",
+      "answers": ["New England Patriots", "San Francisco 49ers", "Seattle Seahawks", "Denver Broncos"],
+      "correct": "San Francisco 49ers",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which coach led the San Francisco 49ers to five Super Bowl victories?",
+      "answers": ["Bill Belichick", "Bill Walsh", "Don Shula", "Chuck Noll"],
+      "correct": "Bill Walsh",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What does 'PAT' stand for in football scoring?",
+      "answers": ["Point After Tackle", "Point After Touchdown", "Pass Attempt Total", "Penalty After Touchdown"],
+      "correct": "Point After Touchdown",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which running back holds the NFL's single-season rushing yards record with 2,105 yards?",
+      "answers": ["Barry Sanders", "Eric Dickerson", "Adrian Peterson", "Emmitt Smith"],
+      "correct": "Eric Dickerson",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which team plays home games at AT&T Stadium in Arlington, Texas?",
+      "answers": ["Houston Texans", "Dallas Cowboys", "Kansas City Chiefs", "Las Vegas Raiders"],
+      "correct": "Dallas Cowboys",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many officials are on the field during an NFL game?",
+      "answers": ["5", "6", "7", "8"],
+      "correct": "7",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which player was famously known as 'Broadway Joe'?",
+      "answers": ["Johnny Unitas", "Joe Namath", "Joe Montana", "Joe Flacco"],
+      "correct": "Joe Namath",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the term for when a defensive player catches a pass intended for an offensive player?",
+      "answers": ["Fumble", "Sack", "Interception", "Block"],
+      "correct": "Interception",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which NFL team relocated from Oakland to Las Vegas?",
+      "answers": ["San Diego Chargers", "Oakland Raiders", "St. Louis Rams", "Houston Oilers"],
+      "correct": "Oakland Raiders",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which quarterback won Super Bowl MVP awards with both the New York Giants and the New York Jets?",
+      "answers": ["Phil Simms", "Joe Namath", "Eli Manning", "Mark Sanchez"],
+      "correct": "Joe Namath",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Heisman Trophy is awarded to the most outstanding player in which sport?",
+      "answers": ["Professional Football", "College Basketball", "College Football", "High School Football"],
+      "correct": "College Football",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which NFL team plays home games at SoFi Stadium?",
+      "answers": ["San Francisco 49ers", "Los Angeles Rams", "Las Vegas Raiders", "Arizona Cardinals"],
+      "correct": "Los Angeles Rams",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the distance of the end zone in American football?",
+      "answers": ["5 yards", "10 yards", "15 yards", "20 yards"],
+      "correct": "10 yards",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first overall pick in the 2023 NFL Draft?",
+      "answers": ["C.J. Stroud", "Bryce Young", "Anthony Richardson", "Will Anderson Jr."],
+      "correct": "Bryce Young",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which team won Super Bowl LVII in February 2023?",
+      "answers": ["Philadelphia Eagles", "Kansas City Chiefs", "Cincinnati Bengals", "San Francisco 49ers"],
+      "correct": "Kansas City Chiefs",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What NFL team does Patrick Mahomes play for?",
+      "answers": ["Baltimore Ravens", "Buffalo Bills", "Kansas City Chiefs", "Los Angeles Chargers"],
+      "correct": "Kansas City Chiefs",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which player won the NFL's first ever Most Valuable Player award in 1957?",
+      "answers": ["Jim Brown", "Johnny Unitas", "Bart Starr", "Y.A. Tittle"],
+      "correct": "Johnny Unitas",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The 'Immaculate Reception' is a famous play associated with which team?",
+      "answers": ["Dallas Cowboys", "Oakland Raiders", "Pittsburgh Steelers", "Miami Dolphins"],
+      "correct": "Pittsburgh Steelers",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many points does a successful two-point conversion after a touchdown score?",
+      "answers": ["1", "2", "3", "4"],
       "correct": "2",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which famous NFL coach created the 'West Coast Offense'?",
+      "answers": ["Don Shula", "Bill Belichick", "Bill Walsh", "Tom Landry"],
+      "correct": "Bill Walsh",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What does 'AFC' stand for in the NFL?",
+      "answers": ["American Football Conference", "Atlantic Football Conference", "All Football Conference", "American Field Conference"],
+      "correct": "American Football Conference",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which team won the first Super Bowl ever played in 1967?",
+      "answers": ["Dallas Cowboys", "Kansas City Chiefs", "Green Bay Packers", "New York Jets"],
+      "correct": "Green Bay Packers",
       "difficulty": "medium"
+    },
+    {
+      "prompt": "Running back Emmitt Smith played most of his career for which team?",
+      "answers": ["Chicago Bears", "Dallas Cowboys", "New York Giants", "Washington Commanders"],
+      "correct": "Dallas Cowboys",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which defensive player won the Super Bowl MVP award in Super Bowl XLIV despite being on the losing team? (Trick: no player has won MVP on a losing team — who won MVP that game?)",
+      "answers": ["Drew Brees", "Peyton Manning", "Brett Favre", "Aaron Rodgers"],
+      "correct": "Drew Brees",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the term for a kick off the ground after the ball is placed on a tee at the start of a half or after a score?",
+      "answers": ["Punt", "Field Goal", "Kickoff", "Drop Kick"],
+      "correct": "Kickoff",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Hall of Fame coach led the Miami Dolphins to a perfect 17-0 season in 1972?",
+      "answers": ["Chuck Noll", "Tom Landry", "Don Shula", "Hank Stram"],
+      "correct": "Don Shula",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which former NFL player holds the record for most rushing yards in a single game with 296 yards?",
+      "answers": ["Walter Payton", "Barry Sanders", "Jamal Lewis", "Adrian Peterson"],
+      "correct": "Adrian Peterson",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The 'Steel Curtain' was the nickname for the defense of which NFL team in the 1970s?",
+      "answers": ["Cleveland Browns", "Baltimore Colts", "Pittsburgh Steelers", "Oakland Raiders"],
+      "correct": "Pittsburgh Steelers",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many teams are in the NFL?",
+      "answers": ["28", "30", "32", "34"],
+      "correct": "32",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the penalty yardage for holding in the NFL?",
+      "answers": ["5 yards", "10 yards", "15 yards", "20 yards"],
+      "correct": "10 yards",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The 'Catch' — a famous pass from Joe Montana to Dwight Clark — helped which team win the 1981 NFC Championship?",
+      "answers": ["Los Angeles Rams", "San Francisco 49ers", "Dallas Cowboys", "New York Giants"],
+      "correct": "San Francisco 49ers",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which quarterback was known as 'The Rifle' and played for the Pittsburgh Steelers in the 1950s?",
+      "answers": ["Bobby Layne", "Johnny Unitas", "Sonny Jurgensen", "Bobby Lane"],
+      "correct": "Bobby Layne",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is a 'blitz' in football?",
+      "answers": ["A penalty for illegal motion", "A rushing play by the offense", "A defensive play sending extra players to rush the quarterback", "A type of punting formation"],
+      "correct": "A defensive play sending extra players to rush the quarterback",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which NFL receiver set the single-season record with 122 catches in 2002?",
+      "answers": ["Jerry Rice", "Randy Moss", "Marvin Harrison", "Torry Holt"],
+      "correct": "Marvin Harrison",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Arizona Cardinals played in which city before moving to Arizona in 1988?",
+      "answers": ["Chicago", "St. Louis", "Memphis", "Dallas"],
+      "correct": "St. Louis",
+      "difficulty": "hard"
     }
   ]
 }

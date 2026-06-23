@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "generatedAt": "2026-06-23T21:02:22Z",
+  "version": 1,
+  "generatedAt": "2026-06-23T21:36:50Z",
   "packs": [
     {
       "categoryID": "general",
@@ -60,10 +60,10 @@
     },
     {
       "categoryID": "football",
-      "version": 1,
+      "version": 2,
       "url": "football.pack.json",
-      "sha256": "f9aa6e86fe4abfa09149ba8b4efa364ddadac73559a9abf2ea6ca2e7b89f6fe4",
-      "questionCount": 20
+      "sha256": "c736c4286d1f710bf13a43ab9738512f4eff19b88482029732fe023e61b5d399",
+      "questionCount": 62
     },
     {
       "categoryID": "soccer",
@@ -74,31 +74,31 @@
     },
     {
       "categoryID": "baseball",
-      "version": 1,
+      "version": 2,
       "url": "baseball.pack.json",
-      "sha256": "3a266b9d83ed6850f1758e2c7014b614a5aef61d92d625a2289e2e308882720b",
-      "questionCount": 20
+      "sha256": "bcbe1b6b905e6bca8f5ea3d8343b10344757d408fb09b543abb54e2d0fe7dcbe",
+      "questionCount": 63
     },
     {
       "categoryID": "basketball",
-      "version": 1,
+      "version": 2,
       "url": "basketball.pack.json",
-      "sha256": "b579a1dfcf36bd99dece610592a80cc8709dad3084c76b0c3d1997c1b273b36c",
-      "questionCount": 20
+      "sha256": "1f4a272712446991c0672c506cf5bdb44974498b6bb25d11873a1168abff6280",
+      "questionCount": 60
     },
     {
       "categoryID": "hockey",
-      "version": 1,
+      "version": 2,
       "url": "hockey.pack.json",
-      "sha256": "a8d8f337a74f2686ac93f2b1717c374423e66fe07a5387b53b5ce5244dc893c6",
-      "questionCount": 20
+      "sha256": "7000108125d9103c241449a8f212157e20421302e6ee7371e077fcae90113c3a",
+      "questionCount": 61
     },
     {
       "categoryID": "olympics",
-      "version": 1,
+      "version": 2,
       "url": "olympics.pack.json",
-      "sha256": "70dc4f785f6ac9a6e821b72b70997fce7e0ead7f110948ccb84e71b41c7efa86",
-      "questionCount": 20
+      "sha256": "deaa9afcdfc2a24277302bded62a105fd91193b7125c558cb22db9da39a1a6d1",
+      "questionCount": 61
     },
     {
       "categoryID": "videogames",
