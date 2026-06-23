@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "How many points is a touchdown worth in American football?",
+      "answers": ["Six", "Seven", "Three", "Five"],
+      "correct": "Six",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which NFL team plays for New England?",
+      "answers": ["49ers", "Patriots", "Dolphins", "Chiefs"],
+      "correct": "Patriots",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who won NFL Super Bowl LI? (51)",
+      "answers": ["Eagles", "Broncos", "Falcons", "Patriots"],
+      "correct": "Patriots",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which two teams played in Super Bowl XLII?",
+      "answers": [
+        "The Philadelphia Eagles & The New England Patriots",
+        "The New York Giants & The New England Patriots",
+        "The Seattle Seahawks & The Denver Broncos",
+        "The Green Bay Packers & The Pittsburgh Steelers"
+      ],
+      "correct": "The New York Giants & The New England Patriots",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year did the New Orleans Saints win the Super Bowl?",
+      "answers": ["2008", "2009", "2010", "2011"],
+      "correct": "2010",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which year was the third Super Bowl held?",
+      "answers": ["1971", "1969", "1970", "1968"],
+      "correct": "1969",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who did Drew Brees pass in all time NFL passing yards in 2018?",
+      "answers": ["Joe Montana", "Tom Brady", "Peyton Manning", "Dan Marino"],
+      "correct": "Peyton Manning",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the oldest team in the NFL?",
+      "answers": ["New York Giants", "Arizona Cardinals", "Chicago Bears", "Green Bay Packers"],
+      "correct": "Arizona Cardinals",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the 2015 College Football Playoff (CFP) National Championship?",
+      "answers": ["Alabama Crimson Tide", "Clemson Tigers", "Wisconsin Badgers", "Ohio State Buckeyes"],
+      "correct": "Ohio State Buckeyes",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Canadian football, scoring a rouge is worth how many points?",
+      "answers": ["2", "3", "4", "1"],
+      "correct": "1",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which city features all of their professional sports teams' jerseys with the same color scheme?",
+      "answers": ["Tampa Bay", "Pittsburgh", "Seattle", "New York"],
+      "correct": "Pittsburgh",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which sport is NOT traditionally played during the Mongolian Naadam festival?",
+      "answers": ["Wrestling", "American Football", "Horse-Racing", "Archery"],
+      "correct": "American Football",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many players are on the field per team in American football?",
+      "answers": ["11", "10", "12", "9"],
+      "correct": "11",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many points is a field goal worth in American football?",
+      "answers": ["3", "6", "2", "1"],
+      "correct": "3",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the trophy awarded to the winner of the Super Bowl?",
+      "answers": ["Vince Lombardi Trophy", "Stanley Cup", "Larry O'Brien Trophy", "Commissioner's Trophy"],
+      "correct": "Vince Lombardi Trophy",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many yards must an offense gain in four downs to earn a new first down?",
+      "answers": ["10", "15", "5", "20"],
+      "correct": "10",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which NFL team has won the most Super Bowls?",
+      "answers": ["Dallas Cowboys", "San Francisco 49ers", "New England Patriots", "Pittsburgh Steelers"],
+      "correct": "New England Patriots",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What does 'NFL' stand for?",
+      "answers": ["National Football League", "National Federation of Leagues", "North Football League", "National Finals League"],
+      "correct": "National Football League",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what city is the Pro Football Hall of Fame located?",
+      "answers": ["Canton, Ohio", "Dallas, Texas", "New York, New York", "Green Bay, Wisconsin"],
+      "correct": "Canton, Ohio",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many points is a safety worth in American football?",
+      "answers": ["2", "3", "1", "6"],
+      "correct": "2",
+      "difficulty": "medium"
+    }
+  ]
+}

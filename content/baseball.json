@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "How many bases are there on a baseball diamond?",
+      "answers": ["Four", "Three", "Five", "Two"],
+      "correct": "Four",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Why was The Green Monster at Fenway Park originally built?",
+      "answers": [
+        "To display advertisements.",
+        "To provide extra seating.",
+        "To make getting home runs harder.",
+        "To prevent viewing games from outside the park."
+      ],
+      "correct": "To prevent viewing games from outside the park.",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
+      "answers": ["2", "3", "4", "1"],
+      "correct": "4",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of the following pitchers was named National League Rookie of the Year for the 2013 season?",
+      "answers": ["Matt Harvey", "Shelby Miller", "Jacob deGrom", "Jose Fernandez"],
+      "correct": "Jose Fernandez",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the oldest team in Major League Baseball?",
+      "answers": ["Chicago Cubs", "Atlanta Braves", "St. Louis Cardinals", "Cincinnati Reds"],
+      "correct": "Atlanta Braves",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Los Angeles Dodgers were originally from what U.S. city?",
+      "answers": ["Boston", "Seattle", "Brooklyn", "Las Vegas"],
+      "correct": "Brooklyn",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In baseball, how many fouls are an out?",
+      "answers": ["0", "5", "3", "2"],
+      "correct": "0",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the most common type of pitch thrown by pitchers in baseball?",
+      "answers": ["Palmball", "Fastball", "Screwball", "Slowball"],
+      "correct": "Fastball",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which African American is in part responsible for integrating Major League Baseball?",
+      "answers": ["Curt Flood", "Roy Campanella", "Jackie Robinson", "Satchell Paige"],
+      "correct": "Jackie Robinson",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many strikes does it take to strike out a batter in baseball?",
+      "answers": ["3", "2", "4", "5"],
+      "correct": "3",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the term for hitting a home run with all bases loaded?",
+      "answers": ["Grand Slam", "Inside-the-Park Homer", "Perfect Homer", "Royal Slam"],
+      "correct": "Grand Slam",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many innings are in a regulation MLB game?",
+      "answers": ["9", "7", "12", "6"],
+      "correct": "9",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the distance from the pitcher's mound to home plate in Major League Baseball?",
+      "answers": ["60 feet 6 inches", "55 feet", "65 feet", "58 feet"],
+      "correct": "60 feet 6 inches",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which team won the first ever World Series in 1903?",
+      "answers": ["Boston Americans", "New York Giants", "Pittsburgh Pirates", "Chicago Cubs"],
+      "correct": "Boston Americans",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What number did Babe Ruth famously wear with the New York Yankees?",
+      "answers": ["3", "7", "5", "42"],
+      "correct": "3",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which MLB team plays home games at Wrigley Field?",
+      "answers": ["Chicago White Sox", "Cincinnati Reds", "Chicago Cubs", "St. Louis Cardinals"],
+      "correct": "Chicago Cubs",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is it called when a pitcher retires all 27 batters without allowing any to reach base?",
+      "answers": ["No-Hitter", "Perfect Game", "Shutout", "Complete Game"],
+      "correct": "Perfect Game",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many outs are in each half-inning in baseball?",
+      "answers": ["3", "2", "4", "6"],
+      "correct": "3",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which position in baseball is known as the '1' in scoring notation?",
+      "answers": ["Catcher", "First Baseman", "Pitcher", "Shortstop"],
+      "correct": "Pitcher",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What hall-of-fame pitcher had a career record of 511 wins?",
+      "answers": ["Walter Johnson", "Cy Young", "Christy Mathewson", "Lefty Grove"],
+      "correct": "Cy Young",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "generatedAt": "2026-06-05T22:50:22Z",
+  "version": 6,
+  "generatedAt": "2026-06-23T21:02:22Z",
   "packs": [
     {
       "categoryID": "general",
@@ -53,10 +53,52 @@
     },
     {
       "categoryID": "sports",
-      "version": 4,
+      "version": 5,
       "url": "sports.pack.json",
-      "sha256": "dd27b32c964aa75167d99d8a0b2f48affe57bf3c8f3c7dc4c8c81ac632db4586",
-      "questionCount": 186
+      "sha256": "1f092f035f42015f0e7135aec0a2f39c014c0419e8fb06143d3ffeeee9110353",
+      "questionCount": 63
+    },
+    {
+      "categoryID": "football",
+      "version": 1,
+      "url": "football.pack.json",
+      "sha256": "f9aa6e86fe4abfa09149ba8b4efa364ddadac73559a9abf2ea6ca2e7b89f6fe4",
+      "questionCount": 20
+    },
+    {
+      "categoryID": "soccer",
+      "version": 1,
+      "url": "soccer.pack.json",
+      "sha256": "36d409d33b4b343ef6121fc73ef3942e7335be37575315ee374fab78028fc2d4",
+      "questionCount": 63
+    },
+    {
+      "categoryID": "baseball",
+      "version": 1,
+      "url": "baseball.pack.json",
+      "sha256": "3a266b9d83ed6850f1758e2c7014b614a5aef61d92d625a2289e2e308882720b",
+      "questionCount": 20
+    },
+    {
+      "categoryID": "basketball",
+      "version": 1,
+      "url": "basketball.pack.json",
+      "sha256": "b579a1dfcf36bd99dece610592a80cc8709dad3084c76b0c3d1997c1b273b36c",
+      "questionCount": 20
+    },
+    {
+      "categoryID": "hockey",
+      "version": 1,
+      "url": "hockey.pack.json",
+      "sha256": "a8d8f337a74f2686ac93f2b1717c374423e66fe07a5387b53b5ce5244dc893c6",
+      "questionCount": 20
+    },
+    {
+      "categoryID": "olympics",
+      "version": 1,
+      "url": "olympics.pack.json",
+      "sha256": "70dc4f785f6ac9a6e821b72b70997fce7e0ead7f110948ccb84e71b41c7efa86",
+      "questionCount": 20
     },
     {
       "categoryID": "videogames",
