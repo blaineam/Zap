@@ -2,7 +2,19 @@
 
 All notable changes to Zap are documented here.
 
-## [1.1.1] — Unreleased
+## [1.1.2] — Unreleased
+### Added
+- **Six new sport trivia categories**: American Football, Soccer, Baseball,
+  Basketball, Hockey, and Olympics, each with 60+ questions. Sport-specific
+  questions were split out of the general Sports pack (which now covers tennis,
+  golf, F1, boxing, wrestling, and other mixed sports). Delivered over-the-air
+  via the content manifest and bundled as offline fallback.
+
+### Changed
+- **Less repetition**: question randomization now tracks recently-seen
+  questions across sessions, so packs feel fresher and repeat far less often.
+
+## [1.1.1]
 ### Fixed
 - **Game Center badge artwork**: every asymmetric badge glyph (the Most Wins
   trophy, crown, hare, flame, …) rendered upside down because
