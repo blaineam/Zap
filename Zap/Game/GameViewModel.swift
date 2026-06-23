@@ -44,12 +44,22 @@ final class GameViewModel: ObservableObject {
     let questions: [Question]
     let effects = ZapEffectsController()
     private let sound = SoundManager.shared
+    private let totalQuestionsAvailable: Int
 
     private var ticker: AnyCancellable?
     private var questionStart = Date()
 
     init(config: GameConfig, bank: QuestionBank) {
         self.config = config
+        let history = QuestionHistory.shared
+        // Pass the per-category seen-ID set for local play so fresh questions
+        // are picked first. Multiplayer matches derive order from the shared
+        // seed only (no excluding) so both devices always agree.
+        let seenIDs: Set<UUID> = config.isLocalPlay
+            ? history.seenIDs(for: config.categoryID)
+            : []
+        let totalAvailable = bank.questions(in: config.categoryID).count
+        self.totalQuestionsAvailable = totalAvailable
         let p1 = Player.localGuest
         let p2 = config.mode == .passAndPlay ? Player.localChallenger : Player.localGuest
         self.match = Match(
@@ -59,8 +69,12 @@ final class GameViewModel: ObservableObject {
             player2: p2,
             rangeSeed: config.seed
         )
-        // `totalRounds` distinct questions, deterministic from category + seed.
-        self.questions = bank.matchQuestions(categoryID: config.categoryID, seed: config.seed, count: config.totalRounds)
+        self.questions = bank.matchQuestions(
+            categoryID: config.categoryID,
+            seed: config.seed,
+            count: config.totalRounds,
+            excluding: seenIDs
+        )
         startQuestion()
     }
 
@@ -177,6 +191,14 @@ final class GameViewModel: ObservableObject {
         }
         phase = .finished
         sound.play(.zap)
+        // Persist seen question IDs so future local games deprioritize repeats.
+        if config.isLocalPlay {
+            QuestionHistory.shared.recordSeen(
+                questions.map(\.id),
+                categoryID: config.categoryID,
+                totalAvailable: totalQuestionsAvailable
+            )
+        }
         // Record stats + Game Center achievements for the device owner (slot one).
         AchievementsManager.shared.recordCompletedMatch(
             localSlot: .one, match: match, isVersus: config.mode == .passAndPlay)

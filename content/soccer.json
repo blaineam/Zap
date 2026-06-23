@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "How many players are on a soccer team on the field?",
+      "answers": ["Eleven", "Ten", "Nine", "Twelve"],
+      "correct": "Eleven",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country has won the most FIFA World Cups?",
+      "answers": ["Brazil", "Germany", "Italy", "Argentina"],
+      "correct": "Brazil",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the top scorer for the England national football team?",
+      "answers": ["Steven Gerrard", "Michael Owen", "Wayne Rooney", "David Beckham"],
+      "correct": "Wayne Rooney",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who has played the most tournaments on the Brazilian national soccer team?",
+      "answers": ["Roberto Carlos", "Ronaldo", "Kaká", "Cafu"],
+      "correct": "Cafu",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these countries' national teams qualified for the 2018 FIFA World Cup in Russia?",
+      "answers": ["United States of America", "Netherlands", "Tunisia", "Italy"],
+      "correct": "Tunisia",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which soccer team won the Copa América Centenario 2016?",
+      "answers": ["Colombia", "Chile", "Argentina", "Brazil"],
+      "correct": "Chile",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many games did Arsenal FC go unbeaten during the 2003-2004 season of the English Premier League?",
+      "answers": ["49", "51", "38", "22"],
+      "correct": "38",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which team won the 2014 FIFA World Cup in Brazil?",
+      "answers": ["Germany", "Netherlands", "Argentina", "Brazil"],
+      "correct": "Germany",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who won the UEFA Champions League in 2016?",
+      "answers": ["FC Bayern Munich", "Atletico Madrid", "Real Madrid C.F.", "Manchester City F.C."],
+      "correct": "Real Madrid C.F.",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In what year did Steaua București win the European Cup against FC Barcelona?",
+      "answers": ["1990", "1986", "1982", "1989"],
+      "correct": "1986",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country hosted the 2018 FIFA World Cup?",
+      "answers": ["Saudi Arabia", "United States", "Russia", "Germany"],
+      "correct": "Russia",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who has played the most tournaments in the German national soccer team?",
+      "answers": ["Miroslav Klose", "Oliver Kahn", "Philipp Lahm", "Lothar Matthäus"],
+      "correct": "Lothar Matthäus",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which English football club has the nickname 'The Foxes'?",
+      "answers": ["Northampton Town", "Bradford City", "Leicester City", "West Bromwich Albion"],
+      "correct": "Leicester City",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Etihad Stadium is the home stadium for which team?",
+      "answers": ["Arsenal", "Manchester City", "Blackpool", "Manchester United"],
+      "correct": "Manchester City",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which Italian footballer told Neuer where he's putting his shot and dragged it wide, during the match Italy-Germany, UEFA EURO 2016?",
+      "answers": ["Giaccherini", "Insigne", "Barzagli", "Pelle"],
+      "correct": "Pelle",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which country hosted the 2022 FIFA World Cup?",
+      "answers": ["Switzerland", "USA", "Qatar", "Japan"],
+      "correct": "Qatar",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What was the final score in the 2014 FIFA World Cup match Brazil vs. Germany?",
+      "answers": ["2-6", "1-7", "1-6", "1-5"],
+      "correct": "1-7",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which nation hosted the FIFA World Cup in 2006?",
+      "answers": ["Brazil", "Germany", "United Kingdom", "South Africa"],
+      "correct": "Germany",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What team won the 2016 MLS Cup?",
+      "answers": ["Montreal Impact", "Colorado Rapids", "Seattle Sounders", "Toronto FC"],
+      "correct": "Seattle Sounders",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which country won the 2018 FIFA World Cup hosted in Russia?",
+      "answers": ["England", "Croatia", "Belgium", "France"],
+      "correct": "France",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which football manager won more trophies than any other during his tenure at Manchester United?",
+      "answers": ["David Moyes", "Louis van Gaal", "Sir Alex Ferguson", "José Mourinho"],
+      "correct": "Sir Alex Ferguson",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the top scorer of the 2014 FIFA World Cup?",
+      "answers": ["Lionel Messi", "Thomas Müller", "Neymar", "James Rodríguez"],
+      "correct": "James Rodríguez",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the UEFA Champions League in 2017?",
+      "answers": ["AS Monaco FC", "Juventus F.C.", "Atletico Madrid", "Real Madrid C.F."],
+      "correct": "Real Madrid C.F.",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What national team won the 2016 edition of UEFA European Championship?",
+      "answers": ["France", "Portugal", "England", "Germany"],
+      "correct": "Portugal",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is Manchester United's leading appearance maker?",
+      "answers": ["David Beckham", "Eric Cantona", "Ryan Giggs", "Wayne Rooney"],
+      "correct": "Ryan Giggs",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which team won the 2015-16 English Premier League?",
+      "answers": ["Leicester City", "Chelsea", "Manchester United", "Liverpool"],
+      "correct": "Leicester City",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What team did England beat to win the 1966 World Cup final?",
+      "answers": ["Brazil", "Portugal", "Soviet Union", "West Germany"],
+      "correct": "West Germany",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What team did England beat in the semi-final to win the 1966 World Cup?",
+      "answers": ["West Germany", "Portugal", "Brazil", "Soviet Union"],
+      "correct": "Portugal",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who scored the injury time winning goal in the 1999 UEFA Champions League final between Manchester United and Bayern Munich?",
+      "answers": ["Andy Cole", "Dwight Yorke", "David Beckham", "Ole Gunnar Solskjær"],
+      "correct": "Ole Gunnar Solskjær",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Who won the Champions League in 1999?",
+      "answers": ["Barcelona", "Manchester United", "Liverpool", "Bayern Munich"],
+      "correct": "Manchester United",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which country produced football players such as Cafu, Roberto Carlos and Pelé?",
+      "answers": ["Brazil", "Portugal", "Argentina", "Spain"],
+      "correct": "Brazil",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these English football clubs is based in Liverpool?",
+      "answers": ["Everton", "Arsenal", "West Ham United", "Crystal Palace"],
+      "correct": "Everton",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who was the first footballer to score 200 goals in the English Premier League?",
+      "answers": ["Alan Shearer", "Wayne Rooney", "Robbie Fowler", "Thierry Henry"],
+      "correct": "Alan Shearer",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of the following players scored a hat-trick during their Manchester United debut?",
+      "answers": ["Wayne Rooney", "David Beckham", "Cristiano Ronaldo", "Robin Van Persie"],
+      "correct": "Wayne Rooney",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who is Manchester United's top Premier League goal scorer?",
+      "answers": ["David Beckham", "Sir Bobby Charlton", "Ryan Giggs", "Wayne Rooney"],
+      "correct": "Wayne Rooney",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many soccer players should be on the field at the same time (both teams)?",
+      "answers": ["22", "24", "26", "20"],
+      "correct": "22",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of Manchester United's home stadium?",
+      "answers": ["Anfield", "St James Park", "City of Manchester Stadium", "Old Trafford"],
+      "correct": "Old Trafford",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many Premier League trophies did Sir Alex Ferguson win during his time at Manchester United?",
+      "answers": ["13", "22", "20", "11"],
+      "correct": "13",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the full name of the footballer Cristiano Ronaldo?",
+      "answers": [
+        "Cristiano Luis Armando Ronaldo",
+        "Cristiano Ronaldo los Santos Diego",
+        "Cristiano Armando Diego Ronaldo",
+        "Cristiano Ronaldo dos Santos Aveiro"
+      ],
+      "correct": "Cristiano Ronaldo dos Santos Aveiro",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Edson Arantes do Nascimento is the full name of which legendary football player?",
+      "answers": ["Romário", "Ronaldinho", "Pelé", "Zico"],
+      "correct": "Pelé",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many players are there in an association football team?",
+      "answers": ["9", "11", "10", "8"],
+      "correct": "11",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The song 'Three Lions' by the Lightning Seeds was made for which major football event in 1996?",
+      "answers": ["Confederations Cup", "World Cup", "European Championships", "Champions League"],
+      "correct": "European Championships",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The UEFA Champions League is an annual club football competition featuring clubs from which continent?",
+      "answers": ["South America", "Europe", "Africa", "Asia"],
+      "correct": "Europe",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which English football team is nicknamed 'The Tigers'?",
+      "answers": ["Manchester City", "Cardiff City", "Hull City", "Bristol City"],
+      "correct": "Hull City",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "'Stadium of Light' is the home stadium for which soccer team?",
+      "answers": ["Manchester United", "Barcelona FC", "Paris Saints-Germain", "Sunderland FC"],
+      "correct": "Sunderland FC",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which soccer team won the Copa América 2015 Championship?",
+      "answers": ["Argentina", "Brazil", "Paraguay", "Chile"],
+      "correct": "Chile",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which player has scored the most goals in the English Premier League?",
+      "answers": ["Alan Shearer", "Wayne Rooney", "Didier Drogba", "Lionel Messi"],
+      "correct": "Alan Shearer",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these Russian cities did NOT contain a stadium used in the 2018 FIFA World Cup?",
+      "answers": ["Yekaterinburg", "Kaliningrad", "Rostov-on-Don", "Vladivostok"],
+      "correct": "Vladivostok",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was the FC Schalke 04 founded?",
+      "answers": ["1904", "1909", "1999", "2008"],
+      "correct": "1904",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Portuguese island is soccer player Cristiano Ronaldo from?",
+      "answers": ["Porto Santo", "Terceira", "Madeira", "Santa Maria"],
+      "correct": "Madeira",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What national team won the first UEFA Nations League?",
+      "answers": ["England", "Netherlands", "Switzerland", "Portugal"],
+      "correct": "Portugal",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In association football, a corner kick is when the game restarts after someone scores a goal.",
+      "answers": ["False", "True"],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Soccer player Cristiano Ronaldo opened a museum dedicated to himself.",
+      "answers": ["True", "False"],
+      "correct": "True",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the Premier League title in the 2015-2016 season following a fairy tale run?",
+      "answers": ["Leicester City", "Watford", "Tottenham Hotspur", "Stoke City"],
+      "correct": "Leicester City",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who is regarded as the best Romanian footballer of all time?",
+      "answers": ["Nicolae Dobrin", "Gheorghe Popescu", "Gheorghe Hagi", "Cristian Chivu"],
+      "correct": "Gheorghe Hagi",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the year of establishment of the Bari Italian Football Club?",
+      "answers": ["1945", "1895", "1908", "2014"],
+      "correct": "1908",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which player 'kung-fu kicked' a Crystal Palace fan in January 1995?",
+      "answers": ["David Seaman", "Eric Cantona", "Ashley Cole", "Mark Hughes"],
+      "correct": "Eric Cantona",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "When was the first official international soccer game played?",
+      "answers": ["1865", "1872", "1880", "1863"],
+      "correct": "1872",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Roger Federer is a famous soccer player.",
+      "answers": ["True", "False"],
+      "correct": "False",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who did Steven Gerrard win the Champions League with?",
+      "answers": ["Real Madrid", "Man City", "Liverpool", "Chelsea"],
+      "correct": "Liverpool",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which player has won the most FIFA World Cup Golden Ball awards?",
+      "answers": ["Ronaldo", "Cristiano Ronaldo", "Lionel Messi", "Diego Maradona"],
+      "correct": "Lionel Messi",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In soccer, what is the term for when the goalkeeper holds the ball in the penalty area beyond 6 seconds?",
+      "answers": ["Handball", "Obstruction", "Delay of game", "Indirect free kick infringement"],
+      "correct": "Indirect free kick infringement",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which country won the inaugural FIFA Women's World Cup in 1991?",
+      "answers": ["Germany", "Norway", "United States", "China"],
+      "correct": "United States",
+      "difficulty": "medium"
+    }
+  ]
+}

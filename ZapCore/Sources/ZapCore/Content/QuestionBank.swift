@@ -47,7 +47,17 @@ public struct QuestionBank: Sendable, Equatable {
 
     /// The N questions a match will actually use, in order. Wraps if the pack
     /// has fewer than `count` questions (small categories still play).
-    public func matchQuestions(categoryID: String, seed: UInt64, count: Int) -> [Question] {
+    ///
+    /// `recentlySeenIDs` — for solo/local play only; pass the IDs of questions
+    /// the player has already seen in recent sessions. Fresh questions are
+    /// drawn first; already-seen ones fill remaining slots. Pass `[]` (default)
+    /// for multiplayer so both clients derive an identical order from the seed alone.
+    public func matchQuestions(
+        categoryID: String,
+        seed: UInt64,
+        count: Int,
+        excluding recentlySeenIDs: Set<UUID> = []
+    ) -> [Question] {
         let ordered = questionOrder(categoryID: categoryID, seed: seed)
         guard !ordered.isEmpty else { return [] }
         // Shuffle each question's ANSWERS deterministically too, so the correct
@@ -57,11 +67,23 @@ public struct QuestionBank: Sendable, Equatable {
         func withShuffledAnswers(_ q: Question) -> Question {
             q.shufflingAnswers(seed: seed ^ q.id.stableSeed64)
         }
-        if ordered.count >= count { return ordered.prefix(count).map(withShuffledAnswers) }
+        // When a recent-history set is provided, partition into fresh and stale
+        // so unseen questions are always preferred before cycling back to
+        // already-seen ones. Within each partition the seeded shuffle order is
+        // preserved, keeping the overall selection unpredictable.
+        let pool: [Question]
+        if recentlySeenIDs.isEmpty {
+            pool = ordered
+        } else {
+            let fresh = ordered.filter { !recentlySeenIDs.contains($0.id) }
+            let stale = ordered.filter { recentlySeenIDs.contains($0.id) }
+            pool = fresh + stale
+        }
+        if pool.count >= count { return pool.prefix(count).map(withShuffledAnswers) }
         var result: [Question] = []
         var i = 0
         while result.count < count {
-            result.append(withShuffledAnswers(ordered[i % ordered.count]))
+            result.append(withShuffledAnswers(pool[i % pool.count]))
             i += 1
         }
         return result

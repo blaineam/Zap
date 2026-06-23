@@ -109,4 +109,8 @@ struct GameConfig: Equatable {
     var mode: GameMode
     var totalRounds: Int = 7
     var seed: UInt64 = .random(in: .min ... .max)
+
+    /// True for game modes where both players share the same device and history
+    /// tracking should be applied to avoid repeating recently-seen questions.
+    var isLocalPlay: Bool { mode == .solo || mode == .passAndPlay }
 }
