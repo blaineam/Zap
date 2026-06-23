@@ -1,0 +1,381 @@
+{
+  "version": 2,
+  "questions": [
+    {
+      "prompt": "How many players per team are on the ice in a standard NHL game?",
+      "answers": ["6", "5", "7", "4"],
+      "correct": "6",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the award given to the best goaltender in the NHL each season?",
+      "answers": ["Calder Trophy", "Vezina Trophy", "Norris Trophy", "Hart Trophy"],
+      "correct": "Vezina Trophy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How long is a standard NHL period?",
+      "answers": ["20 minutes", "15 minutes", "25 minutes", "30 minutes"],
+      "correct": "20 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In hockey, what is it called when a player scores three goals in a single game?",
+      "answers": ["Triple Crown", "Hat Trick", "Three-Timer", "Golden Goal"],
+      "correct": "Hat Trick",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which team has won the most Stanley Cups in the NHL?",
+      "answers": ["Montreal Canadiens", "Toronto Maple Leafs", "Detroit Red Wings", "Chicago Blackhawks"],
+      "correct": "Montreal Canadiens",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which player holds the NHL record of 2,857 career points?",
+      "answers": ["Gordie Howe", "Mario Lemieux", "Sidney Crosby", "Wayne Gretzky"],
+      "correct": "Wayne Gretzky",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the term for a penalty shot awarded to a player who is illegally prevented from scoring on a breakaway?",
+      "answers": ["Power Play", "Penalty Shot", "Free Shot", "Shootout"],
+      "correct": "Penalty Shot",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these NHL teams originally played in Atlanta?",
+      "answers": ["Minnesota Wild", "Calgary Flames", "St. Louis Blues", "Vancouver Canucks"],
+      "correct": "Calgary Flames",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Canadian city is home to the team with the most Stanley Cup wins?",
+      "answers": ["Toronto", "Vancouver", "Montreal", "Calgary"],
+      "correct": "Montreal",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What year was hockey legend Wayne Gretzky born?",
+      "answers": ["1965", "1959", "1963", "1961"],
+      "correct": "1961",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Hockey player Wayne Gretzky was born in what Canadian province?",
+      "answers": ["Alberta", "Quebec", "British Columbia", "Ontario"],
+      "correct": "Ontario",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these teams isn't a member of the NHL's 'Original Six'?",
+      "answers": ["Toronto Maple Leafs", "Philadelphia Flyers", "New York Rangers", "Boston Bruins"],
+      "correct": "Philadelphia Flyers",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the 2011 Stanley Cup?",
+      "answers": ["Boston Bruins", "Toronto Maple Leafs", "Montreal Canadiens", "New York Rangers"],
+      "correct": "Boston Bruins",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these NHL players have never won a Hart Trophy for Regular Season MVP?",
+      "answers": ["Steve Yzerman", "Jose Theodore", "Chris Pronger", "Henrik Sedin"],
+      "correct": "Steve Yzerman",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these NHL teams have never moved since their inception?",
+      "answers": ["New Jersey Devils", "Dallas Stars", "Carolina Hurricanes", "St. Louis Blues"],
+      "correct": "St. Louis Blues",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The AHL affiliate team of the Boston Bruins is named what?",
+      "answers": ["New Haven Bruins", "Cambridge Bruins", "Hartford Bruins", "Providence Bruins"],
+      "correct": "Providence Bruins",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these teams has Jaromir Jagr not played for?",
+      "answers": ["Dallas Stars", "New Jersey Devils", "New York Islanders", "Calgary Flames"],
+      "correct": "New York Islanders",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which city did the former NHL team 'The Nordiques' originate from?",
+      "answers": ["Quebec City", "New York", "Montreal", "Houston"],
+      "correct": "Quebec City",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "This Canadian television sportscaster is known for his 'Hockey Night in Canada' commentary role.",
+      "answers": ["Don Taylor", "Don McKellar", "Donald Sutherland", "Don Cherry"],
+      "correct": "Don Cherry",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the AHL affiliate of the Toronto Maple Leafs?",
+      "answers": ["Toronto Marlies", "Toronto Rock", "Toronto Argonauts", "Toronto Wolfpack"],
+      "correct": "Toronto Marlies",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What are the six teams that made up the NHL's 'Original Six'?",
+      "answers": [
+        "Rangers, Bruins, Canadiens, Red Wings, Maple Leafs, Blackhawks",
+        "Rangers, Flyers, Canadiens, Red Wings, Maple Leafs, Senators",
+        "Rangers, Bruins, Canadiens, Red Wings, Maple Leafs, Blues",
+        "Rangers, Bruins, Canadiens, Penguins, Maple Leafs, Blackhawks"
+      ],
+      "correct": "Rangers, Bruins, Canadiens, Red Wings, Maple Leafs, Blackhawks",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What does icing the puck mean in hockey?",
+      "answers": [
+        "Shooting the puck into your own net",
+        "Shooting the puck the length of the ice from your own side",
+        "Freezing the puck against the boards",
+        "Hitting the puck out of the air with a stick"
+      ],
+      "correct": "Shooting the puck the length of the ice from your own side",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which award is given to the NHL's best defenseman?",
+      "answers": ["Hart Trophy", "Norris Trophy", "Selke Trophy", "Adams Award"],
+      "correct": "Norris Trophy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Sidney Crosby plays for which NHL team?",
+      "answers": ["Boston Bruins", "Toronto Maple Leafs", "Pittsburgh Penguins", "Philadelphia Flyers"],
+      "correct": "Pittsburgh Penguins",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many periods are there in a standard NHL game?",
+      "answers": ["2", "3", "4", "5"],
+      "correct": "3",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which player was famously known as 'The Rocket'?",
+      "answers": ["Guy Lafleur", "Jean Beliveau", "Maurice Richard", "Bernie Geoffrion"],
+      "correct": "Maurice Richard",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the trophy awarded to the NHL playoff champion?",
+      "answers": ["Conn Smythe Trophy", "Vince Lombardi Trophy", "Stanley Cup", "Commissioner's Cup"],
+      "correct": "Stanley Cup",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Bobby Orr played his legendary career primarily for which team?",
+      "answers": ["Montreal Canadiens", "New York Rangers", "Boston Bruins", "Toronto Maple Leafs"],
+      "correct": "Boston Bruins",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the term for when a team has more players on the ice than their opponents due to a penalty?",
+      "answers": ["Power Play", "Icing", "Breakaway", "Penalty Shot"],
+      "correct": "Power Play",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Mario Lemieux spent his entire NHL career with which franchise?",
+      "answers": ["Montreal Canadiens", "Philadelphia Flyers", "Pittsburgh Penguins", "Detroit Red Wings"],
+      "correct": "Pittsburgh Penguins",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which goalie won five consecutive Vezina Trophies from 1956 to 1960?",
+      "answers": ["Terry Sawchuk", "Jacques Plante", "Glenn Hall", "Johnny Bower"],
+      "correct": "Jacques Plante",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what year were the NHL playoffs first played?",
+      "answers": ["1914", "1918", "1927", "1932"],
+      "correct": "1918",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which NHL team plays home games at Madison Square Garden?",
+      "answers": ["Brooklyn Islanders", "New Jersey Devils", "New York Rangers", "New York Islanders"],
+      "correct": "New York Rangers",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name for a minor penalty in hockey that lasts two minutes?",
+      "answers": ["Major Penalty", "Boarding", "Minor Penalty", "Match Penalty"],
+      "correct": "Minor Penalty",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who won the Conn Smythe Trophy as playoff MVP in 2021 when the Tampa Bay Lightning won the Cup?",
+      "answers": ["Andrei Vasilevskiy", "Steven Stamkos", "Nikita Kucherov", "Brayden Point"],
+      "correct": "Andrei Vasilevskiy",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many players are on each side in a penalty shot situation (besides the goalie)?",
+      "answers": ["0", "1", "2", "3"],
+      "correct": "1",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The St. Louis Blues won their first Stanley Cup in what year?",
+      "answers": ["2016", "2017", "2018", "2019"],
+      "correct": "2019",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which former NHL goalie revolutionized the position by introducing the butterfly style?",
+      "answers": ["Dominik Hasek", "Patrick Roy", "Martin Brodeur", "Terry Sawchuk"],
+      "correct": "Patrick Roy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which NHL player holds the record for most career goals with 894?",
+      "answers": ["Gordie Howe", "Brett Hull", "Mario Lemieux", "Wayne Gretzky"],
+      "correct": "Wayne Gretzky",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "The Calder Memorial Trophy is awarded to which type of player each year?",
+      "answers": ["Best Goaltender", "Best Defenseman", "Best Rookie", "Best Forward"],
+      "correct": "Best Rookie",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Martin Brodeur holds the NHL record for most career wins by a goaltender. He played for which team?",
+      "answers": ["Philadelphia Flyers", "Colorado Avalanche", "New Jersey Devils", "Boston Bruins"],
+      "correct": "New Jersey Devils",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which legendary forward played over two decades for the Detroit Red Wings and was nicknamed 'Mr. Hockey'?",
+      "answers": ["Alex Delvecchio", "Gordie Howe", "Ted Lindsay", "Steve Yzerman"],
+      "correct": "Gordie Howe",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which position in hockey is responsible for defending and rarely crosses the center line?",
+      "answers": ["Left Wing", "Right Wing", "Center", "Defenseman"],
+      "correct": "Defenseman",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What year did Wayne Gretzky retire from the NHL?",
+      "answers": ["1997", "1998", "1999", "2000"],
+      "correct": "1999",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which city is home to the NHL team known as the Blackhawks?",
+      "answers": ["Detroit", "Chicago", "Pittsburgh", "St. Louis"],
+      "correct": "Chicago",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What does 'TOI' stand for in hockey statistics?",
+      "answers": ["Time on Ice", "Top Offensive Indicator", "Total Offensive Impact", "Turnovers on Ice"],
+      "correct": "Time on Ice",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Las Vegas Golden Knights are notable for becoming the first expansion team to reach the Stanley Cup Finals in their inaugural season. What year was that?",
+      "answers": ["2016", "2017", "2018", "2019"],
+      "correct": "2018",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In hockey, what is the term for when a player on defense blocks a shot from a forward and breaks out alone toward the opposing goalie?",
+      "answers": ["Power Play", "Offside Break", "Breakaway", "Penalty Kill"],
+      "correct": "Breakaway",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which player holds the single-season goals record in NHL history with 92 goals in 1981-82?",
+      "answers": ["Brett Hull", "Mario Lemieux", "Mike Bossy", "Wayne Gretzky"],
+      "correct": "Wayne Gretzky",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many teams are currently in the NHL?",
+      "answers": ["28", "30", "32", "34"],
+      "correct": "32",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which award is given to the best defensive forward in the NHL?",
+      "answers": ["Norris Trophy", "Selke Trophy", "Lady Byng Trophy", "Adams Award"],
+      "correct": "Selke Trophy",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Alex Ovechkin plays for which NHL team?",
+      "answers": ["Pittsburgh Penguins", "New York Capitals", "Washington Capitals", "Tampa Bay Lightning"],
+      "correct": "Washington Capitals",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which team ended a 54-year Stanley Cup drought by winning the championship in 2016?",
+      "answers": ["Washington Capitals", "Boston Bruins", "Pittsburgh Penguins", "Chicago Blackhawks"],
+      "correct": "Pittsburgh Penguins",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "How many minutes does a major penalty last in hockey?",
+      "answers": ["2", "3", "5", "10"],
+      "correct": "5",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Anaheim Ducks were originally named what when they were founded in 1993?",
+      "answers": ["Anaheim Angels", "Mighty Ducks of Anaheim", "Anaheim Geese", "California Ducks"],
+      "correct": "Mighty Ducks of Anaheim",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Connor McDavid plays for which NHL team?",
+      "answers": ["Calgary Flames", "Vancouver Canucks", "Edmonton Oilers", "Winnipeg Jets"],
+      "correct": "Edmonton Oilers",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which city is home to the NHL's 'Capitals'?",
+      "answers": ["Sacramento", "Washington D.C.", "Indianapolis", "Columbus"],
+      "correct": "Washington D.C.",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Lady Byng Trophy is awarded to the NHL player who best combines skill with what quality?",
+      "answers": ["Most penalty minutes", "Gentlemanly conduct and sportsmanship", "Most points in a season", "Best plus-minus rating"],
+      "correct": "Gentlemanly conduct and sportsmanship",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which NHL defenseman scored 102 points in the 1970-71 season, a record for a defenseman?",
+      "answers": ["Larry Robinson", "Scott Stevens", "Bobby Orr", "Brad Park"],
+      "correct": "Bobby Orr",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "In what year were the first professional hockey leagues established in North America?",
+      "answers": ["1900", "1917", "1904", "1910"],
+      "correct": "1917",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which NHL team's arena is known as 'The Joe' — officially Joe Louis Arena?",
+      "answers": ["Chicago Blackhawks", "Detroit Red Wings", "Pittsburgh Penguins", "Montreal Canadiens"],
+      "correct": "Detroit Red Wings",
+      "difficulty": "medium"
+    }
+  ]
+}

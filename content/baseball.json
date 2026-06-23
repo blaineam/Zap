@@ -1,0 +1,393 @@
+{
+  "version": 2,
+  "questions": [
+    {
+      "prompt": "How many bases are there on a baseball diamond?",
+      "answers": ["Four", "Three", "Five", "Two"],
+      "correct": "Four",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many strikes does it take to strike out a batter in baseball?",
+      "answers": ["3", "2", "4", "5"],
+      "correct": "3",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In baseball, how many balls result in a walk?",
+      "answers": ["2", "3", "4", "5"],
+      "correct": "4",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many outs are in each half-inning in baseball?",
+      "answers": ["3", "2", "4", "6"],
+      "correct": "3",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many innings are in a regulation MLB game?",
+      "answers": ["9", "7", "12", "6"],
+      "correct": "9",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the term for hitting a home run with all bases loaded?",
+      "answers": ["Grand Slam", "Inside-the-Park Homer", "Perfect Homer", "Royal Slam"],
+      "correct": "Grand Slam",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the most common type of pitch thrown by pitchers in baseball?",
+      "answers": ["Palmball", "Fastball", "Screwball", "Curveball"],
+      "correct": "Fastball",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which African American player is largely credited with integrating Major League Baseball?",
+      "answers": ["Curt Flood", "Roy Campanella", "Jackie Robinson", "Satchel Paige"],
+      "correct": "Jackie Robinson",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which MLB team plays home games at Wrigley Field?",
+      "answers": ["Chicago White Sox", "Cincinnati Reds", "Chicago Cubs", "St. Louis Cardinals"],
+      "correct": "Chicago Cubs",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Los Angeles Dodgers were originally from what U.S. city?",
+      "answers": ["Boston", "Seattle", "Brooklyn", "Cleveland"],
+      "correct": "Brooklyn",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In baseball, how many fouls equal an automatic out?",
+      "answers": ["0", "5", "3", "2"],
+      "correct": "0",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What number did Babe Ruth famously wear with the New York Yankees?",
+      "answers": ["3", "7", "5", "42"],
+      "correct": "3",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the distance from the pitcher's mound to home plate in Major League Baseball?",
+      "answers": ["60 feet 6 inches", "55 feet", "65 feet", "58 feet"],
+      "correct": "60 feet 6 inches",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Why was The Green Monster at Fenway Park originally built?",
+      "answers": [
+        "To display advertisements",
+        "To provide extra seating",
+        "To make getting home runs harder",
+        "To prevent viewing games from outside the park"
+      ],
+      "correct": "To prevent viewing games from outside the park",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the oldest team in Major League Baseball?",
+      "answers": ["Chicago Cubs", "Atlanta Braves", "St. Louis Cardinals", "Cincinnati Reds"],
+      "correct": "Atlanta Braves",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which position in baseball is known as the '1' in scoring notation?",
+      "answers": ["Catcher", "First Baseman", "Pitcher", "Shortstop"],
+      "correct": "Pitcher",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is it called when a pitcher retires all 27 batters without allowing any to reach base?",
+      "answers": ["No-Hitter", "Perfect Game", "Shutout", "Complete Game"],
+      "correct": "Perfect Game",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which pitcher was named National League Rookie of the Year for the 2013 season?",
+      "answers": ["Matt Harvey", "Shelby Miller", "Jacob deGrom", "Jose Fernandez"],
+      "correct": "Jose Fernandez",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What hall-of-fame pitcher had a career record of 511 wins?",
+      "answers": ["Walter Johnson", "Cy Young", "Christy Mathewson", "Lefty Grove"],
+      "correct": "Cy Young",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which team won the first ever World Series in 1903?",
+      "answers": ["Boston Americans", "New York Giants", "Pittsburgh Pirates", "Chicago Cubs"],
+      "correct": "Boston Americans",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which player holds the MLB record for most career home runs?",
+      "answers": ["Babe Ruth", "Hank Aaron", "Barry Bonds", "Alex Rodriguez"],
+      "correct": "Barry Bonds",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Cal Ripken Jr. is famous for playing how many consecutive games without missing one?",
+      "answers": ["2,130", "2,632", "1,987", "2,450"],
+      "correct": "2,632",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which team did Derek Jeter play his entire MLB career with?",
+      "answers": ["Boston Red Sox", "Chicago Cubs", "New York Yankees", "Atlanta Braves"],
+      "correct": "New York Yankees",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What does 'ERA' stand for in baseball pitching statistics?",
+      "answers": ["Earned Runs Allowed", "Earned Run Average", "Effective Run Average", "Expected Run Analysis"],
+      "correct": "Earned Run Average",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which stadium is home to the Boston Red Sox?",
+      "answers": ["Yankee Stadium", "Fenway Park", "Camden Yards", "Wrigley Field"],
+      "correct": "Fenway Park",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many players are on the field per team in baseball?",
+      "answers": ["9", "10", "8", "11"],
+      "correct": "9",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which player was known as 'The Say Hey Kid'?",
+      "answers": ["Willie Mays", "Hank Aaron", "Mickey Mantle", "Ted Williams"],
+      "correct": "Willie Mays",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In baseball, what is it called when a batter hits the ball and all runners, including the batter, advance one base without a fielding error?",
+      "answers": ["Double", "Triple", "Single", "Home Run"],
+      "correct": "Single",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which MLB team plays home games at Yankee Stadium?",
+      "answers": ["New York Mets", "New York Yankees", "Boston Red Sox", "Philadelphia Phillies"],
+      "correct": "New York Yankees",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Who holds the single-season home run record in MLB history with 73?",
+      "answers": ["Sammy Sosa", "Mark McGwire", "Barry Bonds", "Babe Ruth"],
+      "correct": "Barry Bonds",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In what year did the designated hitter rule first become part of the American League?",
+      "answers": ["1968", "1973", "1980", "1985"],
+      "correct": "1973",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which team broke the longest World Series drought, winning the championship in 2016 for the first time since 1908?",
+      "answers": ["Boston Red Sox", "Chicago Cubs", "Cleveland Indians", "San Francisco Giants"],
+      "correct": "Chicago Cubs",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which pitcher threw the first perfect game in MLB history in 1880?",
+      "answers": ["Cy Young", "Walter Johnson", "John Lee Richmond", "Christy Mathewson"],
+      "correct": "John Lee Richmond",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the name of the award given annually to the best pitcher in each league?",
+      "answers": ["MVP Award", "Cy Young Award", "Silver Slugger Award", "Gold Glove Award"],
+      "correct": "Cy Young Award",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which outfielder is widely considered one of the greatest players ever, batting .406 in 1941?",
+      "answers": ["Babe Ruth", "Joe DiMaggio", "Ted Williams", "Mickey Mantle"],
+      "correct": "Ted Williams",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which city do the Houston Astros call home?",
+      "answers": ["Dallas", "Austin", "Houston", "San Antonio"],
+      "correct": "Houston",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What does OBP stand for in baseball statistics?",
+      "answers": ["On-Base Percentage", "Out-of-Bounds Play", "Overall Batting Performance", "On-Base Points"],
+      "correct": "On-Base Percentage",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which team won the 2017 World Series, their first championship?",
+      "answers": ["Los Angeles Dodgers", "Houston Astros", "Chicago Cubs", "Cleveland Indians"],
+      "correct": "Houston Astros",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What was the nickname of the legendary New York Yankees lineup in the late 1920s?",
+      "answers": ["The Bronx Bombers", "Murderers' Row", "The Iron Men", "The Dynasty"],
+      "correct": "Murderers' Row",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which hall-of-fame outfielder held the MLB home run record with 755 career home runs before Barry Bonds?",
+      "answers": ["Mickey Mantle", "Willie Mays", "Hank Aaron", "Babe Ruth"],
+      "correct": "Hank Aaron",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The New York Mets' home stadium is named what?",
+      "answers": ["Shea Stadium", "Yankee Stadium", "Citi Field", "Busch Stadium"],
+      "correct": "Citi Field",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Joe DiMaggio holds the record for the longest hitting streak in MLB history. How many consecutive games did he hit safely in?",
+      "answers": ["49", "56", "61", "44"],
+      "correct": "56",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which MLB award is given annually to the best new player in each league?",
+      "answers": ["Comeback Player Award", "Gold Glove Award", "Rookie of the Year Award", "Silver Slugger Award"],
+      "correct": "Rookie of the Year Award",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In baseball, what is the term for a batted ball that travels over the outfield fence in fair territory?",
+      "answers": ["Triple", "Grand Slam", "Home Run", "Inside-the-Park Run"],
+      "correct": "Home Run",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which MLB team plays at Oracle Park in San Francisco?",
+      "answers": ["Los Angeles Dodgers", "Oakland Athletics", "San Diego Padres", "San Francisco Giants"],
+      "correct": "San Francisco Giants",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which famous player was called 'The Iron Horse' for his durability and consecutive games streak?",
+      "answers": ["Babe Ruth", "Lou Gehrig", "Joe DiMaggio", "Mickey Mantle"],
+      "correct": "Lou Gehrig",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In baseball, what does it mean when a batter 'hits for the cycle'?",
+      "answers": [
+        "Hits a home run on three consecutive at-bats",
+        "Gets a hit in every inning",
+        "Hits a single, double, triple, and home run in the same game",
+        "Strikes out, then homers, then strikes out again"
+      ],
+      "correct": "Hits a single, double, triple, and home run in the same game",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The Chicago White Sox play home games at what stadium?",
+      "answers": ["Guaranteed Rate Field", "Wrigley Field", "US Cellular Field", "Comiskey Park"],
+      "correct": "Guaranteed Rate Field",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which team broke the curse and won the World Series in 2004 for the first time since 1918?",
+      "answers": ["Chicago Cubs", "New York Mets", "Boston Red Sox", "Los Angeles Dodgers"],
+      "correct": "Boston Red Sox",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the rubber plate on the pitcher's mound called?",
+      "answers": ["The Block", "The Slab", "The Rubber", "The Stone"],
+      "correct": "The Rubber",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which player famously said 'It ain't over 'til it's over'?",
+      "answers": ["Mickey Mantle", "Babe Ruth", "Yogi Berra", "Reggie Jackson"],
+      "correct": "Yogi Berra",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which switch-hitter is considered one of the greatest all-around players of the 1950s and '60s with the Yankees?",
+      "answers": ["Roger Maris", "Whitey Ford", "Mickey Mantle", "Phil Rizzuto"],
+      "correct": "Mickey Mantle",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "In baseball, how many players make up a batting order?",
+      "answers": ["8", "9", "10", "11"],
+      "correct": "9",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What term describes a pitch that curves downward as it approaches the plate?",
+      "answers": ["Slider", "Curveball", "Sinker", "Changeup"],
+      "correct": "Sinker",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who broke Roger Maris's single-season home run record of 61 in 1998?",
+      "answers": ["Barry Bonds and Ken Griffey Jr.", "Mark McGwire and Sammy Sosa", "Jose Canseco and Mark McGwire", "Sammy Sosa and Barry Bonds"],
+      "correct": "Mark McGwire and Sammy Sosa",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which Hall of Fame pitcher was known as 'The Big Unit'?",
+      "answers": ["Pedro Martinez", "Roger Clemens", "Randy Johnson", "Greg Maddux"],
+      "correct": "Randy Johnson",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The MLB postseason championship is called the World Series. How many games can the series last?",
+      "answers": ["5", "6", "7", "9"],
+      "correct": "7",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which player is known as 'Mr. October' for his clutch World Series performances?",
+      "answers": ["Derek Jeter", "Joe DiMaggio", "Reggie Jackson", "Mickey Mantle"],
+      "correct": "Reggie Jackson",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the shape of home plate in baseball?",
+      "answers": ["Square", "Circle", "Pentagon", "Diamond"],
+      "correct": "Pentagon",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How many teams are in Major League Baseball?",
+      "answers": ["28", "30", "32", "34"],
+      "correct": "30",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which pitcher threw a no-hitter on his MLB debut in 1952?",
+      "answers": ["Bob Buhl", "Bobo Holloman", "Don Larsen", "Virgil Trucks"],
+      "correct": "Bobo Holloman",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "What is the term for a batted ball hit sharply along the ground?",
+      "answers": ["Line Drive", "Fly Ball", "Ground Ball", "Pop Fly"],
+      "correct": "Ground Ball",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "The Toronto Blue Jays are the only MLB franchise from which country?",
+      "answers": ["Mexico", "Canada", "Puerto Rico", "Cuba"],
+      "correct": "Canada",
+      "difficulty": "easy"
+    }
+  ]
+}
