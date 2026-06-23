@@ -11,14 +11,14 @@ HOW IT WORKS
 Win the trivia race and you earn a draw. Flip cards from a shared 3×3 grid to bank 1, 2, or 3 points — then keep flipping to grow your pot or lock it in. But two Zaps are hiding in the grid, and one bust wipes the whole round. How far will you push it?
 
 PLAY YOUR WAY
-• Solo — chase your high score across 21 categories.
+• Solo — chase your high score across 27 categories.
 • Pass N' Play — hand the device back and forth for a local duel.
 • Live — real-time Game Center matches: race the same question, winner draws.
 • Turn-Based — async Game Center matches at your own pace.
 • iMessage — start a match and take your turn right in the conversation, one question per bubble.
 
-21 CATEGORIES, 5,000+ QUESTIONS (AND GROWING)
-General Knowledge, Science, History, Geography, Film & TV, Music, Sports, Video Games, Anime, Bible, and more. New questions arrive automatically — no app update required. Top the leaderboards and unlock 12 achievements.
+27 CATEGORIES, 5,000+ QUESTIONS (AND GROWING)
+General Knowledge, Science, History, Geography, Film & TV, Music, Sports, Football, Soccer, Baseball, Basketball, Hockey, Olympics, Video Games, Anime, Bible, and more. New questions arrive automatically — no app update required. Top the leaderboards and unlock 12 achievements.
 
 BUILT TO FEEL GREAT
 Cards flip and grow as you draw them, lightning cracks down the moment you hit a Zap, snappy haptics, and the original Zap sound design make every round a thrill.
@@ -34,9 +34,9 @@ quiz,press your luck,card game,blackjack,trivia game,game center,imessage,multip
 Trivia meets press-your-luck! Win the race, then flip cards to bank points — but don't draw a Zap. Duel friends over Game Center or right inside iMessage.
 
 ## whats_new
-• The lightning now fills your window — resize and rotate freely on iPad
-• Game Center polish and fresh leaderboard artwork
-• Small fixes for smoother duels
+• 6 new sports categories: Football, Soccer, Baseball, Basketball, Hockey & Olympics
+• Smarter shuffling — far less question repetition between rounds
+• Fresh questions arrive automatically, no update required
 
 
 ## marketing_url
