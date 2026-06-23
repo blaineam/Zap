@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "What year was hockey legend Wayne Gretzky born?",
+      "answers": ["1965", "1959", "1963", "1961"],
+      "correct": "1961",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which player holds the NHL record of 2,857 points?",
+      "answers": ["Gordie Howe", "Mario Lemieux", "Sidney Crosby", "Wayne Gretzky"],
+      "correct": "Wayne Gretzky",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these NHL teams originally played in Atlanta?",
+      "answers": ["Minnesota Wild", "Calgary Flames", "St. Louis Blues", "Vancouver Canucks"],
+      "correct": "Calgary Flames",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these NHL players have never won a Hart Trophy for Regular Season MVP?",
+      "answers": ["Steve Yzerman", "Jose Theodore", "Chris Pronger", "Henrik Sedin"],
+      "correct": "Steve Yzerman",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which team has won the most Stanley Cups in the NHL?",
+      "answers": ["Montreal Canadiens", "Toronto Maple Leafs", "Detroit Red Wings", "Chicago Blackhawks"],
+      "correct": "Montreal Canadiens",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which of these NHL teams have never moved since their inception?",
+      "answers": ["New Jersey Devils", "Dallas Stars", "Carolina Hurricanes", "St. Louis Blues"],
+      "correct": "St. Louis Blues",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Who won the 2011 Stanley Cup?",
+      "answers": ["Boston Bruins", "Toronto Maple Leafs", "Montreal Canadiens", "New York Rangers"],
+      "correct": "Boston Bruins",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "The AHL affiliate team of the Boston Bruins is named what?",
+      "answers": ["New Haven Bruins", "Cambridge Bruins", "Hartford Bruins", "Providence Bruins"],
+      "correct": "Providence Bruins",
+      "difficulty": "hard"
+    },
+    {
+      "prompt": "Which of these teams has Jaromir Jagr not played for?",
+      "answers": ["Dallas Stars", "New Jersey Devils", "New York Islanders", "Calgary Flames"],
+      "correct": "New York Islanders",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which city did the former NHL team 'The Nordiques' originate from?",
+      "answers": ["Quebec City", "New York", "Montreal", "Houston"],
+      "correct": "Quebec City",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the AHL affiliate of the Toronto Maple Leafs?",
+      "answers": ["Toronto Marlies", "Toronto Rock", "Toronto Argonauts", "Toronto Wolfpack"],
+      "correct": "Toronto Marlies",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Hockey player Wayne Gretzky was born in what Canadian province?",
+      "answers": ["Alberta", "Quebec", "British Columbia", "Ontario"],
+      "correct": "Ontario",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "Which of these teams isn't a member of the NHL's 'Original Six' era?",
+      "answers": ["Toronto Maple Leafs", "Philadelphia Flyers", "New York Rangers", "Boston Bruins"],
+      "correct": "Philadelphia Flyers",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "This Canadian television sportscaster is known for his 'Hockey Night in Canada' role, a commentary show during hockey games.",
+      "answers": ["Don Taylor", "Don McKellar", "Donald Sutherland", "Don Cherry"],
+      "correct": "Don Cherry",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "How many players per team are on the ice in a standard NHL game?",
+      "answers": ["6", "5", "7", "4"],
+      "correct": "6",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "What is the name of the award given to the best goaltender in the NHL each season?",
+      "answers": ["Calder Trophy", "Vezina Trophy", "Norris Trophy", "Hart Trophy"],
+      "correct": "Vezina Trophy",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "How long is a standard NHL period?",
+      "answers": ["20 minutes", "15 minutes", "25 minutes", "30 minutes"],
+      "correct": "20 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "In hockey, what is it called when a player scores three goals in a single game?",
+      "answers": ["Triple Crown", "Hat Trick", "Three-Timer", "Golden Goal"],
+      "correct": "Hat Trick",
+      "difficulty": "easy"
+    },
+    {
+      "prompt": "Which Canadian city is home to the team with the most Stanley Cup wins?",
+      "answers": ["Toronto", "Vancouver", "Montreal", "Calgary"],
+      "correct": "Montreal",
+      "difficulty": "medium"
+    },
+    {
+      "prompt": "What is the term for a penalty shot awarded to a player who is illegally prevented from scoring on a breakaway?",
+      "answers": ["Power Play", "Penalty Shot", "Free Shot", "Shootout"],
+      "correct": "Penalty Shot",
+      "difficulty": "easy"
+    }
+  ]
+}
