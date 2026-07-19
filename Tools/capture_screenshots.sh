@@ -18,6 +18,11 @@ BUNDLE_ID="com.blainemiller.zap"
 SCHEME="Zap"
 PROJECT="Zap.xcodeproj"
 ROUTE_FLAG="zapScene"
+# iPadOS prints the FOREGROUND app's own name in the status bar (e.g. the iPad
+# hero shows "9:41 AM Sun Jul 19 Zap"). Name it so the OCR guard treats only
+# OTHER apps' names as leaks; without this the clean iPad frames would be
+# rejected as false positives.
+export CAP_APP_NAME="Zap"
 
 DEVICES=(
     "iPhone 17 Pro Max:iphone-6.9"
