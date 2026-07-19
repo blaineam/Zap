@@ -34,9 +34,8 @@ quiz,press your luck,card game,blackjack,trivia game,game center,imessage,multip
 Trivia meets press-your-luck! Win the race, then flip cards to bank points — but don't draw a Zap. Duel friends over Game Center or right inside iMessage.
 
 ## whats_new
-• 6 new sports categories: Football, Soccer, Baseball, Basketball, Hockey & Olympics
-• Smarter shuffling — far less question repetition between rounds
-• Fresh questions arrive automatically, no update required
+• Refreshed App Store preview screenshots
+• Behind-the-scenes polish and stability improvements
 
 
 ## marketing_url

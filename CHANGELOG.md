@@ -2,7 +2,14 @@
 
 All notable changes to Zap are documented here.
 
-## [1.1.2] — Unreleased
+## [1.1.3]
+### Changed
+- **Refreshed App Store screenshots**: the previous iPad hero shipped with a
+  stray "◀ Messages" back-to-app breadcrumb inherited from another app on the
+  shared capture simulator. Regenerated the full iPhone + iPad set on the
+  status-bar-guarded capture rig; no app-facing changes.
+
+## [1.1.2]
 ### Added
 - **Six new sport trivia categories**: American Football, Soccer, Baseball,
   Basketball, Hockey, and Olympics, each with 60+ questions. Sport-specific
