@@ -1,4 +1,5 @@
 import SwiftUI
+import MillerKit
 import ZapCore
 
 struct SettingsView: View {
@@ -18,6 +19,9 @@ struct SettingsView: View {
                         Toggle("Music", isOn: $sound.musicEnabled)
                     }
                     .listRowBackground(Color.white.opacity(0.06))
+
+                    LoveThisAppSection(app: .zap)
+                        .listRowBackground(Color.white.opacity(0.06))
 
                     Section("Content") {
                         HStack {
