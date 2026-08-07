@@ -1,10 +1,13 @@
 import SwiftUI
 import ZapCore
+import MillerKit
 
 @main
 struct ZapApp: App {
     @StateObject private var model = AppModel()
     @StateObject private var sound = SoundManager.shared
+    // .game gates: 5 launches / 2 days / 5 finished matches.
+    @StateObject private var rating = RatingManager(gates: .game)
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
@@ -12,7 +15,9 @@ struct ZapApp: App {
             RootView()
                 .environmentObject(model)
                 .environmentObject(sound)
+                .environmentObject(rating)
                 .preferredColorScheme(.dark)
+                .task { rating.recordLaunch() }
                 .task {
                     await model.bootstrap()
                     await model.gameCenter.authenticate()

@@ -1,8 +1,10 @@
 import SwiftUI
 import ZapCore
+import MillerKit
 
 struct ResultsView: View {
     @EnvironmentObject private var sound: SoundManager
+    @EnvironmentObject private var rating: RatingManager
     let match: Match
     let category: TriviaCategory?
     let onAgain: () -> Void
@@ -31,6 +33,14 @@ struct ResultsView: View {
 
             ZapEffectsView(controller: effects)
         }
-        .onAppear { appear = true }
+        .onAppear {
+            appear = true
+            // Reaching the results screen means a match was played to the end —
+            // the completed outcome this app exists to produce.
+            rating.recordSignificantAction()
+        }
+        // The ask rides the same appearance, so it can only land on the results
+        // screen and never mid-question.
+        .requestReviewAfterSuccess(rating, when: appear)
     }
 }
