@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T09:26:10Z",
+  "generatedAt": "2026-08-08T09:32:55Z",
   "packs": [
     {
       "categoryID": "general",
@@ -533,7 +533,57 @@
       "version": 2,
       "url": "math.pack.json",
       "sha256": "064722a7827b0b2a5f572b0c4392e61978a7527e12c4dbbcec44dd32ad8e885c",
-      "questionCount": 71
+      "questionCount": 71,
+      "localizations": {
+        "de": {
+          "url": "math.de.pack.json",
+          "sha256": "510dc4e7b46c57a7634287173ace915e00f8d574cd5b0c95d7f000e99c8b88e1",
+          "questionCount": 71,
+          "translatedCount": 71
+        },
+        "es": {
+          "url": "math.es.pack.json",
+          "sha256": "0d8decddba8be9220a7131001fd7c8ebeb3e07fa0730f858c337d9e380564b85",
+          "questionCount": 71,
+          "translatedCount": 71
+        },
+        "fr": {
+          "url": "math.fr.pack.json",
+          "sha256": "c3684057c6b2319e2ac7cb0652f778fc6676b2993e3268a186bb47c766816df3",
+          "questionCount": 71,
+          "translatedCount": 71
+        },
+        "it": {
+          "url": "math.it.pack.json",
+          "sha256": "86c9c6f2393ca5ef764edff74613af5342aeb830b1f95a3b6d9d8a42fc79a4a9",
+          "questionCount": 71,
+          "translatedCount": 71
+        },
+        "ja": {
+          "url": "math.ja.pack.json",
+          "sha256": "4682a089e03afba8d4289263d505253562e7b85bb9fdbcf891c1a986e889bce6",
+          "questionCount": 71,
+          "translatedCount": 71
+        },
+        "ko": {
+          "url": "math.ko.pack.json",
+          "sha256": "d6212e59eb5b0cc616671d14c01119eca6b0f5a8eacb059323c279b13b8620c8",
+          "questionCount": 71,
+          "translatedCount": 71
+        },
+        "pt-BR": {
+          "url": "math.pt-BR.pack.json",
+          "sha256": "91a65eb17ce4abf1bc884db21121019c25a5f48252f6ccad6d7fe38460e1de87",
+          "questionCount": 71,
+          "translatedCount": 71
+        },
+        "zh-Hans": {
+          "url": "math.zh-Hans.pack.json",
+          "sha256": "aaffcc8a98aff8a5305d4608f2bb0083fe04aec741f517617bb02bd572fcd708",
+          "questionCount": 71,
+          "translatedCount": 71
+        }
+      }
     },
     {
       "categoryID": "mythology",
@@ -597,7 +647,57 @@
       "version": 2,
       "url": "animals.pack.json",
       "sha256": "617706d6559ed2ffa087513e7b7484ca14fa22d4c102fba05af4fe94a9d5761d",
-      "questionCount": 78
+      "questionCount": 78,
+      "localizations": {
+        "de": {
+          "url": "animals.de.pack.json",
+          "sha256": "a3f0bb1520b6f4dff298ff55f439536c8e8e69b8688d2d759a586362fac675e7",
+          "questionCount": 78,
+          "translatedCount": 78
+        },
+        "es": {
+          "url": "animals.es.pack.json",
+          "sha256": "9a248bfa52ee94075f77413fcce7621f00826aa17f262f6b73640e676d4b194f",
+          "questionCount": 78,
+          "translatedCount": 78
+        },
+        "fr": {
+          "url": "animals.fr.pack.json",
+          "sha256": "e6fb80ad2569ca86892305b79b0a121d662373ed36da12e43439e2eb91b91715",
+          "questionCount": 78,
+          "translatedCount": 78
+        },
+        "it": {
+          "url": "animals.it.pack.json",
+          "sha256": "6f3c650003715d5194bdd884b0ddd028982caedb3bf49cd062c61f6e7d746e8d",
+          "questionCount": 78,
+          "translatedCount": 78
+        },
+        "ja": {
+          "url": "animals.ja.pack.json",
+          "sha256": "e6fbbcf0c1b022ac1c31493e77dd22241374ee2042122489f80a5f3710ac3a75",
+          "questionCount": 78,
+          "translatedCount": 78
+        },
+        "ko": {
+          "url": "animals.ko.pack.json",
+          "sha256": "dd18103b50bfcd0b2442a5975f15ffc07199c65c7cc14690ee0b484bc6f0b037",
+          "questionCount": 78,
+          "translatedCount": 78
+        },
+        "pt-BR": {
+          "url": "animals.pt-BR.pack.json",
+          "sha256": "927cbf57f1dace23620a2d811c5c0d5c1e5fc67dbefe06cc3112f6a3cd97b805",
+          "questionCount": 78,
+          "translatedCount": 78
+        },
+        "zh-Hans": {
+          "url": "animals.zh-Hans.pack.json",
+          "sha256": "fbb17c37238a05d3acea20a0c7c3c7edd5b7409e7c612982b0a588b325a0406e",
+          "questionCount": 78,
+          "translatedCount": 78
+        }
+      }
     },
     {
       "categoryID": "vehicles",
