@@ -126,7 +126,12 @@ async function translateLocale(pack, categoryID, locale) {
   for (const id of Object.keys(sidecar.questions)) if (!liveIDs.has(id)) delete sidecar.questions[id];
 
   const todo = pack.questions.filter((q) => !sidecar.questions[q.id]);
-  if (!sidecar.categoryTitle) sidecar.categoryTitle = await translateTitle(locale, pack.category.title);
+  if (!sidecar.categoryTitle) {
+    // A failed title call must not kill the run — leave it null (English
+    // title fallback at build time) and the next run retries it.
+    try { sidecar.categoryTitle = await translateTitle(locale, pack.category.title); }
+    catch (e) { console.warn(`  ${locale} title failed: ${e.message.slice(0, 200)}`); }
+  }
   if (todo.length === 0 && sidecar.categoryTitle) {
     writeFileSync(sidecarPath, JSON.stringify(sidecar, null, 1) + "\n");
     console.log(`· ${categoryID} ${locale}: up to date (${Object.keys(sidecar.questions).length} questions)`);
@@ -167,7 +172,11 @@ async function translatePack(categoryID) {
   const queue = [...langs];
   const workers = Array.from({ length: Math.min(CONCURRENCY, queue.length) }, async () => {
     for (let locale = queue.shift(); locale; locale = queue.shift()) {
-      await translateLocale(pack, categoryID, locale);
+      // One locale crashing (rate limit, transient CLI failure) must not take
+      // down the other workers — its landed batches are on disk and a rerun
+      // resumes the rest.
+      try { await translateLocale(pack, categoryID, locale); }
+      catch (e) { process.exitCode = 1; console.error(`✗ ${categoryID} ${locale} aborted: ${e.message.slice(0, 300)} — rerun to resume`); }
     }
   });
   await Promise.all(workers);

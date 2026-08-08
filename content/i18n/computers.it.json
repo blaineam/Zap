@@ -1,0 +1,1494 @@
+{
+ "language": "it",
+ "categoryTitle": "Computer",
+ "questions": {
+  "F7A69BEE-3DB2-5F57-95B1-ED2A8A210C30": {
+   "prompt": "Qual era il nome dell'immagine usata come sfondo predefinito di Windows XP?",
+   "answers": [
+    "Azul",
+    "Bliss",
+    "Deserto della luna rossa",
+    "Tulipani"
+   ]
+  },
+  "BDF45C8F-0CC7-50A3-87E6-D9B39242DD1A": {
+   "prompt": "La sigla dell'azienda tecnologica HP sta per?",
+   "answers": [
+    "Hewlett-Packard",
+    "Hellman-Pohl",
+    "Husker-Pollosk",
+    "Howard Packmann"
+   ]
+  },
+  "C996BC23-2AC1-59F6-A8AC-FF0FDB99C2BF": {
+   "prompt": "Il dominio internet .fm è il dominio di primo livello nazionale di quale nazione insulare dell'Oceano Pacifico?",
+   "answers": [
+    "Tuvalu",
+    "Micronesia",
+    "Figi",
+    "Isole Marshall"
+   ]
+  },
+  "5FF43100-D16A-58B0-AC9E-118B82FEED79": {
+   "prompt": "Il sistema di numerazione con base 16 è più comunemente chiamato",
+   "answers": [
+    "Ottale",
+    "Duodecimale",
+    "Binario",
+    "Esadecimale"
+   ]
+  },
+  "DF46F184-3E30-5B15-91C0-63E9F910058C": {
+   "prompt": "Che cosa significa la 'S' nell'algoritmo di cifratura RSA?",
+   "answers": [
+    "Sicuro",
+    "Shamir",
+    "Schottky",
+    "Stabile"
+   ]
+  },
+  "927FA92B-5AD6-5D63-ACD7-6ACD432DA3F8": {
+   "prompt": "Qual è stata la prima versione di Android ottimizzata specificamente per i tablet?",
+   "answers": [
+    "Honeycomb",
+    "Marshmellow",
+    "Eclair",
+    "Froyo"
+   ]
+  },
+  "70E51EB1-8475-5579-8D36-006B3C656895": {
+   "prompt": "Che cosa significa il termine MIME in informatica?",
+   "answers": [
+    "Multipurpose Internet Mail Extensions",
+    "Multipurpose Interleave Mail Exchange",
+    "Mail Internet Mail Exchange",
+    "Mail Interleave Method Exchange"
+   ]
+  },
+  "477D990A-9D2D-51FB-A3F2-DAD4ED7BA709": {
+   "prompt": "Il produttore OEM di computer Clevo, noto per la sua linea di notebook Sager, ha sede in quale Paese?",
+   "answers": [
+    "Cina (Repubblica Popolare)",
+    "Germania",
+    "Taiwan",
+    "Stati Uniti"
+   ]
+  },
+  "75F24076-DE9C-5B55-B066-F7AE0475DD4D": {
+   "prompt": "In informatica, quanti bit ci sono in un nibble?",
+   "answers": [
+    "16",
+    "32",
+    "2",
+    "4"
+   ]
+  },
+  "A562D949-30F0-5745-9339-1CD0B69AB471": {
+   "prompt": "Quale azienda di internet è nata come libreria online chiamata 'Cadabra'?",
+   "answers": [
+    "eBay",
+    "Amazon",
+    "Shopify",
+    "Overstock"
+   ]
+  },
+  "4697599F-A487-55A5-84F1-E1C00BDCBBDE": {
+   "prompt": "Qual è il numero di tasti di una tastiera Windows standard?",
+   "answers": [
+    "94",
+    "76",
+    "64",
+    "104"
+   ]
+  },
+  "ABB1CCF2-B03D-5E83-A40E-937CEB43DADE": {
+   "prompt": "Per la creazione di quale tipo di algoritmo Ron Rivest non è famoso?",
+   "answers": [
+    "Algoritmo di hash",
+    "Cifrario a flusso",
+    "Schema di condivisione di segreti",
+    "Crittografia asimmetrica"
+   ]
+  },
+  "5753ED60-3A25-5C7B-9131-06802374074B": {
+   "prompt": "Su quale componente hardware del computer si trova il chip del BIOS?",
+   "answers": [
+    "Disco rigido",
+    "Unità centrale di elaborazione",
+    "Scheda madre",
+    "Unità di elaborazione grafica"
+   ]
+  },
+  "D011D531-8273-5CC4-929D-1AAF941DE8AF": {
+   "prompt": "Quale componente hardware del computer fornisce l'interfaccia che permette a tutti gli altri dispositivi collegati di comunicare?",
+   "answers": [
+    "Memoria ad accesso casuale",
+    "Disco rigido",
+    "Scheda madre",
+    "Unità centrale di elaborazione"
+   ]
+  },
+  "0FCF7246-AB63-509C-B1B8-2384F80A0762": {
+   "prompt": "Quanti kilobyte ci sono in un gigabyte (in decimale)?",
+   "answers": [
+    "1048576",
+    "1024",
+    "1000",
+    "1000000"
+   ]
+  },
+  "069279EC-006A-55C8-9015-E10A3F4FA501": {
+   "prompt": "Quando è stato lanciato il servizio di streaming online \"Mixer\"?",
+   "answers": [
+    "2013",
+    "2011",
+    "2009",
+    "2016"
+   ]
+  },
+  "EF4AF214-63D5-5D23-8D92-5C49D20C92CB": {
+   "prompt": "Il modello di colore CMYK sta per?",
+   "answers": [
+    "Ciano, Magenta, Giallo e Nero",
+    "Crema, Bordeaux, Giallo e Nero",
+    "Ciano, Magenta, Giallo e Cachi",
+    "Crema, Bordeaux, Giallo e Cachi"
+   ]
+  },
+  "CD157D39-369F-5ECE-AF9E-75D1752E1733": {
+   "prompt": "Che cosa è noto come \"il cervello\" del computer?",
+   "answers": [
+    "Tastiera",
+    "Unità centrale di elaborazione",
+    "Unità di elaborazione grafica",
+    "Scheda madre"
+   ]
+  },
+  "F8D0ACEC-4031-5F36-8F4F-FB33674AA29D": {
+   "prompt": "All'incirca quanti personal computer Apple I furono realizzati?",
+   "answers": [
+    "1000",
+    "100",
+    "200",
+    "500"
+   ]
+  },
+  "DF8235DF-4F92-5E01-95D7-AE600765C2DF": {
+   "prompt": "Nel linguaggio di programmazione Java, quale di queste parole chiave applicheresti a una variabile per essere sicuro che non venga modificata?",
+   "answers": [
+    "Private",
+    "Public",
+    "Static",
+    "Final"
+   ]
+  },
+  "31C56FE9-1C2A-5BC8-9E70-F210E80471F6": {
+   "prompt": "A quale linguaggio di programmazione associeresti il framework Django?",
+   "answers": [
+    "C++",
+    "C#",
+    "Java",
+    "Python"
+   ]
+  },
+  "E082C702-2AAB-509F-A620-CF3C12502737": {
+   "prompt": "Come definisce 1024 byte il Sistema internazionale delle grandezze?",
+   "answers": [
+    "Kibibyte",
+    "Kylobyte",
+    "Kelobyte",
+    "Kilobyte"
+   ]
+  },
+  "BEF3B992-A095-52D7-855E-4A5597A3EEB8": {
+   "prompt": "Quanti core ha l'Intel i7-6950X?",
+   "answers": [
+    "4",
+    "12",
+    "8",
+    "10"
+   ]
+  },
+  "A8C3F3C9-2DA6-52DB-9813-60F39AE00997": {
+   "prompt": "Che cosa significa CPU?",
+   "answers": [
+    "Computer Personal Unit",
+    "Central Processor Unit",
+    "Central Processing Unit",
+    "Central Process Unit"
+   ]
+  },
+  "41A8F095-B694-5A4B-B177-CDD462C48967": {
+   "prompt": "Quale dei seguenti computer è il più vecchio per data di uscita?",
+   "answers": [
+    "ZX Spectrum",
+    "Apple 3",
+    "Commodore 64",
+    "TRS-80"
+   ]
+  },
+  "89FD0E08-F8FF-5EE8-A3E6-3F1145584EED": {
+   "prompt": "Che cosa significa AD in relazione ai sistemi operativi Windows?",
+   "answers": [
+    "Automated Database",
+    "Active Directory",
+    "Alternative Drive",
+    "Active Department"
+   ]
+  },
+  "FAA03397-D6E9-52B1-B1F2-C5DDF6099D09": {
+   "prompt": "In che anno Lenovo ha acquisito la divisione personal computer di IBM, inclusa la linea di laptop e tablet ThinkPad?",
+   "answers": [
+    "1999",
+    "2002",
+    "2008",
+    "2005"
+   ]
+  },
+  "413F6CEE-3F00-5313-9602-7B0F65B8CBEF": {
+   "prompt": "Che cosa significa LTS nel mercato del software?",
+   "answers": [
+    "Long Taco Service",
+    "Long Term Support",
+    "Ludicrous Transfer Speed",
+    "Ludicrous Turbo Speed"
+   ]
+  },
+  "885D4C6E-545C-5471-A63E-5F96EE24FE0E": {
+   "prompt": "Nel web design, che cosa significa CSS?",
+   "answers": [
+    "Corrective Style Sheet",
+    "Computer Style Sheet",
+    "Cascading Style Sheet",
+    "Counter Strike: Source"
+   ]
+  },
+  "B4D94F48-240E-5954-980B-3FE810B6CB4B": {
+   "prompt": "Secondo il teorema di De Morgan, l'espressione booleana (AB)' è equivalente a:",
+   "answers": [
+    "A' + B'",
+    "A'B'",
+    "AB' + AB",
+    "A'B + B'A"
+   ]
+  },
+  "EA8A5130-CC3C-5C6D-851A-94B706A91FE5": {
+   "prompt": "Che cosa fa il tasto Stamp (Prt Sc)?",
+   "answers": [
+    "Niente",
+    "Chiude tutte le finestre",
+    "Cattura ciò che è sullo schermo e lo copia negli appunti",
+    "Salva un file .png di ciò che è sullo schermo nella cartella degli screenshot nelle foto"
+   ]
+  },
+  "A3038849-443D-5BDE-9269-F4990D2D2160": {
+   "prompt": "Le stampanti laser e a getto d'inchiostro sono entrambe esempi di quale tipo di stampante?",
+   "answers": [
+    "Stampante ad aghi",
+    "Stampante a margherita",
+    "Stampante a impatto",
+    "Stampante non a impatto"
+   ]
+  },
+  "C5697C60-B465-56A5-AC93-E2946B2256AE": {
+   "prompt": "Quanto è lungo un indirizzo IPv6?",
+   "answers": [
+    "32 bit",
+    "128 bit",
+    "64 bit",
+    "128 byte"
+   ]
+  },
+  "B368E912-83DB-56AD-8504-5F4F28A526D3": {
+   "prompt": "Qual era il nome della vulnerabilità di sicurezza scoperta in Bash nel 2014?",
+   "answers": [
+    "Stagefright",
+    "Shellshock",
+    "Heartbleed",
+    "Bashbug"
+   ]
+  },
+  "62F3609C-CFD9-5611-9D30-7BD76FE53D06": {
+   "prompt": "Mentre Apple è stata fondata in California, in quale stato occidentale è stata fondata Microsoft?",
+   "answers": [
+    "Colorado",
+    "Washington",
+    "Nuovo Messico",
+    "Arizona"
+   ]
+  },
+  "CC83978A-26D5-5F27-A612-88B216468DE2": {
+   "prompt": "Questo sistema operativo mobile deteneva la maggiore quota di mercato nel 2012.",
+   "answers": [
+    "iOS",
+    "Symbian",
+    "BlackBerry",
+    "Android"
+   ]
+  },
+  "FB6EB8AF-C9D7-5ACB-96FA-FF044F0538AF": {
+   "prompt": "In CSS, quale di questi valori NON può essere usato con la proprietà \"position\"?",
+   "answers": [
+    "relative",
+    "center",
+    "absolute",
+    "static"
+   ]
+  },
+  "63B30185-0780-5D33-A129-C2F16CA371D6": {
+   "prompt": "Quale linguaggio di programmazione è stato sviluppato da Sun Microsystems nel 1995?",
+   "answers": [
+    "Solaris OS",
+    "Python",
+    "Java",
+    "C++"
+   ]
+  },
+  "2ED92385-FF2B-53D8-9B3D-AE55C15116A1": {
+   "prompt": "Che cosa significa il termine GPU?",
+   "answers": [
+    "Graphical Proprietary Unit",
+    "Graphite Producing Unit",
+    "Graphics Processing Unit",
+    "Gaming Processor Unit"
+   ]
+  },
+  "654201FF-2E71-5BB4-8CCB-C3F694E587F6": {
+   "prompt": "Quale delle seguenti topologie fisiche viene usata nelle reti Ethernet?",
+   "answers": [
+    "Ad anello",
+    "Esagonale",
+    "A maglia",
+    "A stella"
+   ]
+  },
+  "F65885F3-F160-56F9-A522-41A775648613": {
+   "prompt": "Qual è stato il primo processore per computer disponibile in commercio?",
+   "answers": [
+    "AMD AM386",
+    "TMS 1000",
+    "Intel 4004",
+    "Intel 486SX"
+   ]
+  },
+  "498F8001-1FE0-5191-AEBC-09A71CF01FBC": {
+   "prompt": "Qual è il termine corretto per l'oggetto metallico che si trova tra la CPU e la ventola della CPU all'interno di un sistema informatico?",
+   "answers": [
+    "Sfiato di calore",
+    "Dissipatore di calore",
+    "Sfiato della CPU",
+    "Dissipatore di temperatura"
+   ]
+  },
+  "57D4B155-0AB9-5222-A26A-84863396978B": {
+   "prompt": "In quale linguaggio di programmazione è stato scritto GitHub?",
+   "answers": [
+    "Lua",
+    "JavaScript",
+    "Ruby",
+    "Python"
+   ]
+  },
+  "68A987B0-F5BB-54BE-B771-C4CDF2889894": {
+   "prompt": "In HTML, quale tag non standard veniva utilizzato per far scorrere gli elementi attraverso la finestra di visualizzazione?",
+   "answers": [
+    "<marquee></marquee>",
+    "<move></move>",
+    "<slide></slide>",
+    "<scroll></scroll>"
+   ]
+  },
+  "EFB45650-B585-54D8-90BE-A7C306CFF3F0": {
+   "prompt": "In ambito di reti, cosa significa la sigla OSPF?",
+   "answers": [
+    "Order Sense Ping Find",
+    "Open Signal Path Finder",
+    "Order State Part First",
+    "Open Shortest Path First"
+   ]
+  },
+  "3128C5E2-56D9-5FE4-93F4-07C77C0FDB9C": {
+   "prompt": "Qual è la scorciatoia da tastiera comunemente usata per la funzione \"Copia\" sul sistema operativo Windows?",
+   "answers": [
+    "Alt + X",
+    "Ctrl + X",
+    "Ctrl + C",
+    "Alt + C"
+   ]
+  },
+  "08CC323A-42D1-5012-A5CC-4BFBC9DC1513": {
+   "prompt": "Qual è il formato di immagine preferito per i loghi nel database di Wikimedia?",
+   "answers": [
+    ".svg",
+    ".png",
+    ".gif",
+    ".jpeg"
+   ]
+  },
+  "A7AE3C9E-1CCB-5D68-AF4E-B7C4DE063368": {
+   "prompt": "Quale di questi era il nome di un bug scoperto nell'aprile 2014 nella libreria crittografica pubblica OpenSSL?",
+   "answers": [
+    "Shellscript",
+    "Shellshock",
+    "Heartbleed",
+    "Corrupted Blood"
+   ]
+  },
+  "546E7771-718A-5C57-A36B-6202D5005406": {
+   "prompt": "Qual è la CPU principale del Sega Mega Drive / Sega Genesis?",
+   "answers": [
+    "Motorola 68000",
+    "Zilog Z80",
+    "Intel 8088",
+    "Yamaha YM2612"
+   ]
+  },
+  "23057958-2981-52B6-B2F8-AAC2B356F08E": {
+   "prompt": "Quale di questi linguaggi di programmazione è un linguaggio di basso livello?",
+   "answers": [
+    "C#",
+    "Assembly",
+    "Pascal",
+    "Python"
+   ]
+  },
+  "3E7F4F45-5DC4-55BA-89E6-3FBA56E63676": {
+   "prompt": "Secondo il Sistema Internazionale di unità di misura, quanti byte ci sono in un kilobyte di RAM?",
+   "answers": [
+    "500",
+    "512",
+    "1024",
+    "1000"
+   ]
+  },
+  "4BA27548-F3D8-530B-BBA5-DC6B377FCB49": {
+   "prompt": "Quale linguaggio di programmazione principale utilizza Unreal Engine 4?",
+   "answers": [
+    "ECMAScript",
+    "C#",
+    "Assembly",
+    "C++"
+   ]
+  },
+  "8FD7AD68-CE8C-5789-A2D7-D84C037A8C1A": {
+   "prompt": "Che cosa è considerato in gran parte il precursore del formato USB?",
+   "answers": [
+    "SVGA",
+    "FireWire",
+    "PS/2",
+    "PCIe"
+   ]
+  },
+  "B12E1B7C-9F59-5A76-92FB-573CD883AE77": {
+   "prompt": "Il tempo Unix è definito come il numero di secondi trascorsi a partire da quando?",
+   "answers": [
+    "Mezzanotte del 1º gennaio 1970",
+    "Mezzanotte del giorno del compleanno del creatore di Unix",
+    "Mezzanotte del 4 luglio 1976",
+    "Mezzanotte del 4 luglio 1980"
+   ]
+  },
+  "0DC9D587-8CC9-50F2-8B2A-840B71606D8A": {
+   "prompt": "Cosa significa la sigla RAID?",
+   "answers": [
+    "Range of Applications with Identical Designs",
+    "Redundant Array of Independent Disks",
+    "Rapid Access for Indexed Devices",
+    "Randomized Abstract Identification Description"
+   ]
+  },
+  "F3FC989A-C93F-5DDF-8C32-3F6A8AD8CFF7": {
+   "prompt": "Quanto è veloce teoricamente l'USB 3.1 Gen 2?",
+   "answers": [
+    "1 Gb/s",
+    "10 Gb/s",
+    "8 Gb/s",
+    "5 Gb/s"
+   ]
+  },
+  "1366331B-40F2-5BC8-9CC5-864A31D57042": {
+   "prompt": "Il computer Electron è stato lanciato in Gran Bretagna nel 1983 per il mercato dei computer domestici da quale azienda?",
+   "answers": [
+    "Commodore Business Machines",
+    "Amstrad PLC",
+    "Sinclair Research",
+    "Acorn Computers"
+   ]
+  },
+  "FAF4D768-5069-559E-A62C-E23945328CC8": {
+   "prompt": "In informatica, cosa significa tipicamente la sigla CLI?",
+   "answers": [
+    "Command Line Interface",
+    "Common Language Input",
+    "Common Language Interface",
+    "Control Line Interface"
+   ]
+  },
+  "8171C942-CDF5-539B-9331-E132DFEBEBFB": {
+   "prompt": "Quanti valori può rappresentare un singolo byte?",
+   "answers": [
+    "8",
+    "256",
+    "1024",
+    "1"
+   ]
+  },
+  "5934362F-EF2D-570A-BB1A-9A2AECEE25CB": {
+   "prompt": "Il CMOS è una tecnologia usata per costruire circuiti integrati. Cosa significa la sigla CMOS?",
+   "answers": [
+    "Computer-made operating system",
+    "Computer-made oscillating static",
+    "Complementary magnetic-ohms-semiconductor",
+    "Complementary metal–oxide–semiconductor"
+   ]
+  },
+  "61BBDFD8-455A-5603-8DB5-61F7DC1F6E8B": {
+   "prompt": "Chi ha inventato lo \"Spanning Tree Protocol\"?",
+   "answers": [
+    "Michael Roberts",
+    "Paul Vixie",
+    "Vint Cerf",
+    "Radia Perlman"
+   ]
+  },
+  "C186B67B-31CF-556B-A2A1-D51FB7A0DBBA": {
+   "prompt": "Cosa significa la sigla \"LCD\"?",
+   "answers": [
+    "Last Common Difference",
+    "Liquid Crystal Display",
+    "Long Continuous Design",
+    "Language Control Design"
+   ]
+  },
+  "92B75483-1AF6-5E38-B69E-CC6476DD905E": {
+   "prompt": "Quale dei seguenti componenti di un computer può essere costruito utilizzando solo porte NAND?",
+   "answers": [
+    "CPU",
+    "RAM",
+    "Registro",
+    "ALU"
+   ]
+  },
+  "46CD4AD6-A166-5222-8B27-6C828A2203F5": {
+   "prompt": "Quale di questi nomi è stato un vero nome in codice di un progetto Microsoft cancellato?",
+   "answers": [
+    "Pollux",
+    "Neptune",
+    "Saturn",
+    "Enceladus"
+   ]
+  },
+  "92C1C1CB-7DF3-5907-BC56-58F13B411720": {
+   "prompt": "Cosa significa l'acronimo CDN in ambito di reti?",
+   "answers": [
+    "Content Distribution Network",
+    "Content Delivery Network",
+    "Compressed Data Network",
+    "Computational Data Network"
+   ]
+  },
+  "E772E087-D5AC-502C-9E86-646C1514A7CC": {
+   "prompt": "Qual è il valore massimo di un numero intero binario con segno a 32 bit?",
+   "answers": [
+    "255",
+    "2.147.483.647",
+    "9.223.372.036.854.775.807",
+    "2048"
+   ]
+  },
+  "C1617D59-8945-53BA-86B5-6606BE5D377E": {
+   "prompt": "Come si chiama la teiera che si vede spesso in molte applicazioni di modellazione 3D?",
+   "answers": [
+    "Teiera Pixar",
+    "Teiera 3D",
+    "Teiera dello Utah",
+    "Teiera del Tennessee"
+   ]
+  },
+  "2AD206C3-BE3B-51AB-ACE6-E4499B4C4D7B": {
+   "prompt": "Quale linguaggio utilizza Node.js?",
+   "answers": [
+    "Codice sorgente Java",
+    "JavaScript",
+    "Codice sorgente Joomla",
+    "Java"
+   ]
+  },
+  "A8364008-EED5-52A5-8CEC-1C74ED6AF111": {
+   "prompt": "A quale struttura dati si applica il principio FILO?",
+   "answers": [
+    "Pila",
+    "Coda",
+    "Heap",
+    "Albero"
+   ]
+  },
+  "4A7AC07F-4880-55FA-BAB9-19217C4584A5": {
+   "prompt": "Su Twitter, qual era il limite originale di caratteri per un Tweet?",
+   "answers": [
+    "100",
+    "120",
+    "140",
+    "160"
+   ]
+  },
+  "E7DF8178-97F2-524D-9388-0BA61E442F08": {
+   "prompt": "Quanti Hz supporta lo standard video PAL?",
+   "answers": [
+    "25",
+    "60",
+    "50",
+    "59"
+   ]
+  },
+  "49BB53E6-8FC2-52B5-9ED1-19F8B9615A84": {
+   "prompt": "Quale vulnerabilità era al 1º posto nella OWASP Top 10 del 2013?",
+   "answers": [
+    "Cross-Site Scripting",
+    "Autenticazione compromessa",
+    "Riferimenti diretti a oggetti non sicuri",
+    "Injection"
+   ]
+  },
+  "8512059E-8216-5C17-921F-2AFC55EDE9E0": {
+   "prompt": "Australia, Giappone e Sud-est asiatico si trovano in quale Regione ITU?",
+   "answers": [
+    "Regione 2",
+    "Regione 1",
+    "Regione 3",
+    "Regione 4"
+   ]
+  },
+  "D1F2DCC2-95D4-54BA-BCA5-3874DFDF3239": {
+   "prompt": "Quale di questi non è un nome di sviluppo ufficiale di una versione di Ubuntu?",
+   "answers": [
+    "Mystic Mansion",
+    "Utopic Unicorn",
+    "Wily Werewolf",
+    "Trusty Tahr"
+   ]
+  },
+  "207EB89B-B3E1-56BA-AAB7-CCC1CC7D81AD": {
+   "prompt": "Qual è il nome in codice del sistema operativo mobile Android 7.0?",
+   "answers": [
+    "Ice Cream Sandwich",
+    "Nougat",
+    "Jelly Bean",
+    "Marshmallow"
+   ]
+  },
+  "B26AAE81-EF49-5AFE-998C-6D1BC42688F1": {
+   "prompt": "In informatica, cosa significa la sigla MIDI?",
+   "answers": [
+    "Musical Instrument Digital Interface",
+    "Modular Interface of Digital Instruments",
+    "Musical Interface of Digital Instruments",
+    "Musical Instrument Data Interface"
+   ]
+  },
+  "DAD237F2-8BD4-54B6-98DD-19DDAC75CAC8": {
+   "prompt": "Quale tipo di array RAID è associato al mirroring dei dati?",
+   "answers": [
+    "RAID 5",
+    "RAID 10",
+    "RAID 1",
+    "RAID 0"
+   ]
+  },
+  "5580DD5C-F1EE-5CAA-BBB5-24C10B4FCDD7": {
+   "prompt": "In quale giorno il World Wide Web è andato online?",
+   "answers": [
+    "12 novembre 1990",
+    "24 novembre 1995",
+    "17 dicembre 1996",
+    "20 dicembre 1990"
+   ]
+  },
+  "D5C95EE1-CE7E-5741-99C5-327A0EE3DD5B": {
+   "prompt": "Cosa significa \"MP\" in MP3?",
+   "answers": [
+    "Multi Pass",
+    "Micro Point",
+    "Music Player",
+    "Moving Picture"
+   ]
+  },
+  "7F109EA3-EC18-55A4-BE27-7CB57CEB64EE": {
+   "prompt": "America Online (AOL) è nata come quale di questi fornitori di servizi online?",
+   "answers": [
+    "Prodigy",
+    "CompuServe",
+    "GEnie",
+    "Quantum Link"
+   ]
+  },
+  "991FF1ED-0BDA-5593-B621-6AE926C1FBCB": {
+   "prompt": "Se programmassi software in questo linguaggio potresti digitare solo 0 e 1.",
+   "answers": [
+    "JavaScript",
+    "Binario",
+    "Python",
+    "C++"
+   ]
+  },
+  "364D9187-DEEB-5946-8DA5-DF15290B6EED": {
+   "prompt": "La legge di Moore affermava originariamente che il numero di transistor su un chip di microprocessore sarebbe raddoppiato ogni...",
+   "answers": [
+    "Anno",
+    "Due anni",
+    "Otto anni",
+    "Quattro anni"
+   ]
+  },
+  "721238BF-4D02-5AD7-8472-6C0C0366EF1F": {
+   "prompt": "Che cosa significa la sigla SSD?",
+   "answers": [
+    "Solid State Drive",
+    "Solid State Disk",
+    "Source Solution Drive",
+    "Solution Source Disk"
+   ]
+  },
+  "A9FB057C-CB98-5F83-8095-3235C2334A9D": {
+   "prompt": "Quanti bit ci sono comunemente in un singolo byte?",
+   "answers": [
+    "Otto bit",
+    "Dodici bit",
+    "Sei bit",
+    "Quindici bit"
+   ]
+  },
+  "C260155F-9810-58EF-9E0F-6E659D9A8953": {
+   "prompt": "L'acronimo \"RIP\" sta per quale di questi?",
+   "answers": [
+    "Routing Information Protocol",
+    "Runtime Instance Processes",
+    "Routine Inspection Protocol",
+    "Regular Interval Processes"
+   ]
+  },
+  "37EA9873-9AD1-5552-AA74-EFEEF15D12B6": {
+   "prompt": "Quale di questi è il nome del dispositivo di key escrow, rivelatosi un fallimento, introdotto dalla National Security Agency nel 1993?",
+   "answers": [
+    "Clipper Chip",
+    "Nautilus",
+    "Macchina Enigma",
+    "Skipjack"
+   ]
+  },
+  "9E79E004-6E2F-54E7-A837-DBD584078FB6": {
+   "prompt": "Quando Gmail fu lanciato per la prima volta, quanto spazio di archiviazione offriva per la tua posta elettronica?",
+   "answers": [
+    "512MB",
+    "Illimitato",
+    "5GB",
+    "1GB"
+   ]
+  },
+  "D10F8F26-0704-55A8-ADD1-6B384B0C91AA": {
+   "prompt": "Su una tastiera QWERTY americana standard, quale simbolo si ottiene tenendo premuto il tasto Maiusc e premendo 1?",
+   "answers": [
+    "Segno di percentuale",
+    "Simbolo del dollaro",
+    "Asterisco",
+    "Punto esclamativo"
+   ]
+  },
+  "EF5E03F9-4226-5EAE-A323-38A040565C4F": {
+   "prompt": "Qual è stata la prima azienda a usare il termine \"Golden Master\"?",
+   "answers": [
+    "Apple",
+    "Google",
+    "IBM",
+    "Microsoft"
+   ]
+  },
+  "9F981AC3-CA2F-56F1-AFA8-9F89C56CF1EA": {
+   "prompt": "Qual è il nome di dominio dello stato di Tuvalu?",
+   "answers": [
+    ".tu",
+    ".tl",
+    ".tv",
+    ".tt"
+   ]
+  },
+  "61046BD9-75DF-5814-B9A6-5D39C71BA00B": {
+   "prompt": "Nella programmazione, come si chiamano le funzioni con lo stesso nome ma con implementazioni diverse?",
+   "answers": [
+    "Overloading",
+    "Astrazione",
+    "Overriding",
+    "Ereditarietà"
+   ]
+  },
+  "F9969B2C-52E2-5022-9F6F-E864AD8C6053": {
+   "prompt": "Nel linguaggio di programmazione \"Python\", quale di queste istruzioni mostrerebbe correttamente la stringa \"Hello World\"?",
+   "answers": [
+    "console.log(\"Hello World\")",
+    "echo \"Hello World\"",
+    "printf(\"Hello World\")",
+    "print(\"Hello World\")"
+   ]
+  },
+  "E8F491B7-DBE8-5711-B77F-0639ABDDAE90": {
+   "prompt": "Su quale porta funziona l'HTTP?",
+   "answers": [
+    "23",
+    "53",
+    "80",
+    "443"
+   ]
+  },
+  "1D863708-6C3C-567E-98C3-23AA47121073": {
+   "prompt": ".rs è il dominio di primo livello di quale paese?",
+   "answers": [
+    "Romania",
+    "Serbia",
+    "Russia",
+    "Ruanda"
+   ]
+  },
+  "413A94EF-B036-5250-9D45-7D6A03D44857": {
+   "prompt": "L'HTML è un linguaggio di quale tipo?",
+   "answers": [
+    "Linguaggio di scripting",
+    "Linguaggio di markup",
+    "Linguaggio di programmazione",
+    "Linguaggio macro"
+   ]
+  },
+  "815C60AB-B3E4-5F2D-8238-AC38AC90C905": {
+   "prompt": "Quale di questi non è un livello del modello OSI per le comunicazioni di dati?",
+   "answers": [
+    "Livello fisico",
+    "Livello di trasporto",
+    "Livello applicazione",
+    "Livello di connessione"
+   ]
+  },
+  "F40AFC65-9038-51F2-B4F0-0885546F60A3": {
+   "prompt": "Che cosa significa l'acronimo informatico JVM?",
+   "answers": [
+    "Java Vendor Machine",
+    "Just Virtual Machine",
+    "Java Visual Machine",
+    "Java Virtual Machine"
+   ]
+  },
+  "77318CD7-B0C5-5A3B-AF8A-3932A4B9BF80": {
+   "prompt": "In qualsiasi linguaggio di programmazione, qual è il modo più comune per iterare su un array?",
+   "answers": [
+    "Cicli 'for'",
+    "Istruzioni 'if'",
+    "Cicli 'do-while'",
+    "Cicli 'while'"
+   ]
+  },
+  "826CDDCC-B0D6-54C2-9824-37E6602E5B69": {
+   "prompt": "Il linguaggio di programmazione 'Swift' è stato creato per sostituire quale altro linguaggio di programmazione?",
+   "answers": [
+    "Ruby",
+    "C++",
+    "C#",
+    "Objective-C"
+   ]
+  },
+  "39B51078-F380-582E-95A0-156F2E1D9D09": {
+   "prompt": "Uscita nel 2001, la prima edizione del sistema operativo Mac OS X di Apple (versione 10.0) ricevette quale nome in codice ispirato a un animale?",
+   "answers": [
+    "Cheetah",
+    "Puma",
+    "Leopard",
+    "Tiger"
+   ]
+  },
+  "6BDD97C0-7A1D-5C0A-BC14-AE8C156CA80F": {
+   "prompt": "\"Windows NT\" è un kernel monolitico.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "09FA31B4-D872-5C34-9740-3E417D1D277D": {
+   "prompt": "L'ultimo sistema operativo Windows basato sul kernel Windows 9x è stato Windows 98.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "EAECD499-E42E-5D92-BB72-FCA7E6602E4A": {
+   "prompt": "Come si chiama il processo che invia un qubit di informazione utilizzando due bit di informazione classica?",
+   "answers": [
+    "Teletrasporto quantistico",
+    "Codifica superdensa",
+    "Programmazione quantistica",
+    "Entanglement quantistico"
+   ]
+  },
+  "B2865AE7-37C8-56F7-831C-6085B4460827": {
+   "prompt": "Il tempo sui computer viene misurato tramite il sistema EPOX.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "F669A98C-BF70-57F4-8419-ED30A5DDFB37": {
+   "prompt": "Il logo di Snapchat è una campana.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "54867A0C-37B7-573E-B90B-F8CF9C82160D": {
+   "prompt": "Nel 1997 Apple era sull'orlo della bancarotta e fu salvata da Microsoft",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "23707583-E84F-593A-8B2A-7D193081BF71": {
+   "prompt": "Linus Sebastian è il creatore del kernel Linux, poi utilizzato in Linux, Android e Chrome OS.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "3C3A772B-0711-520A-853B-6ADCCA615116": {
+   "prompt": "Nel settore dell'hosting di server, IaaS sta per...",
+   "answers": [
+    "Internet and a Server",
+    "Infrastructure as a Server",
+    "Infrastructure as a Service",
+    "Internet as a Service"
+   ]
+  },
+  "4351816D-7A1A-51DD-8219-E325CCEBAF71": {
+   "prompt": "Il linguaggio di programmazione Python prende il nome dal gruppo comico britannico \"Monty Python\".",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "133A1A3E-A4FB-530B-976C-A45A1ADDC55F": {
+   "prompt": "Che cosa significava originariamente il nome della rete di anonimato Tor?",
+   "answers": [
+    "The Orange Router",
+    "The Ominous Router",
+    "The Only Router",
+    "The Onion Router"
+   ]
+  },
+  "F3A89E12-15A4-58BD-A8AB-C8287659959F": {
+   "prompt": "Quale protocollo internet è stato documentato nella RFC 1459?",
+   "answers": [
+    "FTP",
+    "HTTP",
+    "HTTPS",
+    "IRC"
+   ]
+  },
+  "AB7DE19A-4847-530F-A27F-454D13A87399": {
+   "prompt": "MacOS è basato su Linux.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "F92EB96C-DCF2-50E3-9A7E-38E6F48EE814": {
+   "prompt": "Il sistema operativo Windows ME è stato rilasciato nell'anno 2000.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "C9D574CB-1EAB-5F5B-B7D9-0A0CC62DD25D": {
+   "prompt": "Quale linguaggio di programmazione condivide il nome con un'isola dell'Indonesia?",
+   "answers": [
+    "Giacarta",
+    "Python",
+    "Java",
+    "C"
+   ]
+  },
+  "DF35B9B7-E40A-5CEE-BA75-3CBE57C1ED98": {
+   "prompt": "Quale dei seguenti è un personal computer prodotto dall'azienda giapponese Fujitsu?",
+   "answers": [
+    "FM-7",
+    "Xmillennium",
+    "MSX",
+    "PC-9801"
+   ]
+  },
+  "729CFACB-93A8-5829-82B0-3FDF34852A82": {
+   "prompt": "Nella maggior parte dei linguaggi di programmazione, l'operatore ++ è equivalente all'istruzione \"+= 1\".",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "3939CBDA-D077-5E08-9EB5-26CB5A42D2F1": {
+   "prompt": "Quale parola inglese di cinque lettere è il motto dell'azienda informatica IBM?",
+   "answers": [
+    "Think",
+    "Logic",
+    "Pixel",
+    "Click"
+   ]
+  },
+  "E91F5A6A-B421-5DEF-A5E1-E36EA44B5F97": {
+   "prompt": "Qual è il nome dato al livello 4 del modello Open Systems Interconnection (ISO)?",
+   "answers": [
+    "Rete",
+    "Collegamento dati",
+    "Trasporto",
+    "Sessione"
+   ]
+  },
+  "BB2C6BD6-598C-559F-9CCD-EA4CE15D72C0": {
+   "prompt": "La generazione di grafica Intel HD che succede a quella delle serie 5000 e 6000 (Broadwell) si chiama:",
+   "answers": [
+    "HD Graphics 500",
+    "HD Graphics 600",
+    "HD Graphics 7000",
+    "HD Graphics 700"
+   ]
+  },
+  "3642ED83-E388-51A5-A25E-DB960C13FA21": {
+   "prompt": "Un valore booleano pari a \"0\" rappresenta quale di queste parole?",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "3A6C7EF1-C2EF-5E7D-9E3D-F808922B4BA0": {
+   "prompt": "Che cosa significa GHz?",
+   "answers": [
+    "Gigahotz",
+    "Gigahatz",
+    "Gigahertz",
+    "Gigahetz"
+   ]
+  },
+  "0C982FBD-AA7F-5791-AC7E-96A306EE6B84": {
+   "prompt": "Whistler era il nome in codice di questo sistema operativo Microsoft.",
+   "answers": [
+    "Windows 2000",
+    "Windows 7",
+    "Windows 95",
+    "Windows XP"
+   ]
+  },
+  "F525002D-24B2-5341-A15C-805D6B1E85BF": {
+   "prompt": "Il nome del linguaggio di programmazione AWK è l'abbreviazione dei nomi degli sviluppatori: Aho, Weinberger e Kernighan.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "564A2B38-3FC7-54D3-9984-934A3471A870": {
+   "prompt": "Linus Torvalds ha creato Linux e Git.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "E48E8358-82D2-58CA-9CE8-C14010C0B1A0": {
+   "prompt": "Il linguaggio di programmazione \"Python\" si basa su una versione modificata di \"JavaScript\".",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "3C8CC5DD-74C7-5D70-8BD1-05B29B2B6DF6": {
+   "prompt": "Non è possibile formattare un disco rigido DVD-R protetto da scrittura.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "FC76C530-5733-589D-A5C2-9658F04B1C50": {
+   "prompt": "Per aggirare le leggi statunitensi sull'esportazione di munizioni, il creatore di PGP pubblicò tutto il codice sorgente sotto forma di libro.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "AB4F03D9-D03C-589C-A3FB-C95976D9B749": {
+   "prompt": "Le prime RAM erano montate direttamente sulla scheda madre e non potevano essere rimosse facilmente.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "53FFD67C-88B5-5F6D-B190-156066630EB9": {
+   "prompt": "Tutti i seguenti programmi sono classificati come editor di grafica raster TRANNE:",
+   "answers": [
+    "Paint.NET",
+    "Inkscape",
+    "GIMP",
+    "Adobe Photoshop"
+   ]
+  },
+  "95C54BB4-8118-5663-8401-5EF8608C94D1": {
+   "prompt": "Quale linguaggio di programmazione è stato il numero 1 per utilizzo su GitHub nel 2015?",
+   "answers": [
+    "C#",
+    "PHP",
+    "JavaScript",
+    "Python"
+   ]
+  },
+  "B5D50BCC-53D8-5066-8F53-292F17B1BF75": {
+   "prompt": "Quanti bit compongono la mantissa di un numero in virgola mobile a precisione singola?",
+   "answers": [
+    "8",
+    "15",
+    "23",
+    "53"
+   ]
+  },
+  "18505DC6-6C89-5E21-8CF5-502D1A492F6F": {
+   "prompt": "In \"esadecimale\", quale colore verrebbe visualizzato dal codice colore \"#00FF00\"?",
+   "answers": [
+    "Verde",
+    "Blu",
+    "Rosso",
+    "Giallo"
+   ]
+  },
+  "D8E4FFBE-C224-5C10-BBFD-C5568D06BFD8": {
+   "prompt": "Chi è l'autore originale del motore fisico in tempo reale chiamato PhysX?",
+   "answers": [
+    "NovodeX",
+    "AMD",
+    "Ageia",
+    "Nvidia"
+   ]
+  },
+  "1BDF4BD3-3067-5FE5-9EF4-82D1D12AB211": {
+   "prompt": "Quale di queste persone NON è stata tra i fondatori di Apple Inc.?",
+   "answers": [
+    "Jonathan Ive",
+    "Ronald Wayne",
+    "Steve Wozniak",
+    "Steve Jobs"
+   ]
+  },
+  "CFA37BE2-4843-5CEB-BB4D-0FFEC26EFF06": {
+   "prompt": "Quale azienda è stata fondata il 1º aprile 1976 da Steve Jobs, Steve Wozniak e Ronald Wayne?",
+   "answers": [
+    "Apple",
+    "Microsoft",
+    "Atari",
+    "Commodore"
+   ]
+  },
+  "4ED11BBE-1A45-5312-A006-4784FA5D9DA3": {
+   "prompt": "La serie di computer a scheda singola \"Raspberry Pi\" è stata creata negli Stati Uniti.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "01985F28-407E-5239-B569-A37C7E41E483": {
+   "prompt": "Tutti i codici dei programmi devono essere compilati in un file eseguibile per poter essere eseguiti. Questo file può poi essere eseguito su qualsiasi macchina.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "77DA011E-54D8-5687-9F59-F6B262C3D7A3": {
+   "prompt": "Lo standard HTML5 è stato pubblicato nel 2014.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "AFA1F8F8-8BAB-5060-B377-A6F05CF93898": {
+   "prompt": "Qual è il nome del tema predefinito installato con Windows XP?",
+   "answers": [
+    "Bliss",
+    "Luna",
+    "Whistler",
+    "Neptune"
+   ]
+  },
+  "5C1AB727-719D-5880-B8DE-DBD1B5637F16": {
+   "prompt": "La prima CPU dual-core è stata l'Intel Pentium D.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "DD0EF04A-6240-5C11-BEF3-EA7E245844A1": {
+   "prompt": "I puntatori non venivano usati nel linguaggio di programmazione C originale; sono stati aggiunti in seguito in C++.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "64CFCB30-0C11-59E4-8022-8CA728C6611A": {
+   "prompt": "DHCP è l'acronimo di Dynamic Host Configuration Port.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "CB42B69B-09F5-5376-BE88-DA100BE739F7": {
+   "prompt": "Quale parola chiave SQL viene usata per recuperare dati da un database?",
+   "answers": [
+    "EXEC",
+    "INDEX",
+    "SELECT",
+    "VALUES"
+   ]
+  },
+  "984205DB-43FD-5ACD-AFB6-4A883CC982D8": {
+   "prompt": "Quanti byte ci sono in un singolo kibibyte?",
+   "answers": [
+    "1024",
+    "1240",
+    "2400",
+    "1000"
+   ]
+  },
+  "7D6AF39E-AE8D-508E-9EC0-EE619E882BFC": {
+   "prompt": "In informatica, che cosa significa LAN?",
+   "answers": [
+    "Local Area Network",
+    "Land Address Navigation",
+    "Light Access Node",
+    "Long Antenna Node"
+   ]
+  },
+  "C4F663FD-5081-58E2-AF89-B547871C4BC4": {
+   "prompt": "Il primo \"bug\" informatico mai documentato fu una falena trovata all'interno di un computer Harvard Mark II.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "B3DE055C-FF9E-5BA3-A163-7930B8C9D244": {
+   "prompt": "Qual era il limite di dimensione dei blocchi di Bitcoin nel 2010?",
+   "answers": [
+    "1 MB",
+    "1 TB",
+    "1 KB",
+    "1GB"
+   ]
+  },
+  "07A574A2-AB5C-5659-B72A-AE50A54C145E": {
+   "prompt": "Le versioni di Android vengono denominate in ordine alfabetico.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "017841DA-D905-564A-A477-9D2B8BA36C21": {
+   "prompt": "Quale di questi non è un valore fondamentale dello sviluppo software Agile?",
+   "answers": [
+    "Rispondere al cambiamento",
+    "Documentazione esaustiva",
+    "Collaborazione con il cliente",
+    "Individui e interazioni"
+   ]
+  },
+  "65747AD1-7499-51E8-ACE7-071911986B0C": {
+   "prompt": "Il linguaggio di programmazione C è stato creato da questo informatico statunitense.",
+   "answers": [
+    "Dennis Ritchie",
+    "al-Khwārizmī",
+    "Tim Berners Lee",
+    "Willis Ware"
+   ]
+  },
+  "50502FB2-281C-5D19-954A-A9E15C2A1A70": {
+   "prompt": "Che cosa significa il termine USB?",
+   "answers": [
+    "Universal Serial Bus",
+    "Unityped Semtex Backer",
+    "Unified Signal Bus",
+    "Universal Simtex Blot"
+   ]
+  },
+  "ECFC7B7B-F4E4-5828-A3D8-70BCF6D5B685": {
+   "prompt": "Che tipo di chip audio ha il Super Nintendo Entertainment System (SNES)?",
+   "answers": [
+    "Campionatore ADPCM",
+    "Campionatore PCM",
+    "Sintetizzatore FM",
+    "Generatore di suoni programmabile (PSG)"
+   ]
+  },
+  "ECA3CD94-E964-5AB4-A99A-A983B78F8AA1": {
+   "prompt": "Il sistema operativo Windows è stato sviluppato da quale azienda?",
+   "answers": [
+    "Apple",
+    "Microsoft",
+    "Nokia",
+    "IBM"
+   ]
+  },
+  "2B67A3F3-0FB1-5DF8-A76F-2C41F3F9ED47": {
+   "prompt": "Quando è stato rilasciato il linguaggio di programmazione \"C#\"?",
+   "answers": [
+    "2000",
+    "2001",
+    "1999",
+    "1998"
+   ]
+  },
+  "D67A66BC-ADA8-59C8-A280-F49E9EF2DBE4": {
+   "prompt": "Quale sistema operativo è stato rilasciato per primo?",
+   "answers": [
+    "OS/2",
+    "Windows",
+    "Mac OS",
+    "Linux"
+   ]
+  },
+  "F783E2FE-581F-56C4-A303-A54740B70523": {
+   "prompt": "AMD ha creato il primo processore a 64 bit destinato ai consumatori.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "417917A4-D89A-5B24-894C-A6414ED38C81": {
+   "prompt": "In programmazione, l'operatore ternario è definito nella maggior parte dei casi con quale simbolo o simboli?",
+   "answers": [
+    "if then",
+    "?",
+    "??",
+    "?:"
+   ]
+  },
+  "76072978-BE68-522B-9941-51FE11CBBA9E": {
+   "prompt": "Che tipo di memoria viene usata nella memoria cache?",
+   "answers": [
+    "Flash",
+    "DRAM",
+    "SRAM",
+    "ROM"
+   ]
+  },
+  "628F293D-17AE-58CC-A5E9-FBB1C2398B7D": {
+   "prompt": "Che cosa significa DOS nel primo sistema operativo di Microsoft, \"MS-DOS\"?",
+   "answers": [
+    "Diskless Operating System",
+    "Dumb Operating System",
+    "Driver Oriented System",
+    "Disk Operating System"
+   ]
+  },
+  "D7EB25ED-FD01-5BF7-9C15-4CF01BE6C228": {
+   "prompt": "Quale dei seguenti linguaggi è usato come linguaggio di scripting nel motore di gioco Unity 3D?",
+   "answers": [
+    "Objective-C",
+    "C#",
+    "C++",
+    "Java"
+   ]
+  },
+  "946CC238-3F5B-58D9-9699-AACFB93C2D64": {
+   "prompt": "Qual era il nome del primo personal computer bulgaro?",
+   "answers": [
+    "IMKO-1",
+    "Pravetz 8D",
+    "Pravetz 82",
+    "IZOT 1030"
+   ]
+  },
+  "F1B0285C-9D9F-5888-AC1D-4B877A4CBB9A": {
+   "prompt": "In generale, quale componente di un computer consuma più energia?",
+   "answers": [
+    "Alimentatore",
+    "Processore",
+    "Scheda video",
+    "Disco rigido"
+   ]
+  },
+  "50956F97-3C52-5B8F-96D7-2A8DFB96EDC1": {
+   "prompt": "RAM è l'acronimo di Random Access Memory.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "F307D1B8-0E42-5A68-B8AE-5C1EAD028214": {
+   "prompt": "Linux fu creato inizialmente come alternativa a Windows XP.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "5EBE9ADE-5E01-5D9B-A8CC-06D1268DD42C": {
+   "prompt": "Originariamente utilizzata negli adattatori PCM, quale frequenza è lo standard per il campionamento dell'audio nel formato Compact Disc Digital Audio?",
+   "answers": [
+    "20,5 kHz",
+    "1,5 MHz",
+    "32,0 kHz",
+    "44,1 kHz"
+   ]
+  },
+  "993D3A96-9878-5596-AF2D-69987632BBD0": {
+   "prompt": "Il programma open source Redis è un server di database relazionale.",
+   "answers": [
+    "Vero",
+    "Falso"
+   ]
+  },
+  "30C60DD4-D24C-5703-8F1F-C733C39C95DB": {
+   "prompt": "Chi è il fondatore di Palantir?",
+   "answers": [
+    "Marc Benioff",
+    "Mark Zuckerberg",
+    "Peter Thiel",
+    "Jack Dorsey"
+   ]
+  },
+  "4D539517-81FE-5158-8A81-770BF856ED4A": {
+   "prompt": "\"HTML\" è l'acronimo di Hypertext Markup Language.",
+   "answers": [
+    "Falso",
+    "Vero"
+   ]
+  },
+  "C01E61A2-13BC-50F8-8B1C-1E41745AF863": {
+   "prompt": "Qual è il nome del livello 7 del modello OSI?",
+   "answers": [
+    "Sessione",
+    "Applicazione",
+    "Presente",
+    "Rete"
+   ]
+  },
+  "4A9CE386-FA11-54BB-889C-DD4CE8E7C34D": {
+   "prompt": "La sede centrale di Nvidia si trova in quale città della Silicon Valley?",
+   "answers": [
+    "Mountain View",
+    "Santa Clara",
+    "Cupertino",
+    "Palo Alto"
+   ]
+  },
+  "3E6DCE43-D415-5928-A245-5AF3064AD033": {
+   "prompt": "Qual è il nome in codice della micro-architettura Intel Core di ottava generazione lanciata nell'ottobre 2017?",
+   "answers": [
+    "Broadwell",
+    "Skylake",
+    "Sandy Bridge",
+    "Coffee Lake"
+   ]
+  },
+  "C16245EA-DD34-5A59-B340-2A6B7D4E171F": {
+   "prompt": "Quale di questi ha creato Linus Torvalds?",
+   "answers": [
+    "Wikipedia",
+    "Linux",
+    "Python",
+    "Microsoft Windows"
+   ]
+  }
+ }
+}

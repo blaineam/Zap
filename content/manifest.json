@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T09:42:25Z",
+  "generatedAt": "2026-08-08T09:58:32Z",
   "packs": [
     {
       "categoryID": "general",
@@ -519,14 +519,114 @@
       "version": 2,
       "url": "books.pack.json",
       "sha256": "50f8ccea96b0ae5bb280332eaedf93c0a85e33ff254654cfe2beaa11435cec24",
-      "questionCount": 115
+      "questionCount": 115,
+      "localizations": {
+        "de": {
+          "url": "books.de.pack.json",
+          "sha256": "05e0d253c0daf9f49aa652b2bc0c9180f7e34016fd5fdee5353086ae7640c428",
+          "questionCount": 115,
+          "translatedCount": 115
+        },
+        "es": {
+          "url": "books.es.pack.json",
+          "sha256": "7ad51751cd129ce4ab7df87c97781c5884f6feb0badfb9e2a33ff5577688ac4a",
+          "questionCount": 115,
+          "translatedCount": 115
+        },
+        "fr": {
+          "url": "books.fr.pack.json",
+          "sha256": "50c0bd0545fcd89ea3ba6a1a934ce6d1c581e6fd0fce00eae34679e698f2842b",
+          "questionCount": 115,
+          "translatedCount": 115
+        },
+        "it": {
+          "url": "books.it.pack.json",
+          "sha256": "d925638a542ddd38ca1b2bc1cf78ef153da8d0ba05a7378c340e327bdbb187d0",
+          "questionCount": 115,
+          "translatedCount": 115
+        },
+        "ja": {
+          "url": "books.ja.pack.json",
+          "sha256": "f92171eb90f0c3afbcf1171d91c822b8e58f7f09342bb69a3342dd74bc60326b",
+          "questionCount": 115,
+          "translatedCount": 115
+        },
+        "ko": {
+          "url": "books.ko.pack.json",
+          "sha256": "4325763ce2526001ab9b9d718418422a86641791f85cd1dd6f4278bd453abe28",
+          "questionCount": 115,
+          "translatedCount": 115
+        },
+        "pt-BR": {
+          "url": "books.pt-BR.pack.json",
+          "sha256": "01cc36a03b9674dedcf8efc99df08d502a30938ec26e50fae1c50cd55737e1ea",
+          "questionCount": 115,
+          "translatedCount": 115
+        },
+        "zh-Hans": {
+          "url": "books.zh-Hans.pack.json",
+          "sha256": "38359773c6d41c7a834280e5e2d87113f1ad811d2941574c556feb890dfd621e",
+          "questionCount": 115,
+          "translatedCount": 115
+        }
+      }
     },
     {
       "categoryID": "computers",
       "version": 2,
       "url": "computers.pack.json",
       "sha256": "6807cee3d19e69aceac2afca3c9f1987291724b76298158e99b2622ed2fce9b1",
-      "questionCount": 172
+      "questionCount": 172,
+      "localizations": {
+        "de": {
+          "url": "computers.de.pack.json",
+          "sha256": "c83455b963a1c02384bab8657fff9fa113e925650a71400d48730f88b3c32529",
+          "questionCount": 172,
+          "translatedCount": 172
+        },
+        "es": {
+          "url": "computers.es.pack.json",
+          "sha256": "aa751326a539e9aede9296a7e9b6792743e5b02f531da7ad4bdac6e9043ce2b8",
+          "questionCount": 172,
+          "translatedCount": 172
+        },
+        "fr": {
+          "url": "computers.fr.pack.json",
+          "sha256": "4289a913ccc56544de3c971d2b60c3e3c8c6481ece5f63c2ffff7cf8f3715a68",
+          "questionCount": 172,
+          "translatedCount": 172
+        },
+        "it": {
+          "url": "computers.it.pack.json",
+          "sha256": "5b0df44b508ce98252adcc62c29dec1cfc201e9026d2a5649786a51cdc5fc834",
+          "questionCount": 172,
+          "translatedCount": 172
+        },
+        "ja": {
+          "url": "computers.ja.pack.json",
+          "sha256": "fb1540a57128cc4b1b43c3f09bd57091fe83a9ba47b37d3e04020aeefa5d9486",
+          "questionCount": 172,
+          "translatedCount": 172
+        },
+        "ko": {
+          "url": "computers.ko.pack.json",
+          "sha256": "33818b095d4ed5a1481a5311a2a370038f2fca69cf6e83c410e3c59a998d6223",
+          "questionCount": 172,
+          "translatedCount": 172
+        },
+        "pt-BR": {
+          "url": "computers.pt-BR.pack.json",
+          "sha256": "024237c8b1816386ae7bb706bfba10f42629a8a7f0d5ed3300923081fca16c3d",
+          "questionCount": 172,
+          "translatedCount": 172
+        },
+        "zh-Hans": {
+          "url": "computers.zh-Hans.pack.json",
+          "sha256": "94a6e50771157a92e5d745ba54e9c52f333a9651ff8232fe5ea2d35b0e628b32",
+          "questionCount": 172,
+          "translatedCount": 172
+        }
+      }
     },
     {
       "categoryID": "math",

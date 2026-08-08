@@ -1,0 +1,1025 @@
+{
+ "language": "de",
+ "categoryTitle": "Bücher",
+ "questions": {
+  "2A9F9345-82E0-5B11-BBB1-7B99DD861B7F": {
+   "prompt": "Wie heißt Harry Potters Vater?",
+   "answers": [
+    "Joey Potter",
+    "Frank Potter",
+    "James Potter",
+    "Hairy Potter Sr."
+   ]
+  },
+  "5A67D045-8493-5C5B-888E-ADB6DE1AC6F7": {
+   "prompt": "Wie heißt in George Orwells Roman „1984“ das totalitäre Regime, das Ozeanien kontrolliert?",
+   "answers": [
+    "Neobolschewismus",
+    "ENGSOZ",
+    "Erdallianz",
+    "Auslöschung des Selbst"
+   ]
+  },
+  "78073235-6369-5CAB-96FE-AA0E84A79FA9": {
+   "prompt": "Auf welchem Kontinent spielt im Universum von Magic: The Gathering die Erweiterung „Fallen Empires“?",
+   "answers": [
+    "Terisiare",
+    "Sarpadia",
+    "Shiv",
+    "Otaria"
+   ]
+  },
+  "325F9A18-F425-5A85-9AE9-6D669B7135C0": {
+   "prompt": "Welcher amerikanische Autor war auch ein angehender Reiseschriftsteller und schrieb über seine Abenteuer mit seinem Hund Charley?",
+   "answers": [
+    "Ernest Hemingway",
+    "John Steinbeck",
+    "F. Scott Fitzgerald",
+    "William Faulkner"
+   ]
+  },
+  "F2348C79-A208-55F3-8AF3-503D8C5BA8A8": {
+   "prompt": "Wie lautete die letzte Nachricht der Delfine in „Per Anhalter durch die Galaxis“?",
+   "answers": [
+    "„Leb wohl, grausame Welt!“",
+    "„Die Antwort lautet 42.“",
+    "„Macht’s gut, und danke für den Fisch.“",
+    "„Land der Tapferen.“"
+   ]
+  },
+  "6FA18CB8-A8B1-5A76-80A6-BFAF65C0C023": {
+   "prompt": "Welches berühmte Buch trägt den Untertitel „Der moderne Prometheus“?",
+   "answers": [
+    "Dracula",
+    "Frankenstein",
+    "Der seltsame Fall des Dr. Jekyll und Mr. Hyde",
+    "Die Legende von Sleepy Hollow"
+   ]
+  },
+  "BE582E42-1C81-5766-B7D7-4032A26C6426": {
+   "prompt": "Welches der folgenden Werke stammt NICHT von Shakespeare?",
+   "answers": [
+    "Cymbeline",
+    "Maß für Maß",
+    "Titus Andronicus",
+    "Prüfung der Mäßigung"
+   ]
+  },
+  "219DDE88-2519-5230-A38A-DD450D6F266D": {
+   "prompt": "In welchem Harry-Potter-Band tauchte zum ersten Mal ein Horkrux auf?",
+   "answers": [
+    "Der Halbblutprinz",
+    "Die Heiligtümer des Todes",
+    "Die Kammer des Schreckens",
+    "Der Feuerkelch"
+   ]
+  },
+  "D4425043-9EDC-5139-A2A9-92087A052967": {
+   "prompt": "Welches ist das vierte Buch des Alten Testaments?",
+   "answers": [
+    "Exodus",
+    "Genesis",
+    "Levitikus",
+    "Numeri"
+   ]
+  },
+  "2481C8A9-66F9-5D76-A418-0A0956C3920E": {
+   "prompt": "Wer tötet in „Der Hobbit“ Smaug?",
+   "answers": [
+    "Gandalf der Graue",
+    "Bard",
+    "Frodo",
+    "Bilbo Beutlin"
+   ]
+  },
+  "34EFB7AA-49DD-5AA4-B36B-AF490F8F3E51": {
+   "prompt": "Woher stammt Paddington Bär in der Kinderbuchreihe ursprünglich?",
+   "answers": [
+    "Kanada",
+    "Peru",
+    "Indien",
+    "Island"
+   ]
+  },
+  "AFF63EE1-5E23-5D5D-A1F8-E887A8BFC0F5": {
+   "prompt": "Welches ist der zweite Band von George R. R. Martins Reihe „Das Lied von Eis und Feuer“?",
+   "answers": [
+    "A Clash of Kings",
+    "A Feast for Crows",
+    "A Storm of Swords",
+    "A Dance with Dragons"
+   ]
+  },
+  "45A6FB38-472A-5CEE-8F03-6ACB58944FBF": {
+   "prompt": "Wie hieß die geheimnisvolle Insel in Jules Vernes „Die geheimnisvolle Insel“?",
+   "answers": [
+    "Lincoln-Insel",
+    "Prometheus-Insel",
+    "Neptun-Insel",
+    "Vulkania-Insel"
+   ]
+  },
+  "39F7E6A8-0A05-57EB-BFD1-BAA8273C7F86": {
+   "prompt": "Dieses Stück gilt allgemein als das am häufigsten adaptierte Werk Shakespeares und handelt von zwei „unglückseligen Liebenden“.",
+   "answers": [
+    "König Lear",
+    "Romeo und Julia",
+    "Hamlet",
+    "Der Sturm"
+   ]
+  },
+  "4157C03E-FE21-57E1-8222-54248F53D154": {
+   "prompt": "Wer schrieb „Eine Geschichte aus zwei Städten“?",
+   "answers": [
+    "Charles Darwin",
+    "Charles Dickens",
+    "Roald Dahl",
+    "Mark Twain"
+   ]
+  },
+  "D1E801AC-9F95-5E02-A76B-AE953480C371": {
+   "prompt": "Wer ist der Autor der Buchreihe „Das Lied von Eis und Feuer“, die mit „A Game of Thrones“ beginnt?",
+   "answers": [
+    "George R. R. Martin",
+    "J. R. R. Tolkien",
+    "Brandon Sanderson",
+    "Steven Erikson"
+   ]
+  },
+  "4E6B188A-81B4-5684-9B9E-E75CF0052679": {
+   "prompt": "Welche der March-Schwestern heiratete in „Little Women“ Laurie?",
+   "answers": [
+    "Amy",
+    "Beth",
+    "Meg",
+    "Jo"
+   ]
+  },
+  "4CC800C6-41C6-53C9-B022-478746966EC2": {
+   "prompt": "Unter welchem Pseudonym veröffentlichte Stephen King zwischen 1977 und 1984 fünf Romane?",
+   "answers": [
+    "Mark Twain",
+    "Lewis Carroll",
+    "Richard Bachman",
+    "J. D. Robb"
+   ]
+  },
+  "9CA9E8A0-C3A3-5A39-A9C7-332AF1D6D90D": {
+   "prompt": "Wem gehört in „Der Herr der Ringe“ Asfaloth, das Pferd, das Frodo nach Bruchtal bringt?",
+   "answers": [
+    "Haldir",
+    "Arwen",
+    "Glorfindel",
+    "Aragorn"
+   ]
+  },
+  "42260679-F2A8-54EF-B4E8-F91F2C42E568": {
+   "prompt": "Wer von den Folgenden war der Autor von „Username Evie“?",
+   "answers": [
+    "Joe Sugg",
+    "Alfie Deyes",
+    "Joe Weller",
+    "Zoe Sugg"
+   ]
+  },
+  "E5259668-0127-54A6-BE90-76BE521B4997": {
+   "prompt": "Wie heißt der dreiköpfige Hund in „Harry Potter und der Stein der Weisen“?",
+   "answers": [
+    "Fluffy",
+    "Spot",
+    "Poofy",
+    "Spike"
+   ]
+  },
+  "2A9041C0-6DAA-554A-AD74-F7202E6CB78A": {
+   "prompt": "Auf welcher Ebene spielt im Universum von Magic: The Gathering die Erweiterung „Homelands“?",
+   "answers": [
+    "Ulgrotha",
+    "Bant",
+    "Llanowar",
+    "Tazeem"
+   ]
+  },
+  "864C5897-6600-5C13-85C6-8905EFAB316D": {
+   "prompt": "Wer schrieb den Jugendroman „Das Schicksal ist ein mieser Verräter“?",
+   "answers": [
+    "Suzanne Collins",
+    "Stephenie Meyer",
+    "John Green",
+    "Stephen Chbosky"
+   ]
+  },
+  "37C8D973-B575-53D8-87E5-59AD0E01F5E0": {
+   "prompt": "Welche von Jim Butcher veröffentlichte Buchreihe handelt von einem Zauberer im heutigen Chicago?",
+   "answers": [
+    "The Cinder Spires",
+    "Mein Leben als Teenager-Zauberer",
+    "Die dunklen Fälle des Harry Dresden",
+    "A Hat in Time"
+   ]
+  },
+  "FDDDEDC5-96AE-56FF-9037-5DA15577D083": {
+   "prompt": "Von wem wurde das Buch „Fahrenheit 451“ geschrieben?",
+   "answers": [
+    "Stephen King",
+    "Wolfgang Amadeus Mozart",
+    "Ray Bradbury",
+    "R. L. Stine"
+   ]
+  },
+  "A3762484-47F1-56F0-96C8-15500F3339F9": {
+   "prompt": "Wie heißt der Ort, in dem Lily und James Potter begraben sind?",
+   "answers": [
+    "Hogsmeade",
+    "Godric’s Hollow",
+    "Ottery St. Catchpole",
+    "Little Hangleton"
+   ]
+  },
+  "89F748FC-B6AF-5323-83CA-E9E473F8215F": {
+   "prompt": "Abel Magwitch ist eine Figur aus welchem Roman von Charles Dickens?",
+   "answers": [
+    "Oliver Twist",
+    "Die Pickwickier",
+    "Nicholas Nickleby",
+    "Große Erwartungen"
+   ]
+  },
+  "01E4E366-D475-5F14-AF29-3332CE2BAB15": {
+   "prompt": "Welcher berühmte Spionageromanautor schrieb die Kindergeschichte „Tschitti-Tschitti-Bäng-Bäng“?",
+   "answers": [
+    "Ian Fleming",
+    "Joseph Conrad",
+    "Graham Greene",
+    "John Buchan"
+   ]
+  },
+  "F2A8A91A-C4C0-53C2-B219-C480673E1D65": {
+   "prompt": "Wer ist in „Der Herr der Ringe“ der Vater des Zwergs Gimli?",
+   "answers": [
+    "Bombur",
+    "Dwalin",
+    "Thorin Eichenschild",
+    "Glóin"
+   ]
+  },
+  "AC2BDFDD-1AA8-523F-8DB7-04EE55627818": {
+   "prompt": "Der amerikanische Illustrator und Autor Maurice Sendak ist vor allem für welches Kinderbuch bekannt?",
+   "answers": [
+    "Wo die wilden Kerle wohnen",
+    "Der Kater mit Hut",
+    "Charlie und die Schokoladenfabrik",
+    "Die unendliche Geschichte"
+   ]
+  },
+  "F51C0B1C-6D00-52C0-84D0-5594B2C768A2": {
+   "prompt": "Wie lautet Hermine Grangers zweiter Vorname?",
+   "answers": [
+    "Jane",
+    "Emma",
+    "Jean",
+    "Jo"
+   ]
+  },
+  "31E1321D-EBD2-5AA5-9F97-6FAE8CD85AEC": {
+   "prompt": "Wie heißt der Protagonist von J. D. Salingers Roman „Der Fänger im Roggen“?",
+   "answers": [
+    "Holden Caulfield",
+    "Fletcher Christian",
+    "Jay Gatsby",
+    "Randall Flagg"
+   ]
+  },
+  "50E2291D-B512-5102-8AD6-AE58203C59B3": {
+   "prompt": "Wie viele Harry-Potter-Bücher gibt es?",
+   "answers": [
+    "8",
+    "7",
+    "6",
+    "5"
+   ]
+  },
+  "F32C54E2-52CB-5133-9D24-71FB41A32CBC": {
+   "prompt": "Wer schrieb den Roman „Angst und Schrecken in Las Vegas“?",
+   "answers": [
+    "Hunter S. Thompson",
+    "William S. Burroughs",
+    "Henry Miller",
+    "F. Scott Fitzgerald"
+   ]
+  },
+  "EA235AA5-D564-5A46-B2E6-CA1F5B2D9D57": {
+   "prompt": "Auf welchem Kontinent spielen im Universum von Magic: The Gathering die Erweiterungen „Antiquities“, „Ice Age“ und „Alliances“?",
+   "answers": [
+    "Aerona",
+    "Jamuraa",
+    "Terisiare",
+    "Shiv"
+   ]
+  },
+  "8D414622-C957-5CD0-A124-D506570E563D": {
+   "prompt": "Wer war der Autor des Romans „Herr der Fliegen“ aus dem Jahr 1954?",
+   "answers": [
+    "William Golding",
+    "Hunter Fox",
+    "Stephen King",
+    "F. Scott Fitzgerald"
+   ]
+  },
+  "35223D36-1A67-577A-B236-597D875E9411": {
+   "prompt": "Wer schrieb die Kindergeschichte „Das kleine Mädchen mit den Schwefelhölzern“?",
+   "answers": [
+    "Oscar Wilde",
+    "Hans Christian Andersen",
+    "Charles Dickens",
+    "Lewis Carroll"
+   ]
+  },
+  "40147A3D-C5F2-547B-B5A2-A89FF016381A": {
+   "prompt": "Welcher Roman von John Grisham entstand auf einer Autofahrt nach Florida, während er mit seiner Frau über gestohlene Bücher nachdachte?",
+   "answers": [
+    "Gray Mountain",
+    "The Litigators",
+    "Camino Island",
+    "Rogue Lawyer"
+   ]
+  },
+  "15A96B09-F28B-553A-B0CE-F71F42C51011": {
+   "prompt": "Wie lautet der Titel von Adolf Hitlers Autobiografie „Mein Kampf“ in englischer Übersetzung?",
+   "answers": [
+    "My Desire",
+    "My Hatred",
+    "My Struggle",
+    "My Sadness"
+   ]
+  },
+  "6411AC7A-648B-5565-B0E3-DAE88304806B": {
+   "prompt": "Wie lautet der Titel des ersten Sherlock-Holmes-Buches von Arthur Conan Doyle?",
+   "answers": [
+    "Eine Studie in Scharlachrot",
+    "Das Zeichen der Vier",
+    "Die Taten des Raffles Haw",
+    "Eine Frage der Identität"
+   ]
+  },
+  "DDA67BC0-D14C-517B-9AA8-2784B4A23D0E": {
+   "prompt": "Welches dieser Bücher liest Charlie in „Vielleicht lieber morgen“ NICHT?",
+   "answers": [
+    "Früchte des Zorns",
+    "Der große Gatsby",
+    "Peter Pan",
+    "Hamlet"
+   ]
+  },
+  "F2869D9E-7FB1-5364-94C5-6D12D61B8E99": {
+   "prompt": "Durch welchen Dinosaurier kommt John Hammond in Michael Crichtons Roman „Jurassic Park“ ums Leben?",
+   "answers": [
+    "Dilophosaurus",
+    "Velociraptor",
+    "Tyrannosaurus Rex",
+    "Procompsognathus"
+   ]
+  },
+  "84FE3987-EB16-5CE0-A8EF-D5EAEC28A837": {
+   "prompt": "Wie viele Ringe der Macht wurden im Roman „Der Herr der Ringe“ dem Geschlecht der Menschen gegeben?",
+   "answers": [
+    "9",
+    "13",
+    "5",
+    "11"
+   ]
+  },
+  "6F376D07-6B31-5529-9E9A-7B7604FCAE40": {
+   "prompt": "Von welchem Autor stammt das Buch „Grüne Eier mit Speck“?",
+   "answers": [
+    "Dr. Seuss",
+    "A. A. Milne",
+    "Roald Dahl",
+    "Beatrix Potter"
+   ]
+  },
+  "48ABEAA2-E3FD-5E1C-91AC-F5A8B514E9B7": {
+   "prompt": "Wie lautet in der „Harry Potter“-Reihe der vollständige Name von Schulleiter Dumbledore?",
+   "answers": [
+    "Albus Valum Jetta Mobius Dumbledore",
+    "Albus James Lunae Otto Dumbledore",
+    "Albus Percival Wulfric Brian Dumbledore",
+    "Albus Valencium Horatio Kul Dumbledore"
+   ]
+  },
+  "6D2C5C7E-3F94-5E38-951F-1DFE560DE2E4": {
+   "prompt": "Wer schrieb „Der scharlachrote Buchstabe“, veröffentlicht im Jahr 1850?",
+   "answers": [
+    "James Fenimore Cooper",
+    "Nathaniel Hawthorne",
+    "Washington Irving",
+    "Catherine Maria Sedgwick"
+   ]
+  },
+  "64C16BEA-64F1-5077-8A60-72B0B3A5118C": {
+   "prompt": "Welcher Autor und Dichter schrieb die berühmte Zeile „Das Weibchen der Gattung ist tödlicher als das Männchen“?",
+   "answers": [
+    "Rudyard Kipling",
+    "William Shakespeare",
+    "William Wordsworth",
+    "Edgar Allan Poe"
+   ]
+  },
+  "64B5107B-C2CD-5FB1-9F4A-3827917EB576": {
+   "prompt": "Woher stammt der Titel des Buches „Das Schweigen der Lämmer“?",
+   "answers": [
+    "Aus dem Kindheitstrauma der Hauptfigur",
+    "Aus dem Bezug zum Töten von Unschuldigen",
+    "Aus dem Lieblingsgericht des Bösewichts",
+    "Aus der Stimme unschuldiger Menschen, die von den Mächtigen zum Schweigen gebracht wird"
+   ]
+  },
+  "C955682C-9AFC-56CB-ACF9-C62AC0CF63FB": {
+   "prompt": "Was für eine Schlange war Kaa in Rudyard Kiplings „Das Dschungelbuch“?",
+   "answers": [
+    "Python",
+    "Kobra",
+    "Anakonda",
+    "Viper"
+   ]
+  },
+  "557D08FB-9DCF-5BB7-9096-AD6B261E96EB": {
+   "prompt": "Wer ist der Autor der Reihe „Das Spiel der Götter“ (Malazan Book of the Fallen)?",
+   "answers": [
+    "Steven Erikson",
+    "George R. R. Martin",
+    "J. R. R. Tolkien",
+    "Ian Cameron Esslemont"
+   ]
+  },
+  "7AE4A0E4-1ADE-5167-8E2B-32BEACBCED61": {
+   "prompt": "Wer schrieb die Fantasy-Romanreihe „Das Lied von Eis und Feuer“?",
+   "answers": [
+    "George Orwell",
+    "George R. R. Martin",
+    "George Lucas",
+    "George Eliot"
+   ]
+  },
+  "3E6F3E7F-1A8C-5F86-83A5-D7AC9D5EE225": {
+   "prompt": "Wie lautet in Margaret Atwoods „Der Report der Magd“ angedeutet der echte Name von Desfred?",
+   "answers": [
+    "April",
+    "June",
+    "August",
+    "May"
+   ]
+  },
+  "9BCCF889-DA02-5D49-943B-C3CD00AC3C56": {
+   "prompt": "Welcher Autor verfasste „Das Kommunistische Manifest“ gemeinsam mit Karl Marx?",
+   "answers": [
+    "Alexander Kerenski",
+    "Robert Owen",
+    "Paul Lafargue",
+    "Friedrich Engels"
+   ]
+  },
+  "B9DFC34D-950D-5F49-92F7-20ADECB84F6A": {
+   "prompt": "Welches ist KEIN Buch der Harry-Potter-Reihe?",
+   "answers": [
+    "Der Gefangene von Askaban",
+    "Der Hauself",
+    "Die Kammer des Schreckens",
+    "Die Heiligtümer des Todes"
+   ]
+  },
+  "9D852F63-44A5-5D1F-871C-D748267ABC2B": {
+   "prompt": "Welcher Klassiker beginnt mit dem Satz „Nennt mich Ismael“?",
+   "answers": [
+    "Sturmhöhe",
+    "Eine Geschichte aus zwei Städten",
+    "Moby Dick",
+    "Entführt"
+   ]
+  },
+  "B8BD2406-5C54-5D01-8D55-74D2F798B0D0": {
+   "prompt": "Wie lange war Mark Watney im Buch „Der Marsianer“ auf dem Mars gestrandet (in Sols)?",
+   "answers": [
+    "765 Tage",
+    "401 Tage",
+    "549 Tage",
+    "324 Tage"
+   ]
+  },
+  "893A8CFF-96A8-5E75-AE20-E9C9FC679046": {
+   "prompt": "Unter welchem Spitznamen ist Jack Dawkins in Charles Dickens' Roman „Oliver Twist“ bekannt?",
+   "answers": [
+    "Der gerissene Gauner",
+    "Bull’s-eye",
+    "Mr. Fang",
+    "Fagin"
+   ]
+  },
+  "64CD9D74-F114-5DD9-8B24-1F11AB6A47A3": {
+   "prompt": "Wie heißt die Gang, der Ponyboy im Buch „Die Outsider“ angehört?",
+   "answers": [
+    "Die Outsider",
+    "Die Socs",
+    "Die Greaser",
+    "Die Mafia"
+   ]
+  },
+  "26DB69F8-4661-5210-80AC-711FEF20DAAD": {
+   "prompt": "Im Jahr 1818 schrieb die Schriftstellerin Mary Shelley einen Roman und erschuf damit diese berüchtigte Figur.",
+   "answers": [
+    "Das Ding aus einer anderen Welt",
+    "Dracula",
+    "Der Unsichtbare",
+    "Frankensteins Monster"
+   ]
+  },
+  "8B047273-1CFA-53DD-9A16-06AD674B7BBF": {
+   "prompt": "Wie lautet Ron Weasleys zweiter Vorname?",
+   "answers": [
+    "Dominic",
+    "Arthur",
+    "John",
+    "Bilius"
+   ]
+  },
+  "6D67A0B3-8ABB-51BB-B9AC-86925A3CB5C7": {
+   "prompt": "Welche dieser Buchreihen stammt von James Patterson?",
+   "answers": [
+    "Harry Potter",
+    "Die Legende von Xanth",
+    "Die Bartimäus-Trilogie",
+    "Maximum Ride"
+   ]
+  },
+  "1688BF38-A039-563A-969C-2755F99E89CC": {
+   "prompt": "Wie lautet im Harry-Potter-Universum der zweite Vorname von Cornelius Fudge?",
+   "answers": [
+    "Christopher",
+    "Oswald",
+    "Harold",
+    "James"
+   ]
+  },
+  "783E58E2-F85A-5BBA-AA6F-C32826FDDF34": {
+   "prompt": "Welche klassische Horrorfigur tötete Elizabeth Lavenza?",
+   "answers": [
+    "Das Ungeheuer aus der Schwarzen Lagune",
+    "Graf Dracula",
+    "Frankensteins Monster",
+    "Der Werwolf"
+   ]
+  },
+  "A976BB7A-F47D-507F-BBD1-A555EAC121F9": {
+   "prompt": "George Orwell schrieb dieses Buch, das oft als Aussage über staatliche Überwachung gilt.",
+   "answers": [
+    "Wer die Nachtigall stört",
+    "Der alte Mann und das Meer",
+    "1984",
+    "Der Fänger im Roggen"
+   ]
+  },
+  "D2F5C906-2305-532A-9660-DD52498D9519": {
+   "prompt": "Wie lautete Sir Handels ursprünglicher Name in „The Railway Series“ und der Zeichentrickadaption „Thomas und seine Freunde“?",
+   "answers": [
+    "Falcon",
+    "Eagle",
+    "Kyte",
+    "Swallow"
+   ]
+  },
+  "9E6CAB28-D579-554E-ABB4-F8FD5418D7B7": {
+   "prompt": "Welche Erbkrankheit hat Danny Jessup in der Buchreihe „Odd Thomas“?",
+   "answers": [
+    "Spinozerebelläre Ataxie",
+    "Osteogenesis imperfecta",
+    "Adrenoleukodystrophie",
+    "Mukoviszidose"
+   ]
+  },
+  "270B5945-EE55-51D6-8D9E-B6DF7E322818": {
+   "prompt": "Unter welchem Beinamen ist Locke in „Die Lügen des Locke Lamora“ in der Unterwelt bekannt?",
+   "answers": [
+    "Der Dorn der Marrows",
+    "Die Rose der Marrows",
+    "Der Dorn von Emberlain",
+    "Der Dorn von Camorr"
+   ]
+  },
+  "635A0329-A160-5890-B6CF-7AF0BC4C8EB6": {
+   "prompt": "Wer gehörte in „Die Geschichte der Drei Reiche“ nicht zum Schwur im Pfirsichgarten?",
+   "answers": [
+    "Zhao Yun",
+    "Liu Bei",
+    "Zhang Fei",
+    "Guan Yu"
+   ]
+  },
+  "48662066-789C-59CF-A853-015A5833E3D6": {
+   "prompt": "Welcher der folgenden Romane von Stephen King erschien am frühesten?",
+   "answers": [
+    "\"Sie\"",
+    "\"Es\"",
+    "\"Christine\"",
+    "\"Cujo\""
+   ]
+  },
+  "5F057235-BCDD-53DA-A77C-26FCB5824855": {
+   "prompt": "Welches dieser Bücher stammt NICHT vom tschechischen Autor Karel Čapek?",
+   "answers": [
+    "Der Krieg mit den Molchen",
+    "Die Reise zum Mittelpunkt der Erde",
+    "R.U.R. (Rossums Universal-Roboter)",
+    "Daschenka oder Das Leben eines jungen Hundes"
+   ]
+  },
+  "C19642D1-F137-5CA6-8719-654F34408616": {
+   "prompt": "Wie viele Bücher umfasst die Reihe „Die Chroniken von Narnia“?",
+   "answers": [
+    "6",
+    "8",
+    "5",
+    "7"
+   ]
+  },
+  "3CB9D566-6592-575D-AA4A-BB5E132537BF": {
+   "prompt": "Welcher Dichter schrieb „Die Ballade vom Zuchthaus zu Reading“, während er wegen Homosexualität im Gefängnis saß?",
+   "answers": [
+    "Oscar Wilde",
+    "Wilfred Owen",
+    "Lord Byron",
+    "William Blake"
+   ]
+  },
+  "9FE39324-E9DF-5E04-8B18-36680883E038": {
+   "prompt": "Von welchem Autor stammt der Roman „Von Mäusen und Menschen“?",
+   "answers": [
+    "John Steinbeck",
+    "Harper Lee",
+    "Mark Twain",
+    "George Orwell"
+   ]
+  },
+  "8BA97345-7058-5949-BC51-CF9A9007E856": {
+   "prompt": "Wer war der ursprüngliche Autor von „Frankenstein“?",
+   "answers": [
+    "Bram Stoker",
+    "Mary Shelley",
+    "H. P. Lovecraft",
+    "Edgar Allan Poe"
+   ]
+  },
+  "E10CBB77-9DC8-54A3-BF5F-FB4D90C565E0": {
+   "prompt": "Was war der allererste Eintrag, der für das kollaborative Schreibprojekt SCP Foundation verfasst wurde?",
+   "answers": [
+    "SCP-1459",
+    "SCP-999",
+    "SCP-173",
+    "SCP-001"
+   ]
+  },
+  "19A411BB-D919-5B6F-93B3-9147D9E96374": {
+   "prompt": "Wer ist der Protagonist des Buches „Der Fänger im Roggen“ von J. D. Salinger?",
+   "answers": [
+    "Jerome David",
+    "Holden Caulfield",
+    "Holden David",
+    "Jerome Caulfield"
+   ]
+  },
+  "10F63BD5-F321-56CB-ABC9-6E7F139DE11B": {
+   "prompt": "Mary Shelley ist die Autorin welcher klassischen Horrorgeschichte?",
+   "answers": [
+    "Dracula",
+    "Die Sage von der schläfrigen Schlucht",
+    "Frankenstein",
+    "Der seltsame Fall des Dr. Jekyll und Mr. Hyde"
+   ]
+  },
+  "0F290462-A744-572F-BE16-FA9014FE14EE": {
+   "prompt": "Wie heißt der Autor der Buchreihe „Percy Jackson“?",
+   "answers": [
+    "Sandra Bullock",
+    "Rick Riordan",
+    "J. K. Rowling",
+    "Roald Dahl"
+   ]
+  },
+  "820ED767-A223-54FF-927C-1B898ACC8765": {
+   "prompt": "Wie heißt Alices Kätzchen in „Alice im Wunderland“?",
+   "answers": [
+    "Oscar",
+    "Smokey",
+    "Heath",
+    "Dinah"
+   ]
+  },
+  "99D14C4C-7670-5006-8D7E-824367503D69": {
+   "prompt": "Wer schrieb den Roman „Moby-Dick“?",
+   "answers": [
+    "William Shakespeare",
+    "J. R. R. Tolkien",
+    "Herman Melville",
+    "William Golding"
+   ]
+  },
+  "97F58B9D-3104-5961-97E4-AE4A828AD406": {
+   "prompt": "George Orwells Roman „Farm der Tiere“ wurde von welchem historischen Ereignis inspiriert?",
+   "answers": [
+    "Franklin D. Roosevelts New Deal und seine Auswirkungen auf die Weltwirtschaftskrise.",
+    "Der Aufstieg des Japanischen Kaiserreichs und die Kontrolle über den Pazifik.",
+    "Der Aufstieg des Faschismus und Hitlers Einflüsse.",
+    "Der Aufstieg des Kommunismus und Stalins Politik."
+   ]
+  },
+  "73BCA849-5EB4-5EFB-811B-88A9D95597D4": {
+   "prompt": "Das Buch „Der kleine Prinz“ wurde geschrieben von …",
+   "answers": [
+    "Antoine de Saint-Exupéry",
+    "Miguel de Cervantes Saavedra",
+    "F. Scott Fitzgerald",
+    "Jane Austen"
+   ]
+  },
+  "21DF976D-1AB9-5B65-97AA-4D0DEF994A21": {
+   "prompt": "Laut dem Buch „Per Anhalter durch die Galaxis“ lautet die Antwort auf das Leben, das Universum und den ganzen Rest …",
+   "answers": [
+    "Der Tod",
+    "Schokolade",
+    "42",
+    "Alle um dich herum zu lieben"
+   ]
+  },
+  "A5110700-8576-559F-9176-3963EB865762": {
+   "prompt": "Wer schrieb den Horrorroman „Rosemaries Baby“ von 1967?",
+   "answers": [
+    "Ira Levin",
+    "Robert Bloch",
+    "Stephen King",
+    "Mary Shelley"
+   ]
+  },
+  "8985BD52-D2FB-5173-A4D0-66EA7728828D": {
+   "prompt": "In welcher britischen Küstenstadt ging Dracula laut Bram Stokers Roman an Land?",
+   "answers": [
+    "Scarborough",
+    "Whitby",
+    "Portsmouth",
+    "Brighton"
+   ]
+  },
+  "BD2C4189-7789-51C0-9E77-41CECF7BCF32": {
+   "prompt": "Wer schrieb „Harry Potter“?",
+   "answers": [
+    "J. K. Rowling",
+    "J. R. R. Tolkien",
+    "Daniel Radcliffe",
+    "Terry Pratchett"
+   ]
+  },
+  "A2906EAD-0957-5FEA-BB43-4DB252809093": {
+   "prompt": "Wo spielt Stephen Kings „Es“?",
+   "answers": [
+    "Rockford, Illinois",
+    "Kingsland, Texas",
+    "Derry, Maine",
+    "Innsmouth, Massachusetts"
+   ]
+  },
+  "163CD219-0B73-5729-8C96-4958AF6FC2C1": {
+   "prompt": "In welchem klassischen Roman gibt es eine Figur namens Homer Simpson?",
+   "answers": [
+    "Der Tag der Heuschrecke",
+    "A Separate Peace",
+    "Von Mäusen und Menschen",
+    "Catch-22"
+   ]
+  },
+  "D2307E79-F4F1-5CAC-B185-BBC0A4149DD1": {
+   "prompt": "In welchem Hotel in Edinburgh, Schottland, stellte J. K. Rowling „Harry Potter und die Heiligtümer des Todes“ fertig?",
+   "answers": [
+    "The Balmoral",
+    "The Dunstane Hotel",
+    "Sheraton Grand Hotel & Spa",
+    "Hotel Novotel"
+   ]
+  },
+  "7120CBEC-1595-56C7-AA80-DAF3485E8ADD": {
+   "prompt": "Wie heißt Eragons Drache in „Eragon“?",
+   "answers": [
+    "Saphira",
+    "Thorn",
+    "Glaedr",
+    "Arya"
+   ]
+  },
+  "300E336F-EBBF-5E47-8836-A0B6A0750E07": {
+   "prompt": "Wie lautet der Titel des vierten Bandes von Stephen Kings Reihe „Der Dunkle Turm“?",
+   "answers": [
+    "Stark – The Dark Half",
+    "Atemlos",
+    "Glas",
+    "Wolfsmond"
+   ]
+  },
+  "C786044A-20D9-55A7-A004-A8B387918787": {
+   "prompt": "Welcher der folgenden Autoren wurde nicht in England geboren?",
+   "answers": [
+    "Graham Greene",
+    "Arthur Conan Doyle",
+    "Arthur C. Clarke",
+    "H. G. Wells"
+   ]
+  },
+  "B21D7E36-7CC0-54F3-B3E1-E36DAFCA447A": {
+   "prompt": "In welchem klassischen Roman von Mark Twain tauschen ein Bettelknabe und der Prinz von Wales die Kleider und lernen etwas über soziale Ungleichheit?",
+   "answers": [
+    "Reicher Junge und der Trottel",
+    "Eine moderne Twain-Geschichte",
+    "Der Prinz und der Bettelknabe",
+    "Hamlet"
+   ]
+  },
+  "5374171F-2519-5CE9-B699-F1DBBF4F4CC0": {
+   "prompt": "Wie hieß Kapitän Nemos U-Boot in „20.000 Meilen unter dem Meer“?",
+   "answers": [
+    "Die Atlantis",
+    "Die Nautilus",
+    "Die Poseidon",
+    "Die Neptun"
+   ]
+  },
+  "2CC79FCB-33B6-51DA-B7ED-3C6CB5713CD5": {
+   "prompt": "Von welcher Autorin wurde der Roman „Jane Eyre“ geschrieben?",
+   "answers": [
+    "Louisa May Alcott",
+    "Emily Brontë",
+    "Jane Austen",
+    "Charlotte Brontë"
+   ]
+  },
+  "9E67B6A8-9979-5108-B4BF-39A8BDEA6865": {
+   "prompt": "Welche Tierart ist Tommy Brock in den Büchern von Beatrix Potter?",
+   "answers": [
+    "Kaninchen",
+    "Dachs",
+    "Fuchs",
+    "Frosch"
+   ]
+  },
+  "2567CDB7-A7B6-5B8F-8516-9CB04C28794C": {
+   "prompt": "Wer von diesen ist in Terry Pratchetts Scheibenwelt-Roman „MacBest“ keine der drei Hauptdarstellerinnen unter den Hexen?",
+   "answers": [
+    "Magrat Knoblauch",
+    "Nanny Ogg",
+    "Winny Hathersham",
+    "Oma Wetterwachs"
+   ]
+  },
+  "8D79DF86-35FA-5046-A8D0-46F2BF5B9848": {
+   "prompt": "Unter welchem Namen war der Autor Eric Blair besser bekannt?",
+   "answers": [
+    "Ernest Hemingway",
+    "Aldous Huxley",
+    "Ray Bradbury",
+    "George Orwell"
+   ]
+  },
+  "0E1F86AD-4275-53C8-B897-FECF499E9E1E": {
+   "prompt": "Wie heißt der Bruder von Sherlock Holmes?",
+   "answers": [
+    "Martin Holmes",
+    "Mederi Holmes",
+    "Mycroft Holmes",
+    "Herbie Hancock Holmes"
+   ]
+  },
+  "2FE6C565-8AD4-566C-BF9C-E4F9CD79155D": {
+   "prompt": "Wie lautete das Pseudonym der Romanautorin Mary Ann Evans?",
+   "answers": [
+    "George Bernard Shaw",
+    "George Saunders",
+    "George Eliot",
+    "George Orwell"
+   ]
+  },
+  "0DDB801D-C8C2-5F09-8328-40355B20E8F3": {
+   "prompt": "In „Harry Potter und die Heiligtümer des Todes“ zerstörte Hermine den vierten Horkrux, indem sie ihn mit dem Schwert Gryffindors durchstach.",
+   "answers": [
+    "Wahr",
+    "Falsch"
+   ]
+  },
+  "5F2BD020-2329-5D4A-956C-5AAADCDD6DB5": {
+   "prompt": "Welches der folgenden Werke stammt nicht von Fjodor Dostojewski?",
+   "answers": [
+    "Anna Karenina",
+    "Schuld und Sühne",
+    "Aufzeichnungen aus dem Kellerloch",
+    "Die Brüder Karamasow"
+   ]
+  },
+  "9EFA71BF-EAFF-5ABC-B167-A973047E8631": {
+   "prompt": "Ursprünglich sollte die Figur Charlie aus „Charlie und die Schokoladenfabrik“ schwarz sein.",
+   "answers": [
+    "Falsch",
+    "Wahr"
+   ]
+  },
+  "A7932316-8320-5EE6-BAB2-D7C12AB00EA4": {
+   "prompt": "Was muss ein Hogwarts-Schüler in den „Harry Potter“-Romanen tun, um den Gemeinschaftsraum von Ravenclaw zu betreten?",
+   "answers": [
+    "Ein Passwort sagen",
+    "Ein Rätsel beantworten",
+    "Mit einem Zauberstab rhythmisch auf Fässer klopfen",
+    "In einer bestimmten Reihenfolge klopfen"
+   ]
+  },
+  "9C04B0B4-E15D-551C-9EBB-74778976F0CD": {
+   "prompt": "Das Buch „1984“ wurde 1949 veröffentlicht.",
+   "answers": [
+    "Falsch",
+    "Wahr"
+   ]
+  },
+  "B04FD302-C594-5D09-866B-B38B96639876": {
+   "prompt": "Stephen Chbosky schrieb das Buch „Vielleicht lieber morgen“.",
+   "answers": [
+    "Wahr",
+    "Falsch"
+   ]
+  },
+  "CA2E19E4-7FDC-5DB7-B2FF-E30180934AA3": {
+   "prompt": "Welches der folgenden Bücher ist das meistverkaufte Buch der Welt?",
+   "answers": [
+    "Harry Potter und der Stein der Weisen",
+    "Der Herr der Ringe",
+    "Sakrileg",
+    "Der kleine Prinz"
+   ]
+  },
+  "BA437548-CF37-5E76-B22C-8CDBF29C9242": {
+   "prompt": "Was bedeutet „Lamora“ in „Die Lügen des Locke Lamora“ auf Throne Therin?",
+   "answers": [
+    "Gerechtigkeit",
+    "Chaos",
+    "Schatten",
+    "Diebstahl"
+   ]
+  },
+  "31C49BFD-13FC-5D81-88ED-6227E336A618": {
+   "prompt": "Welche Marke und welches Modell haben die Tourfahrzeuge in „Jurassic Park“ (1990)?",
+   "answers": [
+    "Mercedes M-Klasse",
+    "Ford Explorer XLT von 1989",
+    "Jeep Wrangler YJ Sahar von 1989",
+    "Toyota Land Cruiser von 1989"
+   ]
+  },
+  "DA5D55D1-9B5D-5CEF-B5E0-57B66B85208E": {
+   "prompt": "Shub-Niggurath ist ein Wesen, das J. R. R. Tolkien in seinem Roman „Der Herr der Ringe“ erschaffen hat.",
+   "answers": [
+    "Falsch",
+    "Wahr"
+   ]
+  },
+  "480E0204-1070-5F35-9DBF-952993F860CC": {
+   "prompt": "„Grünes Ei mit Speck“ besteht aus nur 50 verschiedenen Wörtern.",
+   "answers": [
+    "Falsch",
+    "Wahr"
+   ]
+  },
+  "5E4E8872-9054-51E7-9BD7-C23079DA2350": {
+   "prompt": "Dracula wird durch den Kontakt mit Sonnenlicht vernichtet",
+   "answers": [
+    "Wahr",
+    "Falsch"
+   ]
+  },
+  "BF5E3888-947B-5E19-BF58-827C7762DC29": {
+   "prompt": "Welche fiktive englische Grafschaft war der Schauplatz der Romane von Thomas Hardy?",
+   "answers": [
+    "Fulchester",
+    "Wessex",
+    "Ambridge",
+    "Barsetshire"
+   ]
+  },
+  "FE08F0CB-34E3-52E7-97CA-6B2DE75DC8DD": {
+   "prompt": "Auf welcher Position spielt Harry Potter beim Quidditch?",
+   "answers": [
+    "Sucher",
+    "Treiber",
+    "Jäger",
+    "Hüter"
+   ]
+  },
+  "87E359EC-409E-5D3F-8829-704D0AFABBC4": {
+   "prompt": "Die Harry-Potter-Buchreihe umfasst insgesamt über 1.000.000 Wörter.",
+   "answers": [
+    "Falsch",
+    "Wahr"
+   ]
+  }
+ }
+}
