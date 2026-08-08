@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T08:59:40Z",
+  "generatedAt": "2026-08-08T09:18:20Z",
   "packs": [
     {
       "categoryID": "general",
@@ -56,7 +56,57 @@
       "version": 5,
       "url": "sports.pack.json",
       "sha256": "1f092f035f42015f0e7135aec0a2f39c014c0419e8fb06143d3ffeeee9110353",
-      "questionCount": 63
+      "questionCount": 63,
+      "localizations": {
+        "de": {
+          "url": "sports.de.pack.json",
+          "sha256": "d4adf5195be5f52c834a9cc362c9bcb137a3ff411ba0395977310bc13d95092b",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "es": {
+          "url": "sports.es.pack.json",
+          "sha256": "0552cc425acb2228afd653dfabc05b3b24bbb03b5d08b8050103c207faf9ef64",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "fr": {
+          "url": "sports.fr.pack.json",
+          "sha256": "fa6203567409313c91492fceacfc2bf987423d34a6930bcd37eb6e01f2480ddd",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "it": {
+          "url": "sports.it.pack.json",
+          "sha256": "a436f531981213396121c16ae595fe7525bc2180a3bc9e588274bbd9b7adae35",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "ja": {
+          "url": "sports.ja.pack.json",
+          "sha256": "307a27650926538a1bcfa2c477cccfea0eb3ea051e5f1b01aacdd36bdbef9fd3",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "ko": {
+          "url": "sports.ko.pack.json",
+          "sha256": "7f625abe52191129bd251b99611629760c39f091a439889958daf8571109aa60",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "pt-BR": {
+          "url": "sports.pt-BR.pack.json",
+          "sha256": "99389e45af35625639ba1758632c56583848317d88884130faac1928bf65cf8c",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "zh-Hans": {
+          "url": "sports.zh-Hans.pack.json",
+          "sha256": "edbcad8abeaf865c74ea3430a9fe7e672226ef9f74cd5733e2212e9413570d22",
+          "questionCount": 63,
+          "translatedCount": 63
+        }
+      }
     },
     {
       "categoryID": "football",
@@ -440,7 +490,57 @@
       "version": 2,
       "url": "mythology.pack.json",
       "sha256": "511d10657cf32ca1be4191836ee63e8fd8d130d8b0bcf545119dfca1ad1fd648",
-      "questionCount": 65
+      "questionCount": 65,
+      "localizations": {
+        "de": {
+          "url": "mythology.de.pack.json",
+          "sha256": "54d8715c7ab3542bbfbb3ee27bdaf3f464b0ce7d1e2239473b8a95b4f90ade55",
+          "questionCount": 65,
+          "translatedCount": 65
+        },
+        "es": {
+          "url": "mythology.es.pack.json",
+          "sha256": "3506dd26502cd76abd13e6201f3a3e425f8701dd5df0c9526a991e707399a491",
+          "questionCount": 65,
+          "translatedCount": 65
+        },
+        "fr": {
+          "url": "mythology.fr.pack.json",
+          "sha256": "470aa18b3ba2979b9d578854c7812046719c0228273971610855975bc49821a9",
+          "questionCount": 65,
+          "translatedCount": 65
+        },
+        "it": {
+          "url": "mythology.it.pack.json",
+          "sha256": "c2d75564098f403e24db1c5a435aa70d2102bc7f0b48d8fade912c956e9b3594",
+          "questionCount": 65,
+          "translatedCount": 65
+        },
+        "ja": {
+          "url": "mythology.ja.pack.json",
+          "sha256": "198f7bcec0b8dbcfb6bdc3753fa32794531c1157ca78f6869877b4aa55eeb826",
+          "questionCount": 65,
+          "translatedCount": 65
+        },
+        "ko": {
+          "url": "mythology.ko.pack.json",
+          "sha256": "f694c73c84460f30a85a97b36ea9a3d65228eb9ed2c3672a90da610315615ff4",
+          "questionCount": 65,
+          "translatedCount": 65
+        },
+        "pt-BR": {
+          "url": "mythology.pt-BR.pack.json",
+          "sha256": "71a14abd73834fc47eb82084b33463aa11b2dba4dbf1a9ceb7ae85a2944dd428",
+          "questionCount": 65,
+          "translatedCount": 65
+        },
+        "zh-Hans": {
+          "url": "mythology.zh-Hans.pack.json",
+          "sha256": "9fbf5f63f74df43e8a67664dfe07ad8a3359ff454852e13d8a88a9dc11377a88",
+          "questionCount": 65,
+          "translatedCount": 65
+        }
+      }
     },
     {
       "categoryID": "animals",
@@ -532,7 +632,57 @@
       "version": 2,
       "url": "comics.pack.json",
       "sha256": "98d10df61b6424f504ef1417f7de06c22985bb1d8bda8a86689e092232f7b773",
-      "questionCount": 68
+      "questionCount": 68,
+      "localizations": {
+        "de": {
+          "url": "comics.de.pack.json",
+          "sha256": "bd6925d2a1e6336ec958aae665cef1b7a9062bc48162e3db9d81c4dffdceec25",
+          "questionCount": 68,
+          "translatedCount": 68
+        },
+        "es": {
+          "url": "comics.es.pack.json",
+          "sha256": "6d1cbf1883d389849de428b8f8e38f746dacebdfbab21baacce84e0146962489",
+          "questionCount": 68,
+          "translatedCount": 68
+        },
+        "fr": {
+          "url": "comics.fr.pack.json",
+          "sha256": "b00a7cba14fe9db7a020eb8d15e0886c534d44cafd2f2e5b5614473170e2e0cb",
+          "questionCount": 68,
+          "translatedCount": 68
+        },
+        "it": {
+          "url": "comics.it.pack.json",
+          "sha256": "4f2a51d2ce5c09dbaf724a226c0f5a823d24f944896b5f01f02ee0e899be3392",
+          "questionCount": 68,
+          "translatedCount": 68
+        },
+        "ja": {
+          "url": "comics.ja.pack.json",
+          "sha256": "2ffc95d6b99a176e7784cee0186c6d67a7a917d1de1cfee0479b0654a3cb28a0",
+          "questionCount": 68,
+          "translatedCount": 68
+        },
+        "ko": {
+          "url": "comics.ko.pack.json",
+          "sha256": "337e99f9c661e7d0b6b6525847586ea1d58623fa2a3c6a6af9561b39cd1b523d",
+          "questionCount": 68,
+          "translatedCount": 68
+        },
+        "pt-BR": {
+          "url": "comics.pt-BR.pack.json",
+          "sha256": "1c777b6318bc408026968794bffac1bc8175a5546477ba0b872b86bb82e2f197",
+          "questionCount": 68,
+          "translatedCount": 68
+        },
+        "zh-Hans": {
+          "url": "comics.zh-Hans.pack.json",
+          "sha256": "502717eb951a172f1bc7a16665f30478681f049c20798136b79f9a65ed20323d",
+          "questionCount": 68,
+          "translatedCount": 68
+        }
+      }
     },
     {
       "categoryID": "bible",
