@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T09:18:20Z",
+  "generatedAt": "2026-08-08T09:26:10Z",
   "packs": [
     {
       "categoryID": "general",
@@ -462,7 +462,57 @@
       "version": 2,
       "url": "boardgames.pack.json",
       "sha256": "53e12cd360173da51c4f0bf393f925bb6dc645aa36e5c4105727f673e0c58130",
-      "questionCount": 69
+      "questionCount": 69,
+      "localizations": {
+        "de": {
+          "url": "boardgames.de.pack.json",
+          "sha256": "ae32930fe05e2766c99a4f9d27f94ab40ed8166723fddd92cbcd5ad22f96ae11",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "es": {
+          "url": "boardgames.es.pack.json",
+          "sha256": "0b1b3193dfeee565875722965d34fce6c403d7d572c73adb9b9176b8ed19fd72",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "fr": {
+          "url": "boardgames.fr.pack.json",
+          "sha256": "91a0794924d7a5280f23f46a24d568ce8bc5c9e7cf34d4f322ebc9ea486e8cdb",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "it": {
+          "url": "boardgames.it.pack.json",
+          "sha256": "3d5262a52aeb1423ec818a7adff3bed1c57ccd4aeb976f61a67fb82f324e4b67",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "ja": {
+          "url": "boardgames.ja.pack.json",
+          "sha256": "a9706d0197ca0bfb605ce94e886e2b35075aa9ba3052c7a71206fb602ca9214e",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "ko": {
+          "url": "boardgames.ko.pack.json",
+          "sha256": "f513c5f5ef2caaf372e6fb34e16b0b9d4c9c88887e88f30f299b0b61f8364060",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "pt-BR": {
+          "url": "boardgames.pt-BR.pack.json",
+          "sha256": "0cf4fbea9c3be09ff1e85f12cb5b0e66c79231233579d6e34b6e9a1da0aa7611",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "zh-Hans": {
+          "url": "boardgames.zh-Hans.pack.json",
+          "sha256": "4e96582bc67256a38bf2d43e025d618870e61d1b9f18ca6ed3189658cabfaa66",
+          "questionCount": 69,
+          "translatedCount": 69
+        }
+      }
     },
     {
       "categoryID": "books",
@@ -554,7 +604,57 @@
       "version": 2,
       "url": "vehicles.pack.json",
       "sha256": "0518a2c34f50ad41c1f12d487fa6790c8ea502264e53638a9b157cc4df3220e5",
-      "questionCount": 69
+      "questionCount": 69,
+      "localizations": {
+        "de": {
+          "url": "vehicles.de.pack.json",
+          "sha256": "5e9c1135982d71f8b3c6ff6db68525bd188b805285edec26abc6ded93bedf24a",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "es": {
+          "url": "vehicles.es.pack.json",
+          "sha256": "7561a02b7c2eee03b6443489052be2606a7e59b63a4d9992120b4f87739e9711",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "fr": {
+          "url": "vehicles.fr.pack.json",
+          "sha256": "3542d947519c85edd2e04501ab6ae3250905fe40304375c41567363bf3646dc1",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "it": {
+          "url": "vehicles.it.pack.json",
+          "sha256": "7206c041fc70984541ee7ec01dcfdbfdf4da3addf49eb1ba55c0687f4843f067",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "ja": {
+          "url": "vehicles.ja.pack.json",
+          "sha256": "89f13d91c69f635462cac2bb124df50f8921ccb9052206714449ed4b9673372e",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "ko": {
+          "url": "vehicles.ko.pack.json",
+          "sha256": "7308f36deb803fa0be5293551a43137abaf8bee2a65879bb2771ec639750fb00",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "pt-BR": {
+          "url": "vehicles.pt-BR.pack.json",
+          "sha256": "2eec61d3efa2c8f9b336635023114a1610dabc9c015e8c24d30c410f527209c3",
+          "questionCount": 69,
+          "translatedCount": 69
+        },
+        "zh-Hans": {
+          "url": "vehicles.zh-Hans.pack.json",
+          "sha256": "009a2bf4fa981011847d9d858202c711de7a6d96f138800ed9a54cd5de3529bd",
+          "questionCount": 69,
+          "translatedCount": 69
+        }
+      }
     },
     {
       "categoryID": "celebrities",
