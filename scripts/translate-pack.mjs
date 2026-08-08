@@ -30,7 +30,12 @@
 //     `correctIndex` keeps pointing at the correct answer. The AI is never
 //     shown which answer is correct, and never asked to reorder.
 //   * prompt + every answer non-empty; proper nouns in the glossary kept.
-import { execFileSync } from "node:child_process";
+//
+// Languages run CONCURRENTLY (default 4 at a time, --concurrency N to tune);
+// batches within a language stay sequential and each language writes only its
+// own sidecar file, so interrupting at any point never loses a landed batch.
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -48,17 +53,20 @@ const LOCALE_NAMES = {
 };
 const GLOSSARY = ["Zap", "Game Center", "iMessage"];
 const BATCH_SIZE = 40;
+const execFileAsync = promisify(execFile);
 
 const argv = process.argv.slice(2);
 const force = argv.includes("--force");
 const langsArg = argv.includes("--langs") ? argv[argv.indexOf("--langs") + 1] : null;
 const langs = langsArg ? langsArg.split(",").map((s) => s.trim()).filter(Boolean) : LOCALES;
-const categories = argv.filter((a) => !a.startsWith("--") && a !== langsArg);
+const concArg = argv.includes("--concurrency") ? argv[argv.indexOf("--concurrency") + 1] : null;
+const CONCURRENCY = Math.max(1, Number(concArg) || 4);
+const categories = argv.filter((a) => !a.startsWith("--") && a !== langsArg && a !== concArg);
 for (const l of langs) if (!LOCALES.includes(l)) { console.error(`✗ unsupported locale ${l} (supported: ${LOCALES.join(", ")})`); process.exit(1); }
 if (categories.length === 0) { console.error("usage: node scripts/translate-pack.mjs <categoryID>… [--langs de,es] [--force]"); process.exit(1); }
 
-function askAI(prompt) {
-  const out = execFileSync("node", [ROCKET, "ai", prompt, "--provider", "claude"], {
+async function askAI(prompt) {
+  const { stdout: out } = await execFileAsync("node", [ROCKET, "ai", prompt, "--provider", "claude"], {
     encoding: "utf8", maxBuffer: 64 * 1024 * 1024, cwd: dirname(ROCKET),
   });
   const start = out.indexOf("{");
@@ -95,8 +103,8 @@ function translateBatch(locale, catTitle, batch) {
   return askAI(prompt);
 }
 
-function translateTitle(locale, title) {
-  const reply = askAI(
+async function translateTitle(locale, title) {
+  const reply = await askAI(
     `Translate this trivia category title into ${LOCALE_NAMES[locale]} (locale ${locale}): ${JSON.stringify(title)}.\n` +
     `Keep it short (it's a menu label). NEVER translate: ${GLOSSARY.join(", ")}.\n` +
     `Reply with ONLY {"title":"<translation>"}.`
@@ -104,56 +112,66 @@ function translateTitle(locale, title) {
   return typeof reply.title === "string" && reply.title.trim() ? reply.title.trim() : null;
 }
 
-function translatePack(categoryID) {
+async function translateLocale(pack, categoryID, locale) {
+  const sidecarPath = join(I18N, `${categoryID}.${locale}.json`);
+  const sidecar = !force && existsSync(sidecarPath)
+    ? JSON.parse(readFileSync(sidecarPath, "utf8"))
+    : { language: locale, categoryTitle: null, questions: {} };
+  sidecar.language = locale;
+  sidecar.questions ||= {};
+
+  // Drop sidecar entries whose id vanished from the base pack (question
+  // removed, or prompt edited → new id) so the file doesn't hoard staleness.
+  const liveIDs = new Set(pack.questions.map((q) => q.id));
+  for (const id of Object.keys(sidecar.questions)) if (!liveIDs.has(id)) delete sidecar.questions[id];
+
+  const todo = pack.questions.filter((q) => !sidecar.questions[q.id]);
+  if (!sidecar.categoryTitle) sidecar.categoryTitle = await translateTitle(locale, pack.category.title);
+  if (todo.length === 0 && sidecar.categoryTitle) {
+    writeFileSync(sidecarPath, JSON.stringify(sidecar, null, 1) + "\n");
+    console.log(`· ${categoryID} ${locale}: up to date (${Object.keys(sidecar.questions).length} questions)`);
+    return;
+  }
+  console.log(`▶ ${categoryID} ${locale}: translating ${todo.length} questions…`);
+  let done = 0, failed = 0;
+  for (let i = 0; i < todo.length; i += BATCH_SIZE) {
+    const batch = todo.slice(i, i + BATCH_SIZE);
+    let result = {};
+    try { result = await translateBatch(locale, pack.category.title, batch); } catch (e) { console.warn(`  ${locale} batch failed: ${e.message.slice(0, 200)}`); }
+    const bad = batch.filter((q) => !validEntry(q, result[q.id]));
+    if (bad.length) {
+      console.log(`  ${locale}: retrying ${bad.length} invalid entries…`);
+      try { Object.assign(result, await translateBatch(locale, pack.category.title, bad)); } catch (e) { console.warn(`  ${locale} retry failed: ${e.message.slice(0, 200)}`); }
+    }
+    for (const q of batch) {
+      const t = result[q.id];
+      if (!validEntry(q, t)) { failed++; continue; }
+      sidecar.questions[q.id] = { prompt: t.prompt.trim(), answers: t.answers.map((a) => a.trim()) };
+      done++;
+    }
+    // Persist after every batch so a crash never loses paid translations.
+    writeFileSync(sidecarPath, JSON.stringify(sidecar, null, 1) + "\n");
+    console.log(`  ${categoryID} ${locale}: ${Math.min(i + BATCH_SIZE, todo.length)}/${todo.length}`);
+  }
+  console.log(`  ✓ ${categoryID} ${locale}: ${done} translated${failed ? `, ${failed} FAILED (left in English — rerun to retry)` : ""}`);
+}
+
+async function translatePack(categoryID) {
   const packPath = join(CONTENT, `${categoryID}.pack.json`);
   if (!existsSync(packPath)) { console.error(`✗ ${packPath} not found — run \`node Tools/build_content.mjs\` first`); process.exit(1); }
   const pack = JSON.parse(readFileSync(packPath, "utf8"));
   mkdirSync(I18N, { recursive: true });
 
-  for (const locale of langs) {
-    const sidecarPath = join(I18N, `${categoryID}.${locale}.json`);
-    const sidecar = !force && existsSync(sidecarPath)
-      ? JSON.parse(readFileSync(sidecarPath, "utf8"))
-      : { language: locale, categoryTitle: null, questions: {} };
-    sidecar.language = locale;
-    sidecar.questions ||= {};
-
-    // Drop sidecar entries whose id vanished from the base pack (question
-    // removed, or prompt edited → new id) so the file doesn't hoard staleness.
-    const liveIDs = new Set(pack.questions.map((q) => q.id));
-    for (const id of Object.keys(sidecar.questions)) if (!liveIDs.has(id)) delete sidecar.questions[id];
-
-    const todo = pack.questions.filter((q) => !sidecar.questions[q.id]);
-    if (!sidecar.categoryTitle) sidecar.categoryTitle = translateTitle(locale, pack.category.title);
-    if (todo.length === 0 && sidecar.categoryTitle) {
-      writeFileSync(sidecarPath, JSON.stringify(sidecar, null, 1) + "\n");
-      console.log(`· ${categoryID} ${locale}: up to date (${Object.keys(sidecar.questions).length} questions)`);
-      continue;
+  // Language pool: up to CONCURRENCY locales in flight; batches within a
+  // locale stay sequential and each locale owns its sidecar file.
+  const queue = [...langs];
+  const workers = Array.from({ length: Math.min(CONCURRENCY, queue.length) }, async () => {
+    for (let locale = queue.shift(); locale; locale = queue.shift()) {
+      await translateLocale(pack, categoryID, locale);
     }
-    console.log(`▶ ${categoryID} ${locale}: translating ${todo.length} questions…`);
-    let done = 0, failed = 0;
-    for (let i = 0; i < todo.length; i += BATCH_SIZE) {
-      const batch = todo.slice(i, i + BATCH_SIZE);
-      let result = {};
-      try { result = translateBatch(locale, pack.category.title, batch); } catch (e) { console.warn(`  batch failed: ${e.message}`); }
-      const bad = batch.filter((q) => !validEntry(q, result[q.id]));
-      if (bad.length) {
-        console.log(`  retrying ${bad.length} invalid entries…`);
-        try { Object.assign(result, translateBatch(locale, pack.category.title, bad)); } catch (e) { console.warn(`  retry failed: ${e.message}`); }
-      }
-      for (const q of batch) {
-        const t = result[q.id];
-        if (!validEntry(q, t)) { failed++; continue; }
-        sidecar.questions[q.id] = { prompt: t.prompt.trim(), answers: t.answers.map((a) => a.trim()) };
-        done++;
-      }
-      // Persist after every batch so a crash never loses paid translations.
-      writeFileSync(sidecarPath, JSON.stringify(sidecar, null, 1) + "\n");
-      process.stdout.write(`  …${Math.min(i + BATCH_SIZE, todo.length)}/${todo.length}\r`);
-    }
-    console.log(`  ✓ ${categoryID} ${locale}: ${done} translated${failed ? `, ${failed} FAILED (left in English — rerun to retry)` : ""} → ${sidecarPath}`);
-  }
+  });
+  await Promise.all(workers);
 }
 
-for (const cat of categories) translatePack(cat);
+for (const cat of categories) await translatePack(cat);
 console.log(`\nNow run \`node Tools/build_content.mjs\` (or Tools/publish_content.sh) to compile localized packs + manifest.`);

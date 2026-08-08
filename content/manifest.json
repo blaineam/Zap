@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T05:27:49Z",
+  "generatedAt": "2026-08-08T08:43:50Z",
   "packs": [
     {
       "categoryID": "general",
@@ -84,7 +84,57 @@
       "version": 2,
       "url": "basketball.pack.json",
       "sha256": "1f4a272712446991c0672c506cf5bdb44974498b6bb25d11873a1168abff6280",
-      "questionCount": 60
+      "questionCount": 60,
+      "localizations": {
+        "de": {
+          "url": "basketball.de.pack.json",
+          "sha256": "3116b9915c4a87f3ea7eea76306eeb1d610111c0b0152eb12a659941c8c00537",
+          "questionCount": 60,
+          "translatedCount": 60
+        },
+        "es": {
+          "url": "basketball.es.pack.json",
+          "sha256": "fc823552d027ca51c32b8e3f6f32ef7802c7bf17a2d44942ef9e3b6804ecb081",
+          "questionCount": 60,
+          "translatedCount": 60
+        },
+        "fr": {
+          "url": "basketball.fr.pack.json",
+          "sha256": "27ab1188a0d348f587fe16aaf8b7bc8280ff0684574dbb4ad00fb5d827bb7add",
+          "questionCount": 60,
+          "translatedCount": 60
+        },
+        "it": {
+          "url": "basketball.it.pack.json",
+          "sha256": "fa30639e8f71e3ac2a71099cd22c4154e586e505c10d6a262633c82c4af6d370",
+          "questionCount": 60,
+          "translatedCount": 60
+        },
+        "ja": {
+          "url": "basketball.ja.pack.json",
+          "sha256": "d0eacc15388fbacc9ee0b8bfb1a67812e745db5c8e8c39125d16bee1f9586260",
+          "questionCount": 60,
+          "translatedCount": 60
+        },
+        "ko": {
+          "url": "basketball.ko.pack.json",
+          "sha256": "bc72756fd4287ac30606cfe9cf9033e5d46098809d19080ac0a8679bab7ed61d",
+          "questionCount": 60,
+          "translatedCount": 60
+        },
+        "pt-BR": {
+          "url": "basketball.pt-BR.pack.json",
+          "sha256": "493306284fdf46d88579a6bcb45beda02f41d3f961ae7ed1ae2803d4d2ce87e7",
+          "questionCount": 60,
+          "translatedCount": 60
+        },
+        "zh-Hans": {
+          "url": "basketball.zh-Hans.pack.json",
+          "sha256": "7f080584a327485706ebc82c4f87ecf266dc547b2b5340b9fcfcf521cfdd5e1b",
+          "questionCount": 60,
+          "translatedCount": 60
+        }
+      }
     },
     {
       "categoryID": "hockey",
