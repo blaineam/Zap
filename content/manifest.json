@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T21:20:19Z",
+  "generatedAt": "2026-08-08T21:52:16Z",
   "packs": [
     {
       "categoryID": "general",
@@ -78,7 +78,57 @@
       "version": 4,
       "url": "geography.pack.json",
       "sha256": "18988088e6fb9ab125ca15259ece3733b005ba8ba29d418e5114f4b03fccede8",
-      "questionCount": 388
+      "questionCount": 388,
+      "localizations": {
+        "de": {
+          "url": "geography.de.pack.json",
+          "sha256": "049d498cc21a73b3e929822a6d3880f70d78af986b7640b1541c9ddc117e1ace",
+          "questionCount": 388,
+          "translatedCount": 388
+        },
+        "es": {
+          "url": "geography.es.pack.json",
+          "sha256": "858451b7b4a85a6244d47c5b1ac0ef21b2f43da52074823f36a67f98dcb44911",
+          "questionCount": 388,
+          "translatedCount": 388
+        },
+        "fr": {
+          "url": "geography.fr.pack.json",
+          "sha256": "2597eb92b2ff2091fe3269c4f209015c7f14427a58394e67ae933d604b72f534",
+          "questionCount": 388,
+          "translatedCount": 388
+        },
+        "it": {
+          "url": "geography.it.pack.json",
+          "sha256": "4a91beb571816d7195846d361c201057fe4b9a3506bd9b0b1f928431e38e0ee5",
+          "questionCount": 388,
+          "translatedCount": 388
+        },
+        "ja": {
+          "url": "geography.ja.pack.json",
+          "sha256": "44b4155ced0821f70abb16eace49bf253aedaa7ae855f6a625caf286676b0e72",
+          "questionCount": 388,
+          "translatedCount": 388
+        },
+        "ko": {
+          "url": "geography.ko.pack.json",
+          "sha256": "902ff9dc6bdb21b3c857518c7ef34445278a5ec3494eef1360e979f7403f8300",
+          "questionCount": 388,
+          "translatedCount": 388
+        },
+        "pt-BR": {
+          "url": "geography.pt-BR.pack.json",
+          "sha256": "c335b470ac24c37653d0c90cb89e8f563ed8929e9a3bb27e472e7c0a0af76534",
+          "questionCount": 388,
+          "translatedCount": 388
+        },
+        "zh-Hans": {
+          "url": "geography.zh-Hans.pack.json",
+          "sha256": "2dbffeb60c4a17dac397eddc48295a8d4ac325d1a7dcfd0bc3ff54fcf884bbba",
+          "questionCount": 388,
+          "translatedCount": 388
+        }
+      }
     },
     {
       "categoryID": "entertainment",

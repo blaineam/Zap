@@ -1,0 +1,3376 @@
+{
+ "language": "es",
+ "categoryTitle": "Geografía",
+ "questions": {
+  "29BB675B-B43C-5443-BEE9-21E9D5ED7373": {
+   "prompt": "¿Cuál es la capital de Australia?",
+   "answers": [
+    "Canberra",
+    "Sídney",
+    "Melbourne",
+    "Perth"
+   ]
+  },
+  "134177BB-85D0-50DE-B87A-509C57DD044D": {
+   "prompt": "¿Cuál es el río más largo del mundo?",
+   "answers": [
+    "Nilo",
+    "Amazonas",
+    "Yangtsé",
+    "Misisipi"
+   ]
+  },
+  "EE45796F-D869-5766-AE28-02B01C623FEA": {
+   "prompt": "El monte Everest se sitúa en la frontera de Nepal y ¿qué país?",
+   "answers": [
+    "China",
+    "India",
+    "Bután",
+    "Pakistán"
+   ]
+  },
+  "4C8C3377-C47A-536F-8903-7B70AEA4586E": {
+   "prompt": "¿Cuál es el país más grande por superficie terrestre?",
+   "answers": [
+    "Rusia",
+    "Canadá",
+    "China",
+    "Estados Unidos"
+   ]
+  },
+  "26052C7F-8460-5566-A62F-CFA35CE0FD9F": {
+   "prompt": "¿Qué desierto es el desierto cálido más grande de la Tierra?",
+   "answers": [
+    "Sáhara",
+    "Gobi",
+    "Kalahari",
+    "Mojave"
+   ]
+  },
+  "503E3765-808D-547C-9D15-E59BB8A79366": {
+   "prompt": "La Gran Barrera de Coral se encuentra frente a la costa de ¿qué país?",
+   "answers": [
+    "Australia",
+    "Brasil",
+    "México",
+    "Indonesia"
+   ]
+  },
+  "7893C2CA-86B0-5183-A33E-AB9B6F8213C3": {
+   "prompt": "¿Cuál es el país más pequeño del mundo?",
+   "answers": [
+    "Ciudad del Vaticano",
+    "Mónaco",
+    "Nauru",
+    "San Marino"
+   ]
+  },
+  "BE21590C-24A4-585A-9708-0919611939F8": {
+   "prompt": "¿Qué continente es el más seco de la Tierra?",
+   "answers": [
+    "Antártida",
+    "África",
+    "Australia",
+    "Asia"
+   ]
+  },
+  "A35DBF4E-0E38-56FE-82FC-AC75A2A64453": {
+   "prompt": "¿Dónde se puede encontrar hoy el Puente de Londres construido en 1831?",
+   "answers": [
+    "Arizona, EE. UU.",
+    "Londres, Inglaterra",
+    "Sídney, Australia",
+    "París, Francia"
+   ]
+  },
+  "3869D571-D9DD-5E26-91B3-972363290554": {
+   "prompt": "¿Qué país tiene más lagos naturales?",
+   "answers": [
+    "Canadá",
+    "Rusia",
+    "Finlandia",
+    "Estados Unidos"
+   ]
+  },
+  "263558A7-0C46-5A4A-9AE0-8C84CD9D2D81": {
+   "prompt": "¿Qué línea divide la Tierra en los hemisferios norte y sur?",
+   "answers": [
+    "Ecuador",
+    "Meridiano de Greenwich",
+    "Trópico de Cáncer",
+    "Círculo Polar Ártico"
+   ]
+  },
+  "121CB24B-5967-5800-B7B2-E148F122CADD": {
+   "prompt": "¿Cuál es el océano más grande?",
+   "answers": [
+    "Pacífico",
+    "Atlántico",
+    "Índico",
+    "Ártico"
+   ]
+  },
+  "814AC36C-04C4-5DBF-BF1B-6EA385338420": {
+   "prompt": "¿Qué provincia canadiense tiene a Charlottetown como capital?",
+   "answers": [
+    "Territorios del Noroeste",
+    "Saskachewan",
+    "Ontario",
+    "Isla del Príncipe Eduardo"
+   ]
+  },
+  "A0DD97A2-EB54-5A2E-B962-71FA52C7A599": {
+   "prompt": "¿Cuál es el nombre oficial en alemán de los Ferrocarriles Federales Suizos?",
+   "answers": [
+    "Schweizerische Nationalbahnen",
+    "Bundesbahnen der Schweiz",
+    "Schweizerische Bundesbahnen",
+    "Schweizerische Staatsbahnen"
+   ]
+  },
+  "6BBFF9DB-215F-5C47-8491-5D0A6817FB20": {
+   "prompt": "¿Cuántos Estados soberanos son miembros de las Naciones Unidas?",
+   "answers": [
+    "178",
+    "201",
+    "153",
+    "195"
+   ]
+  },
+  "4DC4897D-765D-59E7-B9D8-A01D268A5A36": {
+   "prompt": "Todas las siguientes se clasifican como lenguas ugrofinesas EXCEPTO:",
+   "answers": [
+    "Samoyedo",
+    "Húngaro",
+    "Estonio",
+    "Finés"
+   ]
+  },
+  "C011B07C-54C8-5506-98A2-05120D7A4446": {
+   "prompt": "¿Cuál de estos archipiélagos NO forma parte del Reino Unido?",
+   "answers": [
+    "Islas Shetland",
+    "Islas del Canal",
+    "Islas Orcadas",
+    "Islas Sorlingas"
+   ]
+  },
+  "41DD66A8-1B2D-5930-9349-9E2C610AF016": {
+   "prompt": "¿Cuál de estos países no está escrito en su idioma nativo?",
+   "answers": [
+    "Schweiz",
+    "Slovaško",
+    "Suomi",
+    "Elláda"
+   ]
+  },
+  "1F8CBC63-EC1A-5AFF-BD35-048CF55203EC": {
+   "prompt": "¿Cómo se llama el único Gran Ducado que queda en el mundo?",
+   "answers": [
+    "Luxemburgo",
+    "Montenegro",
+    "Liechtenstein",
+    "Andorra"
+   ]
+  },
+  "B922D87D-C998-5876-8CA8-B6E8A60CEB13": {
+   "prompt": "La cordillera de Hunua está situada en...",
+   "answers": [
+    "México",
+    "China",
+    "Nueva Zelanda",
+    "Nepal"
+   ]
+  },
+  "4A1083B2-A8D2-586D-86B4-8C43CF340FAC": {
+   "prompt": "¿Qué tiene de especial el lago Titicaca?",
+   "answers": [
+    "El lago navegable más alto",
+    "El lago más largo del mundo",
+    "El lago más profundo del mundo",
+    "Permanece helado todo el año"
+   ]
+  },
+  "51E3AED4-1857-5FD8-911B-C8B92F52A135": {
+   "prompt": "¿Cómo se llama el pueblo indígena de Nueva Zelanda?",
+   "answers": [
+    "Vikingos",
+    "Samoanos",
+    "Maoríes",
+    "Polinesios"
+   ]
+  },
+  "FBCCA4FF-45EB-54C5-889A-5BC0B212C20B": {
+   "prompt": "¿Qué museo nacional se encuentra en Cooperstown, Nueva York?",
+   "answers": [
+    "Museo de Arte Moderno",
+    "Salón Nacional de la Fama del Juguete",
+    "Museo Metropolitano de Arte",
+    "Salón Nacional de la Fama del Béisbol"
+   ]
+  },
+  "3CE4D06B-7727-5235-BBF6-DD7642A31798": {
+   "prompt": "Bir Tawil, una franja de tierra deshabitada que ningún país reclama, se sitúa en la frontera de ¿qué dos países?",
+   "answers": [
+    "Israel y Jordania",
+    "Egipto y Sudán",
+    "Chad y Libia",
+    "Irak y Arabia Saudí"
+   ]
+  },
+  "C134BECA-03E9-5B22-9792-2DE7670673D0": {
+   "prompt": "¿Cuál era el nombre original de Ciudad Ho Chi Minh?",
+   "answers": [
+    "Angkor Wat",
+    "Hanói",
+    "Saigón",
+    "Dar es Salaam"
+   ]
+  },
+  "BEBEADC6-06CD-5D84-8A60-79510ABAD678": {
+   "prompt": "¿Cómo se llama la región rocosa que abarca la mayor parte del este de Canadá?",
+   "answers": [
+    "Escudo Canadiense",
+    "Montes Apalaches",
+    "Himalaya",
+    "Montañas Rocosas"
+   ]
+  },
+  "082EB8BA-C9AA-5397-9632-AEA0CE4E42B4": {
+   "prompt": "¿Entre qué dos naciones se encuentra la frontera compartida más larga del mundo?",
+   "answers": [
+    "Rusia y China",
+    "Chile y Argentina",
+    "India y Pakistán",
+    "Canadá y Estados Unidos"
+   ]
+  },
+  "D75E9094-8221-556C-896F-463852B714B5": {
+   "prompt": "¿Cuál de las siguientes lenguas inuit fue la PRIMERA en usar un sistema de escritura propio no basado en el alfabeto latino?",
+   "answers": [
+    "Groenlandés",
+    "Inuktitut",
+    "Inuinnaqtun",
+    "Inupiat"
+   ]
+  },
+  "ED9CAB3B-3543-5B87-B93E-6588D01D2F00": {
+   "prompt": "¿Cuál es la superficie de la Ciudad del Vaticano?",
+   "answers": [
+    "12,00 km²",
+    "0,44 km²",
+    "0,86 km²",
+    "0,10 km²"
+   ]
+  },
+  "B6DC0059-B7AD-5530-82AE-46B169433729": {
+   "prompt": "¿Cuál es el lago más grande del continente africano?",
+   "answers": [
+    "Lago Tanganica",
+    "Lago Turkana",
+    "Lago Victoria",
+    "Lago Malaui"
+   ]
+  },
+  "2C62605C-E460-50C8-BDC9-EC2331F6769C": {
+   "prompt": "¿Cómo se llama una de las lenguas neoarameas habladas por la población judía del noroeste de Irak?",
+   "answers": [
+    "Neoarameo caldeo",
+    "Lishana Deni",
+    "Lishan Didan",
+    "Hulaulá"
+   ]
+  },
+  "A50B05CB-9856-5A9F-B17F-4C037042C002": {
+   "prompt": "¿Dónde se encuentra el «desierto de Sonora»?",
+   "answers": [
+    "África",
+    "América del Sur",
+    "Asia",
+    "América del Norte"
+   ]
+  },
+  "9EC33230-7B1F-5142-9900-8A3585A743DC": {
+   "prompt": "¿Dónde está el río Volga?",
+   "answers": [
+    "Rusia",
+    "India",
+    "Suecia",
+    "Bulgaria"
+   ]
+  },
+  "162220F5-5039-5779-83E6-5D265382AC1C": {
+   "prompt": "¿Cuáles son los cuatro estados que se unen en el punto Four Corners de EE. UU.?",
+   "answers": [
+    "Oregón, Idaho, Nevada, Utah",
+    "Kansas, Oklahoma, Arkansas, Luisiana",
+    "Utah, Colorado, Arizona, Nuevo México",
+    "Dakota del Sur, Minnesota, Nebraska, Iowa"
+   ]
+  },
+  "2A1F8BEB-BA2C-5B19-BDCA-86EF96BA6811": {
+   "prompt": "¿En qué país está el atolón Bikini?",
+   "answers": [
+    "Islas Marshall",
+    "Islas Christmas",
+    "Fiyi",
+    "Bahamas"
+   ]
+  },
+  "139B9A68-EC2F-5719-9245-DFE1A90F9E46": {
+   "prompt": "¿Cuál de los siguientes países árabes NO tiene una bandera compuesta únicamente por los colores panárabes?",
+   "answers": [
+    "Catar",
+    "Kuwait",
+    "Emiratos Árabes Unidos",
+    "Jordania"
+   ]
+  },
+  "BB727B3B-CBA5-57AB-AC48-ACB71EE21A11": {
+   "prompt": "¿Cuál es la capital de Nueva Zelanda?",
+   "answers": [
+    "Melbourne",
+    "Christchurch",
+    "Wellington",
+    "Auckland"
+   ]
+  },
+  "7E3D0D88-4E26-5583-8901-0A62BCEF76A8": {
+   "prompt": "En un mapa del metro de Londres, ¿de qué color es la Circle Line?",
+   "answers": [
+    "Verde",
+    "Amarillo",
+    "Azul",
+    "Rojo"
+   ]
+  },
+  "0AC4D64A-CD54-58D2-9D6B-181E480F4270": {
+   "prompt": "¿Cómo se llama la región que une Pakistán, India y China cuyo gobierno no está definido?",
+   "answers": [
+    "Gibraltar",
+    "Quin",
+    "Cachemira",
+    "Andorra"
+   ]
+  },
+  "4886661A-1E55-59C2-98B7-060F67E78C3A": {
+   "prompt": "¿Cuántas provincias hay en los Países Bajos?",
+   "answers": [
+    "12",
+    "10",
+    "13",
+    "14"
+   ]
+  },
+  "F50AB675-A4EE-587B-80BF-860FF78C658E": {
+   "prompt": "¿Cuál de estos NO es un estado o territorio de Australia?",
+   "answers": [
+    "Victoria",
+    "Nueva Gales del Sur",
+    "Queensland",
+    "Alberta"
+   ]
+  },
+  "184E00B8-B32F-59A8-BA17-BA554367D424": {
+   "prompt": "¿Cuántos países independientes hay en el continente de América del Sur?",
+   "answers": [
+    "8",
+    "9",
+    "10",
+    "12"
+   ]
+  },
+  "DA31B9AD-E75E-5EFC-AC9A-8B71C1C946C6": {
+   "prompt": "¿Cuántas islas tiene Kuwait?",
+   "answers": [
+    "6",
+    "3",
+    "2",
+    "9"
+   ]
+  },
+  "AC598C5E-E810-5F2C-AC54-F6AABDE71E7D": {
+   "prompt": "¿Cuál de estas islas mediterráneas está bajo soberanía de Francia?",
+   "answers": [
+    "Malta",
+    "Cerdeña",
+    "Córcega",
+    "Mallorca"
+   ]
+  },
+  "F64B4941-7A33-550A-B4C7-765A3FFF4198": {
+   "prompt": "¿Qué país tiene la abreviatura «CH»?",
+   "answers": [
+    "Canadá",
+    "Suiza",
+    "Ningún país",
+    "China"
+   ]
+  },
+  "EAAC02CB-C6A7-5E68-9DB5-D3724027A059": {
+   "prompt": "¿Cuál es la forma correcta de escribir el nombre de la capital de Hungría?",
+   "answers": [
+    "Bhudapest",
+    "Boodapest",
+    "Budapast",
+    "Budapest"
+   ]
+  },
+  "9D814BE7-F500-5292-9777-7BFCE3DD7FC2": {
+   "prompt": "¿Qué nación reclama la propiedad de la Antártida?",
+   "answers": [
+    "Naciones Unidas",
+    "Estados Unidos de América",
+    "Ninguna, pero hay reclamaciones.",
+    "Australia"
+   ]
+  },
+  "8035723A-5E60-54F0-9EB9-AE52E7786ADE": {
+   "prompt": "¿Cómo se llama el himno nacional de Canadá?",
+   "answers": [
+    "Oh, arce rojo",
+    "Marcha del saque del disco",
+    "O Canada",
+    "La bandera de las hojas"
+   ]
+  },
+  "BADE4B4A-9034-5549-80C1-6248914B60B8": {
+   "prompt": "¿Cómo se llama el antiguo país al que sucedieron países como Serbia, Croacia y Eslovenia?",
+   "answers": [
+    "Abjasia",
+    "Osetia del Sur",
+    "Yugoslavia",
+    "Checoslovaquia"
+   ]
+  },
+  "78B277C2-6DEA-5EB5-9D61-01F45B06545C": {
+   "prompt": "¿Cuál es la capital de las Bermudas?",
+   "answers": [
+    "San Juan",
+    "Hamilton",
+    "Santo Dominigo",
+    "La Habana"
+   ]
+  },
+  "036F0566-AAAB-5F55-9329-0943AC18801D": {
+   "prompt": "¿Cuál de estos países africanos muestra un arma de fuego en su bandera?",
+   "answers": [
+    "Nigeria",
+    "Mozambique",
+    "Etiopía",
+    "Uganda"
+   ]
+  },
+  "59BECE42-F073-5A87-91DC-20FE3DBF199C": {
+   "prompt": "¿La capital de cuál de estos países empieza por la letra B?",
+   "answers": [
+    "Catar",
+    "Líbano",
+    "Kuwait",
+    "Jordania"
+   ]
+  },
+  "7B540150-FC98-5993-9EC5-BF0DB510A300": {
+   "prompt": "¿Cuál era la ciudad más poblada de América en 2015?",
+   "answers": [
+    "São Paulo",
+    "Ciudad de México",
+    "Nueva York",
+    "Los Ángeles"
+   ]
+  },
+  "D47C29C3-AD1B-57A1-8B79-81EEB119C0C1": {
+   "prompt": "¿En qué país europeo se encuentra la tierra de Gotland?",
+   "answers": [
+    "Noruega",
+    "Suecia",
+    "Dinamarca",
+    "Alemania"
+   ]
+  },
+  "2C419FAE-B45F-58DB-8A06-B32C72B218ED": {
+   "prompt": "¿Cuál es el idioma oficial de Bután?",
+   "answers": [
+    "Ladakhi",
+    "Groma",
+    "Karen",
+    "Dzongkha"
+   ]
+  },
+  "E388F8C8-636D-5674-87B3-12DE911A57E3": {
+   "prompt": "¿Cómo se llama la capital de Turquía?",
+   "answers": [
+    "Estambul",
+    "Esmirna",
+    "Ankara",
+    "Bursa"
+   ]
+  },
+  "31C8C274-847A-534E-9486-66271B9D619D": {
+   "prompt": "¿En qué continente se encuentra Gambia?",
+   "answers": [
+    "Asia",
+    "América del Sur",
+    "África",
+    "Europa"
+   ]
+  },
+  "DA918DCF-6EC1-5111-8381-9FC95B51FE3C": {
+   "prompt": "¿Qué isla de las islas Canarias fue escenario de uno de los peores desastres aéreos de la historia, con la colisión de dos jumbos?",
+   "answers": [
+    "Gran Canaria",
+    "Tenerife",
+    "Maui",
+    "Fuerteventura"
+   ]
+  },
+  "47D62C4B-56D0-5E10-98EA-022DE452B687": {
+   "prompt": "¿Cuál es la ciudad más grande y la capital comercial de Sri Lanka?",
+   "answers": [
+    "Colombo",
+    "Negombo",
+    "Moratuwa",
+    "Kandy"
+   ]
+  },
+  "090FC152-19AF-5591-A337-7D0652E408A6": {
+   "prompt": "¿En qué ciudad se encuentra la Universidad de Harvard?",
+   "answers": [
+    "Washington D. C.",
+    "Cambridge",
+    "Nueva York",
+    "Providence"
+   ]
+  },
+  "F1B95A2F-2FC0-5963-A968-98A5A1304A4D": {
+   "prompt": "¿Cuál es la capital de Lituania?",
+   "answers": [
+    "Helsinki",
+    "Riga",
+    "Tallin",
+    "Vilna"
+   ]
+  },
+  "2519798A-5D9C-55BD-B83C-946A09B09D0F": {
+   "prompt": "¿Cuáles de las siguientes islas han sido reclamadas tanto por Japón como por Rusia?",
+   "answers": [
+    "Islas Chagos",
+    "Islas Spratly",
+    "Islas Paracelso",
+    "Islas Kuriles"
+   ]
+  },
+  "129501CB-A156-5FB6-842D-606A35F24CCC": {
+   "prompt": "¿Qué país NO formó parte de Yugoslavia?",
+   "answers": [
+    "Croacia",
+    "Serbia",
+    "Albania",
+    "Macedonia"
+   ]
+  },
+  "17DD8A7C-0B5E-5856-BAF4-B1F5E992C768": {
+   "prompt": "¿Cuándo celebra Finlandia su día de la independencia?",
+   "answers": [
+    "2 de enero",
+    "8 de febrero",
+    "6 de diciembre",
+    "12 de noviembre"
+   ]
+  },
+  "643D8EC6-B032-5A46-973A-12885B5378F5": {
+   "prompt": "¿Con qué país comparte Francia su frontera terrestre más larga?",
+   "answers": [
+    "España",
+    "Alemania",
+    "Canadá",
+    "Brasil"
+   ]
+  },
+  "1477A00B-D7EF-5532-84CB-72F6568DA81B": {
+   "prompt": "¿Cuál es la capital de Wisconsin (EE. UU.)?",
+   "answers": [
+    "Wisconsin Dells",
+    "Madison",
+    "Milwaukee",
+    "Green Bay"
+   ]
+  },
+  "E72419C2-9A14-5DB5-9508-9E1B73A781C8": {
+   "prompt": "¿Cuál es la capital de la Columbia Británica (Canadá)?",
+   "answers": [
+    "Kelowna",
+    "Victoria",
+    "Vancouver",
+    "Hope"
+   ]
+  },
+  "90F7C2C7-A35C-5A0A-B654-BEE0FE791AE1": {
+   "prompt": "¿Qué nombre recibió históricamente la ciudad turca conocida actualmente como Estambul?",
+   "answers": [
+    "Söğüt",
+    "Adrianópolis",
+    "Constantinopla",
+    "Hüdavendigar"
+   ]
+  },
+  "DC5FE8D1-7621-5C5F-93A8-E12E0E1A0A66": {
+   "prompt": "¿En qué país está la ciudad de Río de Janeiro?",
+   "answers": [
+    "Chile",
+    "Venezuela",
+    "Brasil",
+    "Perú"
+   ]
+  },
+  "C0CFEAB4-3823-5B49-AB72-0BF57E7049BC": {
+   "prompt": "¿Entre qué dos naciones se encuentra el lago Titicaca?",
+   "answers": [
+    "Kenia y Uganda",
+    "India y Bangladés",
+    "México y Estados Unidos",
+    "Perú y Bolivia"
+   ]
+  },
+  "952B9435-04BC-53F9-9E68-45D0BDAC1D43": {
+   "prompt": "¿Cuál de los siguientes países es una isla?",
+   "answers": [
+    "El Salvador",
+    "Azerbaiyán",
+    "Chipre",
+    "Yibuti"
+   ]
+  },
+  "A57CB212-9927-5019-90C6-518B26E5D337": {
+   "prompt": "¿Cuál de estas NO es una ciudad de la India?",
+   "answers": [
+    "Hyderabad",
+    "Ghaziabad",
+    "Ahmedabad",
+    "Islamabad"
+   ]
+  },
+  "6873EDDC-04F1-52B3-9975-CE111C2B5C3C": {
+   "prompt": "¿Cuál es el país más pequeño del mundo?",
+   "answers": [
+    "Titania",
+    "Ciudad de Mónaco",
+    "Ciudad del Vaticano",
+    "Lesoto"
+   ]
+  },
+  "D56C611E-88A2-5C6E-A769-6A130AE0DE72": {
+   "prompt": "¿Dónde tiene su sede la cadena de comida rápida «Panda Express»?",
+   "answers": [
+    "Rosemead, California",
+    "Sacramento, California",
+    "Fresno, California",
+    "San Diego, California"
+   ]
+  },
+  "0876570B-FD2E-550F-BF19-0F86E21F679A": {
+   "prompt": "¿Cuál es la capital de Vietnam?",
+   "answers": [
+    "Da Nang",
+    "Ciudad Ho Chi Minh",
+    "Hanói",
+    "Hai Phong"
+   ]
+  },
+  "EE0B7BCB-3B86-5250-8CED-975574820C21": {
+   "prompt": "¿Qué país del Reino Unido NO aparece en su bandera, la Union Jack?",
+   "answers": [
+    "Escocia",
+    "Irlanda",
+    "Gales",
+    "Isla de Wight"
+   ]
+  },
+  "3ABF3D42-EB8A-5F00-ADAC-751BBDEA389B": {
+   "prompt": "¿Cuál es la capital de Groenlandia?",
+   "answers": [
+    "Narsaq",
+    "Sisimiut",
+    "Maniitsoq",
+    "Nuuk"
+   ]
+  },
+  "051F386B-E96B-57F4-87CF-0525B509DAEC": {
+   "prompt": "¿Qué franja de agua conecta el océano Atlántico con el mar Mediterráneo?",
+   "answers": [
+    "Vía de Gibraltar",
+    "Estrechos Españoles",
+    "Channelle de Tánger",
+    "Estrecho de Gibraltar"
+   ]
+  },
+  "4151E1B9-A1F7-5E49-AE0F-241CB4470BE0": {
+   "prompt": "¿Cuál es el idioma oficial de Costa Rica?",
+   "answers": [
+    "Español",
+    "Portugués",
+    "Inglés",
+    "Criollo"
+   ]
+  },
+  "59F75C26-1174-5993-9008-A93F6BED4333": {
+   "prompt": "¿Cuántos países limitan con Kirguistán?",
+   "answers": [
+    "3",
+    "6",
+    "1",
+    "4"
+   ]
+  },
+  "2896EF22-36D8-5345-B143-524F82615B62": {
+   "prompt": "¿Cuál de las siguientes ciudades es la capital de Letonia?",
+   "answers": [
+    "Riga",
+    "Minsk",
+    "Vilna",
+    "Tallin"
+   ]
+  },
+  "6C387198-BB30-5697-8E27-6B4CD45DC3A5": {
+   "prompt": "¿Cuál es la montaña más alta del mundo?",
+   "answers": [
+    "Monte Everest",
+    "Annapurna",
+    "Kanchenjunga",
+    "Monte Godwin-Austen"
+   ]
+  },
+  "DAB309A8-E983-5066-B1EA-530509D48A42": {
+   "prompt": "¿Cuál es el río más largo de Europa?",
+   "answers": [
+    "Támesis",
+    "Rin",
+    "Danubio",
+    "Volga"
+   ]
+  },
+  "BE16881E-9591-5851-83D5-A6718C06F335": {
+   "prompt": "¿Cuál de estas regiones africanas *no* limita directamente con la República Democrática del Congo?",
+   "answers": [
+    "República Centroafricana",
+    "Sudán",
+    "Tanzania",
+    "Zambia"
+   ]
+  },
+  "49021C79-EC38-5F19-BC30-430806D604CC": {
+   "prompt": "¿Qué país NO formó parte de la Unión Soviética?",
+   "answers": [
+    "Rumanía",
+    "Turkmenistán",
+    "Tayikistán",
+    "Bielorrusia"
+   ]
+  },
+  "B78D3FFD-8C41-5B9D-9C12-C01233176FA0": {
+   "prompt": "¿En qué continente está el país de Lesoto?",
+   "answers": [
+    "África",
+    "Asia",
+    "América del Sur",
+    "Europa"
+   ]
+  },
+  "51AC972D-F6A4-5FF8-8432-B83C37A3360E": {
+   "prompt": "¿Aproximadamente cuántos países hay en el mundo?",
+   "answers": [
+    "100",
+    "200",
+    "500",
+    "300"
+   ]
+  },
+  "FAFBF34E-15DB-5459-BCD7-D851CA3B3A26": {
+   "prompt": "¿Cuál es el centro administrativo y el asentamiento más grande del archipiélago noruego de Svalbard?",
+   "answers": [
+    "Ny-Ålesund",
+    "Sveagruva",
+    "Barentsburg",
+    "Longyearbyen"
+   ]
+  },
+  "FBE69F49-75DC-53F2-BF7D-473296DFACD9": {
+   "prompt": "¿Cuál de los siguientes países está dentro de la zona euro pero fuera del espacio Schengen?",
+   "answers": [
+    "Malta",
+    "Chipre",
+    "Portugal",
+    "Grecia"
+   ]
+  },
+  "2E76515B-5489-59AC-90DC-4871F30424BC": {
+   "prompt": "¿En qué ciudad se encuentra la Space Needle?",
+   "answers": [
+    "Los Ángles",
+    "Vancouver",
+    "Toronto",
+    "Seattle"
+   ]
+  },
+  "D57BF4F4-B10E-547E-8C99-A0968EB515F0": {
+   "prompt": "¿Dónde se encuentra la instalación de lanzamiento espacial más antigua del mundo que sigue en funcionamiento?",
+   "answers": [
+    "Kazajistán",
+    "Irán",
+    "Rusia",
+    "Estados Unidos"
+   ]
+  },
+  "30F78B32-451F-5423-9D4B-25C231B6B22C": {
+   "prompt": "¿Qué país alberga la mayor población japonesa fuera de Japón?",
+   "answers": [
+    "China",
+    "Estados Unidos",
+    "Brasil",
+    "Rusia"
+   ]
+  },
+  "D7F8C291-29CB-5871-8D83-AB8216AE18E5": {
+   "prompt": "¿Cuál es el lago de agua dulce más grande por volumen?",
+   "answers": [
+    "Lago Superior",
+    "Lago Baikal",
+    "Lago Míchigan",
+    "Lago Hurón"
+   ]
+  },
+  "227739E7-2E5F-5C3A-B05D-105B58F9441B": {
+   "prompt": "¿En qué isla galesa se encuentra Llanfair­pwllgwyngyll­gogery­chwyrn­drobwll­llan­tysilio­gogo­goch?",
+   "answers": [
+    "Caldey",
+    "Barry",
+    "Anglesey",
+    "Bardsey"
+   ]
+  },
+  "888D6C6E-F399-5981-A454-974CA05EB60C": {
+   "prompt": "¿Cuál de estos es el nombre de la ciudad más grande del estado estadounidense de Tennessee?",
+   "answers": [
+    "Alejandría",
+    "Tebas",
+    "Luxor",
+    "Memphis"
+   ]
+  },
+  "39152DE7-5724-5768-B15D-8E16574EA1BF": {
+   "prompt": "¿Cuál es el estado más pequeño de Estados Unidos?",
+   "answers": [
+    "Massachusetts",
+    "Rhode Island",
+    "Maine",
+    "Vermont"
+   ]
+  },
+  "CECD8E1F-CFD3-5B34-B6CC-652251C9A175": {
+   "prompt": "¿Dónde está Tombuctú?",
+   "answers": [
+    "Mauritania, África",
+    "Bangladés, Asia",
+    "Azerbaiyán, Asia",
+    "Malí, África"
+   ]
+  },
+  "EB45C46A-EA21-5F82-B01B-8BF848DB23F5": {
+   "prompt": "¿Cuál es la capital de la India?",
+   "answers": [
+    "Montreal",
+    "Nueva Delhi",
+    "Pekín",
+    "Tithi"
+   ]
+  },
+  "046E373E-550A-56E6-A090-E47C912D7169": {
+   "prompt": "¿En qué continente se encuentra la cordillera de los Andes?",
+   "answers": [
+    "América del Sur",
+    "Asia",
+    "África",
+    "Europa"
+   ]
+  },
+  "2B3FB48C-9D5B-53BF-B85C-91076D5B36B2": {
+   "prompt": "¿Cuál es la capital del estado de Dakota del Sur?",
+   "answers": [
+    "Rapid City",
+    "Sioux Falls",
+    "Watertown",
+    "Pierre"
+   ]
+  },
+  "C2642E00-2845-59E6-A30A-A585213CA178": {
+   "prompt": "¿Qué estado de Estados Unidos está situado más al noreste?",
+   "answers": [
+    "Nueva York",
+    "Maine",
+    "Florida",
+    "Georgia"
+   ]
+  },
+  "FB89344E-7CCC-51E8-ADDD-BFB922CAAFEF": {
+   "prompt": "¿Cuál es el estado más grande de los Estados Unidos de América?",
+   "answers": [
+    "Texas",
+    "Washington",
+    "California",
+    "Alaska"
+   ]
+  },
+  "4E76C5C6-838F-5EBA-9F1B-330C73E3C669": {
+   "prompt": "¿En qué ciudad se encuentra el Ejército de Terracota?",
+   "answers": [
+    "Shanghái",
+    "Pekín",
+    "Xi'an",
+    "Hong Kong"
+   ]
+  },
+  "AC816BAA-F58A-55B9-8AA5-1DC21B9F3F60": {
+   "prompt": "¿Cuál es la capital de Senegal?",
+   "answers": [
+    "Nuakchot",
+    "Monrovia",
+    "Dakar",
+    "Conakri"
+   ]
+  },
+  "A5779785-86A0-58EE-A539-644E0D2CECD9": {
+   "prompt": "¿Cuál es la capital de Surinam?",
+   "answers": [
+    "Tegucigalpa",
+    "Paramaribo",
+    "Antananarivo",
+    "Sucre"
+   ]
+  },
+  "37CA7F76-341D-5EA2-9B8C-5966D5E69EA8": {
+   "prompt": "¿Cuántos países son más grandes que Australia?",
+   "answers": [
+    "4",
+    "6",
+    "5",
+    "3"
+   ]
+  },
+  "938EA6CE-820C-5638-B1E9-31E056D89E06": {
+   "prompt": "¿Qué río se represó para crear el lago Gatún y el canal de Panamá?",
+   "answers": [
+    "Río Chucunaque",
+    "Río Chepo",
+    "Río Chagres",
+    "Río Tuira"
+   ]
+  },
+  "E9DC2B59-EF37-5B55-8740-970309E6B43B": {
+   "prompt": "¿Cuál de los siguientes países prohibió el uso de pruebas genéticas personales de ascendencia?",
+   "answers": [
+    "Canadá",
+    "Austria",
+    "Alemania",
+    "Suecia"
+   ]
+  },
+  "F0A9CBF0-BF63-5DA8-B347-C03DDA98EFB0": {
+   "prompt": "¿Cuál es el quinto país más grande por superficie?",
+   "answers": [
+    "Australia",
+    "Estados Unidos",
+    "India",
+    "Brasil"
+   ]
+  },
+  "578C0946-AF45-5211-A57D-6FB699D3A727": {
+   "prompt": "¿Cuál es la capital de Eslovaquia?",
+   "answers": [
+    "Bratislava",
+    "Liubliana",
+    "Sarajevo",
+    "Sofía"
+   ]
+  },
+  "196FB6C1-D7D8-53BD-8A59-6B18559AA24B": {
+   "prompt": "¿En qué continente está Guyana?",
+   "answers": [
+    "América del Norte",
+    "América del Sur",
+    "África",
+    "Asia"
+   ]
+  },
+  "C5246CAB-8A11-5937-9FD8-107F928142C4": {
+   "prompt": "¿Qué país europeo no forma parte de la UE?",
+   "answers": [
+    "Irlanda",
+    "Chequia",
+    "Noruega",
+    "Lituania"
+   ]
+  },
+  "BFEB966A-1A90-5E68-98D0-22216D1B1853": {
+   "prompt": "Todos los siguientes son pueblos o aldeas del país insular del Pacífico de Kiribati EXCEPTO:",
+   "answers": [
+    "Washington",
+    "Rungata",
+    "Urutora",
+    "London"
+   ]
+  },
+  "BAA6D8EA-A95D-58C5-8CD1-D5740737AE97": {
+   "prompt": "¿En qué condado inglés está Stonehenge?",
+   "answers": [
+    "Wiltshire",
+    "Somerset",
+    "Herefordshire",
+    "Cumbria"
+   ]
+  },
+  "A4B0DFB5-92DE-5BE1-999F-3D4B14337D68": {
+   "prompt": "¿En qué país se encuentran los Acantilados Blancos de Dover?",
+   "answers": [
+    "Reino Unido",
+    "Estados Unidos",
+    "Países Bajos",
+    "Suecia"
+   ]
+  },
+  "F0F2E707-846E-52AC-98D6-976861D5C02A": {
+   "prompt": "¿Con cuántos países comparte frontera terrestre Estados Unidos?",
+   "answers": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ]
+  },
+  "6FCA237E-2E3E-5512-80BC-1923968A9957": {
+   "prompt": "¿Qué pequeño país se encuentra entre las fronteras de Francia y España?",
+   "answers": [
+    "Ciudad del Vaticano",
+    "San Marino",
+    "Andorra",
+    "Lichtenstein"
+   ]
+  },
+  "5D432585-1B4D-5B68-9F11-63A631D954A9": {
+   "prompt": "¿En qué país está Tallin?",
+   "answers": [
+    "Polonia",
+    "Finlandia",
+    "Estonia",
+    "Suecia"
+   ]
+  },
+  "2AF0242F-1990-53D9-8119-BED5D5F98211": {
+   "prompt": "¿Qué continente está considerado el más grande y más poblado del mundo?",
+   "answers": [
+    "África",
+    "América del Norte",
+    "Europa",
+    "Asia"
+   ]
+  },
+  "A728B986-45BB-50CA-A487-9AD040357ABE": {
+   "prompt": "¿En qué continente se encuentra el país de Angola?",
+   "answers": [
+    "Europa",
+    "América del Sur",
+    "Asia",
+    "África"
+   ]
+  },
+  "BCEA1BC1-1BD8-544F-918E-5F5803765C88": {
+   "prompt": "¿Cuál de los siguientes países tiene una bandera con un león amarillo que empuña una espada sobre un fondo rojo oscuro?",
+   "answers": [
+    "Kiribati",
+    "Bután",
+    "Sri Lanka",
+    "Escocia"
+   ]
+  },
+  "07EE2C35-CCC3-529F-AF99-E827F8CC9F17": {
+   "prompt": "¿Cuál es el idioma oficial de Liechtenstein?",
+   "answers": [
+    "Inglés",
+    "Italiano",
+    "Francés",
+    "Alemán"
+   ]
+  },
+  "AE39325F-7BF4-506E-B94E-B8DE25F3FCA7": {
+   "prompt": "¿Cuál es el país más pequeño de Sudamérica por superficie?",
+   "answers": [
+    "Chile",
+    "Uruguay",
+    "Brasil",
+    "Surinam"
+   ]
+  },
+  "DD08D44B-8172-52D6-BFE3-FF0FA69434BB": {
+   "prompt": "¿Cuál es la capital del estado estadounidense de Nueva York?",
+   "answers": [
+    "Rochester",
+    "Albany",
+    "Buffalo",
+    "Nueva York"
+   ]
+  },
+  "9A666316-C91E-5CD6-8BF7-3A0AFDA8A08E": {
+   "prompt": "¿Cuál es la isla más grande de Canadá?",
+   "answers": [
+    "Terranova",
+    "Isla del Príncipe Eduardo",
+    "Isla de Baffin",
+    "Isla de Vancouver"
+   ]
+  },
+  "6BFBE497-1152-55F8-8315-9A5328C4B4C1": {
+   "prompt": "¿Cuál es la capital de Estados Unidos?",
+   "answers": [
+    "Los Ángeles, CA",
+    "Washington D. C.",
+    "Nueva York, NY",
+    "Houston, TX"
+   ]
+  },
+  "CA58E8C1-EAF5-575F-8706-644167BEA777": {
+   "prompt": "¿Cuál de los siguientes accidentes geográficos es un arrecife de coral, isla o serie de islotes con forma de anillo?",
+   "answers": [
+    "Istmo",
+    "Península",
+    "Delta",
+    "Atolón"
+   ]
+  },
+  "D405FC85-6CC2-52DD-A5FE-DD02609E09F6": {
+   "prompt": "El Principado de Sealand es una micronación no reconocida situada frente a la costa de ¿qué país?",
+   "answers": [
+    "Japón",
+    "Australia",
+    "El Reino Unido",
+    "Argentina"
+   ]
+  },
+  "B0A90E1F-02A5-5FDD-9825-61FD599F00CE": {
+   "prompt": "¿Cuál de estos países está situado MÁS LEJOS del mar de la China Meridional?",
+   "answers": [
+    "Malasia",
+    "Vietnam",
+    "Filipinas",
+    "Bangladés"
+   ]
+  },
+  "58CA510B-DE3D-5E56-A57A-793D3075A9F8": {
+   "prompt": "¿Qué país es el segundo más grande del mundo por superficie?",
+   "answers": [
+    "Canadá",
+    "Rusia",
+    "China",
+    "Estados Unidos de América"
+   ]
+  },
+  "AFD2BB61-4A3D-547E-9072-65FD3D267825": {
+   "prompt": "¿Cuál es el país más pequeño del mundo por población?",
+   "answers": [
+    "Islas Marshall",
+    "Ciudad del Vaticano",
+    "Liechtenstein",
+    "Nauru"
+   ]
+  },
+  "89DC4897-A4FD-5518-8F95-856DE7AB574C": {
+   "prompt": "¿En qué provincia canadiense se encuentra Montreal?",
+   "answers": [
+    "Quebec",
+    "Ontario",
+    "Nueva Escocia",
+    "Alberta"
+   ]
+  },
+  "C6334BE5-9928-5596-A10D-C6F36C90D3AA": {
+   "prompt": "La Ciudad del Vaticano, el país más pequeño del mundo, está completamente rodeada por ¿qué país?",
+   "answers": [
+    "Italia",
+    "España",
+    "Alemania",
+    "Francia"
+   ]
+  },
+  "E2EB1021-E4CB-5496-AD79-E96BEE793787": {
+   "prompt": "¿En qué país se encuentra el municipio de Arteijo?",
+   "answers": [
+    "Marruecos",
+    "Bélgica",
+    "España",
+    "Francia"
+   ]
+  },
+  "C479D60F-9756-50FE-A2CC-EC1AAB2801E5": {
+   "prompt": "Los Alpes son una cordillera de ¿qué continente?",
+   "answers": [
+    "Asia",
+    "América del Norte",
+    "Europa",
+    "África"
+   ]
+  },
+  "68D3BC4A-CF6E-5B16-854B-8AF26113C0CD": {
+   "prompt": "¿Cuántos husos horarios tiene China?",
+   "answers": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ]
+  },
+  "13FBC3D8-AA72-5D47-BEA3-694A38601C1F": {
+   "prompt": "¿Cuál es la capital de Eslovenia?",
+   "answers": [
+    "Liubliana",
+    "Maribor",
+    "Trbovlje",
+    "Velenje"
+   ]
+  },
+  "1E866E07-3C91-527D-99C1-23280B2BE63D": {
+   "prompt": "¿Cuál de estas islas japonesas es la más grande por superficie?",
+   "answers": [
+    "Iki",
+    "Okinawa",
+    "Shikoku",
+    "Odaiba"
+   ]
+  },
+  "69DDBE67-5772-59A8-BC1E-A540E1C797B0": {
+   "prompt": "¿Cuál de estas ciudades está a 4° de longitud este?",
+   "answers": [
+    "Toronto",
+    "Hong Kong",
+    "Ámsterdam",
+    "Río de Janeiro"
+   ]
+  },
+  "F2064606-1063-5A69-984E-FA4FD6A1AFDB": {
+   "prompt": "¿En qué cuenca desemboca el río Jordán?",
+   "answers": [
+    "Mar Muerto",
+    "Mar Caspio",
+    "Mar de Salton",
+    "Mar de Aral"
+   ]
+  },
+  "B9107E08-132B-52B9-B868-9032E7578FF3": {
+   "prompt": "¿Cuál es el único país del mundo cuya bandera no tiene cuatro ángulos rectos?",
+   "answers": [
+    "Nepal",
+    "Egipto",
+    "Panamá",
+    "Angola"
+   ]
+  },
+  "34F55B7D-0FD2-5DBE-AAFE-7442DC5BCC31": {
+   "prompt": "El acrónimo despectivo «PIIGS» hace referencia a ¿cuáles de los siguientes países europeos y su situación económica?",
+   "answers": [
+    "Polonia, Islandia, Italia, Grecia, Serbia",
+    "Polonia, Islandia, Italia, Groenlandia, España",
+    "Portugal, Irlanda, Italia, Grecia, España",
+    "Portugal, Islandia, Irlanda, Grecia, Serbia"
+   ]
+  },
+  "28606624-6A86-5FD9-BE04-9C67E5A3252B": {
+   "prompt": "¿Cuál es el país más grande por superficie que solo tiene un huso horario?",
+   "answers": [
+    "China",
+    "India",
+    "Canadá",
+    "Rusia"
+   ]
+  },
+  "B571E633-0D80-5792-B7FF-8FF7C124085C": {
+   "prompt": "Eritrea, que en 1993 se convirtió en el miembro n.º 182 de la ONU, ¿está en qué continente?",
+   "answers": [
+    "Europa",
+    "África",
+    "América del Sur",
+    "Asia"
+   ]
+  },
+  "27791514-B911-5782-A3B9-64AB225139B9": {
+   "prompt": "¿Cuántos países comparten frontera terrestre con Luxemburgo?",
+   "answers": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ]
+  },
+  "62F2A8A6-69E5-5EEE-A666-A8F83E905A21": {
+   "prompt": "¿Cuál de estos países no es un Estado miembro de las Naciones Unidas?",
+   "answers": [
+    "Niue",
+    "Tuvalu",
+    "Montenegro",
+    "Sudán del Sur"
+   ]
+  },
+  "7776FE23-FCE1-5A3A-87B0-5E5468F937D9": {
+   "prompt": "¿Dónde se encuentra Fort Marlborough?",
+   "answers": [
+    "Bengkulu",
+    "Dover",
+    "Londres",
+    "Singapur"
+   ]
+  },
+  "89F04C64-10AF-5968-A78C-4391E5A4FB12": {
+   "prompt": "En 2012, el microestado de habla alemana «Liechtenstein», situado en Europa Central, ¿cuántos habitantes tenía?",
+   "answers": [
+    "36.600",
+    "90.000",
+    "323.400",
+    "2.400"
+   ]
+  },
+  "8BD2C9AD-C6E9-58C9-B7BE-CA9FF3D5F34B": {
+   "prompt": "¿Con cuántos países comparte frontera terrestre España?",
+   "answers": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ]
+  },
+  "790B5584-C417-5A2B-BB60-512BA25E2E08": {
+   "prompt": "Las siguientes provincias españolas están situadas en el norte de España, excepto:",
+   "answers": [
+    "León",
+    "Murcia",
+    "Navarra",
+    "Asturias"
+   ]
+  },
+  "273F79F4-DACD-5636-802B-F509A70405BB": {
+   "prompt": "¿Qué estado de EE. UU. tiene mayor población?",
+   "answers": [
+    "Nueva York",
+    "Florida",
+    "California",
+    "Texas"
+   ]
+  },
+  "4D23B70C-7D37-55DA-A706-4BC21FD0CC99": {
+   "prompt": "¿Cuál es la isla no continental más grande del mundo?",
+   "answers": [
+    "Nueva Guinea",
+    "Groenlandia",
+    "Borneo",
+    "Madagascar"
+   ]
+  },
+  "B3BD13F1-C353-524F-AB44-11589A5ED334": {
+   "prompt": "¿Cuál de los siguientes países NO reconoce a Armenia como país independiente?",
+   "answers": [
+    "Pakistán",
+    "Azerbaiyán",
+    "Turquía",
+    "Irán"
+   ]
+  },
+  "9D48ABD5-6A59-5CA3-A024-4667EB859144": {
+   "prompt": "¿Cuántos países hay dentro del Reino Unido?",
+   "answers": [
+    "Dos",
+    "Uno",
+    "Tres",
+    "Cuatro"
+   ]
+  },
+  "64552261-C6BD-5DBD-9E4F-F48BABF64D9F": {
+   "prompt": "¿Qué país tiene una bandera bicolor horizontal roja y blanca?",
+   "answers": [
+    "Malta",
+    "Baréin",
+    "Mónaco",
+    "Liechtenstein"
+   ]
+  },
+  "C411DF9E-5812-523A-9920-69C7662CA0CC": {
+   "prompt": "¿Cuál de los siguientes países sin salida al mar está completamente rodeado por otro país?",
+   "answers": [
+    "Mongolia",
+    "Burkina Faso",
+    "Lesoto",
+    "Luxemburgo"
+   ]
+  },
+  "2DA92DD2-39B8-5726-94C3-164AE7FEFDBB": {
+   "prompt": "¿Cuál es la capital de Chipre?",
+   "answers": [
+    "Lárnaca",
+    "Nicosia",
+    "Limasol",
+    "Pafos"
+   ]
+  },
+  "1F5947D7-FF81-5C63-BA44-0373235383D0": {
+   "prompt": "¿Cuál de estos países africanos tiene el «español» como idioma oficial?",
+   "answers": [
+    "Guinea Ecuatorial",
+    "Camerún",
+    "Angola",
+    "Guinea"
+   ]
+  },
+  "0C21DDAC-74A7-5037-882E-B22C99ABCE8A": {
+   "prompt": "¿Qué cordillera marca la frontera entre España y Francia?",
+   "answers": [
+    "Pirineos",
+    "Alpes",
+    "Urales",
+    "Cárpatos"
+   ]
+  },
+  "35BD2F85-E086-5A6A-A461-8920BCF98402": {
+   "prompt": "Bridgetown es la capital de ¿qué país insular del Caribe?",
+   "answers": [
+    "Cuba",
+    "Jamaica",
+    "Barbados",
+    "Dominica"
+   ]
+  },
+  "ED0EB901-60D9-582A-A9BC-8CC9F0A580B2": {
+   "prompt": "¿Cuántos ríos hay en Arabia Saudí?",
+   "answers": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "D1495673-1854-5AE5-AFB7-11DF4BE032EE": {
+   "prompt": "¿Cuál de estos países NO es el único país que empieza por esa letra del alfabeto?",
+   "answers": [
+    "Omán",
+    "Zambia",
+    "Qatar",
+    "Yemen"
+   ]
+  },
+  "B0F5E951-B9E3-58A4-822A-FD1EAEB03719": {
+   "prompt": "¿Cuál es la ciudad más grande de Canadá?",
+   "answers": [
+    "Ottawa",
+    "Toronto",
+    "Vancouver",
+    "Montreal"
+   ]
+  },
+  "DADFD228-5137-5D81-A9AC-AAE730FCA802": {
+   "prompt": "¿Cuál es la capital de Brasil?",
+   "answers": [
+    "Río de Janeiro",
+    "Brasilia",
+    "Curitiba",
+    "Sao Paolo"
+   ]
+  },
+  "86FB33E7-EB21-5F0F-A698-D0FC89E95510": {
+   "prompt": "¿Qué diminuto principado se encuentra entre España y Francia?",
+   "answers": [
+    "San Marino",
+    "Liechtenstein",
+    "Mónaco",
+    "Andorra"
+   ]
+  },
+  "AD6CD018-7877-5613-A0E4-37E1318FA50F": {
+   "prompt": "¿Cuál de estas es una moneda oficial de las Islas Cook?",
+   "answers": [
+    "Dólar australiano",
+    "Dólar neozelandés",
+    "Dólar estadounidense",
+    "Libra esterlina"
+   ]
+  },
+  "B8F6E425-E5A1-5FCB-9E2D-1CEBEC10DA03": {
+   "prompt": "¿Cuál es la capital de Chile?",
+   "answers": [
+    "Valparaíso",
+    "Santiago",
+    "Antofagasta",
+    "Copiapó"
+   ]
+  },
+  "79F2CE32-C002-5F0F-8813-E965B261E072": {
+   "prompt": "¿En qué animal se basó el cuerpo de la Esfinge egipcia?",
+   "answers": [
+    "Perro",
+    "Caballo",
+    "León",
+    "Toro"
+   ]
+  },
+  "C513019B-BAEE-5178-B1FD-D7C23A542AA1": {
+   "prompt": "¿Dónde está la zona conocida comúnmente como el Triángulo de las Bermudas?",
+   "answers": [
+    "Océano Atlántico Norte, entre Florida y Puerto Rico",
+    "En el mar Caribe",
+    "Océano Pacífico Norte, entre Japón y EE. UU.",
+    "Océano Pacífico Sur, muy lejos de la costa de Chile"
+   ]
+  },
+  "5A981DE5-FAC8-52AC-BBD3-EEECBF1DB9F7": {
+   "prompt": "¿Qué óblast ruso hace frontera con Polonia?",
+   "answers": [
+    "Omsk",
+    "Nizhni Nóvgorod",
+    "Kaliningrado",
+    "Samara"
+   ]
+  },
+  "DD17ABF9-E6A3-5694-8426-CBA211C19EA4": {
+   "prompt": "Gibraltar, situado justo al sur de la península ibérica, es un territorio ¿de qué país de Europa Occidental?",
+   "answers": [
+    "España",
+    "Portugal",
+    "Francia",
+    "Reino Unido"
+   ]
+  },
+  "3E381A60-995A-5560-88DD-DDF88D72F7CF": {
+   "prompt": "¿Qué país ocupa el primer puesto en número de volcanes históricamente activos?",
+   "answers": [
+    "Indonesia",
+    "India",
+    "EE. UU.",
+    "Japón"
+   ]
+  },
+  "3A2D7A98-73B8-53F7-9BAB-13989A9D4FF7": {
+   "prompt": "¿Cuál es la provincia más pequeña de Canadá?",
+   "answers": [
+    "Nuevo Brunswick",
+    "Yukón",
+    "Isla del Príncipe Eduardo",
+    "Nueva Escocia"
+   ]
+  },
+  "4D975267-ABE9-53F8-96FF-84663004E925": {
+   "prompt": "¿Qué ciudad tiene el aeropuerto con más tráfico del mundo?",
+   "answers": [
+    "Tokio, Japón",
+    "Londres, Inglaterra",
+    "Chicago, Illinois, EE. UU.",
+    "Atlanta, Georgia, EE. UU."
+   ]
+  },
+  "774FC4CF-5319-521F-8D86-2157E74761F0": {
+   "prompt": "¿Cuál de estas NO es una ciudad de Arabia Saudí?",
+   "answers": [
+    "La Meca",
+    "Riad",
+    "Medina",
+    "Dubái"
+   ]
+  },
+  "C3D7552B-F0BE-5661-8238-06D4F8DD3CCD": {
+   "prompt": "¿En qué condado inglés se encuentra la Universidad de East Anglia?",
+   "answers": [
+    "Suffolk",
+    "Norfolk",
+    "Essex",
+    "Cambridgeshire"
+   ]
+  },
+  "3255EFA4-0193-597C-AF2E-EB472187B4D2": {
+   "prompt": "¿Cuál de estos países tiene la menor población?",
+   "answers": [
+    "Noruega",
+    "Finlandia",
+    "Hong Kong",
+    "Eslovaquia"
+   ]
+  },
+  "18738C25-9496-5BE3-B291-08D8C746CF48": {
+   "prompt": "¿Qué estado de EE. UU. tiene el apodo de «El Estado Dorado»?",
+   "answers": [
+    "Florida",
+    "Alaska",
+    "California",
+    "Nuevo México"
+   ]
+  },
+  "957F5B29-7CA6-5DEA-BA2D-49E21BFE5FA4": {
+   "prompt": "¿Qué altura tiene el One World Trade Center de Nueva York?",
+   "answers": [
+    "1.225 pies",
+    "1.960 pies",
+    "1.888 pies",
+    "1.776 pies"
+   ]
+  },
+  "806F4799-BA1C-5262-9780-29D227D80E5B": {
+   "prompt": "¿Cuál es la capital de Laos?",
+   "answers": [
+    "Vaduz",
+    "Tegucigalpa",
+    "Vientián",
+    "Tarawa"
+   ]
+  },
+  "F963A593-CDBA-5266-86C2-1A05E6D7B41D": {
+   "prompt": "¿Cuál es la capital de Bielorrusia?",
+   "answers": [
+    "Kiev",
+    "Varsovia",
+    "Vilna",
+    "Minsk"
+   ]
+  },
+  "6976C5A0-1AF4-57B6-8656-E59980DEF868": {
+   "prompt": "¿En qué país africano se encuentra el canal de Suez?",
+   "answers": [
+    "Egipto",
+    "Ghana",
+    "Libia",
+    "Nigeria"
+   ]
+  },
+  "CD0D68D5-B20B-5AE7-AD1A-8394C7E2A0D9": {
+   "prompt": "¿Dónde está la ciudad de Haarlem?",
+   "answers": [
+    "Estados Unidos",
+    "Países Bajos",
+    "Alemania",
+    "Suiza"
+   ]
+  },
+  "09EC2D80-7FC5-5657-85C3-90790456D8BF": {
+   "prompt": "¿Con qué país no hace frontera Austria?",
+   "answers": [
+    "Francia",
+    "Eslovenia",
+    "Eslovaquia",
+    "Suiza"
+   ]
+  },
+  "9E0DB78B-F4DA-5404-B297-61FD0B1C42DA": {
+   "prompt": "¿Cuál de las siguientes familias lingüísticas es la más controvertida entre los lingüistas modernos?",
+   "answers": [
+    "Drávida",
+    "Altaica",
+    "Indoeuropea",
+    "Sinotibetana"
+   ]
+  },
+  "AAF4E705-9147-5695-82FF-D04369B844FE": {
+   "prompt": "¿Qué país no forma parte de Escandinavia?",
+   "answers": [
+    "Noruega",
+    "Suecia",
+    "Dinamarca",
+    "Finlandia"
+   ]
+  },
+  "BCF6B615-413C-51F3-B45E-C6F4466D516C": {
+   "prompt": "Las islas Molucas (conocidas informalmente como las islas de las Especias) pertenecen ¿a qué país?",
+   "answers": [
+    "Nueva Zelanda",
+    "Fiyi",
+    "Indonesia",
+    "Chile"
+   ]
+  },
+  "F67E90C8-7BB2-5174-B169-A41CDA988C07": {
+   "prompt": "El estado estadounidense de Nueva York tiene aproximadamente tantos habitantes como…",
+   "answers": [
+    "Rumanía",
+    "Alemania",
+    "Polonia",
+    "Hungría"
+   ]
+  },
+  "5996DB1A-12D8-5FA6-8582-90A624A3A400": {
+   "prompt": "¿Qué país tiene tres capitales?",
+   "answers": [
+    "Somalia",
+    "Sudáfrica",
+    "China",
+    "Reino Unido"
+   ]
+  },
+  "B2804AC2-860F-5C30-BC67-8F9743E2D68C": {
+   "prompt": "¿Cuál es el país más grande del mundo?",
+   "answers": [
+    "Canadá",
+    "Federación Rusa",
+    "China",
+    "Brasil"
+   ]
+  },
+  "1396CD05-8054-5565-8DE7-4C5B859076AF": {
+   "prompt": "¿Cómo se llama la península que comprende España y Portugal?",
+   "answers": [
+    "Península escandinava",
+    "Península europea",
+    "Península del Peloponeso",
+    "Península ibérica"
+   ]
+  },
+  "BA898479-0C8D-5E06-B78D-121D5B80EAC5": {
+   "prompt": "¿Cuántos husos horarios hay en Rusia?",
+   "answers": [
+    "5",
+    "11",
+    "8",
+    "2"
+   ]
+  },
+  "8F28DDCA-FD25-55C4-BF2A-28D1B5BA464C": {
+   "prompt": "¿Cuál de los siguientes idiomas NO usa el alfabeto latino?",
+   "answers": [
+    "Turco",
+    "Suajili",
+    "Vietnamita",
+    "Georgiano"
+   ]
+  },
+  "734F746F-5A1A-5B71-BD5C-4EE260CB5557": {
+   "prompt": "¿Dónde está el muro de Adriano?",
+   "answers": [
+    "Carlisle, Inglaterra",
+    "Dublín, Irlanda",
+    "Alejandría, Egipto",
+    "Roma, Italia"
+   ]
+  },
+  "D3E0FA5B-725A-5D07-9D68-7DD5BA985D99": {
+   "prompt": "¿Cuál era el país de mayoría musulmana más poblado en 2010?",
+   "answers": [
+    "Irán",
+    "Sudán",
+    "Arabia Saudí",
+    "Indonesia"
+   ]
+  },
+  "8ADFA349-76C9-5441-9E00-7F4C80311E31": {
+   "prompt": "¿Cuál es la mayor de estas 4 islas?",
+   "answers": [
+    "Borneo",
+    "Gran Bretaña",
+    "Cuba",
+    "Madagascar"
+   ]
+  },
+  "B46BD75C-7119-5FC1-BC65-AA8BF00BA813": {
+   "prompt": "Santorini es una isla que pertenece ¿a qué país europeo?",
+   "answers": [
+    "Italia",
+    "España",
+    "Grecia",
+    "Turquía"
+   ]
+  },
+  "2BBE0DED-849E-51FA-83EC-C5F568BD3923": {
+   "prompt": "¿En qué ciudad de Canadá se encuentra el Big Nickel?",
+   "answers": [
+    "Halifax, Nueva Escocia",
+    "Calgary, Alberta",
+    "Sudbury, Ontario",
+    "Victoria, Columbia Británica"
+   ]
+  },
+  "F10129F1-F691-53FC-973F-7E83281A88DC": {
+   "prompt": "¿Cuál es la capital del estado estadounidense de Arizona?",
+   "answers": [
+    "Phoenix",
+    "Tallahassee",
+    "Montgomery",
+    "Raleigh"
+   ]
+  },
+  "BE4F3401-3CE8-5604-9F62-1F9971FEB8AD": {
+   "prompt": "Frankenmuth, una ciudad estadounidense apodada «Pequeña Baviera», ¿en qué estado se encuentra?",
+   "answers": [
+    "Kentucky",
+    "Pensilvania",
+    "Virginia",
+    "Míchigan"
+   ]
+  },
+  "0260061F-0B03-5A18-BBEB-9AA3BA0B1114": {
+   "prompt": "En el Índice de Paz Global de 2016, de un total de 163 países, ¿en qué puesto quedaron los Estados Unidos de América?",
+   "answers": [
+    "103",
+    "59",
+    "79",
+    "10"
+   ]
+  },
+  "61D6098E-33C3-5116-9399-C8E20B2FD6F4": {
+   "prompt": "¿Qué ciudad es la capital de los Estados Unidos de América?",
+   "answers": [
+    "Los Ángeles",
+    "Washington D. C.",
+    "Albany",
+    "Seattle"
+   ]
+  },
+  "881A6E47-36A8-582C-BC15-16DBE39EC62C": {
+   "prompt": "¿Cuál es la capital de España?",
+   "answers": [
+    "Toledo",
+    "Barcelona",
+    "Madrid",
+    "Sevilla"
+   ]
+  },
+  "CE6FB226-D141-548C-A0FB-21C6177C950E": {
+   "prompt": "¿Cuál de estas NO es una isla que forma parte de Filipinas?",
+   "answers": [
+    "Luzón",
+    "Java",
+    "Mindanao",
+    "Palawan"
+   ]
+  },
+  "B1578037-132C-586F-BEB6-D9EA6612CEAA": {
+   "prompt": "¿A qué atracción turística de Norteamérica da servicio la compañía de excursiones «Maid of the Mist»?",
+   "answers": [
+    "Cataratas del Niágara",
+    "Disney World",
+    "Parque Nacional de Yosemite",
+    "Whistler, Columbia Británica"
+   ]
+  },
+  "9DB42CFA-6267-57BB-A5D2-A2B4C9250F00": {
+   "prompt": "¿Cuál es el asentamiento humano más septentrional habitado durante todo el año?",
+   "answers": [
+    "Base McMurdo, Antártida",
+    "Nagúrskoye, Rusia",
+    "Honningsvåg, Noruega",
+    "Alert, Canadá"
+   ]
+  },
+  "7DC9A3B1-3266-54F4-BA77-04B4D9903648": {
+   "prompt": "¿Qué zona de Europa del Este es famosa por su asociación con los vampiros?",
+   "answers": [
+    "Transilvania",
+    "Silesia",
+    "Eslovaquia",
+    "Macedonia"
+   ]
+  },
+  "2FCF9125-633F-5E07-8FB9-05BBB9E6C3C6": {
+   "prompt": "¿Qué ciudad es la capital de Suiza?",
+   "answers": [
+    "Zúrich",
+    "Fráncfort",
+    "Viena",
+    "Berna"
+   ]
+  },
+  "DD8092D0-00DB-5451-A0B4-CE6B2C2F0D12": {
+   "prompt": "¿Cuál es el lago de agua dulce más grande del mundo?",
+   "answers": [
+    "Lago Superior",
+    "Lago Míchigan",
+    "Lago Hurón",
+    "Mar Caspio"
+   ]
+  },
+  "48F8D5EE-59E9-5209-899B-47306ADE23A9": {
+   "prompt": "¿De qué reino forma parte Groenlandia?",
+   "answers": [
+    "Dinamarca",
+    "Noruega",
+    "Suecia",
+    "Reino Unido"
+   ]
+  },
+  "4585A682-CF27-5D0B-8FA2-6E84500EAD69": {
+   "prompt": "¿Cómo se llama el océano en el que se encuentra Hawái?",
+   "answers": [
+    "Atlántico",
+    "Pacífico",
+    "Ártico",
+    "Índico"
+   ]
+  },
+  "2E121CAA-1D02-5AAA-9F20-2F7DD0C2CB98": {
+   "prompt": "¿En qué continente o continentes se sitúa exactamente todo el país de España, teniendo en cuenta la totalidad de su territorio?",
+   "answers": [
+    "Europa, África y Asia",
+    "Europa",
+    "Europa y África",
+    "Europa y Asia"
+   ]
+  },
+  "35EF09FE-3048-5D07-B43B-83349553ACB2": {
+   "prompt": "¿Cómo se denomina la masa de tierra de la actual Turquía?",
+   "answers": [
+    "Istmo de Otoma",
+    "Istmo de Anatolia",
+    "Otoma",
+    "Anatolia"
+   ]
+  },
+  "F3313D33-4668-51F5-B7B0-30BE12548646": {
+   "prompt": "Todos los siguientes países tienen reclamaciones territoriales oficiales en la Antártida EXCEPTO:",
+   "answers": [
+    "Noruega",
+    "Australia",
+    "Estados Unidos",
+    "Chile"
+   ]
+  },
+  "6F4A2684-C3DA-515C-9CFC-2009058147B7": {
+   "prompt": "Si al fútbol se le llama «football» en Inglaterra, ¿cómo se llama allí al fútbol americano?",
+   "answers": [
+    "American football",
+    "Combball",
+    "Handball",
+    "Touchdown"
+   ]
+  },
+  "24779577-6526-5138-B221-3EF7F3027783": {
+   "prompt": "Kuala Lumpur es la capital de ¿qué país?",
+   "answers": [
+    "Malasia",
+    "Tailandia",
+    "Singapur",
+    "Indonesia"
+   ]
+  },
+  "E947171F-08AB-5DE3-A635-B6BBBF6F9E29": {
+   "prompt": "¿Cuál es la franja de tierra que une América del Norte y América del Sur?",
+   "answers": [
+    "Istmo de Panamá",
+    "Istmo de Suez",
+    "Australasia",
+    "Urales"
+   ]
+  },
+  "D94C45B8-5B24-5188-925E-EF7A87C86454": {
+   "prompt": "¿Qué ciudad alemana está situada a orillas del río Isar?",
+   "answers": [
+    "Berlín",
+    "Múnich",
+    "Hamburgo",
+    "Dortmund"
+   ]
+  },
+  "C3AB6C34-FC97-5BEF-A2CD-4A911BB13C13": {
+   "prompt": "¿Cuántos países comparten frontera terrestre con Rusia? (Sin contar los territorios en disputa)",
+   "answers": [
+    "10",
+    "12",
+    "14",
+    "8"
+   ]
+  },
+  "C80F2F48-811C-50E3-A330-04A3E6CEC0FA": {
+   "prompt": "¿Cómo se llaman los caladeros, antaño muy ricos, situados frente a la isla de Terranova, en Canadá?",
+   "answers": [
+    "Gran Barrera de Coral",
+    "Grandes Bancos",
+    "Fosa de las Marianas",
+    "Bahía de Hudson"
+   ]
+  },
+  "7D8A2063-87DD-532F-B28D-848AB9C7D8C1": {
+   "prompt": "¿Cuál es la decimoquinta letra del alfabeto griego?",
+   "answers": [
+    "Ny (Ν)",
+    "Sigma (Σ)",
+    "Ómicron (Ο)",
+    "Pi (Π)"
+   ]
+  },
+  "FF6B951B-32C5-5E21-90E8-D1E95637F754": {
+   "prompt": "La ciudad de Königsberg, antiguamente en Prusia Oriental, ¿con qué nombre ruso se conoce hoy?",
+   "answers": [
+    "Krasnodar",
+    "Kursk",
+    "Kaliningrado",
+    "Kazán"
+   ]
+  },
+  "E7EB0A36-905F-522F-9A5A-B2DEACA90B16": {
+   "prompt": "¿Cuál es la capital de Rumanía?",
+   "answers": [
+    "Bratislava",
+    "Belgrado",
+    "Bucarest",
+    "Budapest"
+   ]
+  },
+  "1873FD83-DEAB-5860-BDF5-D81F17DBA9C3": {
+   "prompt": "Los Pirineos se encuentran en la frontera entre ¿qué dos países?",
+   "answers": [
+    "Francia y España",
+    "Italia y Suiza",
+    "Noruega y Suecia",
+    "Rusia y Ucrania"
+   ]
+  },
+  "AA30AE95-6A06-598B-89CF-8E0C8B3488E7": {
+   "prompt": "¿Cuál es la segunda ciudad más grande de Rusia?",
+   "answers": [
+    "Nizhni Nóvgorod",
+    "San Petersburgo",
+    "Vladivostok",
+    "Minsk"
+   ]
+  },
+  "06412EED-F221-5D1C-A86C-CC3B79459DFC": {
+   "prompt": "¿Dónde se encuentra la antigua ciudad de Petra?",
+   "answers": [
+    "Italia",
+    "Jordania",
+    "Israel",
+    "Egipto"
+   ]
+  },
+  "339E7338-2FF2-54EA-931D-58E301AFA644": {
+   "prompt": "¿Cuál de estos países hace frontera con Polonia?",
+   "answers": [
+    "Noruega",
+    "Lituania",
+    "Países Bajos",
+    "Francia"
+   ]
+  },
+  "19CCB706-380B-5AFF-B15A-C38C25B17ADC": {
+   "prompt": "En Washington D. C., ¿qué significa la «C»?",
+   "answers": [
+    "City",
+    "Caledonia",
+    "Columbia",
+    "Corinthia"
+   ]
+  },
+  "D7674EA9-C20B-57C3-9DE5-714449823FAC": {
+   "prompt": "¿Qué ciudad europea tiene la mayor longitud de canales del mundo?",
+   "answers": [
+    "Berlín",
+    "Birmingham",
+    "Venecia",
+    "Ámsterdam"
+   ]
+  },
+  "AB3FA9E9-BF21-547F-82B3-4FF396A8848F": {
+   "prompt": "El emblema de la bandera de la República de Tayikistán muestra un amanecer sobre unas montañas bajo ¿qué símbolo?",
+   "answers": [
+    "Un árbol",
+    "Un pájaro",
+    "Una corona",
+    "Una hoz"
+   ]
+  },
+  "E30203F5-2D74-51E0-93CA-1B17120AB21C": {
+   "prompt": "¿Cuál es la capital de Finlandia?",
+   "answers": [
+    "Jabraltar",
+    "Oslo",
+    "Helsinki",
+    "Macedonia"
+   ]
+  },
+  "DAEAAB9E-0026-5A10-AF47-B3AE84EE876D": {
+   "prompt": "¿Cuál es el país musulmán más grande del mundo?",
+   "answers": [
+    "Irán",
+    "Pakistán",
+    "Arabia Saudí",
+    "Indonesia"
+   ]
+  },
+  "C488782F-DA33-5293-AD22-8AC06482928D": {
+   "prompt": "¿Cuál es la capital del estado estadounidense de Nevada?",
+   "answers": [
+    "Reno",
+    "Carson City",
+    "Henderson",
+    "Las Vegas"
+   ]
+  },
+  "8B4B7D3B-AC64-5958-8BCC-58D31782D502": {
+   "prompt": "¿Qué ciudad de Texas es apodada «La rosa amarilla de Texas»?",
+   "answers": [
+    "Corpus Christi",
+    "Amarillo",
+    "Houston",
+    "Frisco"
+   ]
+  },
+  "313EEB78-1993-5719-834D-B9BB7457327E": {
+   "prompt": "¿Cuál de estos lugares se encuentra en Cornualles?",
+   "answers": [
+    "Barcelona",
+    "Madrid",
+    "Alicante",
+    "Lisboa"
+   ]
+  },
+  "1C1D6FDF-1378-58DA-AD45-EA433D334A5C": {
+   "prompt": "¿Cuál de los siguientes antiguos estados yugoslavos no tiene salida al mar?",
+   "answers": [
+    "Serbia",
+    "Croacia",
+    "Montenegro",
+    "Bosnia y Herzegovina"
+   ]
+  },
+  "9EC875EE-7253-5F50-B21E-F0D88767AA40": {
+   "prompt": "¿Cuál de estos países insulares se encuentra en el Caribe?",
+   "answers": [
+    "Maldivas",
+    "Seychelles",
+    "Barbados",
+    "Fiyi"
+   ]
+  },
+  "700753AD-3850-5CAF-8234-F6050327E842": {
+   "prompt": "¿Cuál de estos países NO se encuentra en África?",
+   "answers": [
+    "Argelia",
+    "Burkina Faso",
+    "Surinam",
+    "Mozambique"
+   ]
+  },
+  "CBB25024-592D-5347-BDD0-25782DF161D4": {
+   "prompt": "¿Cuál es la capital de Dinamarca?",
+   "answers": [
+    "Odense",
+    "Aarhus",
+    "Aalborg",
+    "Copenhague"
+   ]
+  },
+  "767ADC59-63B7-5649-8606-180911C8E4B1": {
+   "prompt": "¿En qué país está el río Taedong?",
+   "answers": [
+    "Corea del Norte",
+    "Japón",
+    "China",
+    "Corea del Sur"
+   ]
+  },
+  "235BCAEE-D44E-56B5-904F-C9996B2D9E4A": {
+   "prompt": "¿Cuál es la capital de Indonesia?",
+   "answers": [
+    "Medan",
+    "Bandung",
+    "Palembang",
+    "Yakarta"
+   ]
+  },
+  "DB7E2FC5-D2BF-5B67-A679-9296CE00C7B0": {
+   "prompt": "¿En la bandera nacional de qué país aparece un león blandiendo una espada?",
+   "answers": [
+    "Sri Lanka",
+    "Albania",
+    "Moldavia",
+    "Zambia"
+   ]
+  },
+  "48CA9BC2-EC60-5D0D-B11F-E9A425DC7F14": {
+   "prompt": "¿Qué ciudad es conocida como la Capital Mundial de la Rosa?",
+   "answers": [
+    "Miami, Florida",
+    "Anaheim, California",
+    "San Diego, California",
+    "Tyler, Texas"
+   ]
+  },
+  "6F023B9A-5B63-5A94-A2FE-0AE9BFED1CA8": {
+   "prompt": "¿Cuál es el país más grande del mundo?",
+   "answers": [
+    "Estados Unidos",
+    "Rusia",
+    "China",
+    "Canadá"
+   ]
+  },
+  "97F537F5-0B88-5B23-B376-DB17F399BCFB": {
+   "prompt": "¿Qué océano baña la costa oeste de Estados Unidos?",
+   "answers": [
+    "Índico",
+    "Atlántico",
+    "Ártico",
+    "Pacífico"
+   ]
+  },
+  "64378723-40DF-5296-9627-8813EDFAEB0E": {
+   "prompt": "¿Cuál es la capital del condado de King, en Washington?",
+   "answers": [
+    "Enumclaw",
+    "Bellevue",
+    "Seattle",
+    "Skykomish"
+   ]
+  },
+  "C96610F5-A57D-536A-B638-2B9F4A46566E": {
+   "prompt": "¿Cuál es la capital de Ecuador?",
+   "answers": [
+    "Quito",
+    "Bogotá",
+    "Santa Fé",
+    "Santiago"
+   ]
+  },
+  "AB010EB3-61DC-517B-B9A3-419811D272B7": {
+   "prompt": "¿Qué nación del Reino Unido lleva un dragón en su bandera?",
+   "answers": [
+    "Inglaterra",
+    "Irlanda del Norte",
+    "Gales",
+    "Escocia"
+   ]
+  },
+  "4BA51DB9-1973-5DF8-AB94-6FF91BF2544B": {
+   "prompt": "¿En qué ciudad india se encuentra el Taj Mahal?",
+   "answers": [
+    "Faridabad",
+    "Bombay",
+    "Thane",
+    "Agra"
+   ]
+  },
+  "3C2A3CA6-7902-5651-9719-E2D295485789": {
+   "prompt": "¿Cuál es la capital de Seychelles?",
+   "answers": [
+    "Victoria",
+    "Luanda",
+    "Trípoli",
+    "Yamena"
+   ]
+  },
+  "BDCCAAF5-747F-5CC7-9029-B537A65BD6E3": {
+   "prompt": "¿Con qué país limita Belice?",
+   "answers": [
+    "Kenia",
+    "Guatemala",
+    "Perú",
+    "Laos"
+   ]
+  },
+  "C5C140D4-0605-555F-8F0F-C7F8A1236AAF": {
+   "prompt": "¿Cuál es la única nación que limita a la vez con Uruguay y con Venezuela?",
+   "answers": [
+    "México",
+    "Chile",
+    "Panamá",
+    "Brasil"
+   ]
+  },
+  "DEB54597-C451-5552-8B70-284338CF46AB": {
+   "prompt": "¿Cuál es la capital de Corea del Sur?",
+   "answers": [
+    "Taegu",
+    "Kitakyushu",
+    "Pionyang",
+    "Seúl"
+   ]
+  },
+  "C0C59866-5598-5649-A05D-487D35EA975F": {
+   "prompt": "¿Qué ciudad polaca es conocida por los alemanes como Danzig?",
+   "answers": [
+    "Poznań",
+    "Zakopane",
+    "Gdańsk",
+    "Varsovia"
+   ]
+  },
+  "2DC40E1D-EB3E-56DE-9BB5-41EAE051380E": {
+   "prompt": "¿Cuál de estos no es un país de África?",
+   "answers": [
+    "Somalia",
+    "Senegal",
+    "Liberia",
+    "Guyana"
+   ]
+  },
+  "0F690349-E0BB-5F22-9EA7-D281B49B1B43": {
+   "prompt": "¿En qué país se encuentran las localidades de Brugelette, Arlon y Ath?",
+   "answers": [
+    "Francia",
+    "Andorra",
+    "Bélgica",
+    "Luxemburgo"
+   ]
+  },
+  "79A51341-1962-52F9-B25D-B76A75DC8522": {
+   "prompt": "¿Cuál es la capital de Estonia?",
+   "answers": [
+    "Helsinki",
+    "Tallin",
+    "Tartu",
+    "Riga"
+   ]
+  },
+  "7E425137-28E1-5E2F-97C5-6A004F8C4641": {
+   "prompt": "¿Cuál de estos países está \"doblemente sin litoral\" (rodeado por completo por uno o más países sin salida al mar)?",
+   "answers": [
+    "Bolivia",
+    "Etiopía",
+    "Suiza",
+    "Uzbekistán"
+   ]
+  },
+  "37BEF7BD-AE83-5F31-AAC2-AFF15D7AAAF9": {
+   "prompt": "¿Cuál de las siguientes islas japonesas es la más grande?",
+   "answers": [
+    "Shikoku",
+    "Hokkaido",
+    "Honshu",
+    "Kyushu"
+   ]
+  },
+  "BBC5E1EA-FFE7-572F-897F-364A44130179": {
+   "prompt": "¿Cuál de estas ciudades NO está en Inglaterra?",
+   "answers": [
+    "Mánchester",
+    "Edimburgo",
+    "Oxford",
+    "Southampton"
+   ]
+  },
+  "E7B5BF73-D018-5B1B-A1F0-5BAA00C30CA9": {
+   "prompt": "¿Qué país africano tiene el portugués como lengua oficial?",
+   "answers": [
+    "Mozambique",
+    "Gabón",
+    "Togo",
+    "Botsuana"
+   ]
+  },
+  "0155BBCA-2E18-51B0-BC24-DA34D2B15363": {
+   "prompt": "¿Cuántas estrellas aparecen en la bandera de Nueva Zelanda?",
+   "answers": [
+    "4",
+    "0",
+    "5",
+    "2"
+   ]
+  },
+  "0811F216-6C96-5E84-8CDD-2C350CD725CA": {
+   "prompt": "¿Cuál de estos países NO forma parte del continente asiático?",
+   "answers": [
+    "Rusia",
+    "Singapur",
+    "Surinam",
+    "Georgia"
+   ]
+  },
+  "CC1D491A-81E0-5BCD-935A-DD68B45BF1DB": {
+   "prompt": "¿Qué país reclama la soberanía sobre el estado en disputa de Kosovo?",
+   "answers": [
+    "Albania",
+    "Macedonia",
+    "Croacia",
+    "Serbia"
+   ]
+  },
+  "9C1D5B62-BD19-54C1-B184-A5514FA4334C": {
+   "prompt": "¿Qué dos países actuales se conocían como la región de Rodesia entre la década de 1890 y 1980?",
+   "answers": [
+    "Ruanda y Burundi",
+    "Zambia y Zimbabue",
+    "Togo y Benín",
+    "Lesoto y Suazilandia"
+   ]
+  },
+  "01BEF367-6ED7-5F48-BAF9-1D37AA600EAE": {
+   "prompt": "¿Cuál es el río más largo del mundo?",
+   "answers": [
+    "Amazonas",
+    "Nilo",
+    "Misuri",
+    "Yangtsé"
+   ]
+  },
+  "11C92044-8C81-5C42-9577-E1FFC554F790": {
+   "prompt": "¿Cuál es la capital del estado de Washington, en Estados Unidos?",
+   "answers": [
+    "Washington D. C.",
+    "Seattle",
+    "Yukón",
+    "Olympia"
+   ]
+  },
+  "501F96F8-16DF-5495-B6DD-9CDA4AEC3500": {
+   "prompt": "¿Cuántos condados hay en la República de Irlanda?",
+   "answers": [
+    "32",
+    "30",
+    "26",
+    "28"
+   ]
+  },
+  "FEA287F7-AA2F-5190-8129-F4D87778FCE3": {
+   "prompt": "¿Cuál es el apodo del estado estadounidense de Delaware?",
+   "answers": [
+    "El Segundo Estado",
+    "El Quincuagésimo Estado",
+    "El Primer Estado",
+    "El Decimosexto Estado"
+   ]
+  },
+  "4E44DFEF-4E80-5ECB-AC1E-9DDA2FBC687D": {
+   "prompt": "¿Cuál de estas ciudades estadounidenses tiene menos de 1.000.000 de habitantes?",
+   "answers": [
+    "Phoenix, Arizona",
+    "Filadelfia, Pensilvania",
+    "San Antonio, Texas",
+    "San Francisco, California"
+   ]
+  },
+  "74ED3725-79AE-58C7-ADAE-47B177D3B13F": {
+   "prompt": "¿Cuál fue el primer parque nacional declarado en Estados Unidos?",
+   "answers": [
+    "Sequoia",
+    "Yosemite",
+    "Rocky Mountain",
+    "Yellowstone"
+   ]
+  },
+  "12BCAC7D-4F47-5206-B02C-B822E2BEC7F4": {
+   "prompt": "¿Cuál es la capital del estado estadounidense de Texas?",
+   "answers": [
+    "Houston",
+    "Santa Fe",
+    "Dallas",
+    "Austin"
+   ]
+  },
+  "0DE60393-8CEB-5441-AE5A-2FDE1430469F": {
+   "prompt": "¿Qué país está completamente rodeado por Sudáfrica?",
+   "answers": [
+    "Zimbabue",
+    "Lesoto",
+    "Botsuana",
+    "Suazilandia"
+   ]
+  },
+  "9BD2D89B-CF1D-55CF-B6BF-B62E684FE5B5": {
+   "prompt": "¿En qué estado de Australia se encuentra la localidad de Broome?",
+   "answers": [
+    "Tasmania",
+    "Australia Meridional",
+    "Territorio del Norte",
+    "Australia Occidental"
+   ]
+  },
+  "2E71E3C5-FD3D-5E4E-95F7-7077E30AE428": {
+   "prompt": "¿De qué país africano es capital Uagadugú?",
+   "answers": [
+    "Burkina Faso",
+    "Senegal",
+    "Zambia",
+    "República Centroafricana"
+   ]
+  },
+  "C5209369-CB71-5B2D-962F-30AAFE853E3F": {
+   "prompt": "¿Cuál es la capital de Escocia?",
+   "answers": [
+    "Londres",
+    "Edimburgo",
+    "Dundee",
+    "Glasgow"
+   ]
+  },
+  "5031529E-3DCD-5E06-9EE6-9491EEB9C625": {
+   "prompt": "¿Cuál es la lengua nacional oficial de Pakistán?",
+   "answers": [
+    "Pastún",
+    "Indio",
+    "Panyabí",
+    "Urdu"
+   ]
+  },
+  "DD005355-7B26-57AD-91CC-4656D57FC773": {
+   "prompt": "¿Dónde se encuentra la \"Escalinata de la Plaza de España\"?",
+   "answers": [
+    "Berlín, Alemania",
+    "Barcelona, España",
+    "Roma, Italia",
+    "Londres, Inglaterra"
+   ]
+  },
+  "019F7CEB-5FE0-5EBC-8B79-33FD8F1DE8FD": {
+   "prompt": "¿Cuántos estados hay en Australia?",
+   "answers": [
+    "5",
+    "7",
+    "6",
+    "8"
+   ]
+  },
+  "C0F95D48-59EB-5717-9767-9F0F4AB897A6": {
+   "prompt": "¿Cuántos estados de EE. UU. empiezan por la letra K?",
+   "answers": [
+    "Ninguno",
+    "Uno",
+    "Dos",
+    "Tres"
+   ]
+  },
+  "0E1B3A83-6132-5B68-87E2-7F00E4182F95": {
+   "prompt": "¿Cuántas estaciones tiene la Central Line del metro de Londres?",
+   "answers": [
+    "51",
+    "47",
+    "43",
+    "49"
+   ]
+  },
+  "AF6E5694-D133-5AD1-AB9F-0311942079A7": {
+   "prompt": "¿Cuál de estas NO es una placa tectónica real?",
+   "answers": [
+    "Placa Euroasiática",
+    "Placa Atlántica",
+    "Placa de Nazca",
+    "Placa Norteamericana"
+   ]
+  },
+  "DF4CC6F0-FE55-5DB7-AEA5-CBD2C6610794": {
+   "prompt": "¿Cuál de estas NO es una provincia de China?",
+   "answers": [
+    "Sichuan",
+    "Fujian",
+    "Yangtsé",
+    "Guangdong"
+   ]
+  },
+  "B6413746-8966-58B7-840D-D03D2AF7C090": {
+   "prompt": "¿Cuál es el único estado de Estados Unidos cuya bandera no tiene una forma de 4 lados?",
+   "answers": [
+    "Idaho",
+    "Florida",
+    "Nuevo México",
+    "Ohio"
+   ]
+  },
+  "B978FC0F-3ED4-5D0F-A537-E571FE3C89F2": {
+   "prompt": "¿Cuál es la capital del estado estadounidense de Texas?",
+   "answers": [
+    "Houston",
+    "Dallas",
+    "Austin",
+    "San Antonio"
+   ]
+  },
+  "547AAFDF-1C41-5B30-851F-CB95C4AEFF28": {
+   "prompt": "¿Cuál es la capital de Bangladés?",
+   "answers": [
+    "Khulna",
+    "Lahore",
+    "Londres",
+    "Daca"
+   ]
+  },
+  "A7AFDEFF-901C-51F0-A7F3-B91A2F2EEC55": {
+   "prompt": "El prefijo sino- (como en sinoestadounidense) se usa para referirse a ¿qué nacionalidad?",
+   "answers": [
+    "China",
+    "India",
+    "Rusa",
+    "Japonesa"
+   ]
+  },
+  "550712D9-DB19-53CB-899A-B423CF535E79": {
+   "prompt": "Las islas Andamán y Nicobar, en el Sudeste Asiático, están controladas por ¿qué país?",
+   "answers": [
+    "Tailandia",
+    "India",
+    "Vietnam",
+    "Indonesia"
+   ]
+  },
+  "C7876736-C13A-506F-8F82-BA7877FEBD10": {
+   "prompt": "La ciudad histórica de Tombuctú se encuentra en ¿qué país de África Occidental?",
+   "answers": [
+    "Níger",
+    "Burkina Faso",
+    "Senegal",
+    "Malí"
+   ]
+  },
+  "25372350-BC7E-5768-A4C6-E08D68886476": {
+   "prompt": "¿Cuál es la ciudad más grande de Marruecos?",
+   "answers": [
+    "Casablanca",
+    "Fez",
+    "Rabat",
+    "Salé"
+   ]
+  },
+  "1BF67199-A97D-50F0-888A-24067C23F082": {
+   "prompt": "La sede de la Organización Mundial de la Salud se encuentra en ¿qué país europeo?",
+   "answers": [
+    "Suiza",
+    "Bélgica",
+    "Francia",
+    "Reino Unido"
+   ]
+  },
+  "B9624D33-7FE3-5509-A041-E90DFBFEBE3A": {
+   "prompt": "¿Cuál de los siguientes no es un país megadiverso, es decir, uno que alberga un gran número de las especies endémicas de la Tierra?",
+   "answers": [
+    "Sudáfrica",
+    "Perú",
+    "México",
+    "Tailandia"
+   ]
+  },
+  "5F44B803-D0CB-5EB7-B534-CD60E0CDFA68": {
+   "prompt": "¿De qué color es el círculo de la bandera de Japón?",
+   "answers": [
+    "Amarillo",
+    "Rojo",
+    "Blanco",
+    "Negro"
+   ]
+  },
+  "2EBEABBA-74A8-5C96-B560-82CB122C960D": {
+   "prompt": "¿Qué distrito es el más al norte de la ciudad de Nueva York?",
+   "answers": [
+    "Queens",
+    "Brooklyn",
+    "El Bronx",
+    "Manhattan"
+   ]
+  },
+  "629471D6-8F5E-55A6-8500-C1ED85A127BE": {
+   "prompt": "¿Cuál de los siguientes es un castillo?",
+   "answers": [
+    "Elizabeth Castle",
+    "Richard Castle",
+    "Olivia Castle",
+    "Frank Castle"
+   ]
+  },
+  "1D635FB1-9FED-55D9-BD82-AD01C797DF17": {
+   "prompt": "¿Cuál de los siguientes es el río más largo de Europa?",
+   "answers": [
+    "Volga",
+    "Danubio",
+    "Dniéper",
+    "Ural"
+   ]
+  },
+  "811564AD-666E-5FC8-AAA9-C65D768DA015": {
+   "prompt": "¿Dónde se encuentran las líneas de Nazca?",
+   "answers": [
+    "Perú",
+    "Brasil",
+    "Ecuador",
+    "Colombia"
+   ]
+  },
+  "5FEF52F3-46CB-5190-AA4D-10862837A4F2": {
+   "prompt": "¿Cuál es la segunda ciudad más grande de Lituania?",
+   "answers": [
+    "Kaunas",
+    "Panevėžys",
+    "Vilna",
+    "Klaipėda"
+   ]
+  },
+  "0CB8944B-C06A-54FD-B568-DE26263F44F8": {
+   "prompt": "¿Cuál es la palabra finlandesa para «Finlandia»?",
+   "answers": [
+    "Magyarország",
+    "Eesti",
+    "Sverige",
+    "Suomi"
+   ]
+  },
+  "044A28EA-CF52-51C9-A4E1-281170428DD4": {
+   "prompt": "¿En qué océano se encuentra la isla de Reunión?",
+   "answers": [
+    "Océano Atlántico",
+    "Océano Pacífico Norte",
+    "Océano Índico",
+    "Océano Pacífico Sur"
+   ]
+  },
+  "489C8B24-3997-55F0-AA93-A67894313DF1": {
+   "prompt": "¿Cuál es la capital de Jamaica?",
+   "answers": [
+    "San Juan",
+    "Bridgetown",
+    "Puerto Príncipe",
+    "Kingston"
+   ]
+  },
+  "E65B03DA-3F44-55DF-B266-D33A4F057598": {
+   "prompt": "¿Cuál es el puerto con más tráfico de Europa?",
+   "answers": [
+    "Puerto de Ámsterdam",
+    "Puerto de Hamburgo",
+    "Puerto de Róterdam",
+    "Puerto de Amberes"
+   ]
+  },
+  "FCF25055-4779-573B-8CEE-B50C699A026F": {
+   "prompt": "El barrio japonés de Akihabara también es conocido con ¿qué apodo?",
+   "answers": [
+    "Central Otaku",
+    "Río del Paseo Lunar",
+    "Ciudad Eléctrica",
+    "Ojos Grandes"
+   ]
+  },
+  "B6CBCB8E-5E5A-5EB3-B0F5-FE6C7807D9BC": {
+   "prompt": "¿Cuál de las siguientes lenguas europeas está clasificada como «lengua aislada»?",
+   "answers": [
+    "Gallego",
+    "Euskera",
+    "Maltés",
+    "Húngaro"
+   ]
+  },
+  "DACA2EEB-AC8C-568D-AACE-431AD46F95EB": {
+   "prompt": "¿Con cuántos países limita México?",
+   "answers": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ]
+  },
+  "A661E7FE-4EB1-5669-8B27-DA12C714AE81": {
+   "prompt": "¿Cómo se llamaba antiguamente la nación africana de Zimbabue?",
+   "answers": [
+    "Zambia",
+    "Bulawayo",
+    "Rodesia",
+    "Mozambique"
+   ]
+  },
+  "F2ADA544-36C3-5229-977E-6978CA84858E": {
+   "prompt": "¿Qué nación de Oceanía se conoce en maorí como Aotearoa?",
+   "answers": [
+    "Australia",
+    "Islas Salomón",
+    "Nueva Zelanda",
+    "Nueva Caledonia"
+   ]
+  },
+  "BC3E225E-2D63-5730-B192-EDFD1D051D02": {
+   "prompt": "¿Cuántos estados federados tiene Alemania?",
+   "answers": [
+    "16",
+    "13",
+    "32",
+    "25"
+   ]
+  },
+  "12C05F95-F866-59B7-9CE1-2A0A5908F59E": {
+   "prompt": "El paso elevado de Colchester, también conocido como «Bunny Man Bridge», ¿dónde se encuentra?",
+   "answers": [
+    "Medford, Oregón",
+    "Lemon Grove, California",
+    "Condado de Braxton, Virginia",
+    "Condado de Fairfax, Virginia"
+   ]
+  },
+  "7919BFAE-7546-530D-B358-528F5CD4E3FC": {
+   "prompt": "El montañoso paso de Jáiber conecta ¿cuáles de los dos siguientes países?",
+   "answers": [
+    "India y Nepal",
+    "Tayikistán y Kirguistán",
+    "Pakistán e India",
+    "Afganistán y Pakistán"
+   ]
+  },
+  "BE221F53-3C48-5A8B-8783-0E371B74C8F4": {
+   "prompt": "¿Cuál es la ruta de ascenso más habitual del K2, la segunda montaña más alta del mundo?",
+   "answers": [
+    "Línea Polaca",
+    "Ruta Cesen",
+    "Espolón de los Abruzos",
+    "Línea Mágica"
+   ]
+  },
+  "B2C74FA1-2802-59D2-BE0F-54A48F7EB536": {
+   "prompt": "¿Dónde estaba la antigua ciudad de Pompeya?",
+   "answers": [
+    "África Oriental",
+    "América del Sur",
+    "Pompilanus",
+    "Italia"
+   ]
+  },
+  "99D50D6F-8DCF-58CC-B6D8-BB9AD8D4F7A0": {
+   "prompt": "¿Qué estado de EE. UU. es conocido también como el «Estado de la Estrella Solitaria»?",
+   "answers": [
+    "Kentucky",
+    "Tennessee",
+    "Texas",
+    "Alabama"
+   ]
+  },
+  "0BA8EEC2-A3ED-589F-A5CE-0F8AC0E25EA2": {
+   "prompt": "¿En qué condado inglés se encuentra la ciudad de Portsmouth?",
+   "answers": [
+    "Oxfordshire",
+    "Surrey",
+    "Hampshire",
+    "Buckinghamshire"
+   ]
+  },
+  "891FC4BF-D0FE-5AB1-86BA-8F7DA095640E": {
+   "prompt": "Noruega tiene una superficie terrestre mayor que Suecia.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "C98F4DAF-6F68-5A97-9BB2-FCCB7F5754F3": {
+   "prompt": "Colombia debe su nombre a Cristóbal Colón.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "6AAA14C8-E28E-5044-9268-6882862BDAC9": {
+   "prompt": "El nombre de Argentina procede del nombre latino de la plata.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "C8295EE9-61B4-5DE9-915F-58E6A1F295AC": {
+   "prompt": "Groenlandia está cubierta de hierba e Islandia está cubierta de hielo.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "38045603-ED07-566A-B359-4770E73CDF71": {
+   "prompt": "Tasmania es un estado insular de Australia.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "F41C0F6B-207A-5744-A3C6-4ED21CFDBA8D": {
+   "prompt": "Solo un país del mundo empieza por la letra Q.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "C8495270-94C5-5EC2-B478-99C0DE1DD1B9": {
+   "prompt": "En la provincia canadiense de Alberta, la ciudad de Calgary está situada más al norte que la ciudad de Edmonton.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "FDA6CFEB-8425-5C9B-A84A-1DBD5CB5339C": {
+   "prompt": "La superficie de Rusia es ligeramente mayor que la del planeta enano Plutón.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "16BCEE47-BCB6-5EA5-841B-2D60DB02101B": {
+   "prompt": "Australia es más grande que Groenlandia.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "894C55BE-07C1-5625-A6CF-A8DE5386DF3E": {
+   "prompt": "África es un país.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "CAC83FAD-AC9E-58C5-80E6-BC9C6936EF31": {
+   "prompt": "Gotemburgo es la capital de Suecia.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "739CAB2B-1316-5AF9-8DC1-961DDE6602E6": {
+   "prompt": "El título de la película de 1969 \"Krakatoa, al este de Java\" es incorrecto, ya que Krakatoa está en realidad al oeste de Java.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "5B159BE8-ED35-574E-B1E4-B8F2C241EDAF": {
+   "prompt": "No hay carreteras de entrada ni de salida de Juneau, Alaska.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "84A5C1E5-9896-5BFB-96FF-0AD85B48E7BF": {
+   "prompt": "\"Mongolia\" formaba parte de la ya inexistente U.R.S.S.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "D300EB38-DCAF-539A-9856-12C29CF608DC": {
+   "prompt": "New Haven es la capital del estado de Connecticut, en Estados Unidos.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "C314F5B3-41E6-5A06-85C1-159E5C3F74A4": {
+   "prompt": "Vietnam es el único país del mundo que empieza por V.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "EF089155-FC20-509D-8106-C4D50FC4463B": {
+   "prompt": "Ottawa es la capital de Canadá.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "C03DB53C-31BA-5E2E-821E-A0BD9E4259A9": {
+   "prompt": "El desierto de Sonora está situado en el este de África.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "924A22A1-AFAC-53E9-8CE1-1698A56920C3": {
+   "prompt": "El tercer país más grande (en kilómetros cuadrados) de América del Sur es Colombia.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "F498FF50-3DD3-54CE-BCA8-6D7C60D37894": {
+   "prompt": "La Antártida es el desierto más grande del mundo.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "EEB61D92-7ADC-5A0B-A984-69B6BC65D536": {
+   "prompt": "Alaska y Hawái son los únicos estados de EE. UU. que tienen sus propias zonas horarias.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "331B2003-47CB-50B0-9CF7-FA044AA6B1C1": {
+   "prompt": "Italia e Irlanda son los únicos países de Europa que empiezan por la letra I.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "F121F7EE-C8E7-5C57-861F-35E1D5B5064B": {
+   "prompt": "Israel va 7 horas por delante de Nueva York.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "D9CA35FF-65D6-5266-B03A-FF0916FCFEB1": {
+   "prompt": "Suiza tiene cuatro lenguas nacionales, y el inglés es una de ellas.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "92C176AE-C6E7-5803-A7C2-2228130351E6": {
+   "prompt": "Liechtenstein no tiene aeropuerto.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "242CCD61-6058-5549-94F5-C0A8FFCB09DA": {
+   "prompt": "Alaska es el estado más grande de Estados Unidos.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "E317B264-19B5-5707-A4D7-150C0CB71D67": {
+   "prompt": "San Marino es el único país completamente rodeado por otro país.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "A42AD309-8993-50E2-93B9-5C2668382BBC": {
+   "prompt": "Groenlandia es casi tan grande como África.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "85D6DBF1-8FE0-5F9A-844E-8BA89FF5F598": {
+   "prompt": "California es más grande que Japón.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "E3C9A3F9-95FB-5C52-8C3F-AE7BF8CD85E7": {
+   "prompt": "Hungría es el único país del mundo que empieza por H.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "778A901B-FA70-55A6-9FB9-FD1274970F88": {
+   "prompt": "Sudáfrica tiene más de una capital",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "D13F679D-1798-571A-B8A3-B2D689A865CA": {
+   "prompt": "La capital de Indonesia es Bali.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "DD3C9C6E-28E8-5E66-8BBE-DF33A286E5F4": {
+   "prompt": "La República de Malta es el microestado más pequeño del mundo.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "F57B1229-1F83-5A65-8548-02B87D61EF05": {
+   "prompt": "El territorio actual de Portugal formó parte en su día del Imperio romano.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "8620F87C-6486-5C22-8C4F-AFF7A17D56F2": {
+   "prompt": "La capital de Brasil es Río de Janeiro.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "1BBB9352-9479-56DB-8029-B0BBEEAAF987": {
+   "prompt": "Hay una isla en Japón llamada Ōkunoshima, también conocida como \"la isla de los conejos\", llamada así por su enorme población de conejos.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "F85CB90B-C9E9-589C-A5E0-04C98F33595E": {
+   "prompt": "La Ruta 66 de Estados Unidos atraviesa todo el territorio continental del país, desde California hasta Nueva York.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "602FE799-5AF8-5368-95A9-F00D4CAE97C1": {
+   "prompt": "La bandera de Sudáfrica tiene 7 colores.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "C2B1E72F-ED49-5F9A-A510-CBDBACB65218": {
+   "prompt": "Hay una ciudad llamada Roma en todos los continentes de la Tierra.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "D630D65E-FE89-59CD-9342-150D850604FD": {
+   "prompt": "Toronto es la capital del país norteamericano de Canadá.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "B0E088A7-6596-5BF5-8BEC-6F19F8099455": {
+   "prompt": "La Ciudad del Vaticano es un país.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "BC746609-FAEE-58C5-BF83-BEDCC0CBE213": {
+   "prompt": "Rusia comparte frontera terrestre con Corea del Norte.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "9E443862-79F8-5882-8AC3-D5686CC6A1CC": {
+   "prompt": "A un grupo de islas se le llama \"archipiélago\".",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "6DC88AC5-8835-5E92-8604-BD111E9135F2": {
+   "prompt": "Podrías caminar desde Noruega hasta Corea del Norte pasando únicamente por Rusia.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "F4BC93B5-711D-59E3-8F39-A2E581B19278": {
+   "prompt": "Hasta 1939, Laos se llamaba Siam.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "EAE427D4-846C-569C-AB33-6E03A5A13FF6": {
+   "prompt": "Tokio es la capital de Japón.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "C996234F-CF63-5BC8-A17E-ACB0E5422F97": {
+   "prompt": "San Luis es la capital del estado de Misuri (EE. UU.).",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "C52770EC-C419-5B7F-95C5-14CDD22F03E6": {
+   "prompt": "Los dos grupos étnicos más numerosos de Bélgica son los flamencos y los valones.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "84028B54-EB3F-54D5-A990-26A13EE11365": {
+   "prompt": "La isla de Borneo, en el Sudeste Asiático, está dividida políticamente entre 3 países.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "21EE8350-FBE3-5F0A-A58D-8D489ABE6A78": {
+   "prompt": "La capital del estado de Ohio (EE. UU.) es la ciudad de Chillicothe.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "64030513-3993-5C1E-AE1B-3EB2DF568D1F": {
+   "prompt": "¿Qué ciudad europea es conocida como la «Ciudad de la Luz»?",
+   "answers": [
+    "Roma",
+    "Londres",
+    "París",
+    "Madrid"
+   ]
+  },
+  "D5D58366-4A5A-56BA-AE97-A2C9DB5321FE": {
+   "prompt": "¿Cuál es la capital de Perú?",
+   "answers": [
+    "Buenos Aires",
+    "Montevideo",
+    "Santiago",
+    "Lima"
+   ]
+  },
+  "92FB1490-D2C4-586E-B6F0-92DB0D8122C2": {
+   "prompt": "¿Cuál es la montaña más alta de Canadá?",
+   "answers": [
+    "Monte Logan",
+    "Blue Mountain",
+    "Mont Tremblant",
+    "Whistler Mountain"
+   ]
+  },
+  "55A8367E-5A78-5040-82A1-074181FF4104": {
+   "prompt": "Nueva Escocia está en la costa este de Canadá.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "42204FCD-D53C-5C95-90E6-88F3CDC9E5DB": {
+   "prompt": "Seúl es la capital de Corea del Norte.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "909EF514-8A24-582B-8E99-94EF885B8A81": {
+   "prompt": "¿De qué país es dependencia el archipiélago de Svalbard?",
+   "answers": [
+    "Noruega",
+    "Islandia",
+    "Rusia",
+    "Dinamarca"
+   ]
+  },
+  "4DC6C17B-ABBC-53E1-8B96-D0E637EAAA7A": {
+   "prompt": "¿Cuál es la capital de Mauricio?",
+   "answers": [
+    "Port Louis",
+    "Port Vila",
+    "Puerto Príncipe",
+    "Port Moresby"
+   ]
+  },
+  "8C2C5138-B94B-5E02-A218-5B150EB3C7D0": {
+   "prompt": "¿Cuál es el desierto cálido más grande del mundo?",
+   "answers": [
+    "Gobi",
+    "Mojave",
+    "Sáhara",
+    "Kalahari"
+   ]
+  },
+  "139A20AB-68D1-5578-8C50-5106071D918B": {
+   "prompt": "¿Qué ciudad es la capital de Míchigan?",
+   "answers": [
+    "Ann Arbor",
+    "Kalamazoo",
+    "Lansing",
+    "Detroit"
+   ]
+  },
+  "172601BC-F186-5AA3-B3F5-F321FF1BB768": {
+   "prompt": "Bosnia y Herzegovina es un país situado en la región báltica de Europa.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "46732D0B-D933-510B-BD0D-91326BB2E855": {
+   "prompt": "Rhode Island está situado en realidad en el territorio continental de EE. UU., a pesar de su nombre.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "0AE3A49C-E20E-55D5-8981-FA5FE49D2971": {
+   "prompt": "¿Es Tartu la capital de Estonia?",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "BEF915FE-6D6D-553C-B101-B71940C16E26": {
+   "prompt": "Hay 47 prefecturas en Japón.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "90C32D98-90DA-51E1-9D3B-9A1684767538": {
+   "prompt": "Washington D. C. se considera un estado de EE. UU.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "9C3A0106-C1CC-56DF-9922-BC4DBA197D5D": {
+   "prompt": "Miami es la ciudad más grande de Florida.",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "9E480D62-FC77-5DCB-A536-53AA6C9BAD7A": {
+   "prompt": "¿Cuál de las siguientes NO es una capital?",
+   "answers": [
+    "Pekín",
+    "El Cairo",
+    "Sídney",
+    "Moscú"
+   ]
+  },
+  "5910AB18-1C5B-5BF5-8B93-8940E7A75FA1": {
+   "prompt": "El topónimo más largo de Estados Unidos es el lago Chargoggagoggmanchauggagoggchaubunagungamaugg, situado cerca de Webster (Massachusetts).",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "AEC9B984-ACE5-563C-8907-B28FA77E7C3C": {
+   "prompt": "¿Cuántas zonas horarias tiene Rusia?",
+   "answers": [
+    "16",
+    "6",
+    "24",
+    "11"
+   ]
+  },
+  "280B0372-C0D9-5EAD-B900-940284548E3C": {
+   "prompt": "La bandera de Bielorrusia tiene un motivo de bordado rojo y blanco en el lado del asta.",
+   "answers": [
+    "Verdadero",
+    "Falso"
+   ]
+  },
+  "70B6A80E-AF7A-568D-99ED-6B4B476BAC64": {
+   "prompt": "¿Qué país lleva una hoja de arce en su bandera?",
+   "answers": [
+    "Brasil",
+    "India",
+    "México",
+    "Canadá"
+   ]
+  },
+  "9B44D12F-711C-54D6-BC00-7932699BCF88": {
+   "prompt": "¿Qué año aparece en la bandera del estado de Wisconsin (EE. UU.)?",
+   "answers": [
+    "1848",
+    "1783",
+    "1634",
+    "1901"
+   ]
+  },
+  "47E422CA-5BEE-570C-87B1-7AB35187B608": {
+   "prompt": "¿En qué parte de Gales se encuentra el pueblo de Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch?",
+   "answers": [
+    "Anglesey",
+    "Wrexham",
+    "Pembrokeshire",
+    "Bridgend"
+   ]
+  },
+  "9E83112A-A788-5CD0-B37C-4DF056585189": {
+   "prompt": "Existe una isla llamada «Java».",
+   "answers": [
+    "Falso",
+    "Verdadero"
+   ]
+  },
+  "F8BD0052-12BC-5720-8A3C-66E7FFAA3915": {
+   "prompt": "¿Cuál es la capital de Burkina Faso?",
+   "answers": [
+    "Abiyán",
+    "Uagadugú",
+    "Yamusukro",
+    "Yaundé"
+   ]
+  }
+ }
+}
