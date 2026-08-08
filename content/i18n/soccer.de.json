@@ -1,0 +1,567 @@
+{
+ "language": "de",
+ "categoryTitle": "Fußball",
+ "questions": {
+  "DFC94C07-7A1C-5306-93D3-DCEC0364CE14": {
+   "prompt": "Wie viele Spieler einer Fußballmannschaft stehen auf dem Spielfeld?",
+   "answers": [
+    "Elf",
+    "Zehn",
+    "Neun",
+    "Zwölf"
+   ]
+  },
+  "F5A5FE6E-B792-5B83-BC01-8F60E4C2BA3D": {
+   "prompt": "Welches Land hat die meisten FIFA-Weltmeisterschaften gewonnen?",
+   "answers": [
+    "Brasilien",
+    "Deutschland",
+    "Italien",
+    "Argentinien"
+   ]
+  },
+  "0EFBCA49-B9DF-5C50-A3FA-5CCFAE54AB68": {
+   "prompt": "Wer war der beste Torschütze der englischen Fußballnationalmannschaft?",
+   "answers": [
+    "Steven Gerrard",
+    "Michael Owen",
+    "Wayne Rooney",
+    "David Beckham"
+   ]
+  },
+  "727ED729-35DC-5AAB-BBF2-F56AA9AF7181": {
+   "prompt": "Wer hat die meisten Turniere in der brasilianischen Fußballnationalmannschaft gespielt?",
+   "answers": [
+    "Roberto Carlos",
+    "Ronaldo",
+    "Kaká",
+    "Cafu"
+   ]
+  },
+  "3AA3AA5D-94CA-59F9-9BDA-CB180EE0CCBB": {
+   "prompt": "Welche dieser Nationalmannschaften hat sich für die FIFA-Weltmeisterschaft 2018 in Russland qualifiziert?",
+   "answers": [
+    "Vereinigte Staaten von Amerika",
+    "Niederlande",
+    "Tunesien",
+    "Italien"
+   ]
+  },
+  "A1BCF4E5-F194-500E-8E42-766F35664373": {
+   "prompt": "Welche Fußballmannschaft gewann die Copa América Centenario 2016?",
+   "answers": [
+    "Kolumbien",
+    "Chile",
+    "Argentinien",
+    "Brasilien"
+   ]
+  },
+  "A3C2EC35-6BBA-57FE-B99F-28B592E3A4A6": {
+   "prompt": "Wie viele Spiele blieb der FC Arsenal in der Saison 2003–2004 der englischen Premier League ungeschlagen?",
+   "answers": [
+    "49",
+    "51",
+    "38",
+    "22"
+   ]
+  },
+  "C479B462-FD25-5CE2-B6E9-B4759E29B0E9": {
+   "prompt": "Welche Mannschaft gewann die FIFA-Weltmeisterschaft 2014 in Brasilien?",
+   "answers": [
+    "Deutschland",
+    "Niederlande",
+    "Argentinien",
+    "Brasilien"
+   ]
+  },
+  "E6BE9410-3F19-520B-A996-F0A3484F4C9D": {
+   "prompt": "Wer gewann 2016 die UEFA Champions League?",
+   "answers": [
+    "FC Bayern München",
+    "Atlético Madrid",
+    "Real Madrid C.F.",
+    "Manchester City F.C."
+   ]
+  },
+  "93C18062-97C2-5957-9808-0F1A2CB9576A": {
+   "prompt": "In welchem Jahr gewann Steaua Bukarest den Europapokal der Landesmeister gegen den FC Barcelona?",
+   "answers": [
+    "1990",
+    "1986",
+    "1982",
+    "1989"
+   ]
+  },
+  "8F3D29B7-1661-5643-96F6-AD7422F811D0": {
+   "prompt": "Welches Land war Gastgeber der FIFA-Weltmeisterschaft 2018?",
+   "answers": [
+    "Saudi-Arabien",
+    "Vereinigte Staaten",
+    "Russland",
+    "Deutschland"
+   ]
+  },
+  "5EEFD37B-67CD-554C-82E0-74F6DE9D672C": {
+   "prompt": "Wer hat die meisten Turniere in der deutschen Fußballnationalmannschaft gespielt?",
+   "answers": [
+    "Miroslav Klose",
+    "Oliver Kahn",
+    "Philipp Lahm",
+    "Lothar Matthäus"
+   ]
+  },
+  "FEC38F32-FF06-5F81-95BB-F86EBEBF0DAD": {
+   "prompt": "Welcher englische Fußballklub trägt den Spitznamen „The Foxes“?",
+   "answers": [
+    "Northampton Town",
+    "Bradford City",
+    "Leicester City",
+    "West Bromwich Albion"
+   ]
+  },
+  "ADAA159D-F583-5938-8CA7-A0B5D5BDEB96": {
+   "prompt": "Das Etihad Stadium ist die Heimspielstätte welcher Mannschaft?",
+   "answers": [
+    "Arsenal",
+    "Manchester City",
+    "Blackpool",
+    "Manchester United"
+   ]
+  },
+  "8421F238-80EC-58B5-94D4-8CB17B7FE636": {
+   "prompt": "Welcher italienische Fußballspieler kündigte Neuer an, wohin er schießen würde, und setzte den Ball dann daneben – im Spiel Italien gegen Deutschland bei der UEFA EURO 2016?",
+   "answers": [
+    "Giaccherini",
+    "Insigne",
+    "Barzagli",
+    "Pelle"
+   ]
+  },
+  "B787C625-1F02-55BA-855D-2D384AD5A135": {
+   "prompt": "Welches Land war Gastgeber der FIFA-Weltmeisterschaft 2022?",
+   "answers": [
+    "Schweiz",
+    "USA",
+    "Katar",
+    "Japan"
+   ]
+  },
+  "58D46162-4FC0-5B51-9D5E-1F3FD447218C": {
+   "prompt": "Wie lautete das Endergebnis des Spiels Brasilien gegen Deutschland bei der FIFA-Weltmeisterschaft 2014?",
+   "answers": [
+    "2:6",
+    "1:7",
+    "1:6",
+    "1:5"
+   ]
+  },
+  "DDBC84E3-16AF-5C72-8E86-2F2B9E789D9B": {
+   "prompt": "Welche Nation war 2006 Gastgeber der FIFA-Weltmeisterschaft?",
+   "answers": [
+    "Brasilien",
+    "Deutschland",
+    "Vereinigtes Königreich",
+    "Südafrika"
+   ]
+  },
+  "05C4A94C-3BD3-5DD7-BBC5-9F01EEAC00DC": {
+   "prompt": "Welche Mannschaft gewann den MLS Cup 2016?",
+   "answers": [
+    "Montreal Impact",
+    "Colorado Rapids",
+    "Seattle Sounders",
+    "Toronto FC"
+   ]
+  },
+  "EB34EA96-7CCD-57EC-9236-B1F7A1993F18": {
+   "prompt": "Welches Land gewann die FIFA-Weltmeisterschaft 2018 in Russland?",
+   "answers": [
+    "England",
+    "Kroatien",
+    "Belgien",
+    "Frankreich"
+   ]
+  },
+  "359B9A03-1CC5-5D07-A9EB-14D84FE503DC": {
+   "prompt": "Welcher Fußballtrainer gewann während seiner Amtszeit bei Manchester United mehr Titel als jeder andere?",
+   "answers": [
+    "David Moyes",
+    "Louis van Gaal",
+    "Sir Alex Ferguson",
+    "José Mourinho"
+   ]
+  },
+  "00F492CA-93B9-50BB-81D3-5959F3A35648": {
+   "prompt": "Wer war der beste Torschütze der FIFA-Weltmeisterschaft 2014?",
+   "answers": [
+    "Lionel Messi",
+    "Thomas Müller",
+    "Neymar",
+    "James Rodríguez"
+   ]
+  },
+  "B7A6CE8C-7024-5174-BC54-9256E0DD03E0": {
+   "prompt": "Wer gewann 2017 die UEFA Champions League?",
+   "answers": [
+    "AS Monaco FC",
+    "Juventus F.C.",
+    "Atlético Madrid",
+    "Real Madrid C.F."
+   ]
+  },
+  "51A04D14-6F81-54FA-B634-EC092EBF83E7": {
+   "prompt": "Welche Nationalmannschaft gewann die UEFA-Europameisterschaft 2016?",
+   "answers": [
+    "Frankreich",
+    "Portugal",
+    "England",
+    "Deutschland"
+   ]
+  },
+  "E6EFBC77-BDEB-552C-9FB7-C3AECA660944": {
+   "prompt": "Wer ist Rekordspieler von Manchester United mit den meisten Einsätzen?",
+   "answers": [
+    "David Beckham",
+    "Eric Cantona",
+    "Ryan Giggs",
+    "Wayne Rooney"
+   ]
+  },
+  "AC751AE7-D323-5CC9-9CE4-79A02CBA7053": {
+   "prompt": "Welche Mannschaft gewann die englische Premier League 2015/16?",
+   "answers": [
+    "Leicester City",
+    "Chelsea",
+    "Manchester United",
+    "Liverpool"
+   ]
+  },
+  "C6751AA2-850D-5698-B230-B739E3D17B7F": {
+   "prompt": "Welche Mannschaft besiegte England im WM-Finale 1966?",
+   "answers": [
+    "Brasilien",
+    "Portugal",
+    "Sowjetunion",
+    "Westdeutschland"
+   ]
+  },
+  "3D1013E4-8C35-50B3-A9A6-3615E847B727": {
+   "prompt": "Welche Mannschaft besiegte England im Halbfinale auf dem Weg zum WM-Titel 1966?",
+   "answers": [
+    "Westdeutschland",
+    "Portugal",
+    "Brasilien",
+    "Sowjetunion"
+   ]
+  },
+  "F369BB41-EB17-561E-A8BF-64FB10C8E590": {
+   "prompt": "Wer erzielte in der Nachspielzeit das Siegtor im UEFA-Champions-League-Finale 1999 zwischen Manchester United und Bayern München?",
+   "answers": [
+    "Andy Cole",
+    "Dwight Yorke",
+    "David Beckham",
+    "Ole Gunnar Solskjær"
+   ]
+  },
+  "732D70C9-4FA6-5C91-AAED-744DDC5A4244": {
+   "prompt": "Wer gewann 1999 die Champions League?",
+   "answers": [
+    "Barcelona",
+    "Manchester United",
+    "Liverpool",
+    "Bayern München"
+   ]
+  },
+  "B695A0BB-4799-56B7-956F-7613838E9A42": {
+   "prompt": "Aus welchem Land stammen Fußballspieler wie Cafu, Roberto Carlos und Pelé?",
+   "answers": [
+    "Brasilien",
+    "Portugal",
+    "Argentinien",
+    "Spanien"
+   ]
+  },
+  "897BD016-F1FC-5EA9-B002-CF464DFBB7CD": {
+   "prompt": "Welcher dieser englischen Fußballklubs ist in Liverpool beheimatet?",
+   "answers": [
+    "Everton",
+    "Arsenal",
+    "West Ham United",
+    "Crystal Palace"
+   ]
+  },
+  "8F176A9B-ED77-5C77-9264-78E3D8CB2D0D": {
+   "prompt": "Wer war der erste Fußballspieler, der 200 Tore in der englischen Premier League erzielte?",
+   "answers": [
+    "Alan Shearer",
+    "Wayne Rooney",
+    "Robbie Fowler",
+    "Thierry Henry"
+   ]
+  },
+  "DF806134-278F-53BF-B366-C64CE0F5F916": {
+   "prompt": "Welcher der folgenden Spieler erzielte bei seinem Debüt für Manchester United einen Hattrick?",
+   "answers": [
+    "Wayne Rooney",
+    "David Beckham",
+    "Cristiano Ronaldo",
+    "Robin Van Persie"
+   ]
+  },
+  "B7BD33CF-356A-53A0-A646-A66F626A7317": {
+   "prompt": "Wer ist der beste Premier-League-Torschütze von Manchester United?",
+   "answers": [
+    "David Beckham",
+    "Sir Bobby Charlton",
+    "Ryan Giggs",
+    "Wayne Rooney"
+   ]
+  },
+  "F6130953-8ADF-52D9-9D1E-77A02F6419FC": {
+   "prompt": "Wie viele Fußballspieler sollten gleichzeitig auf dem Spielfeld stehen (beide Mannschaften zusammen)?",
+   "answers": [
+    "22",
+    "24",
+    "26",
+    "20"
+   ]
+  },
+  "E3E97E33-561B-56F3-B49B-8A8D7475084D": {
+   "prompt": "Wie heißt das Heimstadion von Manchester United?",
+   "answers": [
+    "Anfield",
+    "St James Park",
+    "City of Manchester Stadium",
+    "Old Trafford"
+   ]
+  },
+  "98DF54C3-9F27-58D4-9B1B-234434F0A4EA": {
+   "prompt": "Wie viele Premier-League-Titel gewann Sir Alex Ferguson während seiner Zeit bei Manchester United?",
+   "answers": [
+    "13",
+    "22",
+    "20",
+    "11"
+   ]
+  },
+  "31AF95EB-9E6F-53C3-B589-C68CB30C217D": {
+   "prompt": "Wie lautet der vollständige Name des Fußballspielers Cristiano Ronaldo?",
+   "answers": [
+    "Cristiano Luis Armando Ronaldo",
+    "Cristiano Ronaldo los Santos Diego",
+    "Cristiano Armando Diego Ronaldo",
+    "Cristiano Ronaldo dos Santos Aveiro"
+   ]
+  },
+  "860379F5-6553-5074-BB33-485FD4EAB7AA": {
+   "prompt": "Edson Arantes do Nascimento ist der vollständige Name welcher Fußballlegende?",
+   "answers": [
+    "Romário",
+    "Ronaldinho",
+    "Pelé",
+    "Zico"
+   ]
+  },
+  "E2830476-DA84-57AF-88FC-56EBE6A1DB19": {
+   "prompt": "Wie viele Spieler hat eine Fußballmannschaft?",
+   "answers": [
+    "9",
+    "11",
+    "10",
+    "8"
+   ]
+  },
+  "1177D9AD-A539-5249-B6B1-17B73BF69E06": {
+   "prompt": "Das Lied „Three Lions“ von den Lightning Seeds wurde für welches große Fußballereignis im Jahr 1996 gemacht?",
+   "answers": [
+    "Konföderationen-Pokal",
+    "Weltmeisterschaft",
+    "Europameisterschaft",
+    "Champions League"
+   ]
+  },
+  "40AB1E66-476B-511D-AC25-52D9D88277CB": {
+   "prompt": "Die UEFA Champions League ist ein jährlicher Vereinsfußballwettbewerb mit Klubs aus welchem Kontinent?",
+   "answers": [
+    "Südamerika",
+    "Europa",
+    "Afrika",
+    "Asien"
+   ]
+  },
+  "AC7CDC41-5C25-5441-B29E-29E9E7BC8489": {
+   "prompt": "Welche englische Fußballmannschaft trägt den Spitznamen „The Tigers“?",
+   "answers": [
+    "Manchester City",
+    "Cardiff City",
+    "Hull City",
+    "Bristol City"
+   ]
+  },
+  "9053DC03-63CB-555B-B337-81DD436EA825": {
+   "prompt": "Das „Stadium of Light“ ist das Heimstadion welcher Fußballmannschaft?",
+   "answers": [
+    "Manchester United",
+    "Barcelona FC",
+    "Paris Saints-Germain",
+    "Sunderland FC"
+   ]
+  },
+  "CC3BAEEC-E9FB-5D87-956C-C0A422CBD0C0": {
+   "prompt": "Welche Fußballmannschaft gewann die Copa América 2015?",
+   "answers": [
+    "Argentinien",
+    "Brasilien",
+    "Paraguay",
+    "Chile"
+   ]
+  },
+  "58302E37-E8DA-5886-BE5D-E1CE0B8751AF": {
+   "prompt": "Welcher Spieler hat die meisten Tore in der englischen Premier League erzielt?",
+   "answers": [
+    "Alan Shearer",
+    "Wayne Rooney",
+    "Didier Drogba",
+    "Lionel Messi"
+   ]
+  },
+  "6EBD65F1-DC58-55A8-B3FF-9B45F1E3BF38": {
+   "prompt": "In welcher dieser russischen Städte gab es KEIN Stadion, das bei der FIFA Fußball-Weltmeisterschaft 2018 genutzt wurde?",
+   "answers": [
+    "Jekaterinburg",
+    "Kaliningrad",
+    "Rostow am Don",
+    "Wladiwostok"
+   ]
+  },
+  "54EB92DE-89E5-5B18-81A1-D1EFD6750ADF": {
+   "prompt": "Wann wurde der FC Schalke 04 gegründet?",
+   "answers": [
+    "1904",
+    "1909",
+    "1999",
+    "2008"
+   ]
+  },
+  "36C89AB7-55CC-5BC9-8C1C-A737AF748D82": {
+   "prompt": "Von welcher portugiesischen Insel stammt der Fußballspieler Cristiano Ronaldo?",
+   "answers": [
+    "Porto Santo",
+    "Terceira",
+    "Madeira",
+    "Santa Maria"
+   ]
+  },
+  "0ED60694-BC96-5CBB-BACC-E9A85B71BD24": {
+   "prompt": "Welche Nationalmannschaft gewann die erste UEFA Nations League?",
+   "answers": [
+    "England",
+    "Niederlande",
+    "Schweiz",
+    "Portugal"
+   ]
+  },
+  "A62C0662-C8EE-51B1-B1DB-55ED18CD0ADF": {
+   "prompt": "Im Fußball ist ein Eckstoß die Spielfortsetzung, nachdem jemand ein Tor erzielt hat.",
+   "answers": [
+    "Falsch",
+    "Wahr"
+   ]
+  },
+  "B0DD8C5B-BCBD-58EC-8900-3FFF3606CA89": {
+   "prompt": "Der Fußballspieler Cristiano Ronaldo hat ein Museum über sich selbst eröffnet.",
+   "answers": [
+    "Wahr",
+    "Falsch"
+   ]
+  },
+  "801E84EF-43CE-5E15-AB6C-DCB21A3E4263": {
+   "prompt": "Wer gewann in der Saison 2015/2016 nach einem märchenhaften Lauf den Premier-League-Titel?",
+   "answers": [
+    "Leicester City",
+    "Watford",
+    "Tottenham Hotspur",
+    "Stoke City"
+   ]
+  },
+  "FBD07058-BC27-576D-9D80-DCB74F2A776C": {
+   "prompt": "Wer gilt als der beste rumänische Fußballspieler aller Zeiten?",
+   "answers": [
+    "Nicolae Dobrin",
+    "Gheorghe Popescu",
+    "Gheorghe Hagi",
+    "Cristian Chivu"
+   ]
+  },
+  "A581BF16-9F2E-59E7-B127-EF5CEFC05430": {
+   "prompt": "In welchem Jahr wurde der italienische Fußballklub Bari gegründet?",
+   "answers": [
+    "1945",
+    "1895",
+    "1908",
+    "2014"
+   ]
+  },
+  "06E65510-A041-5E5A-B158-3E6BF1544A3C": {
+   "prompt": "Welcher Spieler verpasste einem Fan von Crystal Palace im Januar 1995 einen Kungfu-Tritt?",
+   "answers": [
+    "David Seaman",
+    "Eric Cantona",
+    "Ashley Cole",
+    "Mark Hughes"
+   ]
+  },
+  "76BA2055-539E-5080-9872-B5535DF2B251": {
+   "prompt": "Wann wurde das erste offizielle Länderspiel im Fußball ausgetragen?",
+   "answers": [
+    "1865",
+    "1872",
+    "1880",
+    "1863"
+   ]
+  },
+  "EB40D046-50CA-574E-A7FA-101EC7D86621": {
+   "prompt": "Roger Federer ist ein berühmter Fußballspieler.",
+   "answers": [
+    "Wahr",
+    "Falsch"
+   ]
+  },
+  "6425D5F0-F008-5E4E-B90A-9302A333838E": {
+   "prompt": "Mit welchem Verein gewann Steven Gerrard die Champions League?",
+   "answers": [
+    "Real Madrid",
+    "Man City",
+    "Liverpool",
+    "Chelsea"
+   ]
+  },
+  "9B3C20FD-3BC9-5BCE-B76F-EC4EAD82D418": {
+   "prompt": "Welcher Spieler hat die meisten Goldenen Bälle bei FIFA-Weltmeisterschaften gewonnen?",
+   "answers": [
+    "Ronaldo",
+    "Cristiano Ronaldo",
+    "Lionel Messi",
+    "Diego Maradona"
+   ]
+  },
+  "D7665593-F189-5644-B8C9-92866F3E4FC0": {
+   "prompt": "Wie heißt es im Fußball, wenn der Torwart den Ball im Strafraum länger als 6 Sekunden festhält?",
+   "answers": [
+    "Handspiel",
+    "Behinderung",
+    "Spielverzögerung",
+    "Vergehen mit indirektem Freistoß"
+   ]
+  },
+  "B94A1752-0213-591B-A7D4-5D6172430094": {
+   "prompt": "Welches Land gewann 1991 die erste FIFA Fußball-Weltmeisterschaft der Frauen?",
+   "answers": [
+    "Deutschland",
+    "Norwegen",
+    "Vereinigte Staaten",
+    "China"
+   ]
+  }
+ }
+}

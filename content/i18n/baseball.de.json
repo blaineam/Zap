@@ -1,0 +1,573 @@
+{
+ "language": "de",
+ "categoryTitle": "Baseball",
+ "questions": {
+  "6BACC173-23D3-53A9-BB51-7E7D2A66C608": {
+   "prompt": "Wie viele Bases gibt es auf einem Baseballfeld?",
+   "answers": [
+    "Vier",
+    "Drei",
+    "Fünf",
+    "Zwei"
+   ]
+  },
+  "88D90E3C-6CBD-51E2-9258-D8F9691D047A": {
+   "prompt": "Wie viele Strikes braucht man im Baseball für ein Strikeout gegen einen Batter?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ]
+  },
+  "29B12B92-C057-58F9-A38E-DCFB89579E6E": {
+   "prompt": "Wie viele Balls führen im Baseball zu einem Walk?",
+   "answers": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  "CC325D1F-A061-5324-8C88-B89A8569A5ED": {
+   "prompt": "Wie viele Outs gibt es im Baseball in jedem Halbinning?",
+   "answers": [
+    "3",
+    "2",
+    "4",
+    "6"
+   ]
+  },
+  "5D9C718D-05B5-5BD9-906B-BFE0CE98C60B": {
+   "prompt": "Wie viele Innings hat ein reguläres MLB-Spiel?",
+   "answers": [
+    "9",
+    "7",
+    "12",
+    "6"
+   ]
+  },
+  "3BF961F6-F086-57BA-94DB-0210C82251A7": {
+   "prompt": "Wie nennt man einen Homerun bei voll besetzten Bases?",
+   "answers": [
+    "Grand Slam",
+    "Inside-the-Park-Homer",
+    "Perfekter Homer",
+    "Royal Slam"
+   ]
+  },
+  "8CF2F95E-6725-5568-BB8D-D838B3FD01B7": {
+   "prompt": "Welche Wurfart wird von Pitchern im Baseball am häufigsten geworfen?",
+   "answers": [
+    "Palmball",
+    "Fastball",
+    "Screwball",
+    "Curveball"
+   ]
+  },
+  "B1B3FAB9-FA9D-5F93-934C-19A24AE074C2": {
+   "prompt": "Welchem afroamerikanischen Spieler wird weithin zugeschrieben, die Rassentrennung in der Major League Baseball überwunden zu haben?",
+   "answers": [
+    "Curt Flood",
+    "Roy Campanella",
+    "Jackie Robinson",
+    "Satchel Paige"
+   ]
+  },
+  "3BC174A2-5C63-5054-9F7C-37AFEAF474E9": {
+   "prompt": "Welches MLB-Team trägt seine Heimspiele im Wrigley Field aus?",
+   "answers": [
+    "Chicago White Sox",
+    "Cincinnati Reds",
+    "Chicago Cubs",
+    "St. Louis Cardinals"
+   ]
+  },
+  "1E297FED-9B8C-5FEB-85C9-159205ED5C4A": {
+   "prompt": "Aus welcher US-Stadt stammten die Los Angeles Dodgers ursprünglich?",
+   "answers": [
+    "Boston",
+    "Seattle",
+    "Brooklyn",
+    "Cleveland"
+   ]
+  },
+  "1C2D39D2-6ADF-5429-AC31-09908F07213B": {
+   "prompt": "Wie viele Fouls bedeuten im Baseball ein automatisches Out?",
+   "answers": [
+    "0",
+    "5",
+    "3",
+    "2"
+   ]
+  },
+  "5F7C77D6-DFA6-5146-971D-88173CC24D5D": {
+   "prompt": "Welche Rückennummer trug Babe Ruth bekanntermaßen bei den New York Yankees?",
+   "answers": [
+    "3",
+    "7",
+    "5",
+    "42"
+   ]
+  },
+  "DCF9DAC7-7F05-5652-BE4A-01EAADCB9A98": {
+   "prompt": "Wie groß ist in der Major League Baseball die Entfernung vom Pitcher's Mound zur Home Plate?",
+   "answers": [
+    "60 Fuß 6 Zoll",
+    "55 Fuß",
+    "65 Fuß",
+    "58 Fuß"
+   ]
+  },
+  "4848BAFA-FEBC-5742-A4E7-19128C9FB061": {
+   "prompt": "Warum wurde das Green Monster im Fenway Park ursprünglich gebaut?",
+   "answers": [
+    "Um Werbung anzubringen",
+    "Um zusätzliche Sitzplätze zu schaffen",
+    "Um Homeruns zu erschweren",
+    "Um zu verhindern, dass man die Spiele von außerhalb des Stadions sieht"
+   ]
+  },
+  "209E2EC9-16AE-5379-B565-393B1ED09C8B": {
+   "prompt": "Welches ist das älteste Team der Major League Baseball?",
+   "answers": [
+    "Chicago Cubs",
+    "Atlanta Braves",
+    "St. Louis Cardinals",
+    "Cincinnati Reds"
+   ]
+  },
+  "730C89EF-9911-56C3-87D1-EF6E6C3A9A3E": {
+   "prompt": "Welche Position wird im Baseball in der Scoring-Notation mit der '1' bezeichnet?",
+   "answers": [
+    "Catcher",
+    "First Baseman",
+    "Pitcher",
+    "Shortstop"
+   ]
+  },
+  "3B5F9A0B-D8E5-59AD-9034-56F7DD852245": {
+   "prompt": "Wie nennt man es, wenn ein Pitcher alle 27 Batter ausmacht, ohne dass einer eine Base erreicht?",
+   "answers": [
+    "No-Hitter",
+    "Perfect Game",
+    "Shutout",
+    "Complete Game"
+   ]
+  },
+  "277FB0FA-FCE8-5C25-9B9D-4A7229E9C3DB": {
+   "prompt": "Welcher Pitcher wurde für die Saison 2013 zum Rookie of the Year der National League gewählt?",
+   "answers": [
+    "Matt Harvey",
+    "Shelby Miller",
+    "Jacob deGrom",
+    "Jose Fernandez"
+   ]
+  },
+  "2D6B26A4-BF9A-54E4-B609-D2FF12EC2015": {
+   "prompt": "Welcher Hall-of-Fame-Pitcher hatte in seiner Karriere eine Bilanz von 511 Siegen?",
+   "answers": [
+    "Walter Johnson",
+    "Cy Young",
+    "Christy Mathewson",
+    "Lefty Grove"
+   ]
+  },
+  "53A83D01-2B98-588C-A597-0212F84C3F65": {
+   "prompt": "Welches Team gewann 1903 die allererste World Series?",
+   "answers": [
+    "Boston Americans",
+    "New York Giants",
+    "Pittsburgh Pirates",
+    "Chicago Cubs"
+   ]
+  },
+  "B9BE2EB6-FCED-57C9-B12D-3D5F8E3DAB4A": {
+   "prompt": "Welcher Spieler hält den MLB-Rekord für die meisten Homeruns in der Karriere?",
+   "answers": [
+    "Babe Ruth",
+    "Hank Aaron",
+    "Barry Bonds",
+    "Alex Rodriguez"
+   ]
+  },
+  "861C8E03-AA53-56E3-99CD-3573F4F7C0FB": {
+   "prompt": "Cal Ripken Jr. ist dafür berühmt, wie viele Spiele in Folge absolviert zu haben, ohne eines zu verpassen?",
+   "answers": [
+    "2.130",
+    "2.632",
+    "1.987",
+    "2.450"
+   ]
+  },
+  "614020D0-9952-5B6D-9A50-DF48076B234D": {
+   "prompt": "Bei welchem Team spielte Derek Jeter seine gesamte MLB-Karriere?",
+   "answers": [
+    "Boston Red Sox",
+    "Chicago Cubs",
+    "New York Yankees",
+    "Atlanta Braves"
+   ]
+  },
+  "588B1039-44AA-5F71-A889-FCA41899AD24": {
+   "prompt": "Wofür steht 'ERA' in der Pitching-Statistik im Baseball?",
+   "answers": [
+    "Earned Runs Allowed",
+    "Earned Run Average",
+    "Effective Run Average",
+    "Expected Run Analysis"
+   ]
+  },
+  "1F219782-1A19-5F57-8E71-372322443563": {
+   "prompt": "Welches Stadion ist die Heimstätte der Boston Red Sox?",
+   "answers": [
+    "Yankee Stadium",
+    "Fenway Park",
+    "Camden Yards",
+    "Wrigley Field"
+   ]
+  },
+  "152D64C0-82E7-5643-B2E0-EB0A8975373A": {
+   "prompt": "Wie viele Spieler stehen im Baseball pro Team auf dem Feld?",
+   "answers": [
+    "9",
+    "10",
+    "8",
+    "11"
+   ]
+  },
+  "26400D4E-F47F-5B95-B9DC-02B7838AEF2F": {
+   "prompt": "Welcher Spieler war als 'The Say Hey Kid' bekannt?",
+   "answers": [
+    "Willie Mays",
+    "Hank Aaron",
+    "Mickey Mantle",
+    "Ted Williams"
+   ]
+  },
+  "674A6FC8-7059-50C2-A014-454E11A31A30": {
+   "prompt": "Wie nennt man es im Baseball, wenn ein Batter den Ball schlägt und alle Läufer einschließlich des Batters ohne Fehler der Verteidigung eine Base vorrücken?",
+   "answers": [
+    "Double",
+    "Triple",
+    "Single",
+    "Home Run"
+   ]
+  },
+  "C2B9993C-CD96-5490-9FF5-119FA10160FF": {
+   "prompt": "Welches MLB-Team trägt seine Heimspiele im Yankee Stadium aus?",
+   "answers": [
+    "New York Mets",
+    "New York Yankees",
+    "Boston Red Sox",
+    "Philadelphia Phillies"
+   ]
+  },
+  "6E78FEE7-8AAA-5ACE-B6CA-DB22D049824A": {
+   "prompt": "Wer hält mit 73 Homeruns den MLB-Rekord für eine einzelne Saison?",
+   "answers": [
+    "Sammy Sosa",
+    "Mark McGwire",
+    "Barry Bonds",
+    "Babe Ruth"
+   ]
+  },
+  "52C37550-AAFC-5BBD-A74F-08AA2E3A4D73": {
+   "prompt": "In welchem Jahr wurde die Designated-Hitter-Regel erstmals Teil der American League?",
+   "answers": [
+    "1968",
+    "1973",
+    "1980",
+    "1985"
+   ]
+  },
+  "37E9A07B-A236-5D74-8708-29DAA776B23D": {
+   "prompt": "Welches Team beendete die längste Durststrecke ohne World-Series-Titel und gewann 2016 zum ersten Mal seit 1908 die Meisterschaft?",
+   "answers": [
+    "Boston Red Sox",
+    "Chicago Cubs",
+    "Cleveland Indians",
+    "San Francisco Giants"
+   ]
+  },
+  "DC79E947-B2A3-5B86-BF16-71B66845E261": {
+   "prompt": "Welcher Pitcher warf 1880 das erste Perfect Game der MLB-Geschichte?",
+   "answers": [
+    "Cy Young",
+    "Walter Johnson",
+    "John Lee Richmond",
+    "Christy Mathewson"
+   ]
+  },
+  "1A497A6E-64AA-54DA-936B-EDEB070EC006": {
+   "prompt": "Wie heißt die Auszeichnung, die jährlich an den besten Pitcher jeder Liga vergeben wird?",
+   "answers": [
+    "MVP Award",
+    "Cy Young Award",
+    "Silver Slugger Award",
+    "Gold Glove Award"
+   ]
+  },
+  "2941B3B6-0445-56F4-BACB-BC4F10C6B12A": {
+   "prompt": "Welcher Outfielder gilt weithin als einer der besten Spieler aller Zeiten und erreichte 1941 einen Schlagdurchschnitt von .406?",
+   "answers": [
+    "Babe Ruth",
+    "Joe DiMaggio",
+    "Ted Williams",
+    "Mickey Mantle"
+   ]
+  },
+  "26FA82DD-264F-5757-8D39-749C5673D291": {
+   "prompt": "Welche Stadt ist die Heimat der Houston Astros?",
+   "answers": [
+    "Dallas",
+    "Austin",
+    "Houston",
+    "San Antonio"
+   ]
+  },
+  "1713E80B-3EE8-5C8A-ACDC-FB434A3502F0": {
+   "prompt": "Wofür steht OBP in der Baseball-Statistik?",
+   "answers": [
+    "On-Base Percentage",
+    "Out-of-Bounds Play",
+    "Overall Batting Performance",
+    "On-Base Points"
+   ]
+  },
+  "FD549D9F-5265-58D4-BB10-3906ED1C3355": {
+   "prompt": "Welches Team gewann 2017 die World Series und damit seinen ersten Titel?",
+   "answers": [
+    "Los Angeles Dodgers",
+    "Houston Astros",
+    "Chicago Cubs",
+    "Cleveland Indians"
+   ]
+  },
+  "F71FD5A6-3121-51F2-951D-432F92391393": {
+   "prompt": "Wie lautete der Spitzname der legendären Schlagreihe der New York Yankees in den späten 1920er-Jahren?",
+   "answers": [
+    "The Bronx Bombers",
+    "Murderers' Row",
+    "The Iron Men",
+    "The Dynasty"
+   ]
+  },
+  "63CFA93E-E94E-5AB7-9546-E8F86921B0A8": {
+   "prompt": "Welcher Hall-of-Fame-Outfielder hielt vor Barry Bonds mit 755 Homeruns den MLB-Rekord?",
+   "answers": [
+    "Mickey Mantle",
+    "Willie Mays",
+    "Hank Aaron",
+    "Babe Ruth"
+   ]
+  },
+  "5456E3C2-885E-5738-8310-BB51564C0F1F": {
+   "prompt": "Wie heißt das Heimstadion der New York Mets?",
+   "answers": [
+    "Shea Stadium",
+    "Yankee Stadium",
+    "Citi Field",
+    "Busch Stadium"
+   ]
+  },
+  "067B1E2B-BB50-5212-AEDB-AFD57FEC33FD": {
+   "prompt": "Joe DiMaggio hält den Rekord für die längste Schlagserie der MLB-Geschichte. In wie vielen aufeinanderfolgenden Spielen gelang ihm ein Hit?",
+   "answers": [
+    "49",
+    "56",
+    "61",
+    "44"
+   ]
+  },
+  "48806501-B718-5EBE-A9CF-F027927175E1": {
+   "prompt": "Welche MLB-Auszeichnung wird jährlich an den besten neuen Spieler jeder Liga verliehen?",
+   "answers": [
+    "Comeback Player Award",
+    "Gold Glove Award",
+    "Rookie of the Year Award",
+    "Silver Slugger Award"
+   ]
+  },
+  "3585F077-799A-5415-946D-538F31310192": {
+   "prompt": "Wie nennt man im Baseball einen geschlagenen Ball, der im Fair-Territorium über den Outfield-Zaun fliegt?",
+   "answers": [
+    "Triple",
+    "Grand Slam",
+    "Home Run",
+    "Inside-the-Park Run"
+   ]
+  },
+  "8DF901D1-DC30-54E3-98FD-A3C720244331": {
+   "prompt": "Welches MLB-Team spielt im Oracle Park in San Francisco?",
+   "answers": [
+    "Los Angeles Dodgers",
+    "Oakland Athletics",
+    "San Diego Padres",
+    "San Francisco Giants"
+   ]
+  },
+  "99E26D04-66C9-5A8B-B180-E14196D67461": {
+   "prompt": "Welcher berühmte Spieler wurde wegen seiner Robustheit und seiner Serie an aufeinanderfolgenden Spielen „The Iron Horse“ genannt?",
+   "answers": [
+    "Babe Ruth",
+    "Lou Gehrig",
+    "Joe DiMaggio",
+    "Mickey Mantle"
+   ]
+  },
+  "7C5D8A63-097C-55D3-994E-557D39F5609C": {
+   "prompt": "Was bedeutet es im Baseball, wenn ein Schlagmann „für den Cycle schlägt“?",
+   "answers": [
+    "Er schlägt in drei aufeinanderfolgenden At-Bats einen Home Run",
+    "Er erzielt in jedem Inning einen Hit",
+    "Er schlägt im selben Spiel ein Single, ein Double, ein Triple und einen Home Run",
+    "Er macht ein Strikeout, dann einen Home Run, dann wieder ein Strikeout"
+   ]
+  },
+  "D170CFB5-0A6F-59DD-BF76-4C26E93E52F8": {
+   "prompt": "In welchem Stadion tragen die Chicago White Sox ihre Heimspiele aus?",
+   "answers": [
+    "Guaranteed Rate Field",
+    "Wrigley Field",
+    "US Cellular Field",
+    "Comiskey Park"
+   ]
+  },
+  "24A3DBC1-50A7-5BDA-8F88-9E20DA3160DE": {
+   "prompt": "Welches Team brach den Fluch und gewann 2004 zum ersten Mal seit 1918 wieder die World Series?",
+   "answers": [
+    "Chicago Cubs",
+    "New York Mets",
+    "Boston Red Sox",
+    "Los Angeles Dodgers"
+   ]
+  },
+  "43D830EF-B0E3-5C69-8081-E4AA037963D1": {
+   "prompt": "Wie heißt die Gummiplatte auf dem Wurfhügel des Pitchers?",
+   "answers": [
+    "Der Block",
+    "Die Platte",
+    "Der Gummi",
+    "Der Stein"
+   ]
+  },
+  "8E1172FC-7EA8-568C-939C-52FC8F318C6E": {
+   "prompt": "Welcher Spieler sagte bekanntermaßen „It ain't over 'til it's over“?",
+   "answers": [
+    "Mickey Mantle",
+    "Babe Ruth",
+    "Yogi Berra",
+    "Reggie Jackson"
+   ]
+  },
+  "D40FB674-7500-578C-9DF2-40A6582CCF5A": {
+   "prompt": "Welcher Switch-Hitter gilt als einer der besten Allround-Spieler der 1950er- und 1960er-Jahre bei den Yankees?",
+   "answers": [
+    "Roger Maris",
+    "Whitey Ford",
+    "Mickey Mantle",
+    "Phil Rizzuto"
+   ]
+  },
+  "CFAA3002-D69D-5A7C-A1EB-E1EC5405BFA2": {
+   "prompt": "Aus wie vielen Spielern besteht im Baseball eine Schlagreihenfolge (Batting Order)?",
+   "answers": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ]
+  },
+  "18FE89E4-8837-57D0-AE2E-C5CFC4F2BA3F": {
+   "prompt": "Welcher Begriff beschreibt einen Wurf, der auf dem Weg zur Home Plate nach unten abfällt?",
+   "answers": [
+    "Slider",
+    "Curveball",
+    "Sinker",
+    "Changeup"
+   ]
+  },
+  "127914E9-1D56-500F-ABC3-CE0622B09ACB": {
+   "prompt": "Wer brach 1998 Roger Maris' Home-Run-Rekord von 61 in einer einzigen Saison?",
+   "answers": [
+    "Barry Bonds und Ken Griffey Jr.",
+    "Mark McGwire und Sammy Sosa",
+    "Jose Canseco und Mark McGwire",
+    "Sammy Sosa und Barry Bonds"
+   ]
+  },
+  "DCE868EC-A4AC-58BE-B26E-296F3E4DC0AD": {
+   "prompt": "Welcher Hall-of-Fame-Pitcher war als „The Big Unit“ bekannt?",
+   "answers": [
+    "Pedro Martinez",
+    "Roger Clemens",
+    "Randy Johnson",
+    "Greg Maddux"
+   ]
+  },
+  "FB1C9905-23C4-5431-A073-033297C3F411": {
+   "prompt": "Die Meisterschaft der MLB-Postseason heißt World Series. Über wie viele Spiele kann die Serie höchstens gehen?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ]
+  },
+  "183A38F1-567C-5CD2-8420-476BC636C42B": {
+   "prompt": "Welcher Spieler ist wegen seiner starken Leistungen in der World Series als „Mr. October“ bekannt?",
+   "answers": [
+    "Derek Jeter",
+    "Joe DiMaggio",
+    "Reggie Jackson",
+    "Mickey Mantle"
+   ]
+  },
+  "9C5560E8-A294-5FB9-8250-399A1759C603": {
+   "prompt": "Welche Form hat die Home Plate im Baseball?",
+   "answers": [
+    "Quadrat",
+    "Kreis",
+    "Fünfeck",
+    "Raute"
+   ]
+  },
+  "54D14E09-651D-5C21-9444-BB206DFB3BBC": {
+   "prompt": "Wie viele Teams gibt es in der Major League Baseball?",
+   "answers": [
+    "28",
+    "30",
+    "32",
+    "34"
+   ]
+  },
+  "71FBEB22-7D36-5F75-B39B-3306F75B7D28": {
+   "prompt": "Welcher Pitcher warf 1952 bei seinem MLB-Debüt einen No-Hitter?",
+   "answers": [
+    "Bob Buhl",
+    "Bobo Holloman",
+    "Don Larsen",
+    "Virgil Trucks"
+   ]
+  },
+  "A831BA2A-FCA3-5A0A-8BDC-66BC9CC1582D": {
+   "prompt": "Wie nennt man einen geschlagenen Ball, der scharf am Boden entlang geschlagen wird?",
+   "answers": [
+    "Line Drive",
+    "Fly Ball",
+    "Ground Ball",
+    "Pop Fly"
+   ]
+  },
+  "8A00D4BE-2551-5BFB-9E97-AAFB8B27423B": {
+   "prompt": "Die Toronto Blue Jays sind das einzige MLB-Franchise aus welchem Land?",
+   "answers": [
+    "Mexiko",
+    "Kanada",
+    "Puerto Rico",
+    "Kuba"
+   ]
+  }
+ }
+}

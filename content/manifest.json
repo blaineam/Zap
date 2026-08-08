@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T08:50:01Z",
+  "generatedAt": "2026-08-08T08:59:40Z",
   "packs": [
     {
       "categoryID": "general",
@@ -63,21 +63,171 @@
       "version": 2,
       "url": "football.pack.json",
       "sha256": "c736c4286d1f710bf13a43ab9738512f4eff19b88482029732fe023e61b5d399",
-      "questionCount": 62
+      "questionCount": 62,
+      "localizations": {
+        "de": {
+          "url": "football.de.pack.json",
+          "sha256": "ee00a45add4e22fe1a01a4b323f292aa87ad6cf9a8ab55364fdb16c5df472e6b",
+          "questionCount": 62,
+          "translatedCount": 62
+        },
+        "es": {
+          "url": "football.es.pack.json",
+          "sha256": "4a512658d223ad7b5102adac102aa94f18907e3334dfcef627004612bc979c8e",
+          "questionCount": 62,
+          "translatedCount": 62
+        },
+        "fr": {
+          "url": "football.fr.pack.json",
+          "sha256": "d8502c34d3ee5ceedf78fde1f059426c9eb1b5e08d31bf51e4444e5e81c51bd4",
+          "questionCount": 62,
+          "translatedCount": 62
+        },
+        "it": {
+          "url": "football.it.pack.json",
+          "sha256": "e216b82bbf3f893903714df3e5f7f3edc5e808b56d86ceb9b571bc0b142ea27b",
+          "questionCount": 62,
+          "translatedCount": 62
+        },
+        "ja": {
+          "url": "football.ja.pack.json",
+          "sha256": "46fc04b335e2fbc83c6f02e86536f14e44b0dffcc7e7df25af54171f32543ef5",
+          "questionCount": 62,
+          "translatedCount": 62
+        },
+        "ko": {
+          "url": "football.ko.pack.json",
+          "sha256": "8583e9c9bb035e48318aa69363377081d99667118009069c54d4665718b24fb9",
+          "questionCount": 62,
+          "translatedCount": 62
+        },
+        "pt-BR": {
+          "url": "football.pt-BR.pack.json",
+          "sha256": "494cdc802d32054b896b2adc1150ed038a23aa8d913c4c94674451be68f577ef",
+          "questionCount": 62,
+          "translatedCount": 62
+        },
+        "zh-Hans": {
+          "url": "football.zh-Hans.pack.json",
+          "sha256": "5305ed4d9cabcec630e9ac55448a4812f997606f753f37223476e9ee3e2ff069",
+          "questionCount": 62,
+          "translatedCount": 62
+        }
+      }
     },
     {
       "categoryID": "soccer",
       "version": 1,
       "url": "soccer.pack.json",
       "sha256": "36d409d33b4b343ef6121fc73ef3942e7335be37575315ee374fab78028fc2d4",
-      "questionCount": 63
+      "questionCount": 63,
+      "localizations": {
+        "de": {
+          "url": "soccer.de.pack.json",
+          "sha256": "2d6d6935a0e035e5244730c72298cc692739b17213e2a9e53ba7397e59dc46af",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "es": {
+          "url": "soccer.es.pack.json",
+          "sha256": "63beeb510366da33c89d4362136e79d8b6f2dab66833aa04640d2994f0c1ac44",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "fr": {
+          "url": "soccer.fr.pack.json",
+          "sha256": "5ceafedc8ee112876ecea054b8f492e60d983c0f173408f45bd9b48d7f10e642",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "it": {
+          "url": "soccer.it.pack.json",
+          "sha256": "a54f5b6718aeaafea9a04c4b48beb1589b19717fed68d621d9c96db9c93798db",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "ja": {
+          "url": "soccer.ja.pack.json",
+          "sha256": "433ecbff0d745c12d7ca8a246e43e99676396adb7c3b5add77a4c1b7f7dc384a",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "ko": {
+          "url": "soccer.ko.pack.json",
+          "sha256": "dc72f86a43c9202c54e80d653204c9675aa670d454af6d59ff060691747a6fe2",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "pt-BR": {
+          "url": "soccer.pt-BR.pack.json",
+          "sha256": "0406f22a2df25f5ff4de185972ff3876e074330cb043ecc67efc1ca081ecbdc2",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "zh-Hans": {
+          "url": "soccer.zh-Hans.pack.json",
+          "sha256": "1d811d2cf9d9e3b018dc3340dcd15efb99595a8257f8b3ff30b04eb88ef89005",
+          "questionCount": 63,
+          "translatedCount": 63
+        }
+      }
     },
     {
       "categoryID": "baseball",
       "version": 2,
       "url": "baseball.pack.json",
       "sha256": "bcbe1b6b905e6bca8f5ea3d8343b10344757d408fb09b543abb54e2d0fe7dcbe",
-      "questionCount": 63
+      "questionCount": 63,
+      "localizations": {
+        "de": {
+          "url": "baseball.de.pack.json",
+          "sha256": "0741e3477589ca24c9bf71781a51df9d23e771559262cb56e58c3649a91499f3",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "es": {
+          "url": "baseball.es.pack.json",
+          "sha256": "df940a794a94e7e55e6d8d4a52eecb420217a3c368df4f767ff02c6102535a82",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "fr": {
+          "url": "baseball.fr.pack.json",
+          "sha256": "8a60bef35c41d1b2a1edf94eb673e2ef3eec04cb250fd0be07608ae934b3ddf3",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "it": {
+          "url": "baseball.it.pack.json",
+          "sha256": "1890871c6ce1ce89e0798476a3b104870b9f10b504e69d74974599093fbb1f7e",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "ja": {
+          "url": "baseball.ja.pack.json",
+          "sha256": "b5d63111170276093bfc344124519160b1d4f9fa17a10da7e81c78834d581ddd",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "ko": {
+          "url": "baseball.ko.pack.json",
+          "sha256": "fa28181e41320487923a9684692d7cb00277095267f71c8db6ec027d37a6a15c",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "pt-BR": {
+          "url": "baseball.pt-BR.pack.json",
+          "sha256": "f1aab5819b9e7b476c17329d0611ad7f2bb168098b96434f363da9af5b695c0e",
+          "questionCount": 63,
+          "translatedCount": 63
+        },
+        "zh-Hans": {
+          "url": "baseball.zh-Hans.pack.json",
+          "sha256": "1eb5224d6fb081ce8427fb50b3bab8f012901c6f192bb935ab2ca60f943edcb4",
+          "questionCount": 63,
+          "translatedCount": 63
+        }
+      }
     },
     {
       "categoryID": "basketball",
