@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T20:30:26Z",
+  "generatedAt": "2026-08-08T21:20:19Z",
   "packs": [
     {
       "categoryID": "general",
@@ -85,7 +85,57 @@
       "version": 4,
       "url": "entertainment.pack.json",
       "sha256": "c3de609016fc3d95dc8a40f7e15caec0dfb2d7cd0771912bb4e1185489dfb8cb",
-      "questionCount": 313
+      "questionCount": 313,
+      "localizations": {
+        "de": {
+          "url": "entertainment.de.pack.json",
+          "sha256": "5cb1ca50c6eef0c70a3499ccd4e43bd623aa59663590bbaf376c753321df4709",
+          "questionCount": 313,
+          "translatedCount": 313
+        },
+        "es": {
+          "url": "entertainment.es.pack.json",
+          "sha256": "f50d7d6226f8f1db9d844de80eb7c971bf95f7d122765a3c8b1107a494ed3578",
+          "questionCount": 313,
+          "translatedCount": 313
+        },
+        "fr": {
+          "url": "entertainment.fr.pack.json",
+          "sha256": "78075f83cd407ca75f3562f07b2738b15220b372e902248d8282b00f2e0e0ee9",
+          "questionCount": 313,
+          "translatedCount": 313
+        },
+        "it": {
+          "url": "entertainment.it.pack.json",
+          "sha256": "bb85317f7e0e47c6dfa054e8bbe3f62a3ab9f1f31b5c1c509d833ff44705a15a",
+          "questionCount": 313,
+          "translatedCount": 313
+        },
+        "ja": {
+          "url": "entertainment.ja.pack.json",
+          "sha256": "520105a0637c1151d95752eb3a89e85b1e4f102e036b93ab49cc8d861c96f95b",
+          "questionCount": 313,
+          "translatedCount": 313
+        },
+        "ko": {
+          "url": "entertainment.ko.pack.json",
+          "sha256": "8c5d47005213d5257c25a888e081c397defe0fce8dcb296af77cb550d3fcd866",
+          "questionCount": 313,
+          "translatedCount": 313
+        },
+        "pt-BR": {
+          "url": "entertainment.pt-BR.pack.json",
+          "sha256": "83deab6f07bf31dc2d66fb0923dab429ec6a77309d10c0736789d5674a26012f",
+          "questionCount": 313,
+          "translatedCount": 313
+        },
+        "zh-Hans": {
+          "url": "entertainment.zh-Hans.pack.json",
+          "sha256": "0719e55aa5d6938ee7ab4ea28cefba34c67cf71678f34066551426e1cda22402",
+          "questionCount": 313,
+          "translatedCount": 313
+        }
+      }
     },
     {
       "categoryID": "television",
