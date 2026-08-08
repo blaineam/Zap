@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T10:14:53Z",
+  "generatedAt": "2026-08-08T10:31:57Z",
   "packs": [
     {
       "categoryID": "general",
@@ -968,7 +968,57 @@
       "version": 2,
       "url": "anime.pack.json",
       "sha256": "fdf88ab6e120e206fbcef2a520cee743813396fa5e47a722018eeca7377b9a29",
-      "questionCount": 204
+      "questionCount": 204,
+      "localizations": {
+        "de": {
+          "url": "anime.de.pack.json",
+          "sha256": "34052c05d995e7ba1093cf86109cb432bb108628957840cea6cacdfd53ffb274",
+          "questionCount": 204,
+          "translatedCount": 204
+        },
+        "es": {
+          "url": "anime.es.pack.json",
+          "sha256": "bf7166005037cdd6caaf171154077fd02bedcd02da0dc448d1a395bfc3821304",
+          "questionCount": 204,
+          "translatedCount": 204
+        },
+        "fr": {
+          "url": "anime.fr.pack.json",
+          "sha256": "16a7a333aa6021095b260e70e27b5367840e3a618fd652ff08d1d92e536cf723",
+          "questionCount": 204,
+          "translatedCount": 204
+        },
+        "it": {
+          "url": "anime.it.pack.json",
+          "sha256": "d40dcbffc0c41d7fdf116eb86e81d2cf811e7fe26092fec603a53a9276c3dc47",
+          "questionCount": 204,
+          "translatedCount": 204
+        },
+        "ja": {
+          "url": "anime.ja.pack.json",
+          "sha256": "1b106885e6bdb6e62a9191ad19b301f73571a5684f49bc49084d8ffe5cb5a472",
+          "questionCount": 204,
+          "translatedCount": 204
+        },
+        "ko": {
+          "url": "anime.ko.pack.json",
+          "sha256": "34063e73afcc6881e347f9139f71542fe3bf2e53a038c4e56953294a95c58e25",
+          "questionCount": 204,
+          "translatedCount": 204
+        },
+        "pt-BR": {
+          "url": "anime.pt-BR.pack.json",
+          "sha256": "af72cb739a6f84dd115b855c414586486e13ecae215f539e0df5918d90c8913b",
+          "questionCount": 204,
+          "translatedCount": 204
+        },
+        "zh-Hans": {
+          "url": "anime.zh-Hans.pack.json",
+          "sha256": "7673ce88c18311e50fcd15f57ba1e36757c6d88a521614779af73e7d0c048c07",
+          "questionCount": 204,
+          "translatedCount": 204
+        }
+      }
     },
     {
       "categoryID": "cartoons",
