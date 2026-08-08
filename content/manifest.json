@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T08:43:50Z",
+  "generatedAt": "2026-08-08T08:50:01Z",
   "packs": [
     {
       "categoryID": "general",
@@ -141,14 +141,114 @@
       "version": 2,
       "url": "hockey.pack.json",
       "sha256": "7000108125d9103c241449a8f212157e20421302e6ee7371e077fcae90113c3a",
-      "questionCount": 61
+      "questionCount": 61,
+      "localizations": {
+        "de": {
+          "url": "hockey.de.pack.json",
+          "sha256": "a092baf0bf51e4cf692d8ffd3ec4a650f21505277cf3e12a9bfc2e576aa290ba",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "es": {
+          "url": "hockey.es.pack.json",
+          "sha256": "7dfa6ffb517185fb64d708090e6b00c03212deb74df1d52e86b3a438ed9539f8",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "fr": {
+          "url": "hockey.fr.pack.json",
+          "sha256": "7500bdc7a53837be0da9fe6df625a18cb8f0c752b3220559247ad418234b945d",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "it": {
+          "url": "hockey.it.pack.json",
+          "sha256": "b87d07066de66b621da2972c3038d9f0c208aa2e4c8bddb1579e549a0914420c",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "ja": {
+          "url": "hockey.ja.pack.json",
+          "sha256": "456def0e1785652d0be0caf15cc0efbd2f33ef6d54f27d40592cbd6390b50d23",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "ko": {
+          "url": "hockey.ko.pack.json",
+          "sha256": "3e2048c71f69dbcfc165bd65b49601dd51053a148cd5b36c7d12aa543955dc98",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "pt-BR": {
+          "url": "hockey.pt-BR.pack.json",
+          "sha256": "ab0300b043b8522d651c93c2616504bba784b662394c61c61d243081361e4875",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "zh-Hans": {
+          "url": "hockey.zh-Hans.pack.json",
+          "sha256": "f6d7508a0a8de2d91c1adaeea27e1dd88af1e91de1a1038dcd8d097204fc01fa",
+          "questionCount": 61,
+          "translatedCount": 61
+        }
+      }
     },
     {
       "categoryID": "olympics",
       "version": 2,
       "url": "olympics.pack.json",
       "sha256": "deaa9afcdfc2a24277302bded62a105fd91193b7125c558cb22db9da39a1a6d1",
-      "questionCount": 61
+      "questionCount": 61,
+      "localizations": {
+        "de": {
+          "url": "olympics.de.pack.json",
+          "sha256": "de2f403f08126f42851092ad5583a85c69329e23c13ddb3092395b6559b6fa36",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "es": {
+          "url": "olympics.es.pack.json",
+          "sha256": "f26e79d672c4ad5a02a49c3cac9f96c38465701d8884319419cafb2a13e77fa6",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "fr": {
+          "url": "olympics.fr.pack.json",
+          "sha256": "29ef720927a916b90d7789cccef9a14b3613e996daee9a2836bf4a3b0a10b1be",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "it": {
+          "url": "olympics.it.pack.json",
+          "sha256": "4eec41700b7ceaa0a68e5a8f77e5800cc5d184708082c98ffb9d463654aae994",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "ja": {
+          "url": "olympics.ja.pack.json",
+          "sha256": "f2a909033ed6e489241df20cf576fc95c26f5ebab451da78a269813eb50eeef2",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "ko": {
+          "url": "olympics.ko.pack.json",
+          "sha256": "89e4e28eea5d550afc614bba4bcc5940d22155fa6a2be0b1d19dd76a37515b38",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "pt-BR": {
+          "url": "olympics.pt-BR.pack.json",
+          "sha256": "dea621b7d6a5a57ab1c19ec1cbe678395b6bdd5a1ec71933d617e288ff2c6641",
+          "questionCount": 61,
+          "translatedCount": 61
+        },
+        "zh-Hans": {
+          "url": "olympics.zh-Hans.pack.json",
+          "sha256": "6fc80671570de6c3947f5595bfe65111f951b17ad2ee89ef2d4ae19beb9c8e83",
+          "questionCount": 61,
+          "translatedCount": 61
+        }
+      }
     },
     {
       "categoryID": "videogames",
