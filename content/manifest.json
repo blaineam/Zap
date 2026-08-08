@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T20:06:04Z",
+  "generatedAt": "2026-08-08T20:30:26Z",
   "packs": [
     {
       "categoryID": "general",
@@ -14,7 +14,57 @@
       "version": 4,
       "url": "science.pack.json",
       "sha256": "ad88874d156e094b1a4baa9299be8707a14996d5f4a6532f6055d404f6d4e923",
-      "questionCount": 299
+      "questionCount": 299,
+      "localizations": {
+        "de": {
+          "url": "science.de.pack.json",
+          "sha256": "b61d49f4bfa59abae1249ef1925f27dd5c9bf674636bf5a3bb416eafe7febf65",
+          "questionCount": 299,
+          "translatedCount": 299
+        },
+        "es": {
+          "url": "science.es.pack.json",
+          "sha256": "5f4befd831fac951f72ecb579ccc672cc3639917bfd75c7c7a268f686e12f4a0",
+          "questionCount": 299,
+          "translatedCount": 299
+        },
+        "fr": {
+          "url": "science.fr.pack.json",
+          "sha256": "236b6cdf4386457f61d1da07f987be9e9ad1824668c76096b5f778fa926b4951",
+          "questionCount": 299,
+          "translatedCount": 299
+        },
+        "it": {
+          "url": "science.it.pack.json",
+          "sha256": "27876957954d16849b6635d64cda62621338ec5a45a77b0a635b12123581d93f",
+          "questionCount": 299,
+          "translatedCount": 299
+        },
+        "ja": {
+          "url": "science.ja.pack.json",
+          "sha256": "b1f563372ad24a4120ed9e0fff2599e43c8c7a7751048fb18ae33537e35d8b1b",
+          "questionCount": 299,
+          "translatedCount": 299
+        },
+        "ko": {
+          "url": "science.ko.pack.json",
+          "sha256": "07a24bbb9f1e33e2e02e6fe0c7dd34acaa8c596d9234d424a7a4c61c0d1df1a6",
+          "questionCount": 299,
+          "translatedCount": 299
+        },
+        "pt-BR": {
+          "url": "science.pt-BR.pack.json",
+          "sha256": "5e603ab6e306c269c0c0544421083b5ab0a91d4620d4a8c318b77cbe9149367b",
+          "questionCount": 299,
+          "translatedCount": 299
+        },
+        "zh-Hans": {
+          "url": "science.zh-Hans.pack.json",
+          "sha256": "f1eb0ea2d7d702ce8a94a71f2dc94f8c36b68b48f2d1f762e542335bd55f57ce",
+          "questionCount": 299,
+          "translatedCount": 299
+        }
+      }
     },
     {
       "categoryID": "history",
