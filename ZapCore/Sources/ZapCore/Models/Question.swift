@@ -60,16 +60,27 @@ public struct Question: Codable, Sendable, Equatable, Identifiable, Hashable {
 /// One category's worth of questions plus its pack version. The version is
 /// what the OTA updater compares against the manifest to decide whether to
 /// download a newer pack.
+///
+/// `language` is the BCP-47 code of a translated pack (e.g. "de", "pt-BR",
+/// "zh-Hans"); `nil` means the base English pack. Translated packs carry the
+/// SAME question ids / `correctIndex` / answer order as their base pack, so a
+/// seeded match order and the per-question answer shuffle stay identical
+/// across devices playing in different languages.
 public struct QuestionPack: Codable, Sendable, Equatable {
     public let category: TriviaCategory
     public let version: Int
     public let questions: [Question]
+    public let language: String?
 
-    public init(category: TriviaCategory, version: Int, questions: [Question]) {
+    public init(category: TriviaCategory, version: Int, questions: [Question], language: String? = nil) {
         self.category = category
         self.version = version
         self.questions = questions
+        self.language = language
     }
 
     public var validQuestions: [Question] { questions.filter(\.isValid) }
+
+    /// Normalized language key used for pack selection ("en" for base packs).
+    public var languageKey: String { ContentLanguage.normalize(language ?? "en") }
 }

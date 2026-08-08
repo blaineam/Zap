@@ -241,6 +241,80 @@ final class ZapCoreTests: XCTestCase {
         XCTAssertEqual(bank.questions(in: "x").first?.prompt, "new")
     }
 
+    // MARK: - Localized packs
+
+    func testContentLanguageNormalization() {
+        XCTAssertEqual(ContentLanguage.normalize("de-DE"), "de")
+        XCTAssertEqual(ContentLanguage.normalize("en-GB"), "en")
+        XCTAssertEqual(ContentLanguage.normalize("zh-Hans-CN"), "zh-hans")
+        XCTAssertEqual(ContentLanguage.normalize("zh-CN"), "zh-hans")
+        XCTAssertEqual(ContentLanguage.normalize("zh-TW"), "zh-hant")
+        XCTAssertEqual(ContentLanguage.normalize("pt-BR"), "pt-br")
+        XCTAssertEqual(ContentLanguage.normalize("pt"), "pt-br")
+        XCTAssertEqual(ContentLanguage.normalize("pt-PT"), "pt-pt")
+        XCTAssertEqual(ContentLanguage.preferenceOrder(["de-DE", "en-US"]), ["de", "en"])
+        XCTAssertEqual(ContentLanguage.preferenceOrder(["fr-CA"]), ["fr", "en"])
+    }
+
+    /// Language selection: the offline bank picks the preferred language's
+    /// pack per category and falls back to English when a category has no
+    /// translation.
+    func testOfflineBankPicksPreferredLanguageAndFallsBackToEnglish() throws {
+        let dir = FileManager.default.temporaryDirectory
+            .appendingPathComponent("zap-loc-test-\(UUID().uuidString)", isDirectory: true)
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: dir) }
+
+        let qid = UUID()
+        func pack(_ cat: String, _ prompt: String, language: String? = nil) -> QuestionPack {
+            QuestionPack(
+                category: .init(id: cat, title: prompt, symbol: "star", accentHex: "FFF"),
+                version: 1,
+                questions: [Question(id: qid, categoryID: cat, prompt: prompt,
+                                     answers: ["a", "b"], correctIndex: 0)],
+                language: language
+            )
+        }
+        let enc = JSONEncoder()
+        try enc.encode(pack("general", "en prompt")).write(to: dir.appendingPathComponent("general.json"))
+        try enc.encode(pack("general", "de prompt", language: "de")).write(to: dir.appendingPathComponent("general.de.json"))
+        try enc.encode(pack("science", "en only")).write(to: dir.appendingPathComponent("science.json"))
+
+        let german = ContentStore.offlineBank(bundledPacksDirectory: dir,
+                                              cacheDirectory: dir.appendingPathComponent("none"),
+                                              preferredLanguages: ["de-DE", "en"])
+        XCTAssertEqual(german.questions(in: "general").first?.prompt, "de prompt")
+        XCTAssertEqual(german.questions(in: "science").first?.prompt, "en only",
+                       "untranslated categories must fall back to English")
+        // Same ids in both languages keeps seeded match order device-agnostic.
+        XCTAssertEqual(german.questions(in: "general").first?.id, qid)
+
+        let english = ContentStore.offlineBank(bundledPacksDirectory: dir,
+                                               cacheDirectory: dir.appendingPathComponent("none"),
+                                               preferredLanguages: ["en-US"])
+        XCTAssertEqual(english.questions(in: "general").first?.prompt, "en prompt")
+
+        let french = ContentStore.offlineBank(bundledPacksDirectory: dir,
+                                              cacheDirectory: dir.appendingPathComponent("none"),
+                                              preferredLanguages: ["fr-FR"])
+        XCTAssertEqual(french.questions(in: "general").first?.prompt, "en prompt",
+                       "a language with no packs falls back to English")
+    }
+
+    func testManifestLocalizationsDecodeAndTolerateAbsence() throws {
+        let json = """
+        {"version":3,"generatedAt":"2026-06-04T00:00:00Z","packs":[
+          {"categoryID":"general","version":2,"url":"general.pack.json","sha256":"abc","questionCount":12,
+           "localizations":{"de":{"url":"general.de.pack.json","sha256":"def","questionCount":12,"translatedCount":10}}},
+          {"categoryID":"science","version":1,"url":"science.pack.json","sha256":"aaa","questionCount":5}
+        ]}
+        """.data(using: .utf8)!
+        let manifest = try JSONDecoder().decode(ContentManifest.self, from: json)
+        XCTAssertEqual(manifest.packs[0].localizations?["de"]?.url, "general.de.pack.json")
+        XCTAssertEqual(manifest.packs[0].localizations?["de"]?.translatedCount, 10)
+        XCTAssertNil(manifest.packs[1].localizations)
+    }
+
     // MARK: - Achievements
 
     func testVersusWinUnlocksExpectedAchievements() {

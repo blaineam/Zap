@@ -21,15 +21,40 @@ public struct ContentManifest: Codable, Sendable, Equatable {
         public let url: String       // absolute or relative-to-manifest pack URL
         public let sha256: String    // hex digest of the pack JSON bytes
         public let questionCount: Int
+        /// Translated variants of this pack, keyed by BCP-47 code ("de",
+        /// "pt-BR", "zh-Hans", …). Absent on packs with no translations and in
+        /// manifests generated before localization shipped; older clients
+        /// ignore the key entirely. A localized pack shares this ref's
+        /// `version` — rebuilding the base pack rebuilds every translation.
+        public let localizations: [String: LocalizedPackRef]?
 
         public var id: String { categoryID }
 
-        public init(categoryID: String, version: Int, url: String, sha256: String, questionCount: Int) {
+        public init(categoryID: String, version: Int, url: String, sha256: String, questionCount: Int,
+                    localizations: [String: LocalizedPackRef]? = nil) {
             self.categoryID = categoryID
             self.version = version
             self.url = url
             self.sha256 = sha256
             self.questionCount = questionCount
+            self.localizations = localizations
+        }
+    }
+
+    /// One translated pack variant. `translatedCount` ≤ `questionCount`:
+    /// untranslated questions ride along in English so the id set (and thus
+    /// the seeded match order) always matches the base pack exactly.
+    public struct LocalizedPackRef: Codable, Sendable, Equatable {
+        public let url: String
+        public let sha256: String
+        public let questionCount: Int
+        public let translatedCount: Int
+
+        public init(url: String, sha256: String, questionCount: Int, translatedCount: Int) {
+            self.url = url
+            self.sha256 = sha256
+            self.questionCount = questionCount
+            self.translatedCount = translatedCount
         }
     }
 }

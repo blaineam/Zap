@@ -21,11 +21,18 @@ public actor ContentStore {
         public var bundledPacksDirectory: URL?
         /// Where to cache OTA packs. Defaults to Application Support/ZapContent.
         public var cacheDirectory: URL
+        /// The user's language preference order (BCP-47 tags). Each category
+        /// resolves to the first preferred language that has a translated
+        /// pack, falling back to the base English pack otherwise. Defaults to
+        /// the system-wide list.
+        public var preferredLanguages: [String]
 
-        public init(manifestURL: URL?, bundledPacksDirectory: URL?, cacheDirectory: URL? = nil) {
+        public init(manifestURL: URL?, bundledPacksDirectory: URL?, cacheDirectory: URL? = nil,
+                    preferredLanguages: [String] = Locale.preferredLanguages) {
             self.manifestURL = manifestURL
             self.bundledPacksDirectory = bundledPacksDirectory
             self.cacheDirectory = cacheDirectory ?? ContentStore.defaultCacheDirectory()
+            self.preferredLanguages = preferredLanguages
         }
     }
 
@@ -49,23 +56,47 @@ public actor ContentStore {
     /// never touches the network — call this at launch so the user can play
     /// immediately, then call `refresh()` in the background.
     public func loadOfflineBank() -> QuestionBank {
-        Self.offlineBank(bundledPacksDirectory: config.bundledPacksDirectory, cacheDirectory: config.cacheDirectory)
+        Self.offlineBank(bundledPacksDirectory: config.bundledPacksDirectory,
+                         cacheDirectory: config.cacheDirectory,
+                         preferredLanguages: config.preferredLanguages)
     }
 
     /// Synchronous, actor-free offline bank — usable from a stored-property
     /// initializer (e.g. the iMessage extension) where `await` isn't allowed.
     /// Only reads files, so it needs no actor isolation.
-    public nonisolated static func offlineBank(bundledPacksDirectory: URL?, cacheDirectory: URL? = nil) -> QuestionBank {
+    ///
+    /// Language fallback: packs are grouped per (category, language); for each
+    /// category the first entry in the user's normalized preference order that
+    /// has a pack wins, and the base English pack is the guaranteed floor —
+    /// a category with no translation simply plays in English.
+    public nonisolated static func offlineBank(bundledPacksDirectory: URL?, cacheDirectory: URL? = nil,
+                                               preferredLanguages: [String] = Locale.preferredLanguages) -> QuestionBank {
         let cacheDir = cacheDirectory ?? defaultCacheDirectory()
-        var byCategory: [String: QuestionPack] = [:]
-        let bundledDir = bundledPacksDirectory ?? Bundle.module.url(forResource: "bundled", withExtension: nil)
-        if let bundledDir { for pack in decodePacks(in: bundledDir) { byCategory[pack.category.id] = pack } }
-        for pack in decodePacks(in: cacheDir) {
-            // OTA cache wins only when its version is newer.
-            if let existing = byCategory[pack.category.id], existing.version >= pack.version { continue }
-            byCategory[pack.category.id] = pack
+        // (categoryID, languageKey) → best-version pack.
+        struct Slot: Hashable { let category: String; let language: String }
+        var bySlot: [Slot: QuestionPack] = [:]
+        func merge(_ pack: QuestionPack) {
+            let slot = Slot(category: pack.category.id, language: pack.languageKey)
+            // Later layers win only when their version is newer.
+            if let existing = bySlot[slot], existing.version >= pack.version { return }
+            bySlot[slot] = pack
         }
-        return QuestionBank(packs: Array(byCategory.values))
+        let bundledDir = bundledPacksDirectory ?? Bundle.module.url(forResource: "bundled", withExtension: nil)
+        if let bundledDir { for pack in decodePacks(in: bundledDir) { merge(pack) } }
+        for pack in decodePacks(in: cacheDir) { merge(pack) }
+
+        let order = ContentLanguage.preferenceOrder(preferredLanguages)
+        let categories = Set(bySlot.keys.map(\.category))
+        var selected: [QuestionPack] = []
+        for category in categories {
+            for language in order {
+                if let pack = bySlot[Slot(category: category, language: language)] {
+                    selected.append(pack)
+                    break
+                }
+            }
+        }
+        return QuestionBank(packs: selected)
     }
 
     /// Fetch the manifest and download any newer packs, verifying sha256.
@@ -81,21 +112,32 @@ public actor ContentStore {
             }
             let manifest = try JSONDecoder().decode(ContentManifest.self, from: data)
             try ensureCacheDirectory()
-            // Version floor we already have available offline (bundled ⊕ cache),
-            // so first launch doesn't re-download packs the app already ships.
-            let offline = loadOfflineBank()
+            // Version floor we already have available offline per
+            // (category, language) — bundled ⊕ cache — so first launch doesn't
+            // re-download packs the app already ships.
+            let have = availableVersions()
+            let languageOrder = ContentLanguage.preferenceOrder(config.preferredLanguages)
             for ref in manifest.packs {
-                let haveVersion = offline.packsByCategory[ref.categoryID]?.version
-                    ?? cachedPack(categoryID: ref.categoryID)?.version ?? -1
-                if haveVersion >= ref.version {
-                    continue // bundled/cached copy is this version or newer
+                // Base (English) pack.
+                if (have["\(ref.categoryID)|en"] ?? -1) < ref.version {
+                    await fetchPack(url: ref.url, sha256: ref.sha256, manifestURL: manifestURL,
+                                    categoryID: ref.categoryID, languageKey: "en")
                 }
-                guard let packURL = resolvePackURL(ref.url, manifestURL: manifestURL) else { continue }
-                guard let packData = try? await download(packURL) else { continue }
-                guard verifySHA256(packData, expected: ref.sha256) else { continue }
-                guard let pack = try? JSONDecoder().decode(QuestionPack.self, from: packData),
-                      pack.category.id == ref.categoryID else { continue }
-                writeCache(packData, categoryID: ref.categoryID)
+                // The best-matching translated variant, if the manifest offers
+                // one for a language the user prefers over English.
+                if let localizations = ref.localizations, !localizations.isEmpty {
+                    let byKey = Dictionary(localizations.map { (ContentLanguage.normalize($0.key), $0.value) },
+                                           uniquingKeysWith: { a, _ in a })
+                    for language in languageOrder {
+                        if language == "en" { break } // English outranks the remaining preferences
+                        guard let loc = byKey[language] else { continue }
+                        if (have["\(ref.categoryID)|\(language)"] ?? -1) < ref.version {
+                            await fetchPack(url: loc.url, sha256: loc.sha256, manifestURL: manifestURL,
+                                            categoryID: ref.categoryID, languageKey: language)
+                        }
+                        break
+                    }
+                }
             }
         } catch {
             // Any failure → fall back to whatever we have offline.
@@ -106,15 +148,33 @@ public actor ContentStore {
 
     // MARK: - Cache
 
-    private func cachedPack(categoryID: String) -> QuestionPack? {
-        let url = config.cacheDirectory.appendingPathComponent("\(categoryID).json")
-        guard let data = try? Data(contentsOf: url) else { return nil }
-        return try? JSONDecoder().decode(QuestionPack.self, from: data)
+    /// Highest pack version we hold offline, keyed "categoryID|languageKey".
+    private func availableVersions() -> [String: Int] {
+        var have: [String: Int] = [:]
+        var dirs: [URL] = [config.cacheDirectory]
+        if let bundled = config.bundledPacksDirectory { dirs.append(bundled) }
+        else if let bundled = Bundle.module.url(forResource: "bundled", withExtension: nil) { dirs.append(bundled) }
+        for dir in dirs {
+            for pack in Self.decodePacks(in: dir) {
+                let key = "\(pack.category.id)|\(pack.languageKey)"
+                have[key] = max(have[key] ?? -1, pack.version)
+            }
+        }
+        return have
     }
 
-    private func writeCache(_ data: Data, categoryID: String) {
-        let url = config.cacheDirectory.appendingPathComponent("\(categoryID).json")
-        try? data.write(to: url, options: .atomic)
+    /// Download one pack, verify its sha256 + identity, and cache it under a
+    /// language-suffixed filename ("general.de.json"; base packs keep
+    /// "general.json"). Failures are silent — the offline bank stands.
+    private func fetchPack(url raw: String, sha256: String, manifestURL: URL,
+                           categoryID: String, languageKey: String) async {
+        guard let packURL = resolvePackURL(raw, manifestURL: manifestURL) else { return }
+        guard let packData = try? await download(packURL) else { return }
+        guard verifySHA256(packData, expected: sha256) else { return }
+        guard let pack = try? JSONDecoder().decode(QuestionPack.self, from: packData),
+              pack.category.id == categoryID, pack.languageKey == languageKey else { return }
+        let name = languageKey == "en" ? "\(categoryID).json" : "\(categoryID).\(languageKey).json"
+        try? packData.write(to: config.cacheDirectory.appendingPathComponent(name), options: .atomic)
     }
 
     private func ensureCacheDirectory() throws {
