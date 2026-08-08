@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T09:58:32Z",
+  "generatedAt": "2026-08-08T10:14:53Z",
   "packs": [
     {
       "categoryID": "general",
@@ -42,7 +42,57 @@
       "version": 2,
       "url": "television.pack.json",
       "sha256": "a99e1b82b86b892f6ea45136883d3c3a2941bd6c9bf0cb5e146a06d1c4516c69",
-      "questionCount": 185
+      "questionCount": 185,
+      "localizations": {
+        "de": {
+          "url": "television.de.pack.json",
+          "sha256": "1c4a7baa2335bf1ee26d4b3a2acdb762e0cb1f79fd744a35f65342c07534c617",
+          "questionCount": 185,
+          "translatedCount": 185
+        },
+        "es": {
+          "url": "television.es.pack.json",
+          "sha256": "b746958296447338dbea0d37c5407e21472f97bbc4a9efccdf8c91d8eb9da61b",
+          "questionCount": 185,
+          "translatedCount": 185
+        },
+        "fr": {
+          "url": "television.fr.pack.json",
+          "sha256": "06de52d6130991078699ca3fbdd164899e32b062c0a45588f09cbcb832578e84",
+          "questionCount": 185,
+          "translatedCount": 185
+        },
+        "it": {
+          "url": "television.it.pack.json",
+          "sha256": "5bf5b7b03c50e0536098ba9c3c51da66e358464a5100d5ac0ab9a0ef3c37ebfa",
+          "questionCount": 185,
+          "translatedCount": 185
+        },
+        "ja": {
+          "url": "television.ja.pack.json",
+          "sha256": "8a5c0a8cb2206e6412e3b5d5c618aca67370202b7ed1cf594c6539ea049b4961",
+          "questionCount": 185,
+          "translatedCount": 185
+        },
+        "ko": {
+          "url": "television.ko.pack.json",
+          "sha256": "70d09386154b11f1d9602cbf49a8c9b99ae1359fc494491459b68975f76b1b0f",
+          "questionCount": 185,
+          "translatedCount": 185
+        },
+        "pt-BR": {
+          "url": "television.pt-BR.pack.json",
+          "sha256": "08fe7cc8e17dd516d249cbf5b671a782adc3e0fce983cc43c50fc0716625ed49",
+          "questionCount": 185,
+          "translatedCount": 185
+        },
+        "zh-Hans": {
+          "url": "television.zh-Hans.pack.json",
+          "sha256": "1d4395564ee7b8a9c273754bc5d8a12ce4079408fee3e3369f9a08ac9fa3fd8e",
+          "questionCount": 185,
+          "translatedCount": 185
+        }
+      }
     },
     {
       "categoryID": "music",
