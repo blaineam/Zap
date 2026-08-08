@@ -21,6 +21,10 @@ settings:
     # warnings, Clang warnings, and the strict-concurrency analysis.
     SWIFT_TREAT_WARNINGS_AS_ERRORS: YES
     GCC_TREAT_WARNINGS_AS_ERRORS: YES
+    # Emit localizable strings from Swift literals so `xcodebuild
+    # -exportLocalizations` (and Xcode's String Catalog sync) sees every
+    # Text("…")/Label("…") key without manual NSLocalizedString wrapping.
+    SWIFT_EMIT_LOC_STRINGS: YES
 
 packages:
   # Shared feedback / rating / "other apps" kit (Libraries/MillerKit).
