@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T21:52:16Z",
+  "generatedAt": "2026-08-08T22:32:06Z",
   "packs": [
     {
       "categoryID": "general",
@@ -71,7 +71,57 @@
       "version": 4,
       "url": "history.pack.json",
       "sha256": "d8cc41ee69a48ba6ae22c91640462ab6489317c653b82d9c9844610f1987a5d8",
-      "questionCount": 420
+      "questionCount": 420,
+      "localizations": {
+        "de": {
+          "url": "history.de.pack.json",
+          "sha256": "a555711f8b228a589cb7e8dfe8a4d8c5568ba101fb3b97cd7424a6ac5256d4cc",
+          "questionCount": 420,
+          "translatedCount": 420
+        },
+        "es": {
+          "url": "history.es.pack.json",
+          "sha256": "8443ac662dd847122fa060e8d27febe7901e688297df9b26084449a287dc98d0",
+          "questionCount": 420,
+          "translatedCount": 420
+        },
+        "fr": {
+          "url": "history.fr.pack.json",
+          "sha256": "0bfe454edc65f2adfa3300dad8a68a63a00c9d99758167fee8a072443b50a6d1",
+          "questionCount": 420,
+          "translatedCount": 420
+        },
+        "it": {
+          "url": "history.it.pack.json",
+          "sha256": "f322c57a3ff3400ced772c76268c11410a2078ffbc6c94219379cfe0660de43e",
+          "questionCount": 420,
+          "translatedCount": 420
+        },
+        "ja": {
+          "url": "history.ja.pack.json",
+          "sha256": "7eea703a201405059daaca20fd4119fa3aac0935577b19e654b7157fdd46f6c1",
+          "questionCount": 420,
+          "translatedCount": 420
+        },
+        "ko": {
+          "url": "history.ko.pack.json",
+          "sha256": "4e726231e940416a81708f22a3e2e80ffd868416c206fd59c956ab9d8babcfcd",
+          "questionCount": 420,
+          "translatedCount": 420
+        },
+        "pt-BR": {
+          "url": "history.pt-BR.pack.json",
+          "sha256": "1213022b23e65d4327edd306794972d808dfbf242baf6ab9a6df82d9af8f523f",
+          "questionCount": 420,
+          "translatedCount": 420
+        },
+        "zh-Hans": {
+          "url": "history.zh-Hans.pack.json",
+          "sha256": "98dc28257dd20dbacfdcc5b270dd09b4100c6a81e271a91c07bc80b3113f27b4",
+          "questionCount": 420,
+          "translatedCount": 420
+        }
+      }
     },
     {
       "categoryID": "geography",
