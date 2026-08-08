@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-06-23T21:36:50Z",
+  "generatedAt": "2026-08-08T05:27:49Z",
   "packs": [
     {
       "categoryID": "general",
@@ -161,7 +161,57 @@
       "version": 1,
       "url": "celebrities.pack.json",
       "sha256": "b5be85039b5f9f044dddf947d2fd1e1a2770d8e9f24aeeee722204d25b98dcea",
-      "questionCount": 50
+      "questionCount": 50,
+      "localizations": {
+        "de": {
+          "url": "celebrities.de.pack.json",
+          "sha256": "917e64456534e2eb6f8230a7f35e706ccf3b0dd1a3c7376e97edaee7b6ee8f08",
+          "questionCount": 50,
+          "translatedCount": 50
+        },
+        "es": {
+          "url": "celebrities.es.pack.json",
+          "sha256": "a2ef4f7690340ade6f49c8506cd1767fbb7e38f17c3df315b0ce2e6732d494b5",
+          "questionCount": 50,
+          "translatedCount": 50
+        },
+        "fr": {
+          "url": "celebrities.fr.pack.json",
+          "sha256": "3a172c13ce2376184a8b5947efc8e151eb900de0cdece81b5e531ab3b2bad9ed",
+          "questionCount": 50,
+          "translatedCount": 50
+        },
+        "it": {
+          "url": "celebrities.it.pack.json",
+          "sha256": "6537df5484adaecbb22b9710f0ad8011a78d204a8ce5bad60bad641724179789",
+          "questionCount": 50,
+          "translatedCount": 50
+        },
+        "ja": {
+          "url": "celebrities.ja.pack.json",
+          "sha256": "904ae9bdd11f8ba5c909135eb71e979ac8e2599a8e6c2338bdfc74385e7b552e",
+          "questionCount": 50,
+          "translatedCount": 50
+        },
+        "ko": {
+          "url": "celebrities.ko.pack.json",
+          "sha256": "65a95891f0002292641a643cec6e3f3faadbe7c3f2908a56e815ed921f43f136",
+          "questionCount": 50,
+          "translatedCount": 50
+        },
+        "pt-BR": {
+          "url": "celebrities.pt-BR.pack.json",
+          "sha256": "29d9bd09a29d63ca5b3130a9ce5cecb4c00926d4ae1d03e86b400fb176ac8a7c",
+          "questionCount": 50,
+          "translatedCount": 50
+        },
+        "zh-Hans": {
+          "url": "celebrities.zh-Hans.pack.json",
+          "sha256": "de192133f6cffa3c03dbe42e4985dac5ca1816639aff9ff46b81055a63a8497e",
+          "questionCount": 50,
+          "translatedCount": 50
+        }
+      }
     },
     {
       "categoryID": "anime",

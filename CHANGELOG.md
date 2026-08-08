@@ -2,6 +2,25 @@
 
 All notable changes to Zap are documented here.
 
+## [Unreleased]
+### Added
+- **In-app localization (big-8)**: the entire UI (menus, game screens, online
+  lobby, results, settings, iMessage app) is now localized into German,
+  Spanish, French, Italian, Japanese, Korean, Brazilian Portuguese, and
+  Simplified Chinese via a shared String Catalog (`Shared/Localizable.xcstrings`,
+  machine-translated with placeholder + glossary validation; Zap / Game Center /
+  iMessage stay untranslated).
+- **Localized trivia packs**: question packs can now ship per-language variants
+  (`<category>.<lang>.pack.json`) that keep the exact question ids, answer
+  order, and correct-answer index of the English pack, so seeded multiplayer
+  matches stay fair across mixed-language devices. The loader picks the device
+  language per category and falls back to English per category *and*
+  per question; the OTA manifest carries a backward-compatible
+  `localizations` map (old clients ignore it). Pilot: the Celebrities pack is
+  fully translated into all 8 languages; `scripts/translate-pack.mjs` +
+  `Tools/build_content.mjs` translate and validate the rest
+  (see docs/TRIVIA-LOCALIZATION.md).
+
 ## [1.1.3]
 ### Changed
 - **Refreshed App Store screenshots**: the previous iPad hero shipped with a
