@@ -1,0 +1,920 @@
+{
+ "language": "pt-BR",
+ "categoryTitle": "Desenhos",
+ "questions": {
+  "4FE2C577-BDC4-5C04-ADED-6BA515649DA3": {
+   "prompt": "Quem é a personagem \"loira burra\" de \"The Loud House\", da Nickelodeon?",
+   "answers": [
+    "Leni",
+    "Lincoln",
+    "Luna",
+    "Luan"
+   ]
+  },
+  "6D72D96C-5164-55A2-8462-290A32AE6E74": {
+   "prompt": "Pernalonga, Tony, o Tigre, e outros personagens animais bípedes são conhecidos como que tipo de personagem?",
+   "answers": [
+    "Antropomórfico",
+    "Antropolégico",
+    "Antrológico",
+    "Antrogenético"
+   ]
+  },
+  "EAA08F0C-F06C-5DAC-96A4-6092DDC4A3B6": {
+   "prompt": "Butters Stotch, Pip Pirrup e Wendy Testaburger são personagens de qual série animada de TV de longa duração?",
+   "answers": [
+    "Bob's Burgers",
+    "Os Simpsons",
+    "South Park",
+    "Uma Família da Pesada"
+   ]
+  },
+  "11B5C0D2-041B-5979-A04A-962796E21FE7": {
+   "prompt": "Quem interpretou o cachorro do Stan no episódio de South Park \"Big Gay Al's Big Gay Boat Ride\"?",
+   "answers": [
+    "Robert Smith",
+    "Jay Leno",
+    "Matt Stone",
+    "George Clooney"
+   ]
+  },
+  "6D786EDF-890E-5D61-9EE3-2276B6631ABB": {
+   "prompt": "Que tipo de animal é o Bambi, da Disney?",
+   "answers": [
+    "Elefante",
+    "Rato",
+    "Cervo",
+    "Lobo"
+   ]
+  },
+  "1B14287D-26D8-53A8-B366-6F966A8C367C": {
+   "prompt": "Adam West era o prefeito de qual cidade de desenho animado?",
+   "answers": [
+    "Langley Falls",
+    "South Park",
+    "Springfield",
+    "Quahog"
+   ]
+  },
+  "C41851BF-7BE0-5EAC-941A-429B96C5C368": {
+   "prompt": "Em \"Gravity Falls\", o personagem Bill Cipher comenta que \"o universo é o quê?\"",
+   "answers": [
+    "Corruptor",
+    "Uma ilusão",
+    "Uma simulação",
+    "Um holograma"
+   ]
+  },
+  "222CF6F2-8593-5CB1-B4DD-4C562647A7FD": {
+   "prompt": "Batatinha, Gênio, Bacana, Espeto e Chuchu eram comparsas conhecidos de qual personagem de desenho da Hanna Barbera?",
+   "answers": [
+    "Scooby-Doo",
+    "Leão da Montanha",
+    "Manda-Chuva",
+    "Zé Colmeia"
+   ]
+  },
+  "55F7DF25-F955-560C-A7F7-BF95AC480342": {
+   "prompt": "Qual foi a primeira palavra canônica da Maggie Simpson, sem contar os curtas do Tracey Ullman Show?",
+   "answers": [
+    "Rusty!",
+    "Ja!",
+    "Papai.",
+    "Sequência?"
+   ]
+  },
+  "BB254EA6-59C0-58CB-9992-18B5ED9673D6": {
+   "prompt": "Em My Little Pony, qual é o nome da irmã mais nova da Applejack?",
+   "answers": [
+    "Apple Sweets",
+    "Red Delicious",
+    "Apple Bloom",
+    "Apple Fritter"
+   ]
+  },
+  "F9F1F22A-EDCB-5BB0-8735-7BC65B2F96D1": {
+   "prompt": "Qual cantor(a) fez a voz da Mother Brain, de Metroid, na série animada \"Captain N: The Game Master\"?",
+   "answers": [
+    "Joan Jett",
+    "Levi Stubbs",
+    "Janet Jackson",
+    "Freddie Mercury"
+   ]
+  },
+  "EC493149-896B-5390-AF5A-FC5FE75B8F61": {
+   "prompt": "Qual destes personagens de \"Bob Esponja Calça Quadrada\" não é uma lula?",
+   "answers": [
+    "Squidette",
+    "Orvillie",
+    "Gary",
+    "Lula Molusco"
+   ]
+  },
+  "61DD67C7-8FC1-5D43-9CAD-7BEF70C9353B": {
+   "prompt": "Em \"Os Simpsons\", onde Homer e Marge se conheceram?",
+   "answers": [
+    "Na igreja",
+    "No ensino médio",
+    "No acampamento de férias",
+    "Na Avenida Sempre Viva, 742"
+   ]
+  },
+  "2072CCC5-469F-569E-9CBD-FD591FB3B920": {
+   "prompt": "Qual era o nome da bruxa do mar no filme da Disney \"A Pequena Sereia\", de 1989?",
+   "answers": [
+    "Malévola",
+    "Lady Tremaine",
+    "Madame Mim",
+    "Úrsula"
+   ]
+  },
+  "D17DE96F-12DA-508A-AB28-BCC9A548CFB8": {
+   "prompt": "Na série animada da Disney \"Bonkers\", de 1993, qual é o nome do segundo parceiro do Bonkers?",
+   "answers": [
+    "Dick Tracy",
+    "Miranda Wright",
+    "Eddie Valiant",
+    "Professor Ludovico"
+   ]
+  },
+  "4A808793-89D9-598F-9212-092DB6C6ED87": {
+   "prompt": "Qual é o nome completo do Scooby-Doo?",
+   "answers": [
+    "Scoobert Doo",
+    "Scooter Doo",
+    "Scooby Dooby Doo",
+    "Scoobity Doo"
+   ]
+  },
+  "2F34ACF9-054C-550C-B02A-E87894B5CB6F": {
+   "prompt": "Na série animada RWBY, qual é o nome da arma usada por Weiss Schnee?",
+   "answers": [
+    "Ember Celica",
+    "Crescent Rose",
+    "Myrtenaster",
+    "Gambol Shroud"
+   ]
+  },
+  "8BEDC642-548C-5871-9196-B3FA44ECF9FA": {
+   "prompt": "Qual é o nome da arma da Ruby Rose, de RWBY?",
+   "answers": [
+    "Thorned Rosebud",
+    "Magnhild",
+    "Crooked Scythe",
+    "Crescent Rose"
+   ]
+  },
+  "4796256A-D179-559B-A91A-F39D9BF78CBA": {
+   "prompt": "Qual episódio de O Incrível Mundo de Gumball ganhou o Children's Choice Award no British Animation Awards em 2016?",
+   "answers": [
+    "A Casca",
+    "Os Garotos",
+    "As Reclamações",
+    "O Limite"
+   ]
+  },
+  "C96ADD24-D516-57E9-9FAB-768901AB088B": {
+   "prompt": "Qual dos seguintes NÃO apareceu no desenho \"Corrida Maluca\"?",
+   "answers": [
+    "Bouldermobile",
+    "Compact Pussycat",
+    "Dragon Wagon",
+    "Crimson Haybailer"
+   ]
+  },
+  "98EFF0CB-C046-5D9F-A951-F568673ECB02": {
+   "prompt": "Qual série do Cartoon Network exibiu seu primeiro episódio em 4 de novembro de 2013?",
+   "answers": [
+    "Steven Universo",
+    "Apenas um Show",
+    "O Incrível Mundo de Gumball",
+    "Hora de Aventura"
+   ]
+  },
+  "64054A43-EF6D-5EA3-8779-D30B7A13E3BA": {
+   "prompt": "Qual foi o primeiro filme da Disney a usar computação gráfica (CGI)?",
+   "answers": [
+    "Fantasia",
+    "Tron",
+    "O Caldeirão Mágico",
+    "Toy Story"
+   ]
+  },
+  "7105195D-B39B-5493-8D74-473BC815F648": {
+   "prompt": "Qual destes NÃO é um personagem de desenho da Disney?",
+   "answers": [
+    "Patolino",
+    "Tio Patinhas",
+    "Pato Donald",
+    "Margarida"
+   ]
+  },
+  "0C17BD65-0CC8-5BDA-8720-D7C906E612D0": {
+   "prompt": "Qual é a relação entre Rick e Morty na série \"Rick and Morty\"?",
+   "answers": [
+    "Parceiros no combate ao crime",
+    "Pai e filho",
+    "Melhores amigos",
+    "Avô e neto"
+   ]
+  },
+  "9F6176D4-753A-5510-851D-61540C2519B3": {
+   "prompt": "No universo de \"Star Wars\", de qual espécie é o Grande Almirante Thrawn?",
+   "answers": [
+    "Twi'lek",
+    "Gungans",
+    "Pantoranos",
+    "Chiss"
+   ]
+  },
+  "AFCFD242-5650-5412-B8FF-BDAA4F719D95": {
+   "prompt": "Qual é o nome do jacaré que os Simpsons \"mataram\" no episódio \"Kill the Alligator and Run\"?",
+   "answers": [
+    "Capitão Flynn",
+    "Capitão Hector",
+    "Capitão Jake",
+    "Capitão Jack"
+   ]
+  },
+  "BF548505-275B-53E4-892C-CEB641DB5F7E": {
+   "prompt": "Em \"Gravity Falls\", quanto o Waddles pesa quando a Mabel o ganha em \"The Time Traveler's Pig\"?",
+   "answers": [
+    "10 libras",
+    "30 libras",
+    "20 libras",
+    "15 libras"
+   ]
+  },
+  "483FAB09-E652-5B7F-9128-5D6C48E13ADE": {
+   "prompt": "Qual personagem animado da internet é conhecido por responder e-mails com suas luvas de boxe?",
+   "answers": [
+    "Strong Bad",
+    "Strong Glad",
+    "Strong Mad",
+    "Strong Sad"
+   ]
+  },
+  "311435A5-03E4-5552-93B6-A06AE70E263C": {
+   "prompt": "Qual é o nome do cachorro do Sid em \"Toy Story\"?",
+   "answers": [
+    "Whiskers",
+    "Buster",
+    "Scud",
+    "Sr. Jones"
+   ]
+  },
+  "8A98345A-93E2-5548-8911-87A4C55BD010": {
+   "prompt": "Qual habilidade a Princesinha Sofia tem em seu amuleto que lhe permite respirar debaixo d'água?",
+   "answers": [
+    "Guelras artificiais",
+    "Transformação em sereia",
+    "Cabeça de bolha",
+    "Escudo de bolha"
+   ]
+  },
+  "8E22CED9-3266-5FCF-8571-DD1C5FBEAFC8": {
+   "prompt": "Qual destes personagens de desenho NÃO tem a voz de Rob Paulsen?",
+   "answers": [
+    "O Máskara (O Máskara, série de TV)",
+    "Max Tennyson (Ben 10)",
+    "Yakko Warner (Animaniacs)",
+    "Carl Wheezer (Jimmy Neutron)"
+   ]
+  },
+  "2E37E264-9987-5127-B71E-76D683E03BA5": {
+   "prompt": "Qual cidade a Raiva xingou por ter estragado a pizza em \"Divertida Mente\"?",
+   "answers": [
+    "São Francisco",
+    "Washington",
+    "Minnesota",
+    "Califórnia"
+   ]
+  },
+  "1D238E98-4D4A-5385-B72F-3E94B1EE6DEF": {
+   "prompt": "O que significa \"perdido\" em havaiano e também é o nome de uma garotinha em um filme de 2002 que tem um alienígena chamado \"Stitch\"?",
+   "answers": [
+    "Lilo",
+    "Lucy",
+    "Lulu",
+    "Lolo"
+   ]
+  },
+  "341016DB-5771-51A5-AEB5-7258423491C7": {
+   "prompt": "Na série \"A Mansão Foster para Amigos Imaginários\", qual personagem era obcecado por basquete?",
+   "answers": [
+    "Wilt",
+    "Cheese",
+    "Coco",
+    "Mac"
+   ]
+  },
+  "E828B0AD-B53B-5218-8DF5-886174BE9F1E": {
+   "prompt": "Em \"Rick and Morty\", de qual dimensão Rick e Morty são originários?",
+   "answers": [
+    "C-136",
+    "J1977",
+    "C500-a",
+    "C-137"
+   ]
+  },
+  "9FC87289-6B5F-5090-8C3A-549708136395": {
+   "prompt": "A Nickelodeon pertence a qual empresa-mãe?",
+   "answers": [
+    "Viacom",
+    "CBS",
+    "ABC",
+    "FOX"
+   ]
+  },
+  "8912233E-3452-543B-AD4B-EBAF0B0402F5": {
+   "prompt": "Quem fez a voz do personagem Soluço no filme \"Como Treinar o Seu Dragão\"?",
+   "answers": [
+    "Gerard Butler",
+    "John Powell",
+    "Jay Baruchel",
+    "Jack Brauchel"
+   ]
+  },
+  "00BA4FCA-987E-5F86-9215-87D5B4015853": {
+   "prompt": "Quem criou a série do Cartoon Network \"Apenas um Show\"?",
+   "answers": [
+    "Rebecca Sugar",
+    "Ben Bocquelet",
+    "Pendleton Ward",
+    "J. G. Quintel"
+   ]
+  },
+  "429D18D3-CC7C-5008-AAD0-EFA37DE514A8": {
+   "prompt": "Em \"My Little Pony: A Amizade é Mágica\", qual destes pôneis representa a qualidade da honestidade?",
+   "answers": [
+    "Rarity",
+    "Applejack",
+    "Pinkie Pie",
+    "Twilight Sparkle"
+   ]
+  },
+  "0BC54861-63A2-5FF5-A202-7460925566DF": {
+   "prompt": "Qual é o sobrenome de um dos professores homens da série da BBC Postman Pat?",
+   "answers": [
+    "Dorito",
+    "Lays",
+    "Walker",
+    "Pringle"
+   ]
+  },
+  "D9AF3EE5-4D59-5DF0-89BC-A03C4B0D6472": {
+   "prompt": "Quem é o amigo burrinho e melancólico do Ursinho Pooh?",
+   "answers": [
+    "Kanga",
+    "Tigrão",
+    "Ió",
+    "Leitão"
+   ]
+  },
+  "9F5A0DF7-A17E-5DC9-8539-F8217E5F6A72": {
+   "prompt": "Na série \"Rick and Morty\", Rick usa o bordão \"Wubba Lubba Dub Dub\", que significa o quê no idioma do Birdperson?",
+   "answers": [
+    "Rezo para que minha vida acabe logo.",
+    "Estou sofrendo, por favor me ajude.",
+    "Estou sentindo muita dor, por favor me ajude.",
+    "Vamos começar a festa!"
+   ]
+  },
+  "47DD3120-EC16-58C7-850F-3C9A2D6A70EF": {
+   "prompt": "Qual destas namoradas de personagens famosos dos desenhos animados apareceu antes de seus namorados?",
+   "answers": [
+    "Margarida",
+    "Lola Bunny",
+    "Olívia Palito",
+    "Minnie"
+   ]
+  },
+  "970104EE-623D-5E50-BBA2-837452406E11": {
+   "prompt": "Qual é a taxa de quadros padrão para animação?",
+   "answers": [
+    "60 FPS",
+    "24 FPS",
+    "12 FPS",
+    "30 FPS"
+   ]
+  },
+  "42F8C46B-42B0-59B4-9F86-AD06C0134F20": {
+   "prompt": "Em Os Simpsons, em qual guerra Seymour Skinner serviu no Exército dos EUA como Boina Verde?",
+   "answers": [
+    "Primeira Guerra Mundial",
+    "Guerra Fria",
+    "Segunda Guerra Mundial",
+    "Guerra do Vietnã"
+   ]
+  },
+  "23121CB7-2072-5260-9399-453960601573": {
+   "prompt": "Qual era o número na camisa do Gerald em \"Hey Arnold!\"?",
+   "answers": [
+    "83",
+    "33",
+    "88",
+    "38"
+   ]
+  },
+  "8B9F04A5-1257-51BF-86AB-2235D21CA3EE": {
+   "prompt": "Em qual dos filmes a seguir Don Bluth foi roteirista, diretor e produtor ao mesmo tempo?",
+   "answers": [
+    "Anastasia",
+    "Todos os Cães Merecem o Céu",
+    "Titan A.E.",
+    "Em Busca do Vale Encantado"
+   ]
+  },
+  "AA6D60C9-2062-59F3-9E70-1CE8834F8AD5": {
+   "prompt": "Quem era o vilão de \"O Rei Leão\"?",
+   "answers": [
+    "Scar",
+    "Jafar",
+    "Vada",
+    "Fred"
+   ]
+  },
+  "0417FE69-1CB1-571C-9157-00CAC991A778": {
+   "prompt": "Qual destes NÃO é um bordão usado por Rick Sanchez na série \"Rick and Morty\"?",
+   "answers": [
+    "Enterrada, cesta limpa!",
+    "Wubba-lubba-dub-dub!",
+    "Vai dormir, Jack!",
+    "Rikki-Tikki-Tavi, vadia!"
+   ]
+  },
+  "0D50A2A7-7F8A-5DEC-A929-2E782957D201": {
+   "prompt": "No filme de animação da DreamWorks \"Madagascar\", quem dubla o lêmure Maurice?",
+   "answers": [
+    "Sacha Baron Cohen",
+    "Cedric the Entertainer",
+    "Chris Rock",
+    "Jack Black"
+   ]
+  },
+  "CC5D7B57-A0C9-5927-AE89-DEBFA0749488": {
+   "prompt": "Na webcomic Homestuck, qual é o nome do jogo que as 4 crianças jogam?",
+   "answers": [
+    "Homesick",
+    "Sburb",
+    "Hiveswap",
+    "Husslie"
+   ]
+  },
+  "88CD66C8-AB80-5AD4-9C36-09A8DE909DDF": {
+   "prompt": "Qual personagem de \"Uma Família da Pesada\" ganhou sua própria série derivada em 2009?",
+   "answers": [
+    "Joe Swanson",
+    "O Surdo Ensebado",
+    "Cleveland Brown",
+    "Glenn Quagmire"
+   ]
+  },
+  "E834A6A0-0D80-531D-A55A-16F89F5FC7E6": {
+   "prompt": "No filme da Pixar \"Toy Story\", qual era o nome da criança dona dos brinquedos?",
+   "answers": [
+    "Andy",
+    "Edward",
+    "Matt",
+    "Danny"
+   ]
+  },
+  "935071B7-810F-5002-9C01-DF6828EFBE91": {
+   "prompt": "Em \"Avatar: A Lenda de Aang\", qual elemento Aang começa a aprender depois de ser descongelado?",
+   "answers": [
+    "Ar",
+    "Água",
+    "Terra",
+    "Fogo"
+   ]
+  },
+  "B1903027-C522-52C3-84F2-92ECC4013320": {
+   "prompt": "Qual é a comida favorita da Everest na série \"Patrulha Canina\", da Nickelodeon/Nick Jr.?",
+   "answers": [
+    "Bife",
+    "Caribu",
+    "Fígado",
+    "Frango"
+   ]
+  },
+  "94A170BC-2E99-5772-873D-48432AB19C51": {
+   "prompt": "A cidade de \"Springfield\", de Os Simpsons, recebeu originalmente o nome de qual cidade real?",
+   "answers": [
+    "Springfield, Oregon",
+    "Springfield, Illinois",
+    "Springfield, Missouri",
+    "Springfield, Massachusetts"
+   ]
+  },
+  "C5DAE6C9-8E9B-5A1E-8266-E6832FC637F3": {
+   "prompt": "Quem dublou o Gênio em \"Aladdin\", da Disney?",
+   "answers": [
+    "Robin Williams",
+    "Jim Carrey",
+    "Adam Sandler",
+    "Billy Crystal"
+   ]
+  },
+  "3B476861-60B3-51F1-8ECD-72A33FFC37D8": {
+   "prompt": "Wendy O. Koopa apareceu nos desenhos do Super Mario da DIC, mas como ela era conhecida?",
+   "answers": [
+    "Sweetie Pie",
+    "Kootie Pie",
+    "Wendy Pie",
+    "Honey Pie"
+   ]
+  },
+  "BF5CCAEE-01E8-5794-A78D-8E071856B690": {
+   "prompt": "Noite no Monte Calvo foi uma das peças musicais presentes no filme Fantasia, da Disney, de 1940.",
+   "answers": [
+    "Falso",
+    "Verdadeiro"
+   ]
+  },
+  "77966B3C-1334-5514-8BB3-38FCC9AD4391": {
+   "prompt": "Em que ano o filme da Disney \"O Máximo do Pateta\" foi lançado?",
+   "answers": [
+    "1999",
+    "1995",
+    "2001",
+    "1997"
+   ]
+  },
+  "D6281ECD-8115-5377-8DAD-883F7D17ED52": {
+   "prompt": "Qual personagem de desenho da Hanna-Barbera viajava com um companheiro canino chamado Beegle Beagle?",
+   "answers": [
+    "Zé Colmeia",
+    "Wally Gator",
+    "Boss Gator",
+    "Uvão"
+   ]
+  },
+  "C0DCE128-E7F8-53A3-8DE2-EB6AF3A8A65E": {
+   "prompt": "A canção 'Little April Shower' aparece em qual filme de animação da Disney?",
+   "answers": [
+    "Mogli - O Menino Lobo",
+    "Pinóquio",
+    "Bambi",
+    "Cinderela"
+   ]
+  },
+  "9B462FD5-8AF1-56D9-B63C-A61B5298CA14": {
+   "prompt": "A Suíte Quebra-Nozes foi uma das peças musicais presentes no filme Fantasia, da Disney, de 1940.",
+   "answers": [
+    "Verdadeiro",
+    "Falso"
+   ]
+  },
+  "F5F8BC25-3A80-58BC-B71D-AE55A5F99A22": {
+   "prompt": "Quando foi ao ar o último episódio de \"Futurama\" antes do retorno em 2023?",
+   "answers": [
+    "4 de novembro de 2021",
+    "25 de dezembro de 2010",
+    "4 de setembro de 2013",
+    "28 de março de 1999"
+   ]
+  },
+  "7BAACD15-2996-5340-8983-07ED61B7D90C": {
+   "prompt": "Qual personagem de \"Toy Story\" foi dublado por Don Rickles?",
+   "answers": [
+    "Slinky",
+    "Rex",
+    "Sr. Cabeça de Batata",
+    "Hamm"
+   ]
+  },
+  "F1799594-6799-57EE-BDCA-87535A5CFE65": {
+   "prompt": "Qual era o nome do cachorro de estimação do Jonny em As Aventuras de Jonny Quest?",
+   "answers": [
+    "Lucky",
+    "Rocky",
+    "Max",
+    "Bandit"
+   ]
+  },
+  "4AF1D0A6-A96D-508A-BA9C-48A71C170E7C": {
+   "prompt": "Qual é o nome da cidade onde se passa Os Flintstones?",
+   "answers": [
+    "Bedrock",
+    "Stoneville",
+    "Boulder City",
+    "Rockhampton"
+   ]
+  },
+  "216786BB-C43D-556E-BED7-D9E1CCD90464": {
+   "prompt": "Qual família de desenho animado mora na Rua Spooner, 31, em Quahog, Rhode Island, EUA?",
+   "answers": [
+    "Os Griffin",
+    "Os Hill",
+    "Os Simpsons",
+    "Os Jetsons"
+   ]
+  },
+  "C89438AE-DE26-583C-B616-48AE19964034": {
+   "prompt": "Na série \"Steven Universo\", quem são os dois principais funcionários do Big Donut?",
+   "answers": [
+    "Bob e May",
+    "Sadie e Lars",
+    "Erik e Julie",
+    "Steven e James"
+   ]
+  },
+  "D9F7B1E6-9052-5557-8C1E-D71B4C803F82": {
+   "prompt": "Quem dublou o Finn em Hora de Aventura?",
+   "answers": [
+    "Tom Kenny",
+    "John DiMaggio",
+    "Jeremy Shada",
+    "Nolan North"
+   ]
+  },
+  "985195C2-9FB5-5763-B601-E7119A852D1C": {
+   "prompt": "Qual foi a data de lançamento do primeiro episódio de \"As Meninas Superpoderosas\"?",
+   "answers": [
+    "28 de julho de 2000",
+    "25 de junho de 1999",
+    "14 de abril de 2001",
+    "18 de novembro de 1998"
+   ]
+  },
+  "6E5F4C1E-0FCF-55FE-A7CF-01874320453D": {
+   "prompt": "Em \"Bob Esponja Calça Quadrada\", qual é o nome do local onde Sandy Bochechas mora?",
+   "answers": [
+    "A Redoma de Árvore da Sandy",
+    "A Bolha da Sandy",
+    "\"A Redoma\"",
+    "Centro de Pesquisa Aquática"
+   ]
+  },
+  "879B8E58-9CAF-531E-8881-84F1368FC851": {
+   "prompt": "Na série \"Fat Albert e a Turma do Cosby\", qual é o nome da turma fictícia dos personagens?",
+   "answers": [
+    "A Trupe do Lixo",
+    "O Bando Podre",
+    "A Turma do Ferro-Velho",
+    "Os Sete da Sucata"
+   ]
+  },
+  "7E2683D4-4593-57F6-94BD-7CA7273B287F": {
+   "prompt": "Qual destes não é um personagem real da série animada My Little Pony: A Amizade é Mágica?",
+   "answers": [
+    "Pinkie Pie",
+    "Rose Marene",
+    "Rainbow Dash",
+    "Maud Pie"
+   ]
+  },
+  "BD44A988-2434-5333-9673-258AA6C556FA": {
+   "prompt": "Quem é o único dublador a ter uma fala em todos os longas-metragens da Disney Pixar?",
+   "answers": [
+    "Geoffrey Rush",
+    "Tom Hanks",
+    "John Ratzenberger",
+    "Dave Foley"
+   ]
+  },
+  "CE31AD11-AEF6-5FEC-822F-77A467C3BF83": {
+   "prompt": "Em South Park, qual é o sobrenome do Stan?",
+   "answers": [
+    "Stotch",
+    "Tweak",
+    "Broflovski",
+    "Marsh"
+   ]
+  },
+  "4E1AE30C-FD9B-5C65-97C2-D849786F4FA8": {
+   "prompt": "Qual é o nome das criaturas contra as quais os protagonistas da websérie RWBY lutam?",
+   "answers": [
+    "Grimm",
+    "Heartless",
+    "Dark Ones",
+    "Reavers"
+   ]
+  },
+  "4D0111CF-149A-5E50-8CAB-E197CB2366F4": {
+   "prompt": "Waylon Smithers, de Os Simpsons, era negro originalmente quando apareceu pela primeira vez na série.",
+   "answers": [
+    "Falso",
+    "Verdadeiro"
+   ]
+  },
+  "49DD8123-644D-55C9-BFFF-97FBAF794E4B": {
+   "prompt": "O primeiro episódio de Uma Família da Pesada, \"Death Has a Shadow\", foi ao ar em 1º de janeiro de 2002.",
+   "answers": [
+    "Verdadeiro",
+    "Falso"
+   ]
+  },
+  "FEF08AFC-154A-5762-8E31-A5DBB7B9C366": {
+   "prompt": "Em \"O Incrível Mundo de Gumball\", quem é o diretor da escola Elmore Junior High?",
+   "answers": [
+    "Diretor Simeon",
+    "Diretor Brawn",
+    "Diretor Small",
+    "Diretor Brown"
+   ]
+  },
+  "00CC79F2-1984-533E-BD73-017F62636524": {
+   "prompt": "Em \"Gravity Falls\", o que Quentin Trembley faz quando é expulso da Casa Branca?",
+   "answers": [
+    "Vai embora em paz.",
+    "Come uma salamandra e pula pela janela.",
+    "Pula pela janela.",
+    "Solta 1.000 salamandras cativas dentro da Casa Branca."
+   ]
+  },
+  "C13933AE-F3D3-50FD-B7C8-FCED689EE102": {
+   "prompt": "O Leão da Montanha fazia parte dos Yogi Yahooies no programa de 1977 \"Scooby's All-Star Laff-a-Lympics\".",
+   "answers": [
+    "Verdadeiro",
+    "Falso"
+   ]
+  },
+  "80D37C58-A829-5A51-A83B-2E757362B9D9": {
+   "prompt": "No desenho de 1968 \"Corrida Maluca\", qual era o nome da dupla de homens das cavernas que andava no Boulder Mobile?",
+   "answers": [
+    "Os Irmãos Stone",
+    "Os Irmãos Rock",
+    "Os Irmãos Slag",
+    "Os Irmãos Slate"
+   ]
+  },
+  "0C7EDDC1-43AE-5EEF-91C4-18FEA3352733": {
+   "prompt": "Qual das Tartarugas Ninja Adolescentes Mutantes tradicionalmente usa uma bandana laranja?",
+   "answers": [
+    "Michelangelo",
+    "Rafael",
+    "Leonardo",
+    "Donatello"
+   ]
+  },
+  "CCD2AE16-1A84-5C18-A9C5-AF9A7E493A7D": {
+   "prompt": "A Nickelodeon rejeitou o piloto de \"Hora de Aventura\".",
+   "answers": [
+    "Falso",
+    "Verdadeiro"
+   ]
+  },
+  "F5CADF19-EFDD-5403-A65B-E6ECC24D7DBF": {
+   "prompt": "Quem criou a série do Cartoon Network \"Hora de Aventura\"?",
+   "answers": [
+    "J. G. Quintel",
+    "Pendleton Ward",
+    "Ben Bocquelet",
+    "Rebecca Sugar"
+   ]
+  },
+  "217CFAD1-2677-5152-843A-1F33869F87BB": {
+   "prompt": "Bill Cipher, da série \"Gravity Falls\", é o mocinho.",
+   "answers": [
+    "Falso",
+    "Verdadeiro"
+   ]
+  },
+  "6CBD9436-E698-5B36-84E7-BF8B8C53862E": {
+   "prompt": "Townsend Coleman fez a voz de qual tartaruga na série original de 1987 de \"As Tartarugas Ninja\"?",
+   "answers": [
+    "Michelangelo",
+    "Leonardo",
+    "Donatello",
+    "Rafael"
+   ]
+  },
+  "4D58717E-3A25-508C-899E-2D335967EA01": {
+   "prompt": "Qual é o nome verdadeiro do Dipper, de \"Gravity Falls\"?",
+   "answers": [
+    "Mason Pines",
+    "Mark Pines",
+    "Mable Pines",
+    "Jason Pines"
+   ]
+  },
+  "C630087A-C4C3-5741-A7F8-AC4A9715CDD7": {
+   "prompt": "Qual destes desenhos tinha um personagem chamado Heinz Doofenshmirtz?",
+   "answers": [
+    "Batman: A Série Animada",
+    "Phineas e Ferb",
+    "Ren e Stimpy",
+    "Ben 10"
+   ]
+  },
+  "7394B980-4C90-52DB-984E-F60B2D0ED804": {
+   "prompt": "No desenho de 1969 \"Dick Vigarista e Suas Máquinas Voadoras\", qual destes NÃO era um dos versos da música de abertura?",
+   "answers": [
+    "Jab him",
+    "Stab him",
+    "Nab him",
+    "Tab him"
+   ]
+  },
+  "CF9B5D86-2634-5005-983A-800436388812": {
+   "prompt": "Quantos episódios teve a quinta temporada de Samurai Jack?",
+   "answers": [
+    "13",
+    "12",
+    "11",
+    "10"
+   ]
+  },
+  "3E64C17A-898C-5548-988B-E12E2C7D8482": {
+   "prompt": "Como o personagem de quadrinhos Andy Capp é conhecido na Alemanha?",
+   "answers": [
+    "Dick Tingeler",
+    "Helmut Schmacker",
+    "Willi Wakker",
+    "Rod Tapper"
+   ]
+  },
+  "6DD7084B-A77D-5135-B323-1B17D0C3A365": {
+   "prompt": "Em \"Avatar: A Lenda de Aang\" e \"A Lenda de Korra\", a dobra de lava é uma técnica especializada da dobra de fogo.",
+   "answers": [
+    "Falso",
+    "Verdadeiro"
+   ]
+  },
+  "2B5740DA-D4CF-5600-B827-345A1F6A6C6D": {
+   "prompt": "Na franquia de filmes \"Shrek\", o Burro é interpretado por Eddie Murphy.",
+   "answers": [
+    "Verdadeiro",
+    "Falso"
+   ]
+  },
+  "E5EFB8FC-FA8C-5D2B-BA9F-D0C9725BCD99": {
+   "prompt": "Qual família de desenho animado mora no número 742 da Evergreen Terrace, em Springfield, EUA?",
+   "answers": [
+    "Os Flintstones",
+    "Os Griffin",
+    "Os Hill",
+    "Os Simpsons"
+   ]
+  },
+  "C9BE42FE-894B-5200-9112-41DED20DF0B9": {
+   "prompt": "Quem criou \"RWBY\"?",
+   "answers": [
+    "Monty Oum",
+    "Miles Luna",
+    "Kerry Shawcross",
+    "Shane Newville"
+   ]
+  },
+  "31241A20-8738-57CB-92FC-A74CF27F7E71": {
+   "prompt": "\"Danúbio Azul\" foi uma das peças musicais presentes no filme Fantasia, da Disney, de 1940.",
+   "answers": [
+    "Falso",
+    "Verdadeiro"
+   ]
+  },
+  "C1D9840A-B935-5663-B07D-6FA27BB72564": {
+   "prompt": "A personagem Diamante Branco, de Steven Universo, é dublada por quem?",
+   "answers": [
+    "Ellen McLain",
+    "Christine Ebersole",
+    "Aly Michalka",
+    "Rihanna"
+   ]
+  },
+  "78CD16E6-1125-5404-821A-EAEF4EABAD15": {
+   "prompt": "Qual personagem da Sanrio foi lançado em 1996?",
+   "answers": [
+    "Badtz-Maru",
+    "My Melody",
+    "Kerropi",
+    "Pompompurin"
+   ]
+  },
+  "7E6BD3FD-C8BC-5093-BA16-DFBD14D665E9": {
+   "prompt": "Qual destes personagens mora em um abacaxi no fundo do mar no desenho \"Bob Esponja Calça Quadrada\"?",
+   "answers": [
+    "Patrick Estrela",
+    "Bob Esponja Calça Quadrada",
+    "Sr. Sirigueijo",
+    "Lula Molusco Tentáculos"
+   ]
+  },
+  "AA868892-9F5D-5FA5-B67F-E58BEF3EC9EC": {
+   "prompt": "Qual é o nome verdadeiro do Scooby-Doo?",
+   "answers": [
+    "Shooby",
+    "Scooter",
+    "Scoobert",
+    "Scrappy"
+   ]
+  },
+  "EF35D602-56DF-5CF0-8096-15C59D5D97C1": {
+   "prompt": "Antes de se tornar o líder dos Autobots, Optimus Prime era conhecido por qual nome em Cybertron?",
+   "answers": [
+    "P-138",
+    "Orion Pax",
+    "Long Haul",
+    "Teletran-1"
+   ]
+  },
+  "4DC64592-BC67-5FA0-A7AB-A391FEFEF822": {
+   "prompt": "O Pato Donald fez o papel de Bob Cratchit na adaptação da Disney de 1983 de \"Um Conto de Natal\".",
+   "answers": [
+    "Falso",
+    "Verdadeiro"
+   ]
+  }
+ }
+}

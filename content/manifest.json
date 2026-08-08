@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T09:32:55Z",
+  "generatedAt": "2026-08-08T09:42:12Z",
   "packs": [
     {
       "categoryID": "general",
@@ -825,7 +825,57 @@
       "version": 2,
       "url": "cartoons.pack.json",
       "sha256": "9c6928b51011914b572e8deb5d5fdc837b54f569d9a98907dc94318ac0c2b2f5",
-      "questionCount": 104
+      "questionCount": 104,
+      "localizations": {
+        "de": {
+          "url": "cartoons.de.pack.json",
+          "sha256": "c52f74f529fb48cdaaa7cf7a6a3461b0ef22a0971035642aa2f5f4ed159fca77",
+          "questionCount": 104,
+          "translatedCount": 104
+        },
+        "es": {
+          "url": "cartoons.es.pack.json",
+          "sha256": "342797a12d42e7d8868ef80a1b206a7c63d3afe518513af1b20099cf590caa88",
+          "questionCount": 104,
+          "translatedCount": 104
+        },
+        "fr": {
+          "url": "cartoons.fr.pack.json",
+          "sha256": "72f2aabae03fa75e381c5d17af5faccc0770940004e095909559f13da5714d52",
+          "questionCount": 104,
+          "translatedCount": 104
+        },
+        "it": {
+          "url": "cartoons.it.pack.json",
+          "sha256": "6f0cf7ce872c8984dc50167066d3b46886b6fe3c4825c5755a0dd29ec88c277e",
+          "questionCount": 104,
+          "translatedCount": 104
+        },
+        "ja": {
+          "url": "cartoons.ja.pack.json",
+          "sha256": "3ecd5565602846795edd8e1dd237f542df41938e6f59be3e61e3075ed7e1c860",
+          "questionCount": 104,
+          "translatedCount": 104
+        },
+        "ko": {
+          "url": "cartoons.ko.pack.json",
+          "sha256": "f346a3e9d9e438794ffb6dd433798f50c0127e446fa6416d00b77f7e756393b8",
+          "questionCount": 104,
+          "translatedCount": 104
+        },
+        "pt-BR": {
+          "url": "cartoons.pt-BR.pack.json",
+          "sha256": "8e18ed0267a5ecfede87e2ec420edd6abf5f05760be5a3ad7a0920c09e460006",
+          "questionCount": 104,
+          "translatedCount": 104
+        },
+        "zh-Hans": {
+          "url": "cartoons.zh-Hans.pack.json",
+          "sha256": "3fe7ebb9cbbac037e185acb3a9928e1d6815b05c40a01844a7836815c6bda1c4",
+          "questionCount": 104,
+          "translatedCount": 104
+        }
+      }
     },
     {
       "categoryID": "comics",
