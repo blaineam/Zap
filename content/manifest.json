@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-09T01:40:39Z",
+  "generatedAt": "2026-08-09T02:38:26Z",
   "packs": [
     {
       "categoryID": "general",
@@ -349,7 +349,57 @@
       "version": 4,
       "url": "music.pack.json",
       "sha256": "89995f3529b476af3017369c875614d1e417080fcb537dfb8cde8106c2b26e3c",
-      "questionCount": 504
+      "questionCount": 504,
+      "localizations": {
+        "de": {
+          "url": "music.de.pack.json",
+          "sha256": "f2a78209b2fb87641f35905205cb07c05e06c4d5041ea106cdcf0078f72037e6",
+          "questionCount": 504,
+          "translatedCount": 504
+        },
+        "es": {
+          "url": "music.es.pack.json",
+          "sha256": "4053b581b3223295f84a9f81c720b9c4c7feb4a06cdce725d18c41b5d40ba5c7",
+          "questionCount": 504,
+          "translatedCount": 504
+        },
+        "fr": {
+          "url": "music.fr.pack.json",
+          "sha256": "100cd13bf19bab08a92776c8cc90780c2dc9e75a1f178dd0b2cd61c80f165653",
+          "questionCount": 504,
+          "translatedCount": 504
+        },
+        "it": {
+          "url": "music.it.pack.json",
+          "sha256": "eb064405fcd4077440efe3dec9a7e1e7974e0f5972f239037fd5f13b1e8cff0b",
+          "questionCount": 504,
+          "translatedCount": 504
+        },
+        "ja": {
+          "url": "music.ja.pack.json",
+          "sha256": "5298d328a9ec21dad9dec4bce6f62741138700884e45bc89dc1484f17b433487",
+          "questionCount": 504,
+          "translatedCount": 504
+        },
+        "ko": {
+          "url": "music.ko.pack.json",
+          "sha256": "f01afc33c91caa39ea154d188a0823a0318faf34e3a32aa83e699855a251a6a5",
+          "questionCount": 504,
+          "translatedCount": 504
+        },
+        "pt-BR": {
+          "url": "music.pt-BR.pack.json",
+          "sha256": "5e53a79ef3c482a69dab81b168de18bf4add6ef3053e9733a8e2839d280b66fb",
+          "questionCount": 504,
+          "translatedCount": 504
+        },
+        "zh-Hans": {
+          "url": "music.zh-Hans.pack.json",
+          "sha256": "35a186a8505a5eca2124d2a9d774467121983bf3bbd80e555b8d8d17917c8310",
+          "questionCount": 504,
+          "translatedCount": 504
+        }
+      }
     },
     {
       "categoryID": "sports",
