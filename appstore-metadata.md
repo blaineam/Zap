@@ -20,6 +20,9 @@ PLAY YOUR WAY
 27 CATEGORIES, 5,000+ QUESTIONS (AND GROWING)
 General Knowledge, Science, History, Geography, Film & TV, Music, Sports, Football, Soccer, Baseball, Basketball, Hockey, Olympics, Video Games, Anime, Bible, and more. New questions arrive automatically — no app update required. Top the leaderboards and unlock 12 achievements.
 
+PLAY IN YOUR LANGUAGE
+The full app is localized into German, Spanish, French, Italian, Japanese, Korean, Brazilian Portuguese, and Simplified Chinese (plus English). Trivia packs are localized too — same question order and answers across languages, so mixed-language multiplayer stays fair.
+
 BUILT TO FEEL GREAT
 Cards flip and grow as you draw them, lightning cracks down the moment you hit a Zap, snappy haptics, and the original Zap sound design make every round a thrill.
 
@@ -28,15 +31,16 @@ Both players get the same questions and the same shuffled grid, so every duel co
 Some trivia questions are provided by the Open Trivia Database (opentdb.com), licensed under CC BY-SA 4.0.
 
 ## keywords
-quiz,press your luck,card game,blackjack,trivia game,game center,imessage,multiplayer,brain,party
+quiz,trivia,multiplayer,gamecenter,imessage,cardgame,localization,brain,party,duel
 
 ## promotional_text
-Trivia meets press-your-luck! Win the race, then flip cards to bank points — but don't draw a Zap. Duel friends over Game Center or right inside iMessage.
+Trivia meets press-your-luck — now in 9 languages. Win the race, flip cards to bank points, and don't draw a Zap. Duel friends on Game Center or in iMessage.
 
 ## whats_new
-• Refreshed App Store preview screenshots
-• Behind-the-scenes polish and stability improvements
-
+• Full app localization in 8 languages (plus English): menus, gameplay, online lobby, results, settings, and the iMessage app
+• Localized trivia packs across all 27 categories — same questions and fair multiplayer across languages
+• Automatic language selection with English fallback when needed
+• More OTA questions and ongoing content polish
 
 ## marketing_url
 https://wemiller.com/apps/zap/
