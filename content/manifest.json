@@ -1,13 +1,63 @@
 {
   "version": 1,
-  "generatedAt": "2026-08-08T22:32:06Z",
+  "generatedAt": "2026-08-09T01:40:39Z",
   "packs": [
     {
       "categoryID": "general",
       "version": 4,
       "url": "general.pack.json",
       "sha256": "d9b040f6fd2a00d4dfdffff02bef5329b7f909fdc20cc069f11e7adf53ed006a",
-      "questionCount": 478
+      "questionCount": 478,
+      "localizations": {
+        "de": {
+          "url": "general.de.pack.json",
+          "sha256": "05ae481c977a1f3feaec1ae058ecb17dc3df304c52333a1788f771ecbdf18a42",
+          "questionCount": 478,
+          "translatedCount": 478
+        },
+        "es": {
+          "url": "general.es.pack.json",
+          "sha256": "1602cbc320dcd9c978642bd022253df6d4be22d67ea969335813fd08b3efa285",
+          "questionCount": 478,
+          "translatedCount": 478
+        },
+        "fr": {
+          "url": "general.fr.pack.json",
+          "sha256": "341156b10c44df5dfe647efbb3695df33ef6e3a11e3fc57a9f97f30d717c8278",
+          "questionCount": 478,
+          "translatedCount": 478
+        },
+        "it": {
+          "url": "general.it.pack.json",
+          "sha256": "478bc6bf0f57dbda174f78800a691ba0cc1cfd5f72b2bdea3709637fb412f8f7",
+          "questionCount": 478,
+          "translatedCount": 478
+        },
+        "ja": {
+          "url": "general.ja.pack.json",
+          "sha256": "4fa1dd66c7c372aaaaeb251098cf1f66362d494d1d88aa35e3156e0df86487d9",
+          "questionCount": 478,
+          "translatedCount": 478
+        },
+        "ko": {
+          "url": "general.ko.pack.json",
+          "sha256": "3a51c2df6591090150b06389e19fc47e7d4e6783ee3d3d626a23176ff083beb5",
+          "questionCount": 478,
+          "translatedCount": 478
+        },
+        "pt-BR": {
+          "url": "general.pt-BR.pack.json",
+          "sha256": "f7f4e95a305891da09b0f9c987523bc0bb544e4c9d0ff9fa68ce910eb7a4d3bd",
+          "questionCount": 478,
+          "translatedCount": 478
+        },
+        "zh-Hans": {
+          "url": "general.zh-Hans.pack.json",
+          "sha256": "b3a5eab7450fedd51a8f21e8328f8c388ec90afc2fe7efd215a865d0ebaf9f21",
+          "questionCount": 478,
+          "translatedCount": 478
+        }
+      }
     },
     {
       "categoryID": "science",
