@@ -38,6 +38,37 @@ if ! command -v xcodegen >/dev/null 2>&1; then
     brew install xcodegen
 fi
 
+# ---- sibling local packages ------------------------------------------------
+# project.yml pins MillerKit as a local path package:
+#   packages.MillerKit.path: ../Libraries/MillerKit
+# That path exists in the monorepo checkout developers use locally, but Xcode
+# Cloud only clones the Zap repo — so xcodegen fails with:
+#   Spec validation error: Invalid local package "MillerKit"
+#
+# Materialize the private MillerKit repo as that sibling path before
+# xcodegen. In App Store Connect → Xcode Cloud → Zap workflow, add
+# github.com/blaineam/MillerKit as an *Additional Repository* so this clone
+# is authenticated (Zap access alone is not enough).
+cd "$CI_PRIMARY_REPOSITORY_PATH"
+MILLERKIT_PATH="$(cd .. && pwd)/Libraries/MillerKit"
+MILLERKIT_URL="${MILLERKIT_GIT_URL:-https://github.com/blaineam/MillerKit.git}"
+MILLERKIT_REF="${MILLERKIT_GIT_REF:-main}"
+if [ ! -f "$MILLERKIT_PATH/Package.swift" ]; then
+    echo "→ cloning MillerKit into $MILLERKIT_PATH (ref: $MILLERKIT_REF)"
+    mkdir -p "$(dirname "$MILLERKIT_PATH")"
+    rm -rf "$MILLERKIT_PATH"
+    if ! git clone --depth 1 --branch "$MILLERKIT_REF" "$MILLERKIT_URL" "$MILLERKIT_PATH"; then
+        echo "✗ failed to clone MillerKit from $MILLERKIT_URL"
+        echo "  Grant Xcode Cloud access: App Store Connect → Xcode Cloud → this"
+        echo "  workflow → Environment → Additional Repositories → add MillerKit."
+        echo "  (Zap-only access does not cover sibling private packages.)"
+        exit 1
+    fi
+else
+    echo "→ MillerKit already present at $MILLERKIT_PATH"
+fi
+# ---- end sibling local packages --------------------------------------------
+
 echo "→ generating Zap.xcodeproj from project.yml"
 cd "$CI_PRIMARY_REPOSITORY_PATH"
 xcodegen
