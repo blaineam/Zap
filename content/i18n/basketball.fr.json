@@ -537,6 +537,15 @@
     "18 pieds",
     "20 pieds"
    ]
+  },
+  "D97B9651-700A-5E59-ABCC-C40C72177726": {
+   "prompt": "Quel joueur de NBA a été échangé de façon célèbre aux Boston Celtics avec Kevin McHale et Robert Parish en 1980 ?",
+   "answers": [
+    "Robert Parish",
+    "Larry Bird",
+    "Danny Ainge",
+    "Dave Cowens"
+   ]
   }
  }
 }

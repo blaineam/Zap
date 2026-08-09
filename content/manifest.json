@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "generatedAt": "2026-08-09T02:38:26Z",
+  "version": 2,
+  "generatedAt": "2026-08-09T06:56:50Z",
   "packs": [
     {
       "categoryID": "general",
@@ -633,56 +633,56 @@
       "categoryID": "basketball",
       "version": 2,
       "url": "basketball.pack.json",
-      "sha256": "1f4a272712446991c0672c506cf5bdb44974498b6bb25d11873a1168abff6280",
-      "questionCount": 60,
+      "sha256": "910727e2acbe62e72dc9108e3b062d64613fe780b66826d057430934c1b7652d",
+      "questionCount": 61,
       "localizations": {
         "de": {
           "url": "basketball.de.pack.json",
-          "sha256": "3116b9915c4a87f3ea7eea76306eeb1d610111c0b0152eb12a659941c8c00537",
-          "questionCount": 60,
-          "translatedCount": 60
+          "sha256": "3596eb9743710eda54266f434246fa5662b8bc9de10fdc53c0e0534661531c14",
+          "questionCount": 61,
+          "translatedCount": 61
         },
         "es": {
           "url": "basketball.es.pack.json",
-          "sha256": "fc823552d027ca51c32b8e3f6f32ef7802c7bf17a2d44942ef9e3b6804ecb081",
-          "questionCount": 60,
-          "translatedCount": 60
+          "sha256": "2899ce30fc725db6ea89b3dfa91338159eef4f0aa698b31bc5831da3737d97af",
+          "questionCount": 61,
+          "translatedCount": 61
         },
         "fr": {
           "url": "basketball.fr.pack.json",
-          "sha256": "27ab1188a0d348f587fe16aaf8b7bc8280ff0684574dbb4ad00fb5d827bb7add",
-          "questionCount": 60,
-          "translatedCount": 60
+          "sha256": "daf61fa56e8bb0a6787b2b5e25762d0dd5537573edf245dbf3e5a2a2e4b158cf",
+          "questionCount": 61,
+          "translatedCount": 61
         },
         "it": {
           "url": "basketball.it.pack.json",
-          "sha256": "fa30639e8f71e3ac2a71099cd22c4154e586e505c10d6a262633c82c4af6d370",
-          "questionCount": 60,
-          "translatedCount": 60
+          "sha256": "ec97d2fed1c8b5ea3f0ce595a9219af016ede790607d0d8f443f3d4c7e1f095e",
+          "questionCount": 61,
+          "translatedCount": 61
         },
         "ja": {
           "url": "basketball.ja.pack.json",
-          "sha256": "d0eacc15388fbacc9ee0b8bfb1a67812e745db5c8e8c39125d16bee1f9586260",
-          "questionCount": 60,
-          "translatedCount": 60
+          "sha256": "c9a644622ae3599a6a13f883de12ca7f50685febeca7b88bc6b69d76f579e39f",
+          "questionCount": 61,
+          "translatedCount": 61
         },
         "ko": {
           "url": "basketball.ko.pack.json",
-          "sha256": "bc72756fd4287ac30606cfe9cf9033e5d46098809d19080ac0a8679bab7ed61d",
-          "questionCount": 60,
-          "translatedCount": 60
+          "sha256": "6c2e1fc452f58d06a66273cdfa34a33ea972feff5f5bbdb39aa6f3cee318bc08",
+          "questionCount": 61,
+          "translatedCount": 61
         },
         "pt-BR": {
           "url": "basketball.pt-BR.pack.json",
-          "sha256": "493306284fdf46d88579a6bcb45beda02f41d3f961ae7ed1ae2803d4d2ce87e7",
-          "questionCount": 60,
-          "translatedCount": 60
+          "sha256": "b287968e9063606b4fd8f56a9ec0801d8cf0cb69b58b8443142a94979dae0471",
+          "questionCount": 61,
+          "translatedCount": 61
         },
         "zh-Hans": {
           "url": "basketball.zh-Hans.pack.json",
-          "sha256": "7f080584a327485706ebc82c4f87ecf266dc547b2b5340b9fcfcf521cfdd5e1b",
-          "questionCount": 60,
-          "translatedCount": 60
+          "sha256": "d83d396a65ef2ab648e59579e14731617f468baccbf7ef16ab71205e7409987d",
+          "questionCount": 61,
+          "translatedCount": 61
         }
       }
     },
@@ -805,7 +805,57 @@
       "version": 4,
       "url": "videogames.pack.json",
       "sha256": "cae65827355a9ee6f178a71c5c097c0e7451eaa052bc03b6707dc02a696d2117",
-      "questionCount": 1195
+      "questionCount": 1195,
+      "localizations": {
+        "de": {
+          "url": "videogames.de.pack.json",
+          "sha256": "04d70f28424d029d4cebc98b8bf4bc43029944199cce8e71cf53815489827ba3",
+          "questionCount": 1195,
+          "translatedCount": 1195
+        },
+        "es": {
+          "url": "videogames.es.pack.json",
+          "sha256": "d1c9ab8c9f57c4f2f099ee8b950d4558a5bf3dc8e4687df9bbac4f1bacecf78c",
+          "questionCount": 1195,
+          "translatedCount": 1195
+        },
+        "fr": {
+          "url": "videogames.fr.pack.json",
+          "sha256": "d5c53cc434b1f0dbc3a4160f80b407ed7dcab0e2b37aac7b0e06f1a8092448ba",
+          "questionCount": 1195,
+          "translatedCount": 1195
+        },
+        "it": {
+          "url": "videogames.it.pack.json",
+          "sha256": "debb167b28d46ffe03f7020c7e6617a26fdd961741b588ef4131b53f978ede39",
+          "questionCount": 1195,
+          "translatedCount": 1195
+        },
+        "ja": {
+          "url": "videogames.ja.pack.json",
+          "sha256": "5146299d3af92e32b35d906f9f9ecfc544825580e04739146688ea39eee47973",
+          "questionCount": 1195,
+          "translatedCount": 1195
+        },
+        "ko": {
+          "url": "videogames.ko.pack.json",
+          "sha256": "ec171bc42edcda5e16da1c20dba5362ed37e2ed7b1bd6611e8a0eb89dfc91a88",
+          "questionCount": 1195,
+          "translatedCount": 1195
+        },
+        "pt-BR": {
+          "url": "videogames.pt-BR.pack.json",
+          "sha256": "4d139934a5e383610da9174f87162fcf389ed17180e9de3213ffeb3770a25e2b",
+          "questionCount": 1195,
+          "translatedCount": 1195
+        },
+        "zh-Hans": {
+          "url": "videogames.zh-Hans.pack.json",
+          "sha256": "eb54b13ff7e388df19a5fddfb13bf3bccbf65722b71591a52a11f999ae4fdb85",
+          "questionCount": 1195,
+          "translatedCount": 1195
+        }
+      }
     },
     {
       "categoryID": "boardgames",

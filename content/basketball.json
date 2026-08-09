@@ -3,223 +3,404 @@
   "questions": [
     {
       "prompt": "In which sport would you perform a slam dunk?",
-      "answers": ["Basketball", "Volleyball", "Tennis", "Hockey"],
+      "answers": [
+        "Basketball",
+        "Volleyball",
+        "Tennis",
+        "Hockey"
+      ],
       "correct": "Basketball",
       "difficulty": "easy"
     },
     {
       "prompt": "How many players are on the court per team in basketball?",
-      "answers": ["5", "6", "4", "7"],
+      "answers": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
       "correct": "5",
       "difficulty": "easy"
     },
     {
       "prompt": "How many points is a three-pointer worth in basketball?",
-      "answers": ["3", "2", "1", "4"],
+      "answers": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
       "correct": "3",
       "difficulty": "easy"
     },
     {
       "prompt": "What is the term for when a player takes too many steps without dribbling in basketball?",
-      "answers": ["Traveling", "Fouling", "Goaltending", "Charging"],
+      "answers": [
+        "Traveling",
+        "Fouling",
+        "Goaltending",
+        "Charging"
+      ],
       "correct": "Traveling",
       "difficulty": "easy"
     },
     {
       "prompt": "Which team did Michael Jordan play for the majority of his career?",
-      "answers": ["Los Angeles Lakers", "Boston Celtics", "Chicago Bulls", "Miami Heat"],
+      "answers": [
+        "Los Angeles Lakers",
+        "Boston Celtics",
+        "Chicago Bulls",
+        "Miami Heat"
+      ],
       "correct": "Chicago Bulls",
       "difficulty": "easy"
     },
     {
       "prompt": "Which city's NBA team is nicknamed the 'Magic'?",
-      "answers": ["Miami", "Orlando", "Tampa", "Jacksonville"],
+      "answers": [
+        "Miami",
+        "Orlando",
+        "Tampa",
+        "Jacksonville"
+      ],
       "correct": "Orlando",
       "difficulty": "easy"
     },
     {
       "prompt": "How long is an NBA game in regulation?",
-      "answers": ["48 minutes", "40 minutes", "60 minutes", "45 minutes"],
+      "answers": [
+        "48 minutes",
+        "40 minutes",
+        "60 minutes",
+        "45 minutes"
+      ],
       "correct": "48 minutes",
       "difficulty": "medium"
     },
     {
       "prompt": "In what year was the NBA founded?",
-      "answers": ["1946", "1950", "1939", "1953"],
+      "answers": [
+        "1946",
+        "1950",
+        "1939",
+        "1953"
+      ],
       "correct": "1946",
       "difficulty": "hard"
     },
     {
       "prompt": "Which team was the 2014-2015 NBA Champions?",
-      "answers": ["Golden State Warriors", "Houston Rockets", "Cleveland Cavaliers", "Atlanta Hawks"],
+      "answers": [
+        "Golden State Warriors",
+        "Houston Rockets",
+        "Cleveland Cavaliers",
+        "Atlanta Hawks"
+      ],
       "correct": "Golden State Warriors",
       "difficulty": "medium"
     },
     {
       "prompt": "Which team was the 2015-2016 NBA Champions?",
-      "answers": ["Cleveland Cavaliers", "Toronto Raptors", "Golden State Warriors", "Oklahoma City Thunder"],
+      "answers": [
+        "Cleveland Cavaliers",
+        "Toronto Raptors",
+        "Golden State Warriors",
+        "Oklahoma City Thunder"
+      ],
       "correct": "Cleveland Cavaliers",
       "difficulty": "medium"
     },
     {
       "prompt": "Which NBA player won Most Valuable Player for the 1999-2000 season?",
-      "answers": ["Allen Iverson", "Shaquille O'Neal", "Kobe Bryant", "Paul Pierce"],
+      "answers": [
+        "Allen Iverson",
+        "Shaquille O'Neal",
+        "Kobe Bryant",
+        "Paul Pierce"
+      ],
       "correct": "Shaquille O'Neal",
       "difficulty": "medium"
     },
     {
       "prompt": "Which NBA player has the most games played over the course of their career?",
-      "answers": ["Kevin Garnett", "Kobe Bryant", "Robert Parish", "Kareem Abdul-Jabbar"],
+      "answers": [
+        "Kevin Garnett",
+        "Kobe Bryant",
+        "Robert Parish",
+        "Kareem Abdul-Jabbar"
+      ],
       "correct": "Robert Parish",
       "difficulty": "medium"
     },
     {
       "prompt": "Which basketball team has appeared in the most NBA Finals?",
-      "answers": ["Philadelphia 76ers", "Boston Celtics", "Golden State Warriors", "Los Angeles Lakers"],
+      "answers": [
+        "Philadelphia 76ers",
+        "Boston Celtics",
+        "Golden State Warriors",
+        "Los Angeles Lakers"
+      ],
       "correct": "Los Angeles Lakers",
       "difficulty": "medium"
     },
     {
       "prompt": "Wilt Chamberlain scored his infamous 100-point game against the New York Knicks in 1962.",
-      "answers": ["True", "False"],
+      "answers": [
+        "True",
+        "False"
+      ],
       "correct": "True",
       "difficulty": "medium"
     },
     {
       "prompt": "Shaquille O'Neal made only one three-pointer in his entire NBA career.",
-      "answers": ["True", "False"],
+      "answers": [
+        "True",
+        "False"
+      ],
       "correct": "True",
       "difficulty": "easy"
     },
     {
       "prompt": "Which of these jersey numbers has Shaquille O'Neal never worn?",
-      "answers": ["32", "33", "35", "36"],
+      "answers": [
+        "32",
+        "33",
+        "35",
+        "36"
+      ],
       "correct": "35",
       "difficulty": "medium"
     },
     {
       "prompt": "What is the diameter of a standard NBA basketball hoop?",
-      "answers": ["18 inches", "16 inches", "20 inches", "22 inches"],
+      "answers": [
+        "18 inches",
+        "16 inches",
+        "20 inches",
+        "22 inches"
+      ],
       "correct": "18 inches",
       "difficulty": "medium"
     },
     {
       "prompt": "Which player is known as 'The Mailman' in NBA history?",
-      "answers": ["Charles Barkley", "Karl Malone", "Patrick Ewing", "John Stockton"],
+      "answers": [
+        "Charles Barkley",
+        "Karl Malone",
+        "Patrick Ewing",
+        "John Stockton"
+      ],
       "correct": "Karl Malone",
       "difficulty": "medium"
     },
     {
       "prompt": "Who holds the NBA record for most career points scored?",
-      "answers": ["Michael Jordan", "Wilt Chamberlain", "Kareem Abdul-Jabbar", "LeBron James"],
+      "answers": [
+        "Michael Jordan",
+        "Wilt Chamberlain",
+        "Kareem Abdul-Jabbar",
+        "LeBron James"
+      ],
       "correct": "LeBron James",
       "difficulty": "medium"
     },
     {
       "prompt": "How many points did LeBron James score in his first NBA game?",
-      "answers": ["41", "69", "25", "19"],
+      "answers": [
+        "41",
+        "69",
+        "25",
+        "19"
+      ],
       "correct": "25",
       "difficulty": "medium"
     },
     {
       "prompt": "Which team did LeBron James play for when he won his first NBA championship in 2012?",
-      "answers": ["Cleveland Cavaliers", "Los Angeles Lakers", "Miami Heat", "Boston Celtics"],
+      "answers": [
+        "Cleveland Cavaliers",
+        "Los Angeles Lakers",
+        "Miami Heat",
+        "Boston Celtics"
+      ],
       "correct": "Miami Heat",
       "difficulty": "medium"
     },
     {
       "prompt": "What number did Michael Jordan wear for the Chicago Bulls?",
-      "answers": ["32", "33", "23", "45"],
+      "answers": [
+        "32",
+        "33",
+        "23",
+        "45"
+      ],
       "correct": "23",
       "difficulty": "easy"
     },
     {
       "prompt": "Which player was nicknamed 'The Answer' and won the 2001 MVP award?",
-      "answers": ["Tracy McGrady", "Allen Iverson", "Steve Nash", "Ray Allen"],
+      "answers": [
+        "Tracy McGrady",
+        "Allen Iverson",
+        "Steve Nash",
+        "Ray Allen"
+      ],
       "correct": "Allen Iverson",
       "difficulty": "medium"
     },
     {
       "prompt": "Which NBA team is located in San Antonio?",
-      "answers": ["Houston Rockets", "Dallas Mavericks", "Oklahoma City Thunder", "San Antonio Spurs"],
+      "answers": [
+        "Houston Rockets",
+        "Dallas Mavericks",
+        "Oklahoma City Thunder",
+        "San Antonio Spurs"
+      ],
       "correct": "San Antonio Spurs",
       "difficulty": "easy"
     },
     {
       "prompt": "What is the height of a standard NBA basketball hoop from the floor?",
-      "answers": ["9 feet", "10 feet", "11 feet", "12 feet"],
+      "answers": [
+        "9 feet",
+        "10 feet",
+        "11 feet",
+        "12 feet"
+      ],
       "correct": "10 feet",
       "difficulty": "easy"
     },
     {
       "prompt": "Which team has won the most NBA championships?",
-      "answers": ["Chicago Bulls", "Golden State Warriors", "Boston Celtics", "Los Angeles Lakers"],
+      "answers": [
+        "Chicago Bulls",
+        "Golden State Warriors",
+        "Boston Celtics",
+        "Los Angeles Lakers"
+      ],
       "correct": "Boston Celtics",
       "difficulty": "medium"
     },
     {
       "prompt": "Which player's nickname was 'Magic'?",
-      "answers": ["Kareem Abdul-Jabbar", "James Worthy", "Earvin Johnson", "Byron Scott"],
+      "answers": [
+        "Kareem Abdul-Jabbar",
+        "James Worthy",
+        "Earvin Johnson",
+        "Byron Scott"
+      ],
       "correct": "Earvin Johnson",
       "difficulty": "easy"
     },
     {
       "prompt": "Larry Bird played his entire NBA career with which team?",
-      "answers": ["Indiana Pacers", "Los Angeles Lakers", "Boston Celtics", "Detroit Pistons"],
+      "answers": [
+        "Indiana Pacers",
+        "Los Angeles Lakers",
+        "Boston Celtics",
+        "Detroit Pistons"
+      ],
       "correct": "Boston Celtics",
       "difficulty": "easy"
     },
     {
       "prompt": "Which player is known as 'The Black Mamba'?",
-      "answers": ["LeBron James", "Kevin Durant", "Kobe Bryant", "Dwyane Wade"],
+      "answers": [
+        "LeBron James",
+        "Kevin Durant",
+        "Kobe Bryant",
+        "Dwyane Wade"
+      ],
       "correct": "Kobe Bryant",
       "difficulty": "easy"
     },
     {
       "prompt": "In which year did the Golden State Warriors complete the greatest comeback in Finals history, overcoming a 3-1 deficit against the Thunder to reach the Finals?",
-      "answers": ["2014", "2016", "2018", "2019"],
+      "answers": [
+        "2014",
+        "2016",
+        "2018",
+        "2019"
+      ],
       "correct": "2016",
       "difficulty": "hard"
     },
     {
       "prompt": "What is the term for when a player blocks another player's shot back into the basket?",
-      "answers": ["Alley-Oop", "Goaltending", "Tip-In", "Putback"],
+      "answers": [
+        "Alley-Oop",
+        "Goaltending",
+        "Tip-In",
+        "Putback"
+      ],
       "correct": "Goaltending",
       "difficulty": "medium"
     },
     {
       "prompt": "Which player won the most NBA MVP awards with six?",
-      "answers": ["Wilt Chamberlain", "LeBron James", "Kareem Abdul-Jabbar", "Bill Russell"],
+      "answers": [
+        "Wilt Chamberlain",
+        "LeBron James",
+        "Kareem Abdul-Jabbar",
+        "Bill Russell"
+      ],
       "correct": "Kareem Abdul-Jabbar",
       "difficulty": "hard"
     },
     {
       "prompt": "Who invented basketball?",
-      "answers": ["Bill Russell", "James Naismith", "Chuck Taylor", "George Mikan"],
+      "answers": [
+        "Bill Russell",
+        "James Naismith",
+        "Chuck Taylor",
+        "George Mikan"
+      ],
       "correct": "James Naismith",
       "difficulty": "easy"
     },
     {
       "prompt": "In what country was basketball invented?",
-      "answers": ["United States", "Canada", "United Kingdom", "Brazil"],
+      "answers": [
+        "United States",
+        "Canada",
+        "United Kingdom",
+        "Brazil"
+      ],
       "correct": "United States",
       "difficulty": "easy"
     },
     {
       "prompt": "Which player holds the record for most rebounds in a single NBA game with 55?",
-      "answers": ["Bill Russell", "Kareem Abdul-Jabbar", "Wilt Chamberlain", "Moses Malone"],
+      "answers": [
+        "Bill Russell",
+        "Kareem Abdul-Jabbar",
+        "Wilt Chamberlain",
+        "Moses Malone"
+      ],
       "correct": "Wilt Chamberlain",
       "difficulty": "hard"
     },
     {
       "prompt": "Stephen Curry plays for which NBA team?",
-      "answers": ["Los Angeles Clippers", "Sacramento Kings", "Golden State Warriors", "Phoenix Suns"],
+      "answers": [
+        "Los Angeles Clippers",
+        "Sacramento Kings",
+        "Golden State Warriors",
+        "Phoenix Suns"
+      ],
       "correct": "Golden State Warriors",
       "difficulty": "easy"
     },
     {
       "prompt": "Which NBA player was famously traded to the Boston Celtics alongside Kevin McHale and Robert Parish in 1980?",
-      "answers": ["Larry Bird", "Danny Ainge", "Dave Cowens", "Jo Jo White"],
+      "answers": [
+        "Robert Parish",
+        "Larry Bird",
+        "Danny Ainge",
+        "Dave Cowens"
+      ],
       "correct": "Robert Parish",
       "difficulty": "hard"
     },
@@ -236,67 +417,122 @@
     },
     {
       "prompt": "How many personal fouls does it take to foul out of an NBA game?",
-      "answers": ["4", "5", "6", "7"],
+      "answers": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
       "correct": "6",
       "difficulty": "medium"
     },
     {
       "prompt": "Which team won the first NBA championship in 1947?",
-      "answers": ["New York Knicks", "Boston Celtics", "Minneapolis Lakers", "Philadelphia Warriors"],
+      "answers": [
+        "New York Knicks",
+        "Boston Celtics",
+        "Minneapolis Lakers",
+        "Philadelphia Warriors"
+      ],
       "correct": "Philadelphia Warriors",
       "difficulty": "hard"
     },
     {
       "prompt": "In the NBA, how many seconds does a team have to advance the ball past half-court?",
-      "answers": ["6 seconds", "8 seconds", "10 seconds", "12 seconds"],
+      "answers": [
+        "6 seconds",
+        "8 seconds",
+        "10 seconds",
+        "12 seconds"
+      ],
       "correct": "8 seconds",
       "difficulty": "medium"
     },
     {
       "prompt": "Which Hall of Fame center played his entire career with the San Antonio Spurs and won five titles?",
-      "answers": ["David Robinson", "Tim Duncan", "Hakeem Olajuwon", "Patrick Ewing"],
+      "answers": [
+        "David Robinson",
+        "Tim Duncan",
+        "Hakeem Olajuwon",
+        "Patrick Ewing"
+      ],
       "correct": "Tim Duncan",
       "difficulty": "medium"
     },
     {
       "prompt": "Which NBA team is nicknamed the 'Knicks'?",
-      "answers": ["New York Knicks", "Brooklyn Nets", "New Jersey Nets", "Boston Celtics"],
+      "answers": [
+        "New York Knicks",
+        "Brooklyn Nets",
+        "New Jersey Nets",
+        "Boston Celtics"
+      ],
       "correct": "New York Knicks",
       "difficulty": "easy"
     },
     {
       "prompt": "Which player was nicknamed 'The Dream' and played for the Houston Rockets?",
-      "answers": ["Clyde Drexler", "Hakeem Olajuwon", "Charles Barkley", "David Robinson"],
+      "answers": [
+        "Clyde Drexler",
+        "Hakeem Olajuwon",
+        "Charles Barkley",
+        "David Robinson"
+      ],
       "correct": "Hakeem Olajuwon",
       "difficulty": "medium"
     },
     {
       "prompt": "What is the NBA shot clock duration?",
-      "answers": ["20 seconds", "24 seconds", "30 seconds", "35 seconds"],
+      "answers": [
+        "20 seconds",
+        "24 seconds",
+        "30 seconds",
+        "35 seconds"
+      ],
       "correct": "24 seconds",
       "difficulty": "medium"
     },
     {
       "prompt": "Which player scored 81 points in a single NBA game in 2006 — second only to Wilt Chamberlain's 100?",
-      "answers": ["LeBron James", "Kobe Bryant", "Michael Jordan", "Allen Iverson"],
+      "answers": [
+        "LeBron James",
+        "Kobe Bryant",
+        "Michael Jordan",
+        "Allen Iverson"
+      ],
       "correct": "Kobe Bryant",
       "difficulty": "medium"
     },
     {
       "prompt": "Which NBA franchise was originally known as the New Jersey Nets?",
-      "answers": ["Philadelphia 76ers", "Brooklyn Nets", "New York Knicks", "Toronto Raptors"],
+      "answers": [
+        "Philadelphia 76ers",
+        "Brooklyn Nets",
+        "New York Knicks",
+        "Toronto Raptors"
+      ],
       "correct": "Brooklyn Nets",
       "difficulty": "easy"
     },
     {
       "prompt": "Which team lost the 2016 NBA Finals after leading the series 3-1?",
-      "answers": ["Golden State Warriors", "Oklahoma City Thunder", "Cleveland Cavaliers", "Toronto Raptors"],
+      "answers": [
+        "Golden State Warriors",
+        "Oklahoma City Thunder",
+        "Cleveland Cavaliers",
+        "Toronto Raptors"
+      ],
       "correct": "Golden State Warriors",
       "difficulty": "medium"
     },
     {
       "prompt": "Which NBA team plays home games at the Crypto.com Arena in Los Angeles?",
-      "answers": ["Los Angeles Clippers", "Sacramento Kings", "Los Angeles Lakers", "Phoenix Suns"],
+      "answers": [
+        "Los Angeles Clippers",
+        "Sacramento Kings",
+        "Los Angeles Lakers",
+        "Phoenix Suns"
+      ],
       "correct": "Los Angeles Lakers",
       "difficulty": "medium"
     },
@@ -313,67 +549,122 @@
     },
     {
       "prompt": "Which player was famously known for his 'fadeaway' jump shot and wore number 24 for the Los Angeles Lakers?",
-      "answers": ["LeBron James", "Shaquille O'Neal", "Kobe Bryant", "Magic Johnson"],
+      "answers": [
+        "LeBron James",
+        "Shaquille O'Neal",
+        "Kobe Bryant",
+        "Magic Johnson"
+      ],
       "correct": "Kobe Bryant",
       "difficulty": "easy"
     },
     {
       "prompt": "The NBA Finals MVP award is named after which legendary player?",
-      "answers": ["Bill Russell", "Michael Jordan", "Kareem Abdul-Jabbar", "Magic Johnson"],
+      "answers": [
+        "Bill Russell",
+        "Michael Jordan",
+        "Kareem Abdul-Jabbar",
+        "Magic Johnson"
+      ],
       "correct": "Bill Russell",
       "difficulty": "hard"
     },
     {
       "prompt": "Which small forward for the Oklahoma City Thunder was the NBA MVP from 2013 to 2014?",
-      "answers": ["James Harden", "Russell Westbrook", "Kevin Durant", "Serge Ibaka"],
+      "answers": [
+        "James Harden",
+        "Russell Westbrook",
+        "Kevin Durant",
+        "Serge Ibaka"
+      ],
       "correct": "Kevin Durant",
       "difficulty": "medium"
     },
     {
       "prompt": "How many NBA championships did Michael Jordan win with the Chicago Bulls?",
-      "answers": ["4", "5", "6", "7"],
+      "answers": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
       "correct": "6",
       "difficulty": "easy"
     },
     {
       "prompt": "Which guard for the Phoenix Suns won back-to-back MVP awards in 2005 and 2006?",
-      "answers": ["Allen Iverson", "Steve Nash", "Chris Paul", "Tony Parker"],
+      "answers": [
+        "Allen Iverson",
+        "Steve Nash",
+        "Chris Paul",
+        "Tony Parker"
+      ],
       "correct": "Steve Nash",
       "difficulty": "medium"
     },
     {
       "prompt": "What does 'PF' stand for in NBA statistics?",
-      "answers": ["Personal Fouls", "Power Forward", "Points For", "Passing Frequency"],
+      "answers": [
+        "Personal Fouls",
+        "Power Forward",
+        "Points For",
+        "Passing Frequency"
+      ],
       "correct": "Personal Fouls",
       "difficulty": "medium"
     },
     {
       "prompt": "The Milwaukee Bucks won the 2021 NBA championship, their first title since what year?",
-      "answers": ["1971", "1982", "1994", "2004"],
+      "answers": [
+        "1971",
+        "1982",
+        "1994",
+        "2004"
+      ],
       "correct": "1971",
       "difficulty": "hard"
     },
     {
       "prompt": "Which team plays home games at the TD Garden in Boston?",
-      "answers": ["Boston Celtics", "New York Knicks", "Brooklyn Nets", "Philadelphia 76ers"],
+      "answers": [
+        "Boston Celtics",
+        "New York Knicks",
+        "Brooklyn Nets",
+        "Philadelphia 76ers"
+      ],
       "correct": "Boston Celtics",
       "difficulty": "easy"
     },
     {
       "prompt": "Which NBA player won the Rookie of the Year award in 2003-04?",
-      "answers": ["Dwyane Wade", "Carmelo Anthony", "LeBron James", "Chris Bosh"],
+      "answers": [
+        "Dwyane Wade",
+        "Carmelo Anthony",
+        "LeBron James",
+        "Chris Bosh"
+      ],
       "correct": "LeBron James",
       "difficulty": "medium"
     },
     {
       "prompt": "Bill Russell won 11 NBA championships in his career. He played for which team?",
-      "answers": ["Los Angeles Lakers", "Chicago Bulls", "Boston Celtics", "New York Knicks"],
+      "answers": [
+        "Los Angeles Lakers",
+        "Chicago Bulls",
+        "Boston Celtics",
+        "New York Knicks"
+      ],
       "correct": "Boston Celtics",
       "difficulty": "medium"
     },
     {
       "prompt": "What is the width of the free throw lane (the 'paint') in the NBA?",
-      "answers": ["12 feet", "16 feet", "18 feet", "20 feet"],
+      "answers": [
+        "12 feet",
+        "16 feet",
+        "18 feet",
+        "20 feet"
+      ],
       "correct": "16 feet",
       "difficulty": "hard"
     }

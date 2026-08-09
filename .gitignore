@@ -29,3 +29,6 @@ node_modules/
 ## They appear when the content build rewrites files in an iCloud-synced folder.
 * [0-9].json
 * [0-9].png
+
+# local translation dashboard / runner state
+.progress/

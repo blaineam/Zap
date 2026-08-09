@@ -7,6 +7,10 @@
 //   node scripts/translate-pack.mjs <categoryID> [more categoryIDs…]
 //       [--langs de,es,…]   only these locales (default: all 8)
 //       [--force]           retranslate everything, ignoring the sidecar cache
+//       [--provider claude|apple|grok]  AI provider (default: grok)
+//       [--concurrency N]   locales in flight (default: 4)
+//       [--batch-size N]    questions per AI call (default: 40)
+//       [--model <id>]      grok model id (default: grok-4-1-fast-non-reasoning)
 //
 // Flow:
 //   * Reads the compiled base pack content/<cat>.pack.json (run
@@ -39,11 +43,13 @@ import { promisify } from "node:util";
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { homedir } from "node:os";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const CONTENT = join(ROOT, "content");
 const I18N = join(CONTENT, "i18n");
 const ROCKET = join(ROOT, "../_shared/rocket/rocket.mjs");
+const HOME = homedir();
 
 export const LOCALES = ["de", "es", "fr", "it", "ja", "ko", "pt-BR", "zh-Hans"];
 const LOCALE_NAMES = {
@@ -52,7 +58,7 @@ const LOCALE_NAMES = {
   "zh-Hans": "Simplified Chinese",
 };
 const GLOSSARY = ["Zap", "Game Center", "iMessage"];
-const BATCH_SIZE = 40;
+const PROVIDERS = ["claude", "apple", "grok"];
 const execFileAsync = promisify(execFile);
 
 const argv = process.argv.slice(2);
@@ -61,18 +67,107 @@ const langsArg = argv.includes("--langs") ? argv[argv.indexOf("--langs") + 1] : 
 const langs = langsArg ? langsArg.split(",").map((s) => s.trim()).filter(Boolean) : LOCALES;
 const concArg = argv.includes("--concurrency") ? argv[argv.indexOf("--concurrency") + 1] : null;
 const CONCURRENCY = Math.max(1, Number(concArg) || 4);
-const categories = argv.filter((a) => !a.startsWith("--") && a !== langsArg && a !== concArg);
+const providerArg = argv.includes("--provider") ? argv[argv.indexOf("--provider") + 1] : "grok";
+const PROVIDER = String(providerArg || "grok");
+const batchArg = argv.includes("--batch-size") ? argv[argv.indexOf("--batch-size") + 1] : null;
+const BATCH_SIZE = Math.max(1, Number(batchArg) || 40);
+const modelArg = argv.includes("--model") ? argv[argv.indexOf("--model") + 1] : null;
+const GROK_MODEL = String(modelArg || process.env.ZAP_GROK_MODEL || "grok-4-1-fast-non-reasoning");
+const flagValues = new Set([langsArg, concArg, providerArg, batchArg, modelArg].filter(Boolean));
+const categories = argv.filter((a) => !a.startsWith("--") && !flagValues.has(a));
 for (const l of langs) if (!LOCALES.includes(l)) { console.error(`✗ unsupported locale ${l} (supported: ${LOCALES.join(", ")})`); process.exit(1); }
-if (categories.length === 0) { console.error("usage: node scripts/translate-pack.mjs <categoryID>… [--langs de,es] [--force]"); process.exit(1); }
+if (!PROVIDERS.includes(PROVIDER)) { console.error(`✗ unsupported provider ${PROVIDER} (supported: ${PROVIDERS.join(", ")})`); process.exit(1); }
+if (categories.length === 0) {
+  console.error("usage: node scripts/translate-pack.mjs <categoryID>… [--langs de,es] [--force] [--provider grok|claude|apple] [--batch-size N] [--model id]");
+  process.exit(1);
+}
+
+function parseJSONObject(text) {
+  // Strip markdown fences and control chars that break JSON.parse.
+  let s = String(text || "").replace(/```(?:json)?/gi, "").replace(/```/g, "");
+  // eslint-disable-next-line no-control-regex
+  s = s.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, " ");
+  const start = s.indexOf("{");
+  if (start < 0) throw new Error(`AI reply had no JSON object:\n${s.slice(0, 400)}`);
+  // Brace-scan the first complete object so trailing commentary / second objects don't break parse.
+  let depth = 0;
+  let inStr = false;
+  let esc = false;
+  let end = -1;
+  for (let i = start; i < s.length; i++) {
+    const ch = s[i];
+    if (inStr) {
+      if (esc) esc = false;
+      else if (ch === "\\") esc = true;
+      else if (ch === "\"") inStr = false;
+      continue;
+    }
+    if (ch === "\"") { inStr = true; continue; }
+    if (ch === "{") depth++;
+    else if (ch === "}") {
+      depth--;
+      if (depth === 0) { end = i; break; }
+    }
+  }
+  if (end < 0) throw new Error(`AI reply had incomplete JSON object:\n${s.slice(0, 400)}`);
+  return JSON.parse(s.slice(start, end + 1));
+}
+
+function loadGrokToken() {
+  if (process.env.XAI_API_KEY) return process.env.XAI_API_KEY;
+  if (process.env.GROK_API_KEY) return process.env.GROK_API_KEY;
+  const authPath = join(HOME || "", ".grok", "auth.json");
+  if (!existsSync(authPath)) throw new Error("no XAI_API_KEY and ~/.grok/auth.json missing");
+  const auth = JSON.parse(readFileSync(authPath, "utf8"));
+  const entry = Object.values(auth).find((v) => v && typeof v === "object" && v.key);
+  if (!entry?.key) throw new Error("no usable token in ~/.grok/auth.json");
+  return entry.key;
+}
+
+async function askGrok(prompt) {
+  const token = loadGrokToken();
+  const body = {
+    model: GROK_MODEL,
+    temperature: 0.2,
+    messages: [
+      {
+        role: "system",
+        content: "You are a precise localization engine. Reply with ONLY a single valid JSON object. No markdown fences, no commentary, no trailing text.",
+      },
+      { role: "user", content: prompt },
+    ],
+  };
+  const res = await fetch("https://api.x.ai/v1/chat/completions", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(body),
+  });
+  const raw = await res.text();
+  if (!res.ok) throw new Error(`grok HTTP ${res.status}: ${raw.slice(0, 300)}`);
+  let content;
+  try {
+    content = JSON.parse(raw)?.choices?.[0]?.message?.content;
+  } catch {
+    throw new Error(`grok envelope not JSON: ${raw.slice(0, 300)}`);
+  }
+  if (typeof content !== "string") throw new Error(`grok empty content: ${raw.slice(0, 300)}`);
+  return parseJSONObject(content);
+}
+
+async function askRocket(prompt) {
+  const { stdout: out } = await execFileAsync("node", [ROCKET, "ai", prompt, "--provider", PROVIDER], {
+    encoding: "utf8", maxBuffer: 64 * 1024 * 1024, cwd: dirname(ROCKET),
+    timeout: 600_000,
+  });
+  return parseJSONObject(out);
+}
 
 async function askAI(prompt) {
-  const { stdout: out } = await execFileAsync("node", [ROCKET, "ai", prompt, "--provider", "claude"], {
-    encoding: "utf8", maxBuffer: 64 * 1024 * 1024, cwd: dirname(ROCKET),
-  });
-  const start = out.indexOf("{");
-  const end = out.lastIndexOf("}");
-  if (start < 0 || end < 0) throw new Error(`AI reply had no JSON object:\n${out.slice(0, 400)}`);
-  return JSON.parse(out.slice(start, end + 1));
+  if (PROVIDER === "grok") return askGrok(prompt);
+  return askRocket(prompt);
 }
 
 function validEntry(base, t) {

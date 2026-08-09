@@ -537,6 +537,15 @@
     "18 Fuß",
     "20 Fuß"
    ]
+  },
+  "D97B9651-700A-5E59-ABCC-C40C72177726": {
+   "prompt": "Welcher NBA-Spieler wurde 1980 zusammen mit Kevin McHale und Robert Parish zu den Boston Celtics getauscht?",
+   "answers": [
+    "Robert Parish",
+    "Larry Bird",
+    "Danny Ainge",
+    "Dave Cowens"
+   ]
   }
  }
 }
