@@ -53,8 +53,8 @@ https://wemiller.com/privacy/
 
 ## availability
 <!-- Store policy — applied by: rocket territories "Zap" --apply   (_shared/rocket/docs/compliance.md)
-     monetised app — out of the EU (DSA trader status not declared), France (ANSSI crypto filing) and China (ICP filing) -->
-exclude: eu, france, china
+     monetised app — out of the EU (DSA trader status not declared) and France (ANSSI crypto filing) -->
+exclude: eu, france
 new_territories: yes
 
 ## price
