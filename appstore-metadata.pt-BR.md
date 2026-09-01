@@ -43,10 +43,7 @@ quiz,trivia,multiplayer,gamecenter,imessage,jogocartas,localização,cérebro,fe
 Trivia encontra o risco — agora em 9 idiomas. Vence a corrida, vire cartas para guardar pontos e não tire um Zap. Desafie amigos no Game Center ou no iMessage.
 
 ## whats_new
-• Localização completa do app em 8 idiomas (além do inglês): menus, jogabilidade, lobby online, resultados, configurações e o app do iMessage
-• Pacotes de curiosidades localizados em todas as 27 categorias — mesmas perguntas e multiplayer justo entre idiomas
-• Seleção automática de idioma com fallback para inglês quando necessário
-• Mais perguntas OTA e refinamento contínuo do conteúdo
+O Zap agora fala português! O jogo inteiro está localizado: menus, lobby online, resultados e o app do iMessage.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

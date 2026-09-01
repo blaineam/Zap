@@ -43,10 +43,7 @@ quiz,trivia,mehrspieler,gamecenter,imessage,kartenspiel,übersetzung,gehirn,part
 Trivia trifft auf Risiko – jetzt in 9 Sprachen. Punkte sichern, Karten umdrehen, kein Zap ziehen. Duelle in Game Center oder iMessage.
 
 ## whats_new
-• Vollständige Lokalisierung der App in 8 Sprachen (plus Englisch): Menüs, Gameplay, Online-Lobby, Ergebnisse, Einstellungen und die iMessage-App
-• Lokalisierte Trivia-Packs in allen 27 Kategorien – gleiche Fragen und faires Multiplayer-Erlebnis über Sprachen hinweg
-• Automatische Sprachauswahl mit Englisch als Fallback bei Bedarf
-• Mehr OTA-Fragen und laufende Inhaltsverbesserungen
+Zap spricht jetzt Deutsch! Das ganze Spiel ist lokalisiert – Menüs, Online-Lobby, Ergebnisse und die iMessage-App.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

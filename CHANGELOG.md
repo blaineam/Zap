@@ -2,6 +2,11 @@
 
 All notable changes to Zap are documented here.
 
+## [1.3.0] — 2026-09-01
+
+The localization release: the in-app Big-8 localization below ships, and the
+App Store listing — screenshots included — now matches in every language.
+
 ## [Unreleased]
 ### Added
 - **In-app localization (big-8)**: the entire UI (menus, game screens, online

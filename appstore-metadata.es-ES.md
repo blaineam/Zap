@@ -43,10 +43,7 @@ quiz,trivia,multijugador,gamecenter,imessage,juegocartas,localización,cerebro,f
 Trivia y azar en 9 idiomas. Gana la carrera, voltea cartas y evita el Zap. Duelos en Game Center o iMessage.
 
 ## whats_new
-• Localización completa de la app en 8 idiomas (más inglés): menús, juego, sala online, resultados, ajustes y la app de iMessage
-• Paquetes de trivia localizados en las 27 categorías — mismas preguntas y multijugador justo en todos los idiomas
-• Selección automática de idioma con inglés como respaldo
-• Más preguntas OTA y pulido continuo del contenido
+¡Zap ahora habla español! Todo el juego está localizado: menús, sala online, resultados y la app de iMessage.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

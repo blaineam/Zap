@@ -52,31 +52,38 @@ for entry in "${DEVICES[@]}"; do
 
     seed_bool() { cap_seed_bool "$UDID" "$BUNDLE_ID" "$1" "$2"; }
     launch()    { cap_launch    "$UDID" "$BUNDLE_ID" "$1" "$ROUTE_FLAG"; }
-    shot()      { cap_screenshot "$UDID" "$DEVICE_OUT/$1.png"; }
+    shot()      { cap_screenshot "$UDID" "$SCENE_OUT/$1.png"; }
 
     # Mute audio for clean, deterministic captures.
     seed_bool zap.soundEnabled false
     seed_bool zap.musicEnabled false
 
+    # Full store scene set, replayable per locale (extra launch args ride
+    # via CAP_EXTRA_LAUNCH_ARGS in cap_launch; SCENE_OUT is the output dir).
+    capture_scenes() {
     launch "menu";     shot "01-menu"
     launch "category"; shot "02-categories"
     launch "game";     shot "03-question"
     launch "draw";     shot "04-draw"
     launch "results";  shot "05-results"
+    }
 
+    SCENE_OUT="$DEVICE_OUT"
+    capture_scenes
 
-    # Localized hero captures for the OS 27 creative-asset variants
-    # (CAP_LOCALES=big8): the banner scenes per listing locale into
-    # <rawKey>/<locale>/ — cap_launch appends CAP_EXTRA_LAUNCH_ARGS.
-    if [[ "$OUTPUT_KEY" == iphone* ]] && [ -n "$(cap_locales)" ]; then
+    # Localized store sets (CAP_LOCALES=big8): the FULL scene list per listing
+    # locale into <rawKey>/<locale>/ on every device leg — these become each
+    # locale's App Store screenshots after framing.
+    if [ -n "$(cap_locales)" ]; then
         for LOCALE in $(cap_locales); do
             echo "  — locale $LOCALE"
-            mkdir -p "$DEVICE_OUT/$LOCALE"
             export CAP_EXTRA_LAUNCH_ARGS="$(cap_locale_args "$LOCALE")"
-            launch "menu";     cap_screenshot "$UDID" "$DEVICE_OUT/$LOCALE/01-menu.png"
-            launch "category"; cap_screenshot "$UDID" "$DEVICE_OUT/$LOCALE/02-categories.png"
-            unset CAP_EXTRA_LAUNCH_ARGS
+            SCENE_OUT="$DEVICE_OUT/$LOCALE"
+            mkdir -p "$SCENE_OUT"
+            capture_scenes
         done
+        unset CAP_EXTRA_LAUNCH_ARGS
+        SCENE_OUT="$DEVICE_OUT"
     fi
 
     cap_teardown "$UDID" "$BUNDLE_ID"
