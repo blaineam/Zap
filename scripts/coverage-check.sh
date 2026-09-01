@@ -2,7 +2,7 @@
 #
 # Zap app-logic coverage gate (ratchet).
 #
-# Runs the hermetic ZapCore unit suite (`swift test --enable-code-coverage`
+# Runs the hermetic ZapCore unit suite (`swift test --enable-code-coverage --build-path "$BUILD_PATH"`
 # — all of Zap's trivia/match/scoring/content logic lives in the ZapCore SPM
 # package; the app target is SwiftUI shell + the ZapMessages iMessage
 # extension, which both delegate game logic to ZapCore) and FAILS (exit 1)
@@ -28,6 +28,11 @@
 
 set -euo pipefail
 
+# SwiftPM build products OUT of the iCloud-synced tree: in-tree .build grows
+# resource-fork/Finder-info xattrs that make codesign refuse the test bundle
+# ("detritus not allowed") — the same trap as the DerivedData sweep.
+BUILD_PATH="${TMPDIR:-/tmp}/zap-coverage-build"
+
 # ── The ratchet. Only raise, never lower. ──
 # Measured 76.9% Sources coverage on 2026-06-11 (after GameSession tests
 # lifted that file from 0%).
@@ -40,14 +45,14 @@ echo "=== Zap (ZapCore) coverage gate (min ${MIN_COVERAGE}%) ==="
 
 cd "$PKG"
 LOG="/tmp/zapcore-coverage-$$.log"
-if ! swift test --enable-code-coverage > "$LOG" 2>&1; then
+if ! swift test --enable-code-coverage --build-path "$BUILD_PATH" > "$LOG" 2>&1; then
     echo "  UNIT TESTS FAILED — log: $LOG"
     tail -30 "$LOG"
     exit 1
 fi
 echo "  unit suite passed."
 
-COV_JSON="$(swift test --show-codecov-path 2>/dev/null)"
+COV_JSON="$(swift test --show-codecov-path --build-path "$BUILD_PATH" 2>/dev/null)"
 if [ ! -f "$COV_JSON" ]; then
     echo "  coverage JSON not found at: $COV_JSON"
     exit 1
