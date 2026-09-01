@@ -48,7 +48,7 @@ for entry in "${DEVICES[@]}"; do
 
     echo "  Building…"
     cap_build_install "$UDID" "$PROJECT" "$SCHEME" "$BUNDLE_ID" \
-        "$PROJECT_ROOT/.build-screenshots-$OUTPUT_KEY"
+        "/tmp/zap-shots-dd-$OUTPUT_KEY"
 
     seed_bool() { cap_seed_bool "$UDID" "$BUNDLE_ID" "$1" "$2"; }
     launch()    { cap_launch    "$UDID" "$BUNDLE_ID" "$1" "$ROUTE_FLAG"; }
