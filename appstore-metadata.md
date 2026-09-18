@@ -60,4 +60,4 @@ new_territories: yes
 
 ## price
 <!-- Base-territory (USA) customer price — applied by: rocket price "Zap" --apply -->
-4.99
+free
