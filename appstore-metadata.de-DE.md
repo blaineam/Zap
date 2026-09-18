@@ -5,7 +5,7 @@
      source-hashes: name=d22704ef75b2 subtitle=8a0a672b8ff1 description=40bea33834cd keywords=ad286a698c80 promotional_text=e5f430dd63e4 whats_new=d91c3d8bee83 -->
 
 ## name
-Zap! - Elektrisches Quiz
+Zap! Elektrisches Quiz
 
 ## subtitle
 Duelle mit Freunden

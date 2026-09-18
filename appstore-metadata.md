@@ -1,5 +1,5 @@
 ## name
-Zap! - Electric Trivia
+Zap! Electric Trivia
 
 ## subtitle
 Duels with Friends
