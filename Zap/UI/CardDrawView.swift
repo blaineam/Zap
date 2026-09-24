@@ -15,14 +15,14 @@ struct CardDrawView: View {
     /// slots flipped (in order), whether the round busted, and the banked pot.
     let onComplete: (_ slots: [Int], _ busted: Bool, _ pot: Int) -> Void
     var effects: ZapEffectsController? = nil
-    var headline: String = "Press your luck"
+    var headline: LocalizedStringKey = "Press your luck"
     /// Fired the moment a card is flipped (slot index) — lets a live match
     /// broadcast each pick so the opponent can watch in real time.
     var onFlip: ((Int) -> Void)? = nil
 
     init(grid: CardGrid, accent: Color,
          onComplete: @escaping (_ slots: [Int], _ busted: Bool, _ pot: Int) -> Void,
-         effects: ZapEffectsController? = nil, headline: String = "Press your luck",
+         effects: ZapEffectsController? = nil, headline: LocalizedStringKey = "Press your luck",
          onFlip: ((Int) -> Void)? = nil, preview: [Int]? = nil) {
         self.grid = grid; self.accent = accent; self.onComplete = onComplete
         self.effects = effects; self.headline = headline; self.onFlip = onFlip

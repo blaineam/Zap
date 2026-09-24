@@ -97,7 +97,7 @@ struct SettingsView: View {
         }
     }
 
-    private func creditRow(role: String, name: String) -> some View {
+    private func creditRow(role: LocalizedStringKey, name: String) -> some View {
         HStack(alignment: .firstTextBaseline) {
             Text(role).font(.caption).foregroundStyle(ZapTheme.inkDim)
             Spacer(minLength: 8)
@@ -112,7 +112,7 @@ struct SettingsView: View {
         model.bank = bank
         let after = bank.categories.reduce(0) { $0 + bank.questions(in: $1.id).count }
         refreshing = false
-        lastRefreshNote = after > before ? "Added \(after - before) new questions." : "You're up to date."
+        lastRefreshNote = after > before ? String(localized: "Added \(after - before) new questions.") : String(localized: "You're up to date.")
     }
 
     private var totalQuestions: Int {

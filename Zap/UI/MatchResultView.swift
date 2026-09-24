@@ -70,12 +70,12 @@ struct MatchResultView: View {
     }
 
     private var title: String {
-        if isSolo { return "Game Over" }
+        if isSolo { return String(localized: "Game Over") }
         switch match.outcome {
-        case .player1Won: return "\(match.player1.displayName) Wins!"
-        case .player2Won: return "\(match.player2.displayName) Wins!"
-        case .tied: return "It's a Tie!"
-        case .inProgress: return "Results"
+        case .player1Won: return String(localized: "\(match.player1.shownName) Wins!")
+        case .player2Won: return String(localized: "\(match.player2.shownName) Wins!")
+        case .tied: return String(localized: "It's a Tie!")
+        case .inProgress: return String(localized: "Results")
         }
     }
 
@@ -100,7 +100,7 @@ struct MatchResultView: View {
             Image(systemName: won ? "crown.fill" : player.avatarSymbol)
                 .font(.headline)
                 .foregroundStyle(won ? ZapTheme.voltYellow : (lost ? ZapTheme.wrong : color))
-            Text(player.displayName)
+            Text(player.shownName)
                 .font(compact ? .subheadline.weight(.bold) : .headline)
                 .foregroundStyle(lost ? ZapTheme.inkDim : ZapTheme.ink)
                 .lineLimit(1).minimumScaleFactor(0.7)

@@ -52,7 +52,7 @@ struct IMessageLandingView: View {
             header
             CardSpectatorView(grid: CardGrid(seed: seed), accent: oppColor,
                               revealed: slots, busted: busted,
-                              bannerName: match.player(at: opp).displayName, live: false, effects: effects)
+                              bannerName: match.player(at: opp).shownName, live: false, effects: effects)
             Button("Play My Turn") { onTakeTurn(match, you) }
                 .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow)).padding(.horizontal, 30)
         }.padding(.vertical, 12)
@@ -93,7 +93,7 @@ struct IMessageLandingView: View {
         return VStack(spacing: 14) {
             header
             Text("Your turn!").font(.title3.weight(.heavy)).foregroundStyle(ZapTheme.ink)
-            Text("Question \(qNum) of \(match.totalRounds)  ·  You \(match.score(for: slot)) – \(match.score(for: slot.opponent)) \(match.player(at: slot.opponent).displayName)")
+            Text("Question \(qNum) of \(match.totalRounds)  ·  You \(match.score(for: slot)) – \(match.score(for: slot.opponent)) \(match.player(at: slot.opponent).shownName)")
                 .font(.subheadline).foregroundStyle(ZapTheme.inkDim).multilineTextAlignment(.center)
             Button("Answer Question \(qNum)") { onTakeTurn(match, slot) }
                 .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow)).padding(.horizontal, 30)

@@ -2,12 +2,40 @@
 
 All notable changes to Zap are documented here.
 
+## [1.3.2] — 2026-09-24
+
+### Fixed
+- **English left in translated builds**: a set of labels reached the screen as
+  plain `String`s, so they never went through the String Catalog and stayed
+  English in every language — the main-menu buttons (Solo Play, Pass N' Play,
+  Play Online), the "Press your luck" card headline and "ZAPPED!", the results
+  titles ("Riley Wins!", "It's a Tie!", "Game Over"), the Live / Turn-Based
+  picker, the built-in player names ("You", "Challenger", "Opponent"), the
+  Settings credits and content-refresh notes, Game Center error text, and the
+  iMessage bubble's captions and scorecard image. All now translate in the
+  eight supported languages.
+- The "waiting for your opponent" line in turn-based matches was never
+  translated (its catalog entry had a mangled line break).
+- "%@ is drawing…" read as *sketching* in several languages; it now means
+  drawing cards.
+
+### Changed
+- App Store screenshots re-captured in every listing language, now including
+  the iMessage app (it previously showed English in all nine listings). The
+  capture rig switches the simulator's system language per locale and drives
+  Messages through a standalone UI-test harness; two new iMessage screenshot
+  stub modes (`expanded-question`, `expanded-draw`) render the in-bubble turn.
+
+## [1.3.1] — 2026-09-18
+
+### Changed
+- App Store name is now "Zap! Electric Trivia" (no stray dash). No app changes.
+
 ## [1.3.0] — 2026-09-01
 
 The localization release: the in-app Big-8 localization below ships, and the
 App Store listing — screenshots included — now matches in every language.
 
-## [Unreleased]
 ### Added
 - **In-app localization (big-8)**: the entire UI (menus, game screens, online
   lobby, results, settings, iMessage app) is now localized into German,

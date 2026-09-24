@@ -176,7 +176,7 @@ final class GameCenterManager: ObservableObject {
         GKMatchmaker.shared().match(for: invite) { [weak self] match, error in
             Task { @MainActor in
                 if let match { self?.pendingRealtimeMatch = match }
-                else { self?.lastError = error?.localizedDescription ?? "Couldn't join the match." }
+                else { self?.lastError = error?.localizedDescription ?? String(localized: "Couldn't join the match.") }
             }
         }
     }
@@ -207,7 +207,7 @@ final class GameCenterManager: ObservableObject {
     enum GameCenterError: LocalizedError {
         case notAuthenticated
         var errorDescription: String? {
-            switch self { case .notAuthenticated: return "Sign into Game Center to play online." }
+            switch self { case .notAuthenticated: return String(localized: "Sign into Game Center to play online.") }
         }
     }
 }

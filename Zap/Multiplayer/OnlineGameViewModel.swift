@@ -51,7 +51,7 @@ final class OnlineGameViewModel: ObservableObject {
     }
     var localScore: Int { match.score(for: localSlot) }
     var opponentScore: Int { match.score(for: localSlot.opponent) }
-    var opponentName: String { match.player(at: localSlot.opponent).displayName }
+    var opponentName: String { match.player(at: localSlot.opponent).shownName }
     var localColor: Color { Color(hex: match.player(at: localSlot).colorHex) }
 
     private func start() {

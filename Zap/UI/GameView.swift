@@ -128,7 +128,7 @@ struct GameView: View {
         return HStack(spacing: 8) {
             Image(systemName: player.avatarSymbol).foregroundStyle(color)
             VStack(alignment: .leading, spacing: 0) {
-                Text(player.displayName).font(.caption.weight(.bold)).foregroundStyle(ZapTheme.ink)
+                Text(player.shownName).font(.caption.weight(.bold)).foregroundStyle(ZapTheme.ink)
                 Text("\(vm.match.score(for: slot))").font(.system(size: 17, weight: .heavy, design: .rounded))
                     .foregroundStyle(color)
             }

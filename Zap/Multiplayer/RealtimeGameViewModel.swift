@@ -134,7 +134,7 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
 
     var localSlot: PlayerSlot { isHost ? .one : .two }
     var currentQuestion: Question? { currentRound < questions.count ? questions[currentRound] : nil }
-    var opponentDisplayName: String { opponentName }
+    var opponentDisplayName: String { Player.shownName(opponentName) }
     var localColor: Color { isHost ? ZapTheme.voltYellow : ZapTheme.voltBlue }
     var accentColor: Color { localColor }
     var opponentColor: Color { isHost ? ZapTheme.voltBlue : ZapTheme.voltYellow }
@@ -390,7 +390,7 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
             opponentScore = remotePoints.values.reduce(0, +)
             opponentBusted = busted
             if round == currentRound { liveOpponentDraw = slots } // reconcile to the authoritative list
-            opponentDrawSummary = busted ? "\(opponentName) got ZAPPED!" : "\(opponentName) banked \(pot)"
+            opponentDrawSummary = busted ? String(localized: "\(opponentDisplayName) got ZAPPED!") : String(localized: "\(opponentDisplayName) banked \(pot)")
             // Hold a beat so the final card (and any bust) lands before reveal.
             if phase == .watchingDraw, round == currentRound {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) { [weak self] in

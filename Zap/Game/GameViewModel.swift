@@ -84,7 +84,7 @@ final class GameViewModel: ObservableObject {
     private var activeIndex: Int { match.answersGiven(by: activeSlot) }
     var currentQuestion: Question? { activeIndex < questions.count ? questions[activeIndex] : nil }
     var responderSlot: PlayerSlot { activeSlot }
-    var responderName: String { match.player(at: activeSlot).displayName }
+    var responderName: String { match.player(at: activeSlot).shownName }
     var responderColor: Color { Color(hex: match.player(at: activeSlot).colorHex) }
     var roundNumber: Int { min(activeIndex + 1, config.totalRounds) }
 
@@ -175,7 +175,7 @@ final class GameViewModel: ObservableObject {
         if config.mode == .passAndPlay, activeSlot == .one {
             // Hand off to player two for their block.
             activeSlot = .two
-            phase = .handoff(nextName: match.player(at: .two).displayName)
+            phase = .handoff(nextName: match.player(at: .two).shownName)
         } else {
             finishMatch()
         }

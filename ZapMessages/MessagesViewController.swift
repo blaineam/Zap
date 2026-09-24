@@ -203,9 +203,9 @@ final class MessagesViewController: MSMessagesAppViewController {
         layout.image = MessageImageBuilder.image(for: match)
         layout.caption = match.isComplete ? "⚡ Zap · Final" : "⚡ Zap Trivia"
         layout.subcaption = "\(match.score(for: .one)) – \(match.score(for: .two))"
-        layout.trailingCaption = match.isComplete ? "Tap for rematch" : "Your turn!"
+        layout.trailingCaption = match.isComplete ? String(localized: "Tap for rematch") : String(localized: "Your turn!")
         message.layout = layout
-        message.summaryText = "Zap trivia turn"
+        message.summaryText = String(localized: "Zap trivia turn")
         conversation.insert(message) { _ in }
     }
 
@@ -215,7 +215,7 @@ final class MessagesViewController: MSMessagesAppViewController {
         guard let mode = IMessageScreenshotStub.current else { return false }
         switch mode {
         case .landingTakeTurn:
-            currentMatch = IMessageScreenshotStub.syntheticInProgressMatch()
+            currentMatch = IMessageScreenshotStub.syntheticTakeTurnMatch()
             let view = IMessageLandingView(state: .takeTurn(currentMatch!, .two), categories: bank.categories,
                                            onCreate: { _ in }, onTakeTurn: { _, _ in }, onSendTurn: { _ in }, onRematch: { _ in })
             embed(UIHostingController(rootView: view))
@@ -227,6 +227,13 @@ final class MessagesViewController: MSMessagesAppViewController {
             let view = IMessageLandingView(state: state, categories: bank.categories,
                                            onCreate: { _ in }, onTakeTurn: { _, _ in }, onSendTurn: { _ in }, onRematch: { _ in })
             embed(UIHostingController(rootView: view))
+        case .expandedQuestion, .expandedDraw:
+            let match = IMessageScreenshotStub.syntheticFreshMatch()
+            currentMatch = match
+            let view = InMessageTriviaView(match: match, bank: bank, localSlot: .one,
+                                           screenshotDraw: mode == .expandedDraw) { _ in }
+            embed(UIHostingController(rootView: view))
+            requestPresentationStyle(.expanded)
         }
         return true
     }

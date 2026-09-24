@@ -22,11 +22,22 @@ final class InMessageTurnModel: ObservableObject {
     private var start = Date()
     private var pending: (question: Question, chosen: Int, correct: Bool, seconds: Double, round: Int)?
 
-    init(match: Match, bank: QuestionBank, localSlot: PlayerSlot, onComplete: @escaping (Match) -> Void) {
+    /// Screenshot stub only: slots shown already flipped when the model opens
+    /// straight into the draw phase.
+    let previewSlots: [Int]?
+
+    init(match: Match, bank: QuestionBank, localSlot: PlayerSlot, screenshotDraw: Bool = false,
+         onComplete: @escaping (Match) -> Void) {
         self.match = match
         self.localSlot = localSlot
         self.onComplete = onComplete
         self.questions = bank.matchQuestions(categoryID: match.categoryID, seed: match.rangeSeed, count: match.totalRounds)
+        let stubGrid = screenshotDraw
+            ? CardGrid(seed: match.gridSeed(round: match.answersGiven(by: localSlot))) : nil
+        previewSlots = stubGrid.map { grid in
+            Array((0..<CardGrid.size).filter { !grid.card(at: $0).isZap }.prefix(2))
+        }
+        if let stubGrid { phase = .drawing(stubGrid) }
         if match.answersGiven(by: localSlot) >= match.totalRounds { phase = .done }
         start = Date()
     }
@@ -90,8 +101,10 @@ struct InMessageTriviaView: View {
     @StateObject private var model: InMessageTurnModel
     private let ambiance = MenuAmbianceScene(size: CGSize(width: 360, height: 760))
 
-    init(match: Match, bank: QuestionBank, localSlot: PlayerSlot, onComplete: @escaping (Match) -> Void) {
-        _model = StateObject(wrappedValue: InMessageTurnModel(match: match, bank: bank, localSlot: localSlot, onComplete: onComplete))
+    init(match: Match, bank: QuestionBank, localSlot: PlayerSlot, screenshotDraw: Bool = false,
+         onComplete: @escaping (Match) -> Void) {
+        _model = StateObject(wrappedValue: InMessageTurnModel(match: match, bank: bank, localSlot: localSlot,
+                                                              screenshotDraw: screenshotDraw, onComplete: onComplete))
     }
 
     var body: some View {
@@ -109,7 +122,8 @@ struct InMessageTriviaView: View {
                         accent: model.accent,
                         onComplete: { slots, busted, pot in model.completeDraw(slots: slots, busted: busted, pot: pot) },
                         effects: model.effects,
-                        headline: "Press your luck"
+                        headline: "Press your luck",
+                        preview: model.previewSlots
                     )
                 } else {
                     questionCard

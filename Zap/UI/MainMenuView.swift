@@ -1,3 +1,4 @@
+import Combine
 import SwiftUI
 import SpriteKit
 import ZapCore
@@ -154,7 +155,7 @@ struct MainMenuView: View {
         .opacity(model.contentReady ? 1 : 0.5)
     }
 
-    private func menuButton(_ title: String, icon: String, tint: Color, index: Int, action: @escaping () -> Void) -> some View {
+    private func menuButton(_ title: LocalizedStringKey, icon: String, tint: Color, index: Int, action: @escaping () -> Void) -> some View {
         Button {
             sound.tap(); sound.play(.click); action()
         } label: {

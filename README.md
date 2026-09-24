@@ -3,11 +3,14 @@
 Fast, electric trivia duels for iPhone & iPad — freely resizable on iPadOS
 (Split View, Stage Manager, windowing). Answer quickly to bank bigger
 points, fire lightning on every correct answer, and challenge friends over
-**Game Center** or right inside **iMessage**. Eight categories, updated over the
-air. A modern SwiftUI + SpriteKit rebuild of a game first started in 2014.
+**Game Center** or right inside **iMessage**. 27 categories and 5,000+ questions,
+updated over the air. The whole game — UI, iMessage app, and every trivia pack —
+plays in nine languages (English plus German, Spanish, French, Italian, Japanese,
+Korean, Brazilian Portuguese, and Simplified Chinese). A modern SwiftUI +
+SpriteKit rebuild of a game first started in 2014.
 
 ## Play modes
-- **Solo** — sharpen up across 19 categories (4,000+ questions).
+- **Solo** — sharpen up across 27 categories (5,000+ questions).
 - **Pass N' Play** — local two-player with a privacy handoff between turns.
 - **Live** — real-time Game Center duels: both players answer the same question
   against a shared clock, in lockstep over `GKMatch`.
@@ -83,7 +86,13 @@ app OTA** — is entirely self-hostable.
 ## CI & screenshots
 - **Xcode Cloud** — `ci_scripts/ci_post_clone.sh` installs XcodeGen + generates the project.
 - **Local CI** — `../_shared/local-ci-archive.sh` (config in `.local-ci.conf`).
-- **Screenshots** — `Tools/capture_screenshots.sh` + `../_shared/update-screenshots.sh` (Monkr framing → ASC).
+- **Screenshots** — `Tools/capture_screenshots.sh` captures every listing locale
+  (en-US + the Big 8) on dedicated iPhone 18 Pro Max / iPad Pro 13" (M5)
+  simulators, switching the simulator's system language per locale, for both the
+  app and the iMessage extension (driven by the `Tools/iMessageHarness` UI-test
+  harness + `IMessageScreenshotStub` modes). Then `../_shared/update-screenshots.sh`
+  frames with Monkr and uploads each `screenshots/<device>/<locale>/` as that
+  locale's complete set.
 
 ## App Store
 See `AppStore/listing.md` (metadata) and `AppStore/release-checklist.md`.

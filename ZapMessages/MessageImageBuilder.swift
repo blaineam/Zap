@@ -39,25 +39,26 @@ enum MessageImageBuilder {
 
             // --- player 1 (left) ---
             dot(cg, CGPoint(x: 62, y: 150), 9, c1)
-            text(p1.displayName, left: 80, y: 142, size: 22, weight: .heavy, color: c1, maxWidth: 180)
+            text(p1.shownName, left: 80, y: 142, size: 22, weight: .heavy, color: c1, maxWidth: 180)
             text("\(s1)", left: 60, y: 172, size: 56, weight: .black, color: c1)
 
             // --- player 2 (right) ---
             dot(cg, CGPoint(x: 538, y: 150), 9, c2)
-            text(p2.displayName, right: 522, y: 142, size: 22, weight: .heavy, color: c2, maxWidth: 180)
+            text(p2.shownName, right: 522, y: 142, size: 22, weight: .heavy, color: c2, maxWidth: 180)
             text("\(s2)", right: 540, y: 172, size: 56, weight: .black, color: c2)
 
             // --- status pill (centered, opaque so text reads over anything) ---
             let status: String
             let statusColor: UIColor
             if match.isComplete {
-                let winner = match.outcome == .player1Won ? p1.displayName
-                    : match.outcome == .player2Won ? p2.displayName : nil
-                status = winner.map { "👑  \($0.uppercased()) WINS" } ?? "🤝  IT'S A TIE"
+                let winner = match.outcome == .player1Won ? p1.shownName
+                    : match.outcome == .player2Won ? p2.shownName : nil
+                status = winner.map { "👑  " + String(localized: "\($0) Wins!").uppercased() }
+                    ?? "🤝  " + String(localized: "It's a Tie!").uppercased()
                 statusColor = uirgb(1, 0.83, 0)
             } else {
                 let round = min(match.totalAnswers / 2 + 1, match.totalRounds)
-                status = "ROUND \(round) OF \(match.totalRounds)"
+                status = String(localized: "Round \(round) of \(match.totalRounds)").uppercased()
                 statusColor = uirgb(0.96, 0.97, 1)
             }
             pill(cg, centerX: 300, centerY: 322, text: status, textColor: statusColor)

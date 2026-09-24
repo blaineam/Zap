@@ -111,7 +111,7 @@ struct RealtimeGameView: View {
             }.padding(.horizontal, 20)
 
             HStack {
-                liveScore("You", vm.localScore, vm.localColor, active: vm.phase == .answering)
+                liveScore(String(localized: "You"), vm.localScore, vm.localColor, active: vm.phase == .answering)
                 liveScore(vm.opponentDisplayName, vm.opponentScore, ZapTheme.inkDim,
                           active: vm.opponentAnsweredThisRound)
             }.padding(.horizontal, 18)
@@ -152,7 +152,7 @@ struct RealtimeGameView: View {
                 Color.clear.frame(width: 28, height: 28)
             }.padding(.horizontal, 20)
             HStack {
-                liveScore("You", vm.localScore, vm.localColor, active: true)
+                liveScore(String(localized: "You"), vm.localScore, vm.localColor, active: true)
                 liveScore(vm.opponentDisplayName, vm.opponentScore, ZapTheme.inkDim, active: vm.opponentAnsweredThisRound)
             }.padding(.horizontal, 18)
         }

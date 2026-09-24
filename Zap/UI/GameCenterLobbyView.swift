@@ -6,7 +6,16 @@ struct GameCenterLobbyView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var sound: SoundManager
 
-    enum Mode: String, CaseIterable { case live = "Live", turnBased = "Turn-Based" }
+    enum Mode: String, CaseIterable {
+        case live = "Live", turnBased = "Turn-Based"
+        /// The raw value is an identifier; this is what the picker shows.
+        var label: LocalizedStringKey {
+            switch self {
+            case .live: return "Live"
+            case .turnBased: return "Turn-Based"
+            }
+        }
+    }
 
     @State private var mode: Mode = .live
     @State private var selectedCategory: String?
@@ -47,7 +56,7 @@ struct GameCenterLobbyView: View {
                 signedOut
             } else {
                 Picker("Mode", selection: $mode) {
-                    ForEach(Mode.allCases, id: \.self) { Text($0.rawValue).tag($0) }
+                    ForEach(Mode.allCases, id: \.self) { Text($0.label).tag($0) }
                 }
                 .pickerStyle(.segmented)
                 .padding(.horizontal, 36)
