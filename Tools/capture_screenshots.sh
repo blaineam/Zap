@@ -32,6 +32,7 @@
 #   ONLY_DEVICES="iphone" SKIP_IMESSAGE=1 ./Tools/capture_screenshots.sh
 #   SKIP_APP=1 ./Tools/capture_screenshots.sh          # iMessage only
 #   SKIP_BUILD=1 …                                     # reuse the last build
+#   ONLY_SCENES="01-menu" SKIP_IMESSAGE=1 …            # retake app scenes only
 
 set -euo pipefail
 
@@ -73,6 +74,16 @@ APP_SCENES=(
   "04-draw|draw"
   "05-results|results"
 )
+
+# The menu's ambient orbs drift across the "ZAP" wordmark now and then. The
+# 01-menu frame must match a verified-clean crop of the wordmark
+# (Tools/shot-refs/<key>-wordmark.png) inside this box.
+wordmark_box() {
+  case "$1" in
+    iphone-6.9) echo "380 1050 950 1260" ;;
+    ipad-13)    echo "840 940 1240 1090" ;;
+  esac
+}
 
 # "<file slug>|<extension stub mode>"  ("none" = the real new-challenge drawer)
 IMESSAGE_SCENES=(
@@ -202,7 +213,8 @@ stable_shot() {
 capture_app_scenes() {  # udid key locale
   local udid="$1" key="$2" loc="$3" slug route
   local dir="$OUT/$key/$loc"
-  rm -rf "$dir"; mkdir -p "$dir"
+  [ -n "${ONLY_SCENES:-}" ] || rm -rf "$dir"
+  mkdir -p "$dir"
   export CAP_EXTRA_LAUNCH_ARGS="$(cap_locale_args "$loc")"
   [ "$loc" = "en-US" ] && export CAP_EXTRA_LAUNCH_ARGS="-AppleLanguages (en) -AppleLocale en_US"
   xcrun simctl terminate "$udid" com.apple.MobileSMS >/dev/null 2>&1 || true
@@ -214,9 +226,14 @@ capture_app_scenes() {  # udid key locale
   cap_launch "$udid" "$BUNDLE_ID" menu zapScene; sleep 8
   for sc in "${APP_SCENES[@]}"; do
     IFS='|' read -r slug route <<<"$sc"
-    local tries=0
-    until { cap_launch "$udid" "$BUNDLE_ID" "$route" zapScene && stable_shot "$udid" "$dir/$slug.png" 4; }; do
-      tries=$((tries + 1)); [ $tries -ge 3 ] && { echo "  ✗ $key/$loc/$slug gave up" >&2; return 1; }
+    [ -n "${ONLY_SCENES:-}" ] && [[ " $ONLY_SCENES " != *" $slug "* ]] && continue
+    local tries=0 max=3 ref="$ROOT/Tools/shot-refs/$key-wordmark.png"
+    [ "$slug" = "01-menu" ] && [ -f "$ref" ] && max=10
+    until { cap_launch "$udid" "$BUNDLE_ID" "$route" zapScene && stable_shot "$udid" "$dir/$slug.png" 4 \
+            && { [ "$slug" != "01-menu" ] || [ ! -f "$ref" ] \
+                 || python3 "$ROOT/Tools/frame_check.py" region "$ref" "$dir/$slug.png" $(wordmark_box "$key") \
+                 || { echo "  … orb over the wordmark" >&2; false; }; }; }; do
+      tries=$((tries + 1)); [ $tries -ge $max ] && { echo "  ✗ $key/$loc/$slug gave up" >&2; return 1; }
       echo "  … retaking $slug ($tries)" >&2
     done
     echo "  → $key/$loc/$slug.png"
@@ -228,6 +245,14 @@ capture_app_scenes() {  # udid key locale
 imessage_one() {  # udid key locale slug mode -> 0 when a frame was kept
   local udid="$1" key="$2" loc="$3" slug="$4" mode="$5"
   local log="$WORK/imsg-$key-$loc-$slug.log" out="$OUT/$key/$loc/$slug.png"
+  # A still-running extension process keeps its cached defaults and renders
+  # the PREVIOUS scene's stub (seen: "answer" showing the challenge drawer,
+  # "turn" showing the draw grid). Kill Messages and this sim's extension
+  # process so the next activation re-reads the mode. Simulator processes
+  # are host processes; the UDID in the path scopes the kill to this sim.
+  xcrun simctl terminate "$udid" com.apple.MobileSMS >/dev/null 2>&1 || true
+  pkill -9 -f "Devices/$udid/.*ZapMessages\.appex" >/dev/null 2>&1 || true
+  sleep 1
   if [ "$mode" = "none" ]; then
     xcrun simctl spawn "$udid" defaults delete "$EXT_BUNDLE" "$STUB_KEY" >/dev/null 2>&1 || true
   else
