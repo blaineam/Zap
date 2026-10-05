@@ -135,12 +135,46 @@ public enum AchievementEngine {
         .init(id: ID.zapped,      title: "Zapped!",         detail: "Get Zapped. It happens to everyone.", isIncremental: false, target: 1),
         .init(id: ID.comeback,    title: "Comeback Kid",    detail: "Win a match after getting Zapped during it.", isIncremental: false, target: 1),
         .init(id: ID.untouchable, title: "Untouchable",     detail: "Win a match without ever getting Zapped.", isIncremental: false, target: 1),
-        .init(id: ID.master,      title: "Category Master", detail: "Play all 21 categories.", isIncremental: false, target: 1),
+        .init(id: ID.master,      title: "Category Master", detail: "Play all 27 categories.", isIncremental: true, target: totalCategories),
         .init(id: ID.brainiac,    title: "Brainiac",        detail: "Answer 500 questions correctly.", isIncremental: true, target: 500),
     ]
 
-    /// Number of trivia categories (used for Category Master).
-    public static let totalCategories = 21
+    /// The categories Category Master requires: every category in the bundled
+    /// content snapshot that ships with the app (27). Derived from the snapshot
+    /// so the achievement can't drift from the content; a test pins the count,
+    /// so adding a category is a deliberate change — update the "Play all N
+    /// categories." copy here, in AppStore/gamecenter.json and in App Store
+    /// Connect at the same time. OTA-only categories don't move the target.
+    public static let masterCategoryIDs: Set<String> = bundledCategoryIDs()
+
+    /// Number of categories Category Master requires (`masterCategoryIDs.count`).
+    public static var totalCategories: Int { masterCategoryIDs.count }
+
+    /// Category ids of the base (English) packs in the bundled snapshot.
+    /// Localized variants (`<id>.<lang>.json`) share their base pack's id.
+    static func bundledCategoryIDs(in directory: URL? = Bundle.module.url(forResource: "bundled", withExtension: nil)) -> Set<String> {
+        struct Header: Decodable { struct Category: Decodable { let id: String }; let category: Category }
+        guard let directory,
+              let files = try? FileManager.default.contentsOfDirectory(at: directory, includingPropertiesForKeys: nil)
+        else { return [] }
+        var ids: Set<String> = []
+        for url in files where url.pathExtension == "json" && !url.deletingPathExtension().lastPathComponent.contains(".") {
+            if let data = try? Data(contentsOf: url),
+               let header = try? JSONDecoder().decode(Header.self, from: data) {
+                ids.insert(header.category.id)
+            }
+        }
+        return ids
+    }
+
+    /// Category Master progress, 0...100: share of the required categories
+    /// played. Legacy/unknown ids in the saved stats don't count.
+    static func categoryMasterPercent(_ played: Set<String>) -> Double {
+        let required = masterCategoryIDs
+        guard !required.isEmpty else { return 0 }
+        let done = played.intersection(required).count
+        return Double(done) / Double(required.count) * 100
+    }
 
     // MARK: - Evaluation
 
@@ -231,7 +265,7 @@ public enum AchievementEngine {
         add(ID.zapped,      s.everZapped ? 100 : 0)
         add(ID.comeback,    s.comebackWin ? 100 : 0)
         add(ID.untouchable, s.untouchableWin ? 100 : 0)
-        add(ID.master,      s.categoriesPlayed.count >= totalCategories ? 100 : 0)
+        add(ID.master,      categoryMasterPercent(s.categoriesPlayed))
         add(ID.brainiac,    pct(s.totalCorrect, 500))
         return out
     }

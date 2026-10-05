@@ -85,7 +85,7 @@ Achievements (IDs must match AchievementEngine.ID; create each in ASC):
 | `zap.ach.speedster` | Quick Draw | Answer 25 questions correctly in under 3 seconds. | 20 | No |
 | `zap.ach.highScorer` | High Voltage | Score 1,200+ in a single match. | 15 | No |
 | `zap.ach.explorer` | Explorer | Play 10 different categories. | 15 | No |
-| `zap.ach.categoryMaster` | Category Master | Play all 19 categories. | 30 | No |
+| `zap.ach.categoryMaster` | Category Master | Play all 27 categories. | 30 | No |
 | `zap.ach.dedicated` | Dedicated | Play 50 matches. | 20 | No |
 | `zap.ach.brainiac` | Brainiac | Answer 500 questions correctly. | 30 | No |
 

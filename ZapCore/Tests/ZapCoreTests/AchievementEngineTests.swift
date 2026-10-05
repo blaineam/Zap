@@ -114,12 +114,37 @@ final class AchievementEngineTests: XCTestCase {
         XCTAssertEqual(pct(AchievementEngine.reports(for: s), AchievementEngine.ID.liveWire), 100)
     }
 
-    func testCategoryMasterAtTotalCategories() {
+    /// Category Master is "Play all 27 categories." — pinned so adding a
+    /// category to the bundled snapshot is a deliberate change (update the copy
+    /// in the catalogue, AppStore/gamecenter.json and App Store Connect).
+    func testCategoryMasterRequiresAll27ShippedCategories() {
+        XCTAssertEqual(AchievementEngine.totalCategories, 27)
+        let master = AchievementEngine.catalogue.first { $0.id == AchievementEngine.ID.master }
+        XCTAssertEqual(master?.detail, "Play all 27 categories.")
+        XCTAssertEqual(master?.target, 27)
+        // The required set is exactly the categories the bundled bank serves.
+        let bank = ContentStore.offlineBank(bundledPacksDirectory: nil,
+                                            cacheDirectory: FileManager.default.temporaryDirectory
+                                                .appendingPathComponent(UUID().uuidString))
+        XCTAssertEqual(AchievementEngine.masterCategoryIDs, Set(bank.categories.map(\.id)))
+    }
+
+    func testCategoryMasterNeedsEveryCategoryNotAny21() {
+        let all = AchievementEngine.masterCategoryIDs.sorted()
         var s = StatsSnapshot()
-        s.categoriesPlayed = Set((0..<(AchievementEngine.totalCategories - 1)).map { "c\($0)" })
-        XCTAssertNil(pct(AchievementEngine.reports(for: s), AchievementEngine.ID.master))
-        s.categoriesPlayed.insert("last")
+        // The old rule unlocked at any 21; that's now 21/27 progress, not done.
+        s.categoriesPlayed = Set(all.prefix(21))
+        XCTAssertEqual(pct(AchievementEngine.reports(for: s), AchievementEngine.ID.master)!, 21.0 / 27 * 100, accuracy: 0.0001)
+        // Unknown / legacy ids never count toward the total.
+        s.categoriesPlayed = Set(all.dropLast()).union((0..<10).map { "legacy\($0)" })
+        XCTAssertLessThan(pct(AchievementEngine.reports(for: s), AchievementEngine.ID.master)!, 100)
+        s.categoriesPlayed.insert(all.last!)
         XCTAssertEqual(pct(AchievementEngine.reports(for: s), AchievementEngine.ID.master), 100)
+    }
+
+    func testBundledCategoryIDsMissingDirectoryIsEmpty() {
+        XCTAssertEqual(AchievementEngine.bundledCategoryIDs(in: nil), [])
+        XCTAssertEqual(AchievementEngine.bundledCategoryIDs(in: URL(fileURLWithPath: "/nonexistent-\(UUID())")), [])
     }
 
     func testIncrementalPercentsAreCappedAt100() {
@@ -198,7 +223,7 @@ final class AchievementEngineTests: XCTestCase {
         var s = StatsSnapshot()
         s.wins = 99; s.raceWins = 99; s.totalCorrect = 999; s.biggestRound = 20; s.longestLuckyStreak = 7
         s.clearedBoard = true; s.everZapped = true; s.comebackWin = true; s.untouchableWin = true
-        s.categoriesPlayed = Set((0..<50).map(String.init))
+        s.categoriesPlayed = AchievementEngine.masterCategoryIDs
         let reported = AchievementEngine.reports(for: s)
         XCTAssertEqual(Set(reported.map(\.id)), Set(ids))
         XCTAssertTrue(reported.allSatisfy { $0.percentComplete == 100 })
@@ -213,10 +238,13 @@ final class AchievementEngineTests: XCTestCase {
         guard FileManager.default.fileExists(atPath: url.path) else {
             throw XCTSkip("AppStore/gamecenter.json not reachable from \(#filePath)")
         }
-        struct GC: Decodable { struct Item: Decodable { let id: String }; let achievements: [Item]; let leaderboards: [Item] }
+        struct GC: Decodable { struct Item: Decodable { let id: String; let description: String? }; let achievements: [Item]; let leaderboards: [Item] }
         let gc = try JSONDecoder().decode(GC.self, from: Data(contentsOf: url))
         XCTAssertEqual(Set(gc.achievements.map(\.id)), Set(AchievementEngine.catalogue.map(\.id)),
                        "Achievement ids must match App Store Connect exactly")
+        let master = AchievementEngine.catalogue.first { $0.id == AchievementEngine.ID.master }
+        XCTAssertEqual(gc.achievements.first { $0.id == AchievementEngine.ID.master }?.description, master?.detail,
+                       "Category Master copy must match the in-app catalogue (and App Store Connect)")
         let lb = AchievementEngine.Leaderboard.self
         XCTAssertEqual(Set(gc.leaderboards.map(\.id)), [lb.wins, lb.soloHigh, lb.bigRound, lb.luckyStreak])
     }

@@ -16,6 +16,17 @@ Documentation: corrected the README to point to the current downloadable content
 
 ## [Unreleased]
 
+### Changed
+- **Category Master now requires all 27 categories.** It used to unlock after
+  any 21 (a leftover from when Zap shipped 21), even though 27 categories
+  ship. The required set is now derived from the bundled content snapshot
+  (a test pins it at 27, so adding a category is a deliberate change), only
+  real shipped categories count, and Game Center gets progress toward it
+  (categories played ÷ 27) instead of an all-or-nothing report. Anyone who
+  already earned it keeps it. The description reads "Play all 27
+  categories." in the catalogue, `AppStore/gamecenter.json`,
+  `AppStore/listing.md` and App Store Connect (en-US, its only locale).
+
 ### Fixed
 - **Turn-based Game Center matches now update the other player's device.**
   The turn-event listener was never hooked up, so a turn taken, a match ended,
