@@ -38,7 +38,11 @@ Trivia meets press-your-luck — now in 9 languages. Win the race, flip cards to
 
 ## whats_new
 
-Turn-based matches through Game Center are now more dependable. Zap responds properly when it's your turn, when an opponent moves, or when a match ends, and each match's result is now counted exactly once, so your wins, losses and achievements stay accurate. This update also includes behind-the-scenes checks that help keep the game, its downloadable content and the iMessage app working smoothly.
+
+Turn-based matches through Game Center are now more dependable. Zap responds when it's your turn, when an opponent moves and when a match ends, and every match's result is counted exactly once on each device, so your wins, losses and achievements stay accurate.
+
+• Category Master now asks you to play all 27 categories, and Game Center shows your progress toward it along the way.
+• Behind-the-scenes checks that keep the game, its downloadable content and the iMessage app working smoothly.
 
 ## marketing_url
 https://wemiller.com/apps/zap/
