@@ -184,7 +184,19 @@ test("mapResults decodes OpenTDB base64 and keeps the correct answer by text", (
 });
 
 test("importing the pipeline scripts has no side effects (no main() on import)", async () => {
-  // If main() ran on import, update_content would hit OpenTDB and rewrite content/.
-  const mod = await import("../mirror_opentdb.mjs");
-  assert.equal(typeof mod, "object");
+  // If main() ran on import, these scripts would hit OpenTDB (and rewrite
+  // content/ / opentdb-mirror/). Re-import fresh module instances with fetch
+  // replaced by a recorder; a broken run-directly guard shows up as a call.
+  const calls = [];
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = (url) => { calls.push(String(url)); return new Promise(() => {}); };
+  try {
+    for (const f of ["../mirror_opentdb.mjs", "../update_content.mjs"]) {
+      await import(`${f}?import-probe=${Date.now()}`);
+    }
+    await new Promise((r) => setImmediate(r));
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+  assert.deepEqual(calls, [], "importing a pipeline script must not start main()");
 });
