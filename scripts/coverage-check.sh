@@ -16,9 +16,8 @@
 #   - the app target itself (Zap/, Shared/, ZapMessages/): SwiftUI view
 #     bodies + extension chrome, not unit-testable logic — tracked as future
 #     work, not silently averaged in
-# Known gap (counted, not excluded): ContentStore.swift (~36%) — its
-# uncovered paths are URLSession download/SHA-256 verify/cache-write, which
-# need a URLProtocol mock harness to test hermetically.
+# ContentStore.swift's OTA paths (download/SHA-256 verify/cache-write) are
+# covered by ContentStoreRefreshTests via a URLProtocol stub session.
 # Note: the suite runs on the macOS host toolchain, so any iOS-only-gated
 # source would be invisible here (none exist today; revisit if #if os(iOS)
 # files appear in ZapCore).
@@ -35,8 +34,9 @@ BUILD_PATH="${TMPDIR:-/tmp}/zap-coverage-build"
 
 # ── The ratchet. Only raise, never lower. ──
 # Measured 76.9% Sources coverage on 2026-06-11 (after GameSession tests
-# lifted that file from 0%).
-MIN_COVERAGE="${MIN_COVERAGE:-76}"
+# lifted that file from 0%); 96.6% on 2026-10-04 after the ContentStore
+# refresh / integrity / compatibility / achievement suites.
+MIN_COVERAGE="${MIN_COVERAGE:-96}"
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PKG="$ROOT/ZapCore"
