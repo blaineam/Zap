@@ -75,7 +75,7 @@ node Tools/build_content.mjs             # compile only, no OpenTDB
 ```
 Either way the compiler stamps deterministic UUIDs, computes sha256 per pack,
 and refreshes the bundled snapshot in `ZapCore` + `Zap/Resources`. Host
-`content/` at the OTA base (`wemiller.com/zap-content/`); the app fetches newer
+`content/` at the OTA base (`wemiller.com/apps/zap/content/`); the app fetches newer
 packs and verifies sha256. **Updating content needs no App Store release.**
 
 ### Local OpenTDB mirror (offline / disaster-proof)
@@ -86,7 +86,7 @@ pipeline survives OpenTDB going away.
 node Tools/mirror_opentdb.mjs               # refresh the full mirror (all categories)
 node Tools/update_content.mjs --from-mirror # rebuild Zap's packs OFFLINE from the mirror
 ```
-The full chain — **mirror → build packs → host at wemiller.com/zap-content/ →
+The full chain — **mirror → build packs → host at wemiller.com/apps/zap/content/ →
 app OTA** — is entirely self-hostable.
 
 ## CI & screenshots
