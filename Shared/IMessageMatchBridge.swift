@@ -12,13 +12,18 @@ public enum IMessageMatchBridge {
     public static let appGroupID = "group.com.blainemiller.zap"
     private static let pendingKey = "zap.pendingOutgoingTurn"
 
+    /// Test seam: when set, every bridge read/write goes to this suite instead
+    /// of the App Group / standard defaults. Never set in production.
+    static var defaultsOverride: UserDefaults?
+
     private static var shared: UserDefaults? {
+        if let defaultsOverride { return defaultsOverride }
         // Prefer the shared App Group suite so the host app and extension share
         // state. Fall back to the process's own standard defaults so the
         // per-match anti-tamper / turn-lock STILL persists when the App Group
         // isn't configured — the lock only needs within-process persistence,
         // and silently no-op'ing here is what let a player re-take their turn.
-        UserDefaults(suiteName: appGroupID) ?? UserDefaults.standard
+        return UserDefaults(suiteName: appGroupID) ?? UserDefaults.standard
     }
 
     public static func savePendingTurn(_ match: Match) {

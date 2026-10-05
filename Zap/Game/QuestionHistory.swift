@@ -11,10 +11,13 @@ import ZapCore
 final class QuestionHistory {
     static let shared = QuestionHistory()
 
-    private let defaults = UserDefaults.standard
+    private let defaults: UserDefaults
     private let storageKey = "com.wemiller.zap.questionHistory.v1"
 
-    private init() {}
+    /// `defaults` is injectable for tests; production uses `shared` (standard defaults).
+    init(defaults: UserDefaults = .standard) {
+        self.defaults = defaults
+    }
 
     // MARK: - Public interface
 

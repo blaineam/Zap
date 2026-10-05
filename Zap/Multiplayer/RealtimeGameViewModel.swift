@@ -100,8 +100,7 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         let opp = gkMatch.players.first
         opponentName = opp?.displayName ?? "Opponent"
         opponentId = opp?.gamePlayerID ?? "opponent"
-        let allIds = gkMatch.players.map(\.gamePlayerID) + [localPlayerId]
-        isHost = (localPlayerId == allIds.min())
+        isHost = Self.isHost(localId: localPlayerId, otherIds: gkMatch.players.map(\.gamePlayerID))
         send(.hello(name: GKLocalPlayer.local.displayName, category: categoryID, chose: chose))
         // The host finalizes category + seed once it has the opponent's hello.
         if isHost { tryStartHost() }
@@ -120,10 +119,42 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     }
 
     private func agreedCategory() -> String {
-        let remoteCat = remoteCategory ?? categoryID
-        if chose && !remoteChose { return categoryID }   // I picked, they didn't
-        if !chose && remoteChose { return remoteCat }    // they picked, I didn't
-        return categoryID                                // both/neither → host's
+        Self.agreedCategory(local: categoryID, localChose: chose, remote: remoteCategory, remoteChose: remoteChose)
+    }
+
+    // MARK: - Pure decisions (both devices must reach the same verdict)
+
+    /// Host election: the player with the lexically-smallest game id hosts.
+    static func isHost(localId: String, otherIds: [String]) -> Bool {
+        let allIds = otherIds + [localId]
+        return localId == allIds.min()
+    }
+
+    /// Category agreement, evaluated on the host: the chooser's pick wins.
+    static func agreedCategory(local: String, localChose: Bool, remote: String?, remoteChose: Bool) -> String {
+        let remoteCat = remote ?? local
+        if localChose && !remoteChose { return local }   // I picked, they didn't
+        if !localChose && remoteChose { return remoteCat } // they picked, I didn't
+        return local                                     // both/neither → host's
+    }
+
+    typealias RoundAnswer = (correct: Bool, seconds: Double)
+    typealias RoundDraw = (slots: [Int], busted: Bool)
+
+    enum RaceVerdict: Equatable { case localDraws, remoteDraws, nobody }
+
+    /// Who wins round's trivia race. The faster CORRECT reaction wins the draw;
+    /// exact ties break to the host; both wrong → nobody draws.
+    static func raceVerdict(local la: RoundAnswer, remote ra: RoundAnswer, isHost: Bool) -> RaceVerdict {
+        if la.correct && !ra.correct { return .localDraws }
+        if !la.correct && ra.correct { return .remoteDraws }
+        if la.correct && ra.correct {
+            // Faster reaction wins. Exact ties are effectively impossible with
+            // continuous reaction times; break deterministically by host.
+            let localWins = la.seconds != ra.seconds ? la.seconds < ra.seconds : isHost
+            return localWins ? .localDraws : .remoteDraws
+        }
+        return .nobody
     }
 
     private func sendConfig() {
@@ -232,13 +263,10 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         decided.insert(r)
         stopTicker()
         let localWins: Bool
-        if la.correct && !ra.correct { localWins = true }
-        else if !la.correct && ra.correct { localWins = false }
-        else if la.correct && ra.correct {
-            // Faster reaction wins. Exact ties are effectively impossible with
-            // continuous reaction times; break deterministically by host.
-            localWins = la.seconds != ra.seconds ? la.seconds < ra.seconds : isHost
-        } else {
+        switch Self.raceVerdict(local: la, remote: ra, isHost: isHost) {
+        case .localDraws: localWins = true
+        case .remoteDraws: localWins = false
+        case .nobody:
             localPoints[r] = 0; remotePoints[r] = 0   // both missed it → no draw
             goReveal(); return
         }
@@ -322,34 +350,50 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     @Published private(set) var resultMatch: Match?
 
     private func buildResultMatch() -> Match {
+        Self.buildResultMatch(
+            isHost: isHost, localPlayerId: localPlayerId, localName: GKLocalPlayer.local.displayName,
+            opponentId: opponentId, opponentName: opponentName,
+            categoryID: categoryID, totalRounds: totalRounds, seed: seed, questions: questions,
+            localAnswers: localAnswers, remoteAnswers: remoteAnswers,
+            localPoints: localPoints, remotePoints: remotePoints,
+            localDraws: localDraws, remoteDraws: remoteDraws)
+    }
+
+    /// The finished realtime duel as a `Match` (host = player1), for stats,
+    /// achievements and the results screen.
+    static func buildResultMatch(isHost: Bool, localPlayerId: String, localName: String,
+                                 opponentId: String, opponentName: String,
+                                 categoryID: String, totalRounds: Int, seed: UInt64, questions: [Question],
+                                 localAnswers: [Int: RoundAnswer], remoteAnswers: [Int: RoundAnswer],
+                                 localPoints: [Int: Int], remotePoints: [Int: Int],
+                                 localDraws: [Int: RoundDraw], remoteDraws: [Int: RoundDraw]) -> Match {
         let hostPlayer = Player(id: isHost ? localPlayerId : opponentId,
-                                displayName: isHost ? GKLocalPlayer.local.displayName : opponentName,
+                                displayName: isHost ? localName : opponentName,
                                 colorHex: "FFD400")
         let guestPlayer = Player(id: isHost ? opponentId : localPlayerId,
-                                 displayName: isHost ? opponentName : GKLocalPlayer.local.displayName,
+                                 displayName: isHost ? opponentName : localName,
                                  colorHex: "1FB6FF")
         var match = Match(categoryID: categoryID, totalRounds: totalRounds,
                           player1: hostPlayer, player2: guestPlayer, rangeSeed: seed)
+        func appendAnswer(slot: PlayerSlot, round r: Int, local: Bool) {
+            let ans = local ? localAnswers[r] : remoteAnswers[r]
+            guard let ans else { return }
+            let pts = (local ? localPoints[r] : remotePoints[r]) ?? 0
+            let draw = local ? localDraws[r] : remoteDraws[r]
+            match.answersByPlayer[slot]?.append(
+                AnsweredQuestion(questionID: questions[safe: r]?.id ?? UUID(), roundIndex: r,
+                                 chosenIndex: ans.correct ? 0 : 1, correct: ans.correct, secondsTaken: ans.seconds,
+                                 pointsAwarded: pts,
+                                 drawSeed: draw != nil ? Match.gridSeed(rangeSeed: seed, round: r) : nil,
+                                 drawnSlots: draw?.slots ?? []))
+        }
         for r in 0..<totalRounds {
-            appendAnswer(&match, slot: .one, round: r, local: isHost)
-            appendAnswer(&match, slot: .two, round: r, local: !isHost)
+            appendAnswer(slot: .one, round: r, local: isHost)
+            appendAnswer(slot: .two, round: r, local: !isHost)
         }
         let s1 = match.score(for: .one), s2 = match.score(for: .two)
         match.outcome = s1 > s2 ? .player1Won : (s2 > s1 ? .player2Won : .tied)
         return match
-    }
-
-    private func appendAnswer(_ match: inout Match, slot: PlayerSlot, round r: Int, local: Bool) {
-        let ans = local ? localAnswers[r] : remoteAnswers[r]
-        guard let ans else { return }
-        let pts = (local ? localPoints[r] : remotePoints[r]) ?? 0
-        let draw = local ? localDraws[r] : remoteDraws[r]
-        match.answersByPlayer[slot]?.append(
-            AnsweredQuestion(questionID: questions[safe: r]?.id ?? UUID(), roundIndex: r,
-                             chosenIndex: ans.correct ? 0 : 1, correct: ans.correct, secondsTaken: ans.seconds,
-                             pointsAwarded: pts,
-                             drawSeed: draw != nil ? Match.gridSeed(rangeSeed: seed, round: r) : nil,
-                             drawnSlots: draw?.slots ?? []))
     }
 
     func leave() { gkMatch.disconnect() }

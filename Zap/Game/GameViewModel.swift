@@ -49,9 +49,26 @@ final class GameViewModel: ObservableObject {
     private var ticker: AnyCancellable?
     private var questionStart = Date()
 
-    init(config: GameConfig, bank: QuestionBank) {
+    /// Runs `work` after `delay` seconds. Production: `DispatchQueue.main.asyncAfter`.
+    typealias RevealScheduler = @MainActor (_ delay: TimeInterval, _ work: @escaping @Sendable @MainActor () -> Void) -> Void
+    static let mainQueueScheduler: RevealScheduler = { delay, work in
+        DispatchQueue.main.asyncAfter(deadline: .now() + delay) { MainActor.assumeIsolated { work() } }
+    }
+    private let scheduleReveal: RevealScheduler
+    private let history: QuestionHistory
+    private let achievements: AchievementsManager
+
+    /// `history`, `achievements` and `scheduleReveal` are test seams; production
+    /// passes nothing and gets the shared singletons + the main-queue delay.
+    init(config: GameConfig, bank: QuestionBank,
+         history: QuestionHistory? = nil,
+         achievements: AchievementsManager? = nil,
+         scheduleReveal: RevealScheduler? = nil) {
         self.config = config
-        let history = QuestionHistory.shared
+        let history = history ?? QuestionHistory.shared
+        self.history = history
+        self.achievements = achievements ?? AchievementsManager.shared
+        self.scheduleReveal = scheduleReveal ?? Self.mainQueueScheduler
         // Pass the per-category seen-ID set for local play so fresh questions
         // are picked first. Multiplayer matches derive order from the shared
         // seed only (no excluding) so both devices always agree.
@@ -135,7 +152,7 @@ final class GameViewModel: ObservableObject {
                                       correct: correct, secondsTaken: elapsed, pointsAwarded: 0)
         drawContext = DrawContext(question: q, chosen: index, correct: correct, seconds: elapsed, round: activeIndex)
         phase = .revealing(prelim)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.4) { [weak self] in
+        scheduleReveal(1.4) { [weak self] in
             guard let self else { return }
             if correct {
                 // Earn a press-your-luck draw on the shared, deterministic grid.
@@ -193,14 +210,14 @@ final class GameViewModel: ObservableObject {
         sound.play(.zap)
         // Persist seen question IDs so future local games deprioritize repeats.
         if config.isLocalPlay {
-            QuestionHistory.shared.recordSeen(
+            history.recordSeen(
                 questions.map(\.id),
                 categoryID: config.categoryID,
                 totalAvailable: totalQuestionsAvailable
             )
         }
         // Record stats + Game Center achievements for the device owner (slot one).
-        AchievementsManager.shared.recordCompletedMatch(
+        achievements.recordCompletedMatch(
             localSlot: .one, match: match, isVersus: config.mode == .passAndPlay)
     }
 

@@ -32,8 +32,8 @@ final class MessagesViewController: MSMessagesAppViewController {
         didJustSendTurn = false
         // The opponent responded past our pending turn → it's been superseded,
         // clear it so we don't keep offering to re-send a turn that's now stale.
-        if let pending = IMessageMatchBridge.loadPendingTurn(), let cur = currentMatch,
-           cur.id == pending.id, cur.totalAnswers > pending.totalAnswers {
+        if let pending = IMessageMatchBridge.loadPendingTurn(),
+           IMessageTurnLogic.pendingIsSuperseded(pending, by: currentMatch) {
             IMessageMatchBridge.clearPendingTurn()
         }
         if !isPlayingTurn { presentLanding(triggerMessage: message) }
@@ -69,11 +69,8 @@ final class MessagesViewController: MSMessagesAppViewController {
         // Anti-tamper (persisted) + in-memory guard: never step backward to an
         // older state for the same match. Re-opening the bubble you just played
         // (before sending) must NOT revert to "your turn".
-        var resolved = IMessageMatchBridge.resolveIncomingMatch(decoded)
-        if let cur = currentMatch, cur.id == resolved.id, cur.totalAnswers > resolved.totalAnswers {
-            resolved = cur
-        }
-        currentMatch = resolved
+        let resolved = IMessageMatchBridge.resolveIncomingMatch(decoded)
+        currentMatch = IMessageTurnLogic.preferNewer(current: currentMatch, incoming: resolved)
     }
 
     // MARK: - Landing
@@ -97,26 +94,21 @@ final class MessagesViewController: MSMessagesAppViewController {
         // the opponent's response arrives (didReceive). This is what makes
         // "delete the composed message, re-open" offer Send again instead of
         // dead-ending on "waiting" or letting you answer twice.
-        if let pending = IMessageMatchBridge.loadPendingTurn() {
-            if let cur = currentMatch, cur.id == pending.id, cur.totalAnswers > pending.totalAnswers {
-                IMessageMatchBridge.clearPendingTurn() // opponent already moved past it
-            } else {
-                return .sendTurn(pending)
-            }
+        // The decision itself lives in IMessageTurnLogic (unit-tested).
+        let decision = IMessageTurnLogic.landing(pending: IMessageMatchBridge.loadPendingTurn(),
+                                                 current: currentMatch,
+                                                 viewerSlot: { self.viewerSlot(for: $0) })
+        if decision.clearPending {
+            IMessageMatchBridge.clearPendingTurn() // opponent already moved past it
         }
-        guard let match = currentMatch else { return .newChallenge }
-        if match.isComplete { return .complete(match) }
-        let slot = viewerSlot(for: match)
-        // One question per bubble: it's your turn only when you're the current
-        // responder. Otherwise you've answered and it's the opponent's move.
-        if match.currentResponder == slot {
-            // If the opponent just made a card draw, replay it before your turn.
-            if let last = match.answersByPlayer[slot.opponent]?.last, last.drawSeed != nil, !last.drawnSlots.isEmpty {
-                return .watchOpponent(match, slot, slot.opponent)
-            }
-            return .takeTurn(match, slot)
+        switch decision.landing {
+        case .newChallenge: return .newChallenge
+        case .sendTurn(let m): return .sendTurn(m)
+        case .watchOpponent(let m, let you, let opp): return .watchOpponent(m, you, opp)
+        case .takeTurn(let m, let slot): return .takeTurn(m, slot)
+        case .waiting(let m): return .waiting(m)
+        case .complete(let m): return .complete(m)
         }
-        return .waiting(match)
     }
 
     /// The originator is always slot one; everyone else is slot two.
@@ -130,9 +122,8 @@ final class MessagesViewController: MSMessagesAppViewController {
         // Real devices have distinct identifiers and use the identity path.
         return match.currentResponder
         #else
-        guard let originator = match.iMessageOriginatorId,
-              let local = activeConversation?.localParticipantIdentifier.uuidString else { return .two }
-        return originator == local ? .one : .two
+        return IMessageTurnLogic.viewerSlot(originatorId: match.iMessageOriginatorId,
+                                            localId: activeConversation?.localParticipantIdentifier.uuidString)
         #endif
     }
 

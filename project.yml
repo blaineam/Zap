@@ -115,6 +115,23 @@ targets:
           touch "$DERIVED_FILE_DIR/strip-xattrs.stamp"
           true
 
+  # Hosted unit tests for app-target logic (game view models, Game Center /
+  # realtime decisions, QuestionHistory, AchievementsManager, AppModel) and
+  # the Shared/ iMessage code (payload codec, anti-tamper bridge, landing
+  # state machine) — Shared/ is compiled into the Zap app, so
+  # `@testable import Zap` reaches it. Run via Soren's `app-unit` suite.
+  ZapTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: ZapTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap.ZapTests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: Zap
+
   # UI test target that drives the app (and the Messages app) to capture
   # App Store screenshots. Each scene is selected by a launch argument /
   # default the capture script sets per run.
@@ -127,6 +144,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap.ScreenshotUITests
         TEST_TARGET_NAME: Zap
+        GENERATE_INFOPLIST_FILE: YES
     dependencies:
       - target: Zap
 
@@ -140,6 +158,7 @@ schemes:
     test:
       config: Debug
       targets:
+        - ZapTests
         - ZapScreenshotUITests
     profile:
       config: Release

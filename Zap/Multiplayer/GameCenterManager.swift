@@ -70,13 +70,38 @@ final class GameCenterManager: ObservableObject {
         }
         let opp = Player(id: oppPlayer.gamePlayerID,
                          displayName: oppPlayer.displayName.isEmpty ? "Opponent" : oppPlayer.displayName)
-        var p1: Player, p2: Player
-        if localPlayer.id <= opp.id { p1 = localPlayer; p2 = opp } else { p1 = opp; p2 = localPlayer }
-        Player.stampDistinctColors(p1: &p1, p2: &p2)
+        let (p1, p2) = Self.assignSlots(local: localPlayer, opponent: opp)
         let newMatch = Match(categoryID: categoryID, totalRounds: totalRounds, player1: p1, player2: p2)
         let data = try JSONEncoder().encode(newMatch)
         try await gkMatch.saveCurrentTurn(withMatch: data)
         return newMatch
+    }
+
+    /// Deterministic slot assignment for a fresh turn-based match: the
+    /// lexically-smaller gamePlayerID is player1 on BOTH devices, then the two
+    /// get distinct accent colours.
+    static func assignSlots(local: Player, opponent: Player) -> (player1: Player, player2: Player) {
+        var p1: Player, p2: Player
+        if local.id <= opponent.id { p1 = local; p2 = opponent } else { p1 = opponent; p2 = local }
+        Player.stampDistinctColors(p1: &p1, p2: &p2)
+        return (p1, p2)
+    }
+
+    /// The Game Center outcome for one participant of a completed match, seen
+    /// from the device whose player id is `localId`.
+    static func participantOutcome(match: Match, localId: String, participantId: String) -> GKTurnBasedMatch.Outcome {
+        let localSlot = match.localPlayerSlot(matching: localId)
+        let winningSlot: PlayerSlot?
+        switch match.outcome {
+        case .player1Won: winningSlot = .one
+        case .player2Won: winningSlot = .two
+        case .tied, .inProgress: winningSlot = nil
+        }
+        guard let winningSlot else { return .tied }
+        let isLocal = participantId == localId
+        return isLocal
+            ? (localSlot == winningSlot ? .won : .lost)
+            : (localSlot == winningSlot ? .lost : .won)
     }
 
     /// Hand control to the opponent (or end the match if complete).
@@ -84,23 +109,9 @@ final class GameCenterManager: ObservableObject {
         let data = try JSONEncoder().encode(match)
         if match.isComplete {
             let localId = GKLocalPlayer.local.gamePlayerID
-            let localSlot = match.localPlayerSlot(matching: localId)
-            let winningSlot: PlayerSlot?
-            switch match.outcome {
-            case .player1Won: winningSlot = .one
-            case .player2Won: winningSlot = .two
-            case .tied, .inProgress: winningSlot = nil
-            }
             for participant in gkMatch.participants {
                 guard let pid = participant.player?.gamePlayerID else { continue }
-                let isLocal = pid == localId
-                if let winningSlot {
-                    participant.matchOutcome = isLocal
-                        ? (localSlot == winningSlot ? .won : .lost)
-                        : (localSlot == winningSlot ? .lost : .won)
-                } else {
-                    participant.matchOutcome = .tied
-                }
+                participant.matchOutcome = Self.participantOutcome(match: match, localId: localId, participantId: pid)
             }
             try await gkMatch.endMatchInTurn(withMatch: data)
             return

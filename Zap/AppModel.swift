@@ -24,13 +24,19 @@ final class AppModel: ObservableObject {
         case results(Match)   // screenshot/demo route
     }
 
-    init() {
-        // App-bundle fallback packs live alongside the executable (the build
-        // flattens Zap/Resources/content/*.json into the bundle). ContentStore
-        // skips any non-pack JSON, so scanning the bundle root is safe.
-        let bundled = Bundle.main.resourceURL
-        let manifest = URL(string: "https://wemiller.com/apps/zap/content/manifest.json")
-        store = ContentStore(config: .init(manifestURL: manifest, bundledPacksDirectory: bundled))
+    /// `store` is a test seam; production passes nothing and gets the bundle +
+    /// OTA-backed store below.
+    init(store: ContentStore? = nil) {
+        if let store {
+            self.store = store
+        } else {
+            // App-bundle fallback packs live alongside the executable (the build
+            // flattens Zap/Resources/content/*.json into the bundle). ContentStore
+            // skips any non-pack JSON, so scanning the bundle root is safe.
+            let bundled = Bundle.main.resourceURL
+            let manifest = URL(string: "https://wemiller.com/apps/zap/content/manifest.json")
+            self.store = ContentStore(config: .init(manifestURL: manifest, bundledPacksDirectory: bundled))
+        }
 
         // An accepted Game Center invite resolved into a live match → jump
         // straight to the online screen, which builds the realtime game.
@@ -57,8 +63,8 @@ final class AppModel: ObservableObject {
     /// Capture-script hook: `-zapScene <name>` deep-links into a fixed screen
     /// with deterministic content for App Store screenshots. Called AFTER the
     /// bank loads so the game scene has categories to work with.
-    func applyLaunchSceneIfNeeded() {
-        guard let scene = UserDefaults.standard.string(forKey: "zapScene") else { return }
+    func applyLaunchSceneIfNeeded(defaults: UserDefaults = .standard) {
+        guard let scene = defaults.string(forKey: "zapScene") else { return }
         switch scene {
         case "menu": route = .menu
         case "category": route = .category(.solo)

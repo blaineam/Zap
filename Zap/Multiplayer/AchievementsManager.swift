@@ -11,10 +11,13 @@ final class AchievementsManager: ObservableObject {
     static let shared = AchievementsManager()
 
     private let key = "zap.stats.v1"
+    private let defaults: UserDefaults
     @Published private(set) var stats: StatsSnapshot
 
-    private init() {
-        if let data = UserDefaults.standard.data(forKey: key),
+    /// `defaults` is injectable for tests; production uses `shared` (standard defaults).
+    init(defaults: UserDefaults = .standard) {
+        self.defaults = defaults
+        if let data = defaults.data(forKey: key),
            let decoded = try? JSONDecoder().decode(StatsSnapshot.self, from: data) {
             stats = decoded
         } else {
@@ -56,7 +59,7 @@ final class AchievementsManager: ObservableObject {
 
     private func persist() {
         if let data = try? JSONEncoder().encode(stats) {
-            UserDefaults.standard.set(data, forKey: key)
+            defaults.set(data, forKey: key)
         }
     }
 
