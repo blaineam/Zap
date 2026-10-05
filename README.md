@@ -47,7 +47,13 @@ fair without shipping questions across the wire.
 cd ZapCore && swift test          # pure-logic unit tests
 xcodegen generate                 # produce Zap.xcodeproj
 xcodebuild build -scheme Zap -destination 'platform=iOS Simulator,name=iPhone 17 Pro'
+xcodebuild test -scheme Zap -destination 'platform=iOS Simulator,name=iPhone 17 Pro' \
+  -only-testing:ZapTests          # app + Shared/ iMessage logic unit tests
+node --test 'Tools/tests/*.test.mjs'  # content pipeline + committed content integrity
+scripts/coverage-check.sh         # ZapCore line-coverage ratchet
 ```
+All of these run as Soren suites (`soren.config.mjs`: core, core-coverage,
+app-unit, ios, content-tools, content-tests).
 
 ## Content (over-the-air)
 **The simple path — one command** pulls fresh questions from the Open Trivia
