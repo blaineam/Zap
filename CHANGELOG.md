@@ -2,6 +2,18 @@
 
 All notable changes to Zap are documented here.
 
+## 1.3.3 — 2026-10-05
+
+Game Center: the app now handles turn-based listener events, so incoming turns, opponent moves and match endings are processed as they arrive. Match results are recorded once per match, which prevents duplicate wins, losses or achievement progress.
+
+Testing: added hosted unit tests for the app and the shared iMessage logic, plus core tests covering content refresh, content integrity, legacy save decoding, deterministic gameplay and achievements.
+
+Content pipeline: added a test suite for the content build and update helpers and an integrity check for committed content. The import side-effect check now correctly detects an unintended run of the main entry point.
+
+Release process: added core-coverage, app-unit and content-test suites, and releases are now gated on all six test suites passing.
+
+Documentation: corrected the README to point to the current downloadable content host.
+
 ## [Unreleased]
 
 ### Fixed

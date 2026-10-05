@@ -37,7 +37,8 @@ quiz,trivia,multiplayer,gamecenter,imessage,cardgame,localization,brain,party,du
 Trivia meets press-your-luck — now in 9 languages. Win the race, flip cards to bank points, and don't draw a Zap. Duel friends on Game Center or in iMessage.
 
 ## whats_new
-Zap now speaks your language all the way through. The main menu buttons, the press-your-luck card round, match results, player names, Live and Turn-Based labels, and the iMessage app's turn bubbles were still showing English in translated versions of the game — they are all translated now.
+
+Turn-based matches through Game Center are now more dependable. Zap responds properly when it's your turn, when an opponent moves, or when a match ends, and each match's result is now counted exactly once, so your wins, losses and achievements stay accurate. This update also includes behind-the-scenes checks that help keep the game, its downloadable content and the iMessage app working smoothly.
 
 ## marketing_url
 https://wemiller.com/apps/zap/
