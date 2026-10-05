@@ -127,4 +127,7 @@ async function main() {
   console.log(`\nMirror complete: ${meta.totalCategories} categories, ${total} questions → opentdb-mirror/`);
 }
 
-main();
+// Run directly (node Tools/mirror_opentdb.mjs) but stay importable (no network on import).
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main();
+}

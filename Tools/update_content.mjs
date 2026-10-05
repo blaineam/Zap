@@ -87,7 +87,7 @@ function fetchCategoryFromMirror(meta) {
   });
 }
 
-function mapResults(results) {
+export function mapResults(results) {
   return results.map((r) => {
     const correct = b64(r.correct_answer);
     const answers = [correct, ...r.incorrect_answers.map(b64)];
@@ -132,7 +132,7 @@ function loadExisting(id) {
   try { return JSON.parse(readFileSync(p, "utf8")); } catch { return { version: 0, questions: [] }; }
 }
 
-function mergeQuestions(existing, incoming) {
+export function mergeQuestions(existing, incoming) {
   const seen = new Set(existing.map((q) => q.prompt.trim().toLowerCase()));
   const merged = [...existing];
   let added = 0;
@@ -193,4 +193,7 @@ async function main() {
   buildAll({ manifestVersion, ...(baseURL ? { baseURL } : {}) });
 }
 
-main();
+// Run directly (node Tools/update_content.mjs) but stay importable for tests.
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main();
+}

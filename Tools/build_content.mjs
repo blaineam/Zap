@@ -46,7 +46,7 @@ function getArg(flag, dflt) {
 
 // Deterministic UUIDv5 (RFC 4122) — namespace + name(prompt) → stable id.
 const NAMESPACE = "1b671a64-40d5-491e-99b0-da01ff1f3341"; // arbitrary fixed namespace
-function uuidv5(name) {
+export function uuidv5(name) {
   const nsBytes = uuidToBytes(NAMESPACE);
   const nameBytes = Buffer.from(name, "utf8");
   const hash = createHash("sha1").update(Buffer.concat([nsBytes, nameBytes])).digest();
@@ -68,11 +68,11 @@ function bytesToUuid(b) {
     .join("")}-${h.slice(10, 16).join("")}`;
 }
 
-function sha256Hex(str) {
+export function sha256Hex(str) {
   return createHash("sha256").update(str, "utf8").digest("hex");
 }
 
-function normalizeQuestion(raw, categoryID) {
+export function normalizeQuestion(raw, categoryID) {
   const prompt = String(raw.prompt || "").trim();
   const answers = (raw.answers || []).map((a) => String(a).trim()).filter(Boolean);
   let correctIndex;
@@ -98,10 +98,11 @@ function normalizeQuestion(raw, categoryID) {
   };
 }
 
-function buildPack(categoryID) {
+// `contentDir` is a test seam (defaults to the repo's content/).
+export function buildPack(categoryID, contentDir = CONTENT) {
   const meta = categoryById(categoryID);
   if (!meta) throw new Error(`Unknown category id: ${categoryID}`);
-  const srcPath = join(CONTENT, `${categoryID}.json`);
+  const srcPath = join(contentDir, `${categoryID}.json`);
   if (!existsSync(srcPath)) return null;
   const src = JSON.parse(readFileSync(srcPath, "utf8"));
   const version = Number(src.version || 1);
@@ -134,8 +135,9 @@ function buildPack(categoryID) {
 export const LOCALES = ["de", "es", "fr", "it", "ja", "ko", "pt-BR", "zh-Hans"];
 const I18N = join(CONTENT, "i18n");
 
-function buildLocalizedPack(basePack, locale) {
-  const sidecarPath = join(I18N, `${basePack.category.id}.${locale}.json`);
+// `i18nDir` is a test seam (defaults to the repo's content/i18n/).
+export function buildLocalizedPack(basePack, locale, i18nDir = I18N) {
+  const sidecarPath = join(i18nDir, `${basePack.category.id}.${locale}.json`);
   if (!existsSync(sidecarPath)) return null;
   let sidecar;
   try { sidecar = JSON.parse(readFileSync(sidecarPath, "utf8")); }
@@ -167,13 +169,13 @@ function buildLocalizedPack(basePack, locale) {
   };
 }
 
-function canonicalJSON(pack) {
+export function canonicalJSON(pack) {
   // Stable stringify (sorted keys) so the sha256 is reproducible run-to-run.
   return JSON.stringify(pack, Object.keys(pack).length ? undefined : undefined, 0) === ""
     ? ""
     : stableStringify(pack);
 }
-function stableStringify(value) {
+export function stableStringify(value) {
   if (Array.isArray(value)) return `[${value.map(stableStringify).join(",")}]`;
   if (value && typeof value === "object") {
     return `{${Object.keys(value)
