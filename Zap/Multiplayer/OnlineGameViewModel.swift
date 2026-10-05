@@ -29,16 +29,19 @@ final class OnlineGameViewModel: ObservableObject {
     let localSlot: PlayerSlot
     let effects = ZapEffectsController()
 
-    private let gkMatch: GKTurnBasedMatch
+    private var gkMatch: GKTurnBasedMatch
     private let gameCenter: GameCenterManager
+    private let turnEvents: TurnEventHandler
     private let sound = SoundManager.shared
     private var ticker: AnyCancellable?
     private var questionStart = Date()
 
-    init(match: Match, gkMatch: GKTurnBasedMatch, bank: QuestionBank, gameCenter: GameCenterManager, localPlayerId: String) {
+    init(match: Match, gkMatch: GKTurnBasedMatch, bank: QuestionBank, gameCenter: GameCenterManager,
+         turnEvents: TurnEventHandler, localPlayerId: String) {
         self.match = match
         self.gkMatch = gkMatch
         self.gameCenter = gameCenter
+        self.turnEvents = turnEvents
         self.localSlot = match.localPlayerSlot(matching: localPlayerId) ?? .one
         self.questions = bank.matchQuestions(categoryID: match.categoryID, seed: match.rangeSeed, count: match.totalRounds)
         start()
@@ -54,8 +57,31 @@ final class OnlineGameViewModel: ObservableObject {
     var opponentName: String { match.player(at: localSlot.opponent).shownName }
     var localColor: Color { Color(hex: match.player(at: localSlot).colorHex) }
 
+    /// Game Center's id for this match (both devices share it).
+    var matchID: String { gkMatch.matchID }
+
+    /// The opponent took their turn / the match ended on their device. Adopt
+    /// Game Center's newer state — unless the local player is mid-turn, when
+    /// the local copy holds answers Game Center hasn't seen yet.
+    func applyRemoteUpdate(_ remote: Match, gkMatch newer: GKTurnBasedMatch) {
+        guard newer.matchID == gkMatch.matchID else { return }
+        switch phase {
+        case .waitingForOpponent, .finished: break
+        case .answering, .revealing, .drawing: return
+        }
+        gkMatch = newer
+        match = remote
+        start()
+    }
+
     private func start() {
-        if match.isComplete { phase = .finished; return }
+        if match.isComplete {
+            phase = .finished
+            // Opened (or refreshed into) a completed match: count it if this
+            // device hasn't yet. Idempotent — see TurnEventHandler.
+            turnEvents.recordCompletionIfNeeded(handle: gkMatch, match: match)
+            return
+        }
         // Not our turn (opponent still to answer)? Show waiting.
         if match.answersGiven(by: localSlot) >= match.totalRounds {
             phase = .waitingForOpponent
@@ -130,13 +156,10 @@ final class OnlineGameViewModel: ObservableObject {
             do {
                 try await gameCenter.endTurn(gkMatch, match: match)
                 if match.isComplete {
-                    // Turn-based online is head-to-head → a win goes to Most Wins.
-                    if (match.outcome == .player1Won && localSlot == .one) ||
-                       (match.outcome == .player2Won && localSlot == .two) {
-                        await gameCenter.submitWin()
-                    }
-                    AchievementsManager.shared.recordCompletedMatch(
-                        localSlot: localSlot, match: match, isVersus: true)
+                    // The finishing device records through the same once-per-
+                    // match ledger as the listener's matchEnded path, so a
+                    // later (or replayed) event can't count it again.
+                    turnEvents.recordCompletionIfNeeded(handle: gkMatch, match: match)
                 }
             } catch {
                 // Surface minimally; the match stays recoverable from GC state.

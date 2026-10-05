@@ -47,6 +47,23 @@ struct GameCenterLobbyView: View {
                                              localPlayerId: local.id, preferredCategory: category, chose: false)
             model.gameCenter.pendingRealtimeMatch = nil
         }
+        // Tapped a turn notification → open that match the usual way.
+        .onReceive(model.turnEvents.$openMatchRequest.compactMap { $0 }) { handle in
+            model.turnEvents.openMatchRequest = nil
+            guard let gkMatch = handle as? GKTurnBasedMatch else { return }
+            if let online, online.matchID == gkMatch.matchID { return }   // already showing it (the update refreshes it)
+            guard online == nil, realtime == nil else { return }          // don't yank the player out of a game
+            openTurnMatch(gkMatch, categoryID: selectedCategory ?? model.bank.categories.first?.id ?? "general")
+        }
+        // The opponent played / the match ended → refresh the open match.
+        .onReceive(model.turnEvents.$latestUpdate.compactMap { $0 }) { update in
+            guard let online, let gkMatch = update.handle as? GKTurnBasedMatch else { return }
+            online.applyRemoteUpdate(update.match, gkMatch: gkMatch)
+        }
+        // The player removed the match from Game Center → close it.
+        .onReceive(model.turnEvents.$removedMatchID.compactMap { $0 }) { id in
+            if online?.matchID == id { online = nil }
+        }
     }
 
     private var lobby: some View {
@@ -180,13 +197,21 @@ struct GameCenterLobbyView: View {
 
     private func handleMatch(_ gkMatch: GKTurnBasedMatch) {
         showMatchmaker = false
-        guard let category = selectedCategory, let local = model.gameCenter.localPlayer else { return }
+        guard let category = selectedCategory else { return }
+        openTurnMatch(gkMatch, categoryID: category)
+    }
+
+    /// Resolve a turn-based match (fresh or existing) and show it. `categoryID`
+    /// only matters for a brand-new match; existing ones carry their own.
+    private func openTurnMatch(_ gkMatch: GKTurnBasedMatch, categoryID: String) {
+        guard let local = model.gameCenter.localPlayer else { return }
         Task {
             do {
                 let match = try await model.gameCenter.resolveMatch(
-                    gkMatch, categoryID: category, totalRounds: 7, localPlayer: local)
+                    gkMatch, categoryID: categoryID, totalRounds: 7, localPlayer: local)
                 online = OnlineGameViewModel(match: match, gkMatch: gkMatch, bank: model.bank,
-                                             gameCenter: model.gameCenter, localPlayerId: local.id)
+                                             gameCenter: model.gameCenter, turnEvents: model.turnEvents,
+                                             localPlayerId: local.id)
             } catch {
                 errorText = error.localizedDescription
             }

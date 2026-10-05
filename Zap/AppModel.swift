@@ -12,7 +12,9 @@ final class AppModel: ObservableObject {
     @Published var route: Route = .menu
 
     let store: ContentStore
-    let gameCenter = GameCenterManager()
+    let gameCenter: GameCenterManager
+    /// Turn-based Game Center events (turn taken / match ended / removed).
+    let turnEvents: TurnEventHandler
     private var cancellables = Set<AnyCancellable>()
 
     enum Route: Equatable {
@@ -24,9 +26,13 @@ final class AppModel: ObservableObject {
         case results(Match)   // screenshot/demo route
     }
 
-    /// `store` is a test seam; production passes nothing and gets the bundle +
-    /// OTA-backed store below.
-    init(store: ContentStore? = nil) {
+    /// `store`, `gameCenterPlatform`, `achievements` and `defaults` are test
+    /// seams; production passes nothing and gets the bundle + OTA-backed store,
+    /// the real Game Center local player and standard defaults.
+    init(store: ContentStore? = nil,
+         gameCenterPlatform: GameCenterPlatform? = nil,
+         achievements: AchievementsManager? = nil,
+         defaults: UserDefaults = .standard) {
         if let store {
             self.store = store
         } else {
@@ -38,6 +44,31 @@ final class AppModel: ObservableObject {
             self.store = ContentStore(config: .init(manifestURL: manifest, bundledPacksDirectory: bundled))
         }
 
+        let gameCenter = GameCenterManager(platform: gameCenterPlatform)
+        let achievements = achievements ?? AchievementsManager.shared
+        self.gameCenter = gameCenter
+        self.turnEvents = TurnEventHandler(
+            ledger: ProcessedMatchLedger(defaults: defaults),
+            localPlayerID: { [weak gameCenter] in gameCenter?.localPlayer?.id },
+            recordResult: { [weak gameCenter] slot, match in
+                Self.recordTurnBasedResult(localSlot: slot, match: match,
+                                           achievements: achievements, gameCenter: gameCenter)
+            })
+
+        // Turn-based events from the other player's device. The handler is set
+        // now; Game Center's listener is registered once sign-in succeeds.
+        gameCenter.registerTurnListener { [weak self] event in
+            await self?.turnEvents.handle(event)
+        }
+
+        // The player tapped a turn notification → open the online screen,
+        // which opens that match.
+        turnEvents.$openMatchRequest
+            .compactMap { $0 }
+            .receive(on: RunLoop.main)
+            .sink { [weak self] _ in self?.route = .online }
+            .store(in: &cancellables)
+
         // An accepted Game Center invite resolved into a live match → jump
         // straight to the online screen, which builds the realtime game.
         gameCenter.$pendingRealtimeMatch
@@ -45,6 +76,19 @@ final class AppModel: ObservableObject {
             .receive(on: RunLoop.main)
             .sink { [weak self] _ in self?.route = .online }
             .store(in: &cancellables)
+    }
+
+    /// Fold a finished turn-based match into this device's stats,
+    /// achievements and leaderboards. Only ever reached through
+    /// `TurnEventHandler.recordCompletionIfNeeded`, which makes it once per
+    /// match per player.
+    static func recordTurnBasedResult(localSlot: PlayerSlot, match: Match,
+                                      achievements: AchievementsManager, gameCenter: GameCenterManager?) {
+        achievements.recordCompletedMatch(localSlot: localSlot, match: match, isVersus: true)
+        // Turn-based online is head-to-head → a win goes to Most Wins.
+        let won = (match.outcome == .player1Won && localSlot == .one) ||
+                  (match.outcome == .player2Won && localSlot == .two)
+        if won, let gameCenter { Task { await gameCenter.submitWin() } }
     }
 
     /// Load offline immediately so the user can play within a frame, then kick

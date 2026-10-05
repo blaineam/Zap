@@ -3,6 +3,25 @@ import GameKit
 import UIKit
 import ZapCore
 
+/// The local-player surface `GameCenterManager` needs for sign-in state and
+/// listener registration. Production uses `GKLocalPlayer.local`; tests pass a
+/// fake to check the listener is registered once, after authentication.
+@MainActor
+protocol GameCenterPlatform: AnyObject {
+    var isAuthenticated: Bool { get }
+    var playerID: String { get }
+    var displayName: String { get }
+    func register(_ listener: GKLocalPlayerListener)
+}
+
+@MainActor
+final class LiveGameCenterPlatform: GameCenterPlatform {
+    var isAuthenticated: Bool { GKLocalPlayer.local.isAuthenticated }
+    var playerID: String { GKLocalPlayer.local.gamePlayerID }
+    var displayName: String { GKLocalPlayer.local.displayName }
+    func register(_ listener: GKLocalPlayerListener) { GKLocalPlayer.local.register(listener) }
+}
+
 /// Wraps GKLocalPlayer authentication and GKTurnBasedMatch matchmaking for
 /// Zap's online mode. Match state is serialized as a Codable `Match` → Data and
 /// stored by Game Center (no backend). Modeled on Pinline's manager.
@@ -24,14 +43,15 @@ final class GameCenterManager: ObservableObject {
     /// A live match resolved from an accepted invite — the UI navigates to it.
     @Published var pendingRealtimeMatch: GKMatch?
 
-    init() {}
+    private let platform: GameCenterPlatform
+
+    init(platform: GameCenterPlatform? = nil) {
+        self.platform = platform ?? LiveGameCenterPlatform()
+    }
 
     func authenticate() async {
-        if GKLocalPlayer.local.isAuthenticated {
-            isAuthenticated = true
-            localPlayer = Player(id: GKLocalPlayer.local.gamePlayerID,
-                                 displayName: GKLocalPlayer.local.displayName)
-            registerListenerIfNeeded()
+        if platform.isAuthenticated {
+            didAuthenticate()
             return
         }
         await withCheckedContinuation { (cont: CheckedContinuation<Void, Never>) in
@@ -42,17 +62,24 @@ final class GameCenterManager: ObservableObject {
                     return
                 }
                 guard let self else { guardBox.resumeIfNeeded(cont); return }
-                if GKLocalPlayer.local.isAuthenticated {
-                    self.isAuthenticated = true
-                    self.localPlayer = Player(id: GKLocalPlayer.local.gamePlayerID,
-                                              displayName: GKLocalPlayer.local.displayName)
-                    self.registerListenerIfNeeded()
+                if self.platform.isAuthenticated {
+                    self.didAuthenticate()
                 } else {
                     self.lastError = error?.localizedDescription
                 }
                 guardBox.resumeIfNeeded(cont)
             }
         }
+    }
+
+    /// Local-player authentication succeeded (first sign-in, or Game Center
+    /// re-calling the auth handler on foreground / re-auth). Publishes the
+    /// player and registers the one listener — invites AND turn-based events —
+    /// exactly once however often this runs.
+    func didAuthenticate() {
+        isAuthenticated = true
+        localPlayer = Player(id: platform.playerID, displayName: platform.displayName)
+        registerListenerIfNeeded()
     }
 
     /// Turn a GKTurnBasedMatch (fresh or resumed) into a domain `Match`. New
@@ -146,25 +173,34 @@ final class GameCenterManager: ObservableObject {
                                              leaderboardIDs: [Self.luckyStreakLeaderboardID])
     }
 
-    enum TurnEvent {
-        case turnEnded(GKTurnBasedMatch)
-        case matchEnded(GKTurnBasedMatch)
-        case matchRemoved
-    }
-
+    /// Route turn-based events (turn taken, match ended, match removed) to
+    /// `onEvent`. Set by `AppModel` at launch, BEFORE authentication; the Game
+    /// Center listener itself is registered once auth succeeds
+    /// (`didAuthenticate`). Events Game Center queued while the app wasn't
+    /// running are delivered after that registration.
     func registerTurnListener(onEvent: @escaping @MainActor (TurnEvent) async -> Void) {
         self.onTurnEvent = onEvent
         registerListenerIfNeeded()
     }
 
     /// Register the Game Center listener once authenticated. THIS is what makes
-    /// incoming invites work — without it, accepting a friend's invite (or
-    /// tapping its notification, which launches the app) goes nowhere.
+    /// incoming invites and turn-based events work — without it, accepting a
+    /// friend's invite (or tapping its notification, which launches the app)
+    /// goes nowhere. Guarded so re-auth never registers a second listener.
     func registerListenerIfNeeded() {
-        guard listener == nil, GKLocalPlayer.local.isAuthenticated else { return }
+        guard listener == nil, platform.isAuthenticated else { return }
         let l = GameCenterListener(owner: self)
         listener = l
-        GKLocalPlayer.local.register(l)
+        platform.register(l)
+    }
+
+    /// True once the Game Center listener is registered (test seam).
+    var isListenerRegistered: Bool { listener != nil }
+
+    /// Hand a turn-based event to the registered handler (the listener calls
+    /// this; tests call it directly).
+    func dispatch(_ event: TurnEvent) async {
+        await onTurnEvent?(event)
     }
 
     /// Auto-match into a live game with no matchmaker UI — the fastest way in.
@@ -211,7 +247,7 @@ final class GameCenterManager: ObservableObject {
         return top
     }
 
-    @MainActor fileprivate var onTurnEvent: ((TurnEvent) async -> Void)?
+    private var onTurnEvent: (@MainActor (TurnEvent) async -> Void)?
     private var listener: GameCenterListener?
     private var inviteDelegate: InviteMatchDelegate?
 
@@ -253,15 +289,15 @@ private final class GameCenterListener: NSObject, GKLocalPlayerListener {
     // MARK: Turn-based events
     func player(_ player: GKPlayer, receivedTurnEventFor match: GKTurnBasedMatch, didBecomeActive: Bool) {
         let owner = self.owner
-        Task { @MainActor in await owner?.onTurnEvent?(.turnEnded(match)) }
+        Task { @MainActor in await owner?.dispatch(.turnReceived(match, didBecomeActive: didBecomeActive)) }
     }
     func player(_ player: GKPlayer, matchEnded match: GKTurnBasedMatch) {
         let owner = self.owner
-        Task { @MainActor in await owner?.onTurnEvent?(.matchEnded(match)) }
+        Task { @MainActor in await owner?.dispatch(.matchEnded(match)) }
     }
     func player(_ player: GKPlayer, wantsToQuitMatch match: GKTurnBasedMatch) {
         let owner = self.owner
-        Task { @MainActor in await owner?.onTurnEvent?(.matchRemoved) }
+        Task { @MainActor in await owner?.dispatch(.matchRemoved(match)) }
     }
 }
 

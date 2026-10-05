@@ -2,6 +2,23 @@
 
 All notable changes to Zap are documented here.
 
+## [Unreleased]
+
+### Fixed
+- **Turn-based Game Center matches now update the other player's device.**
+  The turn-event listener was never hooked up, so a turn taken, a match ended,
+  or a match removed on the opponent's side went unhandled: only the device
+  that finished a match recorded its stats, achievements and Most Wins entry.
+  The listener's events are now routed once Game Center sign-in succeeds
+  (registered once, however often Game Center re-authenticates): an open
+  match refreshes when the opponent plays, tapping a turn notification opens
+  that match, a finished match is recorded on BOTH devices, and a match
+  removed from the Game Center UI resigns the player and closes it.
+  Each result is recorded exactly once per match per player — a persistent
+  ledger of processed match IDs is shared by the finishing device, the
+  listener, re-opening a finished match, and events Game Center replays after
+  a relaunch (matches that finished before this update aren't re-counted).
+
 ## [1.3.2] — 2026-09-24
 
 ### Fixed
