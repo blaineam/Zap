@@ -148,6 +148,28 @@ targets:
     dependencies:
       - target: Zap
 
+  # Functional XCUITest suite: drives every local screen and flow (menu,
+  # settings, category picker, solo + Pass N' Play games, card draw, results,
+  # Game Center lobby with a stub player, the demo scenes) on iPhone and iPad.
+  # Launches the app with `-UITestMode YES` (DEBUG-only: fixture bank, stub
+  # Game Center, fixed seed — see Shared/UITestHooks.swift). Links ZapCore so
+  # tests can compute the seeded card grids instead of guessing. Run via
+  # Soren's `ui` / `ui-ipad` suites (scheme ZapUITests).
+  ZapUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: ZapUITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap.UITests
+        TEST_TARGET_NAME: Zap
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: Zap
+      - package: ZapCore
+        product: ZapCore
+
 schemes:
   Zap:
     build:
@@ -166,3 +188,17 @@ schemes:
       config: Debug
     archive:
       config: Release
+
+  # UI tests only (the Zap scheme keeps ZapTests + the screenshot rig).
+  ZapUITests:
+    build:
+      targets:
+        Zap: all
+        ZapUITests: [test]
+    test:
+      config: Debug
+      # Coverage over every target (Zap, ZapCore, ZapMessages) — the same
+      # set the Zap scheme reports, so app-unit and ui figures compare.
+      gatherCoverageData: true
+      targets:
+        - ZapUITests
