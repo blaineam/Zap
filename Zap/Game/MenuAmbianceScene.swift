@@ -21,6 +21,10 @@ final class MenuAmbianceScene: SKScene {
         isUserInteractionEnabled = false
         removeAllChildren()
         sparkEmitters.removeAll()
+        #if DEBUG
+        // UI tests: no particles or scheduled bolts — keeps the app idle.
+        if UITestMode.isActive { isPaused = true; return }
+        #endif
         addSparks(color: SKColor(red: 1.0, green: 0.83, blue: 0.1, alpha: 1), rate: 3.5)   // gold
         addSparks(color: SKColor(red: 0.12, green: 0.71, blue: 1.0, alpha: 1), rate: 3.0)  // blue
         scheduleBolts()

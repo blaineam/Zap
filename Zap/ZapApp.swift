@@ -10,6 +10,18 @@ struct ZapApp: App {
     @StateObject private var rating = RatingManager(gates: .game)
     @Environment(\.scenePhase) private var scenePhase
 
+    init() {
+        #if DEBUG
+        // ZapUITests: deterministic fixture app (see UITestFixtures). Runs
+        // before the @StateObject autoclosures, so every manager sees the
+        // wiped defaults.
+        if UITestMode.isActive {
+            UITestFixtures.prepare()
+            _model = StateObject(wrappedValue: UITestFixtures.makeAppModel())
+        }
+        #endif
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()
@@ -17,9 +29,18 @@ struct ZapApp: App {
                 .environmentObject(sound)
                 .environmentObject(rating)
                 .preferredColorScheme(.dark)
+                .uiTestDisablesAnimations()
                 .task { rating.recordLaunch() }
                 .task {
                     await model.bootstrap()
+                    #if DEBUG
+                    // UI tests: adopt the stub player's sign-in state; never
+                    // install the real GKLocalPlayer handler, never start music.
+                    if UITestMode.isActive {
+                        if UITestMode.gameCenterSignedIn { model.gameCenter.didAuthenticate() }
+                        return
+                    }
+                    #endif
                     await model.gameCenter.authenticate()
                     sound.startMusic() // initial launch (scenePhase already .active)
                 }

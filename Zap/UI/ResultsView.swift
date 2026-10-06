@@ -22,8 +22,10 @@ struct ResultsView: View {
                 VStack(spacing: 12) {
                     Button("Play Again", action: { sound.tap(); onAgain() })
                         .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow))
+                        .accessibilityIdentifier("results.playAgain")
                     Button("Main Menu", action: { sound.tap(); onMenu() })
                         .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue))
+                        .accessibilityIdentifier("results.menu")
                 }
                 .padding(.horizontal, 36).padding(.bottom, 24)
             }

@@ -50,6 +50,14 @@ final class GameCenterManager: ObservableObject {
     }
 
     func authenticate() async {
+        #if DEBUG
+        // UI tests (stub player): never install the real GKLocalPlayer
+        // handler — it can present the system sign-in sheet.
+        if UITestMode.isActive {
+            if platform.isAuthenticated { didAuthenticate() }
+            return
+        }
+        #endif
         if platform.isAuthenticated {
             didAuthenticate()
             return

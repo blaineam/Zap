@@ -76,12 +76,15 @@ struct GameCenterLobbyView: View {
                     ForEach(Mode.allCases, id: \.self) { Text($0.label).tag($0) }
                 }
                 .pickerStyle(.segmented)
+                .accessibilityIdentifier("lobby.modePicker")
                 .padding(.horizontal, 36)
                 Text(mode == .live
                      ? "Both players answer the same question live, racing the clock."
                      : "Take turns at your own pace — answer your set, then pass.")
                     .font(.caption).foregroundStyle(ZapTheme.inkDim)
-                    .multilineTextAlignment(.center).padding(.horizontal, 30)
+                    .multilineTextAlignment(.center)
+                    .accessibilityIdentifier("lobby.explainer")
+                    .padding(.horizontal, 30)
 
                 categoryGrid
                 if searching {
@@ -89,19 +92,23 @@ struct GameCenterLobbyView: View {
                         ProgressView().tint(ZapTheme.voltYellow)
                         Text("Finding an opponent…").font(.subheadline).foregroundStyle(ZapTheme.inkDim)
                         Button("Cancel") { sound.tap(); cancelQuickMatch() }
+                            .accessibilityIdentifier("lobby.cancel")
                             .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue)).padding(.horizontal, 60)
                     }
                 } else if mode == .live {
                     VStack(spacing: 10) {
                         Button("Quick Match") { sound.tap(); startQuickMatch() }
                             .buttonStyle(ZapButtonStyle(tint: ZapTheme.wrong))
+                            .accessibilityIdentifier("lobby.quickMatch")
                         Button("Invite a Friend") { sound.tap(); showRealtimeMatchmaker = true }
                             .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow))
+                            .accessibilityIdentifier("lobby.invite")
                     }
                     .disabled(selectedCategory == nil).opacity(selectedCategory == nil ? 0.5 : 1).padding(.horizontal, 36)
                 } else {
                     Button("Find a Match") { sound.tap(); showMatchmaker = true }
                         .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltPurple))
+                        .accessibilityIdentifier("lobby.findMatch")
                         .disabled(selectedCategory == nil).opacity(selectedCategory == nil ? 0.5 : 1).padding(.horizontal, 36)
                 }
             }
@@ -131,6 +138,7 @@ struct GameCenterLobbyView: View {
                 Button { sound.tap(); model.route = .menu } label: {
                     Image(systemName: "chevron.left").font(.title3.weight(.bold)).foregroundStyle(ZapTheme.inkDim)
                 }
+                .accessibilityIdentifier("lobby.back")
                 Spacer()
             }.padding(.horizontal, 20)
         }
@@ -142,9 +150,13 @@ struct GameCenterLobbyView: View {
                 .font(.system(size: 44)).foregroundStyle(ZapTheme.inkDim)
             Text("Sign into Game Center in Settings to challenge friends.")
                 .font(.subheadline).foregroundStyle(ZapTheme.inkDim)
-                .multilineTextAlignment(.center).padding(.horizontal, 32)
+                .multilineTextAlignment(.center)
+                .accessibilityIdentifier("lobby.signedOut")
+                .padding(.horizontal, 32)
             Button("Try Again") { Task { await model.gameCenter.authenticate() } }
-                .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue)).padding(.horizontal, 60)
+                .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue))
+                .accessibilityIdentifier("lobby.tryAgain")
+                .padding(.horizontal, 60)
         }.padding(.top, 40)
     }
 
@@ -166,6 +178,8 @@ struct GameCenterLobbyView: View {
                         .background(RoundedRectangle(cornerRadius: 14).fill(Color.white.opacity(selected ? 0.14 : 0.05))
                             .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(accent.opacity(selected ? 0.9 : 0), lineWidth: 2)))
                     }.buttonStyle(.plain)
+                    .accessibilityIdentifier("lobby.category.\(cat.id)")
+                    .uiTestValue(selected ? "selected" : "")
                 }
             }.padding(.horizontal, 20)
         }

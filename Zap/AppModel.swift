@@ -158,7 +158,26 @@ struct GameConfig: Equatable {
     var categoryID: String
     var mode: GameMode
     var totalRounds: Int = 7
-    var seed: UInt64 = .random(in: .min ... .max)
+    var seed: UInt64 = GameConfig.newSeed()
+
+    /// A fresh match seed. Random in production; the fixed `-UITestSeed`
+    /// under UI-test mode (DEBUG only) so card grids are predictable.
+    static func newSeed() -> UInt64 {
+        #if DEBUG
+        if UITestMode.isActive { return UITestMode.seed }
+        #endif
+        return .random(in: .min ... .max)
+    }
+
+    /// The seed for "Play Again" after a match seeded `previous`. Must differ
+    /// so RootView's `.id(config.seed)` rebuilds the game; under UI-test mode
+    /// it is the next seed, keeping the rematch deterministic too.
+    static func replaySeed(after previous: UInt64) -> UInt64 {
+        #if DEBUG
+        if UITestMode.isActive { return previous &+ 1 }
+        #endif
+        return .random(in: .min ... .max)
+    }
 
     /// True for game modes where both players share the same device and history
     /// tracking should be applied to avoid repeating recently-seen questions.

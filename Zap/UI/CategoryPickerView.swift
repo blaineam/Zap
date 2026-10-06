@@ -29,11 +29,13 @@ struct CategoryPickerView: View {
             Text(mode == .solo ? "Solo Play" : "Pass N' Play")
                 .font(.system(size: 22, weight: .heavy, design: .rounded))
                 .foregroundStyle(ZapTheme.ink)
+                .accessibilityIdentifier("category.title")
             HStack {
                 Button { sound.tap(); model.route = .menu } label: {
                     Image(systemName: "chevron.left").font(.title3.weight(.bold))
                         .foregroundStyle(ZapTheme.inkDim)
                 }
+                .accessibilityIdentifier("category.back")
                 Spacer()
             }
             .padding(.horizontal, 20)
@@ -75,5 +77,6 @@ struct CategoryPickerView: View {
             )
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("category.tile.\(category.id)")
     }
 }

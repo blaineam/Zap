@@ -85,10 +85,12 @@ struct GameView: View {
                 Image(systemName: "xmark").font(.headline.weight(.bold))
                     .foregroundStyle(ZapTheme.inkDim).padding(8)
             }
+            .accessibilityIdentifier("game.quit")
             Spacer()
             Text("Round \(vm.roundNumber) / \(vm.config.totalRounds)")
                 .font(.system(size: 15, weight: .bold, design: .rounded))
                 .foregroundStyle(ZapTheme.ink)
+                .accessibilityIdentifier("game.round")
             Spacer()
             timerRing
         }
@@ -108,6 +110,7 @@ struct GameView: View {
             Text("\(Int(ceil(vm.timeRemaining)))")
                 .font(.system(size: 14, weight: .heavy, design: .rounded))
                 .foregroundStyle(urgent ? ZapTheme.wrong : ZapTheme.ink)
+                .accessibilityIdentifier("game.timer")
         }
         .frame(width: 38, height: 38)
     }
@@ -129,8 +132,10 @@ struct GameView: View {
             Image(systemName: player.avatarSymbol).foregroundStyle(color)
             VStack(alignment: .leading, spacing: 0) {
                 Text(player.shownName).font(.caption.weight(.bold)).foregroundStyle(ZapTheme.ink)
+                    .accessibilityIdentifier(slot == .one ? "game.name.one" : "game.name.two")
                 Text("\(vm.match.score(for: slot))").font(.system(size: 17, weight: .heavy, design: .rounded))
                     .foregroundStyle(color)
+                    .accessibilityIdentifier(slot == .one ? "game.score.one" : "game.score.two")
             }
         }
         .padding(.horizontal, 14).padding(.vertical, 8)
@@ -150,6 +155,7 @@ struct GameView: View {
             .foregroundStyle(ZapTheme.ink)
             .multilineTextAlignment(.center)
             .minimumScaleFactor(0.6)
+            .accessibilityIdentifier("game.question")
             .padding(22)
             .frame(maxWidth: .infinity)
             .background(
@@ -198,6 +204,8 @@ struct GameView: View {
             )
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("game.answer.\(index)")
+        .uiTestValue(isCorrect ? "correct" : (isWrongPick ? "wrong" : ""))
         .disabled(revealing)
         .scaleEffect(isCorrect ? 1.03 : 1)
         .animation(.spring(response: 0.3, dampingFraction: 0.6), value: revealing)
@@ -211,7 +219,8 @@ struct GameView: View {
     // MARK: - Actions
 
     private func restart() {
-        model.route = .game(GameConfig(categoryID: vm.config.categoryID, mode: vm.config.mode))
+        model.route = .game(GameConfig(categoryID: vm.config.categoryID, mode: vm.config.mode,
+                                       seed: GameConfig.replaySeed(after: vm.config.seed)))
     }
 }
 
@@ -229,11 +238,13 @@ struct HandoffView: View {
             Text("Pass to \(nextName)")
                 .font(.system(size: 28, weight: .heavy, design: .rounded))
                 .foregroundStyle(ZapTheme.ink)
+                .accessibilityIdentifier("handoff.title")
             Text("No peeking! Tap when \(nextName) is ready.")
                 .font(.subheadline)
                 .foregroundStyle(ZapTheme.inkDim)
             Button("I'm Ready", action: onReady)
                 .buttonStyle(ZapButtonStyle(tint: color))
+                .accessibilityIdentifier("handoff.ready")
                 .padding(.horizontal, 40)
         }
         .padding()

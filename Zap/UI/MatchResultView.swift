@@ -62,6 +62,7 @@ struct MatchResultView: View {
                 .font(.system(size: compact ? 22 : 32, weight: .black, design: .rounded))
                 .foregroundStyle(ZapTheme.ink)
                 .multilineTextAlignment(.center).minimumScaleFactor(0.6).lineLimit(2)
+                .accessibilityIdentifier("results.title")
                 .padding(.horizontal, 16)
             if let categoryTitle {
                 Text(categoryTitle).font(.subheadline.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
@@ -104,10 +105,12 @@ struct MatchResultView: View {
                 .font(compact ? .subheadline.weight(.bold) : .headline)
                 .foregroundStyle(lost ? ZapTheme.inkDim : ZapTheme.ink)
                 .lineLimit(1).minimumScaleFactor(0.7)
+                .accessibilityIdentifier(slot == .one ? "results.name.one" : "results.name.two")
             Spacer()
             Text("\(match.score(for: slot))")
                 .font(.system(size: compact ? 20 : 24, weight: .heavy, design: .rounded))
                 .foregroundStyle(lost ? ZapTheme.wrong : color)
+                .accessibilityIdentifier(slot == .one ? "results.score.one" : "results.score.two")
         }
         .padding(.horizontal, compact ? 14 : 18).padding(.vertical, compact ? 12 : 16)
         .background(
@@ -132,8 +135,10 @@ struct MatchResultView: View {
             Text("\(match.score(for: .one))")
                 .font(.system(size: compact ? 40 : 52, weight: .black, design: .rounded))
                 .foregroundStyle(ZapTheme.voltYellow)
+                .accessibilityIdentifier("results.soloScore")
             Text("\(correct) of \(match.totalRounds) correct")
                 .font(.subheadline.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
+                .accessibilityIdentifier("results.correctCount")
         }
     }
 }

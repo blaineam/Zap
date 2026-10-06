@@ -40,6 +40,7 @@ struct MainMenuView: View {
                 Image(systemName: "gearshape.fill").font(.title2)
                     .foregroundStyle(ZapTheme.inkDim).padding()
             }
+            .accessibilityIdentifier("menu.settings")
         }
         .overlay(alignment: .topLeading) {
             if model.gameCenter.isAuthenticated {
@@ -47,6 +48,7 @@ struct MainMenuView: View {
                     Image(systemName: "trophy.fill").font(.title2)
                         .foregroundStyle(ZapTheme.voltYellow).padding()
                 }
+                .accessibilityIdentifier("menu.trophy")
             }
         }
         .onAppear {
@@ -111,8 +113,10 @@ struct MainMenuView: View {
             .frame(height: 180)
             .contentShape(Rectangle())
             .onTapGesture { fireBolt() }
+            .uiTestElement("menu.logo")
 
             zapTitle
+                .accessibilityIdentifier("menu.title")
             Text("ELECTRIC TRIVIA")
                 .font(.system(size: 13, weight: .bold, design: .rounded))
                 .foregroundStyle(ZapTheme.voltBlue).tracking(7)
@@ -140,13 +144,13 @@ struct MainMenuView: View {
 
     private var buttons: some View {
         VStack(spacing: 14) {
-            menuButton("Solo Play", icon: "bolt.fill", tint: ZapTheme.voltYellow, index: 0) {
+            menuButton("Solo Play", icon: "bolt.fill", tint: ZapTheme.voltYellow, index: 0, id: "menu.solo") {
                 model.route = .category(.solo)
             }
-            menuButton("Pass N' Play", icon: "person.2.fill", tint: ZapTheme.voltBlue, index: 1) {
+            menuButton("Pass N' Play", icon: "person.2.fill", tint: ZapTheme.voltBlue, index: 1, id: "menu.passAndPlay") {
                 model.route = .category(.passAndPlay)
             }
-            menuButton("Play Online", icon: "globe", tint: ZapTheme.voltPurple, index: 2) {
+            menuButton("Play Online", icon: "globe", tint: ZapTheme.voltPurple, index: 2, id: "menu.online") {
                 model.route = .online
             }
         }
@@ -155,7 +159,8 @@ struct MainMenuView: View {
         .opacity(model.contentReady ? 1 : 0.5)
     }
 
-    private func menuButton(_ title: LocalizedStringKey, icon: String, tint: Color, index: Int, action: @escaping () -> Void) -> some View {
+    private func menuButton(_ title: LocalizedStringKey, icon: String, tint: Color, index: Int, id: String,
+                            action: @escaping () -> Void) -> some View {
         Button {
             sound.tap(); sound.play(.click); action()
         } label: {
@@ -167,6 +172,7 @@ struct MainMenuView: View {
             }
         }
         .buttonStyle(ZapButtonStyle(tint: tint))
+        .accessibilityIdentifier(id)
         .opacity(appear ? 1 : 0)
         .offset(y: appear ? 0 : 24)
         .animation(.spring(response: 0.55, dampingFraction: 0.75).delay(0.12 * Double(index)), value: appear)
@@ -176,9 +182,11 @@ struct MainMenuView: View {
         VStack(spacing: 2) {
             Text("\(model.bank.categories.count) categories · \(totalQuestions) questions")
                 .font(.caption2.weight(.medium)).foregroundStyle(ZapTheme.inkDim)
+                .accessibilityIdentifier("menu.footer.counts")
             if model.gameCenter.isAuthenticated, let name = model.gameCenter.localPlayer?.displayName {
                 Text("Game Center: \(name)")
                     .font(.caption2).foregroundStyle(ZapTheme.inkDim.opacity(0.7))
+                    .accessibilityIdentifier("menu.footer.gcName")
             }
         }
         .padding(.bottom, 12)

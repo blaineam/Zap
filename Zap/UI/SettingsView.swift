@@ -16,7 +16,9 @@ struct SettingsView: View {
                 List {
                     Section("Audio") {
                         Toggle("Sound Effects", isOn: $sound.soundEnabled)
+                            .accessibilityIdentifier("settings.soundToggle")
                         Toggle("Music", isOn: $sound.musicEnabled)
+                            .accessibilityIdentifier("settings.musicToggle")
                     }
                     .listRowBackground(Color.white.opacity(0.06))
 
@@ -27,10 +29,12 @@ struct SettingsView: View {
                         HStack {
                             Text("Categories"); Spacer()
                             Text("\(model.bank.categories.count)").foregroundStyle(ZapTheme.inkDim)
+                                .accessibilityIdentifier("settings.categoryCount")
                         }
                         HStack {
                             Text("Questions"); Spacer()
                             Text("\(totalQuestions)").foregroundStyle(ZapTheme.inkDim)
+                                .accessibilityIdentifier("settings.questionCount")
                         }
                         Button {
                             Task { await refresh() }
@@ -41,8 +45,10 @@ struct SettingsView: View {
                                 if refreshing { ProgressView() }
                             }
                         }
+                        .accessibilityIdentifier("settings.refresh")
                         if let lastRefreshNote {
                             Text(lastRefreshNote).font(.caption).foregroundStyle(ZapTheme.inkDim)
+                                .accessibilityIdentifier("settings.refreshNote")
                         }
                     }
                     .listRowBackground(Color.white.opacity(0.06))
@@ -52,6 +58,7 @@ struct SettingsView: View {
                             Text("Status"); Spacer()
                             Text(model.gameCenter.isAuthenticated ? "Signed in" : "Signed out")
                                 .foregroundStyle(model.gameCenter.isAuthenticated ? ZapTheme.correct : ZapTheme.inkDim)
+                                .accessibilityIdentifier("settings.gcStatus")
                         }
                     }
                     .listRowBackground(Color.white.opacity(0.06))
@@ -81,6 +88,7 @@ struct SettingsView: View {
                     Section {
                         Text("Zap — Electric Trivia")
                         Text("Version \(appVersion)").foregroundStyle(ZapTheme.inkDim)
+                            .accessibilityIdentifier("settings.version")
                     }
                     .listRowBackground(Color.white.opacity(0.06))
                 }
@@ -92,6 +100,7 @@ struct SettingsView: View {
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Done") { dismiss() }
+                        .accessibilityIdentifier("settings.done")
                 }
             }
         }

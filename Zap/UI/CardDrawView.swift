@@ -49,6 +49,15 @@ struct CardDrawView: View {
     @State private var zapFlash = false
 
     private let sound = SoundManager.shared
+
+    /// The dramatic pause on "ZAPPED!" before the bust is reported. UI tests
+    /// that assert the bust state stretch it (DEBUG-only, `-UITestRevealSeconds`).
+    private static var bustBeat: TimeInterval {
+        #if DEBUG
+        if let seconds = UITestMode.revealSeconds { return seconds }
+        #endif
+        return 1.1
+    }
     private var safeRemaining: Int { CardGrid.safeCount - order.filter { !grid.card(at: $0).isZap }.count }
 
     var body: some View {
@@ -66,6 +75,7 @@ struct CardDrawView: View {
             Text(busted ? "ZAPPED!" : headline)
                 .font(.system(size: 22, weight: .heavy, design: .rounded))
                 .foregroundStyle(busted ? ZapTheme.wrong : ZapTheme.ink)
+                .accessibilityIdentifier("draw.headline")
             HStack(spacing: 6) {
                 Image(systemName: "bolt.fill").font(.caption).foregroundStyle(ZapTheme.voltYellow)
                 Text("Round pot")
@@ -74,6 +84,7 @@ struct CardDrawView: View {
                     .font(.system(size: 26, weight: .black, design: .rounded))
                     .foregroundStyle(busted ? ZapTheme.wrong : ZapTheme.voltYellow)
                     .contentTransition(.numericText())
+                    .accessibilityIdentifier("draw.pot")
             }
         }
     }
@@ -117,6 +128,8 @@ struct CardDrawView: View {
                 .allowsHitTesting(false)
         )
         .onTapGesture { flip(slot) }
+        .uiTestElement("draw.card.\(slot)")
+        .uiTestValue(isUp ? (card.isZap ? "zap" : "+\(card.value)") : "hidden")
         .disabled(isUp || locked)
         .allowsHitTesting(!isUp && !locked)
     }
@@ -136,6 +149,7 @@ struct CardDrawView: View {
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(ZapButtonStyle(tint: order.isEmpty ? ZapTheme.voltBlue : ZapTheme.correct))
+                .accessibilityIdentifier("draw.lock")
                 .disabled(false)
             }
         }
@@ -191,7 +205,7 @@ struct CardDrawView: View {
         withAnimation(.easeOut(duration: 0.5)) { zapFlash = false }
         withAnimation(.default) { pot = 0 }
         withAnimation(.easeInOut(duration: 0.08).repeatCount(5, autoreverses: true)) { shake.toggle() }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.1) { finish(busted: true) }
+        DispatchQueue.main.asyncAfter(deadline: .now() + Self.bustBeat) { finish(busted: true) }
     }
 
     private func finish(busted: Bool) {

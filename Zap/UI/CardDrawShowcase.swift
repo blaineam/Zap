@@ -35,6 +35,7 @@ struct CardDrawShowcase: View {
             Image(systemName: "xmark").font(.headline.weight(.bold)).foregroundStyle(ZapTheme.inkDim).padding(8)
             Spacer()
             Text("Round 3 / 7").font(.system(size: 15, weight: .bold, design: .rounded)).foregroundStyle(ZapTheme.ink)
+                .accessibilityIdentifier("showcase.round")
             Spacer()
             ZStack {
                 Circle().stroke(Color.white.opacity(0.12), lineWidth: 4)

@@ -52,6 +52,11 @@ final class GameViewModel: ObservableObject {
     /// Runs `work` after `delay` seconds. Production: `DispatchQueue.main.asyncAfter`.
     typealias RevealScheduler = @MainActor (_ delay: TimeInterval, _ work: @escaping @Sendable @MainActor () -> Void) -> Void
     static let mainQueueScheduler: RevealScheduler = { delay, work in
+        var delay = delay
+        #if DEBUG
+        // UI tests stretch the reveal to assert it, or shorten it to play fast.
+        if let seconds = UITestMode.revealSeconds { delay = seconds }
+        #endif
         DispatchQueue.main.asyncAfter(deadline: .now() + delay) { MainActor.assumeIsolated { work() } }
     }
     private let scheduleReveal: RevealScheduler
