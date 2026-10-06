@@ -19,6 +19,10 @@ import { join } from 'node:path';
 
 const DERIVED_DATA = join(homedir(), 'Library/Developer/Xcode/DerivedData/soren-zap');
 const SPM_BUILD = join(homedir(), 'Library/Caches/soren/zapcore-build');
+// xcodebuild otherwise runs `simctl diagnose` after every test run; on a
+// loaded host that times out at 600 s, so each test suite paid ten idle
+// minutes after the tests had already finished. Nothing reads those bundles.
+const NO_DIAGNOSTICS = ['-collect-test-diagnostics', 'never'];
 
 export default {
   name: 'Zap',
@@ -74,7 +78,7 @@ export default {
       platform: 'ios',
       xcodegen: true,
       derivedDataPath: DERIVED_DATA,
-      extraArgs: ['-only-testing:ZapTests'],
+      extraArgs: ['-only-testing:ZapTests', ...NO_DIAGNOSTICS],
       description: 'App + Shared/ iMessage logic unit tests (ZapTests on iPhone 17 Pro sim)',
       tags: ['regression'],
     },
@@ -130,6 +134,7 @@ export default {
       platform: 'ios',
       xcodegen: true,
       derivedDataPath: DERIVED_DATA,
+      extraArgs: NO_DIAGNOSTICS,
       description: 'Functional UI tests (ZapUITests on the Zap UI iPhone 17 Pro Max sim)',
       tags: ['regression'],
     },
@@ -149,6 +154,7 @@ export default {
       platform: 'ios',
       xcodegen: true,
       derivedDataPath: DERIVED_DATA,
+      extraArgs: NO_DIAGNOSTICS,
       description: 'Functional UI tests (ZapUITests on the Zap UI iPad Pro 13-inch (M5) sim)',
       tags: ['regression'],
     },
