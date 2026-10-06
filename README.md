@@ -49,11 +49,33 @@ xcodegen generate                 # produce Zap.xcodeproj
 xcodebuild build -scheme Zap -destination 'platform=iOS Simulator,name=iPhone 17 Pro'
 xcodebuild test -scheme Zap -destination 'platform=iOS Simulator,name=iPhone 17 Pro' \
   -only-testing:ZapTests          # app + Shared/ iMessage logic unit tests
+xcodebuild test -scheme ZapUITests \
+  -destination 'platform=iOS Simulator,name=Zap UI iPhone 17 Pro Max'  # functional UI tests
 node --test 'Tools/tests/*.test.mjs'  # content pipeline + committed content integrity
 scripts/coverage-check.sh         # ZapCore line-coverage ratchet
 ```
 All of these run as Soren suites (`soren.config.mjs`: core, core-coverage,
-app-unit, ios, content-tools, content-tests).
+app-unit, ios, ui, ui-ipad, content-tools, content-tests). Soren keeps its build
+output under `~/Library` (DerivedData `soren-zap`, SwiftPM
+`~/Library/Caches/soren`), not `/tmp`, so incremental builds survive a reboot.
+
+**UI tests** (`ZapUITests/`, scheme `ZapUITests`, iPhone + iPad) launch the app
+with `-UITestMode YES`, a DEBUG-only mode compiled out of Release
+(`Shared/UITestHooks.swift`, `Zap/Debug/UITestFixtures.swift`): a fixture bank
+of 3 categories × 10 questions (the right answer is always "Right n"), no
+network, a stub Game Center player (`-UITestGameCenter signedIn|signedOut`),
+wiped defaults, audio and animations off, and a fixed match seed
+(`-UITestSeed`, default `0xCAFE`) so the tests compute each card grid with
+ZapCore. `-UITestRevealSeconds <s>` changes how long the answer reveal and the
+Zap bust hold (longer to assert them, shorter to play whole matches quickly). Views carry `accessibilityIdentifier`s
+(`menu.*`, `settings.*`, `category.*`, `game.*`, `draw.*`, `handoff.*`,
+`results.*`, `lobby.*`). The online/realtime match screens, the GameKit sheets
+and the iMessage extension UI need real Game Center matches or Messages.app,
+so they are covered by unit tests rather than UI tests. `ZapScreenshotUITests`
+remains a capture rig, not a gate. The suites run on dedicated simulators
+("Zap UI iPhone 17 Pro Max", "Zap UI iPad Pro 13-inch (M5)", iOS 27) so another
+project's UI run can't steal focus mid-test; `soren.config.mjs` has the
+`simctl create` lines.
 
 ## Content (over-the-air)
 **The simple path — one command** pulls fresh questions from the Open Trivia

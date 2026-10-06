@@ -8,6 +8,18 @@
 // pluggable per project via this file. See _shared/soren/docs/config.md.
 //
 // `root` defaults to this file's directory (the Zap repo).
+//
+// Build output lives under ~/Library — persistent across reboots (unlike /tmp,
+// which macOS wipes at boot and which Soren otherwise defaults to) and outside
+// the iCloud-synced tree (whose xattrs make codesign refuse build products).
+// The xcodebuild suites share ONE DerivedData so `ui` / `ui-ipad` reuse the
+// app build `app-unit` / `ios` already made.
+import { homedir } from 'node:os';
+import { join } from 'node:path';
+
+const DERIVED_DATA = join(homedir(), 'Library/Developer/Xcode/DerivedData/soren-zap');
+const SPM_BUILD = join(homedir(), 'Library/Caches/soren/zapcore-build');
+
 export default {
   name: 'Zap',
   suites: {
@@ -27,7 +39,7 @@ export default {
     core: {
       type: 'cmd',
       cmd: 'swift',
-      args: ['test', '--build-path', '/tmp/soren-zapcore-build'],
+      args: ['test', '--build-path', SPM_BUILD],
       cwd: 'ZapCore',
       description: 'ZapCore package tests (scoring, seeded RNG, session, content store, achievements)',
       tags: ['regression'],
@@ -61,6 +73,7 @@ export default {
       destination: 'platform=iOS Simulator,name=iPhone 17 Pro',
       platform: 'ios',
       xcodegen: true,
+      derivedDataPath: DERIVED_DATA,
       extraArgs: ['-only-testing:ZapTests'],
       description: 'App + Shared/ iMessage logic unit tests (ZapTests on iPhone 17 Pro sim)',
       tags: ['regression'],
@@ -71,7 +84,8 @@ export default {
     //    Kept alongside `app-unit` because it builds the whole scheme,
     //    including the ZapMessages iMessage EXTENSION target, which no test
     //    target hosts. (ZapScreenshotUITests is an App Store screenshot capture
-    //    rig that asserts nothing, so it is never run as a gate.)
+    //    rig that asserts nothing, so it is never run as a gate — the
+    //    functional UI tests are the separate ZapUITests target, `ui` below.)
     //
     //    The .xcodeproj is gitignored (XcodeGen from project.yml), so
     //    `xcodegen: true` regenerates it when missing.
@@ -82,7 +96,61 @@ export default {
       scheme: 'Zap',
       destination: 'platform=iOS Simulator,name=iPhone 17 Pro',
       xcodegen: true,
+      derivedDataPath: DERIVED_DATA,
       description: 'iOS build gate (Zap scheme — app + iMessage extension)',
+    },
+
+    // ── Functional UI tests (XCUITest, scheme ZapUITests) on iPhone. Drives
+    //    every local screen + flow: menu (counts, Game Center trophy/name),
+    //    Settings (audio toggles, offline refresh, GC status, version),
+    //    category picker, the solo playfield (reveal, card draw: safe flip +
+    //    lock, Zap bust, skip, quit), a full solo match → results → Play
+    //    Again, Pass N' Play through the handoff to a winner, the answer
+    //    timeout, the Play Online lobby (stub player signed in/out — never
+    //    taps the GameKit buttons) and the `-zapScene` demo routes the
+    //    screenshot rig relies on. The app runs in DEBUG-only UI-test mode
+    //    (`-UITestMode YES`: fixture bank, no network, stub Game Center,
+    //    wiped defaults, fixed seed — Shared/UITestHooks.swift +
+    //    Zap/Debug/UITestFixtures.swift), so nothing here touches real
+    //    accounts. Not covered (need real GameKit matches / Messages.app):
+    //    the online/realtime game screens, GameKit sheets, the iMessage
+    //    extension UI — their logic is unit-tested in app-unit.
+    //    Runs on a DEDICATED simulator: the stock "iPhone 17 Pro Max" is
+    //    shared by other projects' UI lanes, and another app's test runner
+    //    activating on the same device steals focus mid-tap (lost taps,
+    //    flaky failures). Create once with:
+    //      xcrun simctl create "Zap UI iPhone 17 Pro Max" \
+    //        com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro-Max \
+    //        com.apple.CoreSimulator.SimRuntime.iOS-27-0
+    ui: {
+      type: 'xcodebuild-test',
+      project: 'Zap.xcodeproj',
+      scheme: 'ZapUITests',
+      destination: 'platform=iOS Simulator,name=Zap UI iPhone 17 Pro Max',
+      platform: 'ios',
+      xcodegen: true,
+      derivedDataPath: DERIVED_DATA,
+      description: 'Functional UI tests (ZapUITests on the Zap UI iPhone 17 Pro Max sim)',
+      tags: ['regression'],
+    },
+
+    // ── The same UI suite on iPad (universal binary, TARGETED_DEVICE_FAMILY
+    //    1,2): the menu's ViewThatFits layout, the 2-column grids and the
+    //    Settings form sheet. Dedicated simulator for the same reason as
+    //    `ui` (and never the "Zap Shots iPad…" capture-rig device):
+    //      xcrun simctl create "Zap UI iPad Pro 13-inch (M5)" \
+    //        com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB \
+    //        com.apple.CoreSimulator.SimRuntime.iOS-27-0
+    'ui-ipad': {
+      type: 'xcodebuild-test',
+      project: 'Zap.xcodeproj',
+      scheme: 'ZapUITests',
+      destination: 'platform=iOS Simulator,name=Zap UI iPad Pro 13-inch (M5)',
+      platform: 'ios',
+      xcodegen: true,
+      derivedDataPath: DERIVED_DATA,
+      description: 'Functional UI tests (ZapUITests on the Zap UI iPad Pro 13-inch (M5) sim)',
+      tags: ['regression'],
     },
 
     // ── The OTA content pipeline is plain Node. A syntax gate is cheap and
@@ -115,5 +183,5 @@ export default {
     // Capture with scripts/ instead.
   },
 
-  release: { requireGreen: ['core', 'core-coverage', 'app-unit', 'ios', 'content-tools', 'content-tests'] },
+  release: { requireGreen: ['core', 'core-coverage', 'app-unit', 'ios', 'ui', 'ui-ipad', 'content-tools', 'content-tests'] },
 };

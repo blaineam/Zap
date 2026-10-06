@@ -16,7 +16,22 @@ Documentation: corrected the README to point to the current downloadable content
 
 ## [Unreleased]
 
+### Added
+- **Functional UI tests** (`ZapUITests`, Soren suites `ui` + `ui-ipad`, both
+  release gates): XCUITest coverage of the menu, Settings, category picker,
+  solo playfield (answer reveal, card draw, Zap bust, skip, quit), full solo
+  and Pass N' Play matches through the handoff and results, the answer
+  timeout, the Play Online lobby (stub Game Center, signed in and out) and
+  the `-zapScene` demo routes, on iPhone and iPad. The app gains a DEBUG-only
+  UI-test mode (`-UITestMode YES`: fixture questions, no network, stub Game
+  Center, fixed seed) and accessibility identifiers; Release builds are
+  unchanged.
+
 ### Changed
+- Soren build output moved out of `/tmp` (wiped at every reboot) to
+  `~/Library/Developer/Xcode/DerivedData/soren-zap` and
+  `~/Library/Caches/soren`, so builds and the coverage ratchet stay
+  incremental across restarts.
 - **Category Master now requires all 27 categories.** It used to unlock after
   any 21 (a leftover from when Zap shipped 21), even though 27 categories
   ship. The required set is now derived from the bundled content snapshot

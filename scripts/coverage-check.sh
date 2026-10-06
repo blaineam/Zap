@@ -29,8 +29,12 @@ set -euo pipefail
 
 # SwiftPM build products OUT of the iCloud-synced tree: in-tree .build grows
 # resource-fork/Finder-info xattrs that make codesign refuse the test bundle
-# ("detritus not allowed") — the same trap as the DerivedData sweep.
-BUILD_PATH="${TMPDIR:-/tmp}/zap-coverage-build"
+# ("detritus not allowed") — the same trap as the DerivedData sweep. Kept under
+# ~/Library/Caches (not /tmp or $TMPDIR, which are wiped at reboot) so the
+# incremental SwiftPM build survives restarts.
+CACHE_DIR="${HOME}/Library/Caches/soren"
+BUILD_PATH="${CACHE_DIR}/zap-coverage-build"
+mkdir -p "$CACHE_DIR"
 
 # ── The ratchet. Only raise, never lower. ──
 # Measured 76.9% Sources coverage on 2026-06-11 (after GameSession tests
@@ -44,7 +48,7 @@ PKG="$ROOT/ZapCore"
 echo "=== Zap (ZapCore) coverage gate (min ${MIN_COVERAGE}%) ==="
 
 cd "$PKG"
-LOG="/tmp/zapcore-coverage-$$.log"
+LOG="${CACHE_DIR}/zapcore-coverage-$$.log"
 if ! swift test --enable-code-coverage --build-path "$BUILD_PATH" > "$LOG" 2>&1; then
     echo "  UNIT TESTS FAILED — log: $LOG"
     tail -30 "$LOG"
