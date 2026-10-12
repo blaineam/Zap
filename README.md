@@ -42,6 +42,14 @@ is gitignored). Game state is a `Codable` `Match`; both clients derive the same
 question order from a shared seed (`SeededRNG`), so online/iMessage duels are
 fair without shipping questions across the wire.
 
+## Layout
+
+Phones and tall canvases use single-column stacks. On a wide landscape canvas
+(`PlayLayout.isWide`, decided from the size a screen is given, not the size
+class) the screens split in two: question and scores left, a 2x2 answer grid
+(or the 3x3 card grid) right. The iPhone Duo reserves a trailing safe-area
+column for the OS clock, so content never ignores the trailing safe area.
+
 ## Build & test
 ```sh
 cd ZapCore && swift test          # pure-logic unit tests

@@ -97,24 +97,46 @@ struct RealtimeGameView: View {
     }
 
     private var play: some View {
-        VStack(spacing: 14) {
-            HStack {
-                Button { vm.leave(); onExit() } label: {
-                    Image(systemName: "xmark").foregroundStyle(ZapTheme.inkDim).padding(8)
-                }
-                Spacer()
-                Text("LIVE · \(vm.roundLabel)").font(.callout.weight(.heavy)).foregroundStyle(ZapTheme.wrong)
-                Spacer()
-                Text("\(Int(ceil(vm.timeRemaining)))s")
-                    .font(.callout.weight(.heavy))
-                    .foregroundStyle(vm.timeRemaining <= 4 ? ZapTheme.wrong : ZapTheme.voltYellow)
-            }.padding(.horizontal, 20)
+        GeometryReader { geo in
+            if PlayLayout.isWide(geo.size) { widePlay } else { stackedPlay }
+        }
+    }
 
-            HStack {
-                liveScore(String(localized: "You"), vm.localScore, vm.localColor, active: vm.phase == .answering)
-                liveScore(vm.opponentDisplayName, vm.opponentScore, ZapTheme.inkDim,
-                          active: vm.opponentAnsweredThisRound)
-            }.padding(.horizontal, 18)
+    private var playTopBar: some View {
+        HStack {
+            Button { vm.leave(); onExit() } label: {
+                Image(systemName: "xmark").foregroundStyle(ZapTheme.inkDim).padding(8)
+            }
+            Spacer()
+            Text("LIVE · \(vm.roundLabel)").font(.callout.weight(.heavy)).foregroundStyle(ZapTheme.wrong)
+            Spacer()
+            Text("\(Int(ceil(vm.timeRemaining)))s")
+                .font(.callout.weight(.heavy))
+                .foregroundStyle(vm.timeRemaining <= 4 ? ZapTheme.wrong : ZapTheme.voltYellow)
+        }.padding(.horizontal, 20)
+    }
+
+    private var playScores: some View {
+        HStack {
+            liveScore(String(localized: "You"), vm.localScore, vm.localColor, active: vm.phase == .answering)
+            liveScore(vm.opponentDisplayName, vm.opponentScore, ZapTheme.inkDim,
+                      active: vm.opponentAnsweredThisRound)
+        }
+    }
+
+    private var waitingLabel: some View {
+        Label(vm.localAnsweredCorrectly
+              ? "Got it! ⚡ Waiting to see who was faster…"
+              : "Waiting for \(vm.opponentDisplayName)…",
+              systemImage: vm.localAnsweredCorrectly ? "bolt.fill" : "hourglass")
+            .font(.footnote.weight(.semibold))
+            .foregroundStyle(vm.localAnsweredCorrectly ? ZapTheme.correct : ZapTheme.inkDim)
+    }
+
+    private var stackedPlay: some View {
+        VStack(spacing: 14) {
+            playTopBar
+            playScores.padding(.horizontal, 18)
 
             Spacer()
             Text(vm.currentQuestion?.prompt ?? "")
@@ -123,14 +145,7 @@ struct RealtimeGameView: View {
                 .padding(20)
                 .background(RoundedRectangle(cornerRadius: 22).fill(Color.white.opacity(0.06)))
                 .padding(.horizontal, 20)
-            if vm.phase == .waitingOpponent {
-                Label(vm.localAnsweredCorrectly
-                      ? "Got it! ⚡ Waiting to see who was faster…"
-                      : "Waiting for \(vm.opponentDisplayName)…",
-                      systemImage: vm.localAnsweredCorrectly ? "bolt.fill" : "hourglass")
-                    .font(.footnote.weight(.semibold))
-                    .foregroundStyle(vm.localAnsweredCorrectly ? ZapTheme.correct : ZapTheme.inkDim)
-            }
+            if vm.phase == .waitingOpponent { waitingLabel }
             Spacer()
             VStack(spacing: 12) {
                 ForEach(Array((vm.currentQuestion?.answers ?? []).enumerated()), id: \.offset) { i, text in
@@ -138,6 +153,40 @@ struct RealtimeGameView: View {
                 }
             }.padding(.horizontal, 20).padding(.bottom, 16)
         }
+    }
+
+    /// Wide canvas: question + scores left, 2x2 answer grid right.
+    private var widePlay: some View {
+        let answers = Array((vm.currentQuestion?.answers ?? []).enumerated())
+        return VStack(spacing: 12) {
+            playTopBar
+            HStack(spacing: 20) {
+                VStack(spacing: 14) {
+                    playScores
+                    Text(vm.currentQuestion?.prompt ?? "")
+                        .font(.system(size: 25, weight: .heavy, design: .rounded))
+                        .foregroundStyle(ZapTheme.ink).multilineTextAlignment(.center)
+                        .minimumScaleFactor(0.6)
+                        .padding(20)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .background(RoundedRectangle(cornerRadius: 22).fill(Color.white.opacity(0.06)))
+                    if vm.phase == .waitingOpponent { waitingLabel }
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                VStack(spacing: 12) {
+                    ForEach(Array(stride(from: 0, to: answers.count, by: 2)), id: \.self) { start in
+                        HStack(spacing: 12) {
+                            ForEach(answers[start..<min(start + 2, answers.count)], id: \.offset) { i, text in
+                                tile(i, text, wide: true)
+                            }
+                        }
+                    }
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+            .padding(.horizontal, 20)
+        }
+        .padding(.vertical, 8)
     }
 
     private var liveTopBar: some View {
@@ -206,15 +255,16 @@ struct RealtimeGameView: View {
         .background(RoundedRectangle(cornerRadius: 12).fill(Color.white.opacity(0.05)))
     }
 
-    private func tile(_ index: Int, _ text: String) -> some View {
+    private func tile(_ index: Int, _ text: String, wide: Bool = false) -> some View {
         let correctIndex = vm.currentQuestion?.correctIndex
         let isCorrect = vm.isRevealing && index == correctIndex
         let isWrong = vm.isRevealing && index == vm.selectedIndex && index != correctIndex
         let fill: Color = isCorrect ? ZapTheme.correct.opacity(0.85)
             : isWrong ? ZapTheme.wrong.opacity(0.85) : Color.white.opacity(0.07)
         return Button { vm.answer(index: index) } label: {
-            HStack { Text(text).font(.system(size: 17, weight: .semibold, design: .rounded)).foregroundStyle(ZapTheme.ink); Spacer() }
-                .padding(.horizontal, 18).padding(.vertical, 16).frame(maxWidth: .infinity)
+            HStack { Text(text).font(.system(size: wide ? 20 : 17, weight: .semibold, design: .rounded)).foregroundStyle(ZapTheme.ink); Spacer() }
+                .padding(.horizontal, 18).padding(.vertical, 16)
+                .frame(maxWidth: .infinity, maxHeight: wide ? .infinity : nil)
                 .background(RoundedRectangle(cornerRadius: 16).fill(fill))
         }
         .buttonStyle(.plain)

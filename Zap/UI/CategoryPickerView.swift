@@ -7,8 +7,16 @@ struct CategoryPickerView: View {
     let mode: GameMode
 
     private let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
+    /// Wide canvases fit as many tiles per row as the width allows.
+    private let wideColumns = [GridItem(.adaptive(minimum: 150, maximum: 220), spacing: 14)]
 
     var body: some View {
+        GeometryReader { geo in
+            picker(columns: PlayLayout.isWide(geo.size) ? wideColumns : columns)
+        }
+    }
+
+    private func picker(columns: [GridItem]) -> some View {
         VStack(spacing: 16) {
             header
             ScrollView {

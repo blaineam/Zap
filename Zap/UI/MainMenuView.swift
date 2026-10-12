@@ -26,9 +26,12 @@ struct MainMenuView: View {
 
             // Small resizable windows (iPadOS) can be shorter than the menu's
             // fixed content — fall back to scrolling instead of clipping.
-            ViewThatFits(in: .vertical) {
-                menuStack(spaced: true)
-                ScrollView(showsIndicators: false) { menuStack(spaced: false) }
+            GeometryReader { geo in
+                let wide = PlayLayout.isWide(geo.size)
+                ViewThatFits(in: .vertical) {
+                    menuStack(spaced: true, wide: wide)
+                    ScrollView(showsIndicators: false) { menuStack(spaced: false, wide: wide) }
+                }
             }
 
             // Lightning overlay for the tap-the-bolt easter egg (taps pass through).
@@ -67,7 +70,33 @@ struct MainMenuView: View {
     /// `spaced: true` centers with Spacers (normal full-size layout);
     /// `spaced: false` is the compact scrolling variant where Spacers would
     /// collapse anyway — fixed padding keeps it tidy.
-    private func menuStack(spaced: Bool) -> some View {
+    @ViewBuilder
+    private func menuStack(spaced: Bool, wide: Bool) -> some View {
+        if wide {
+            // Wide canvas: logo on the left, the three buttons on the right.
+            VStack(spacing: 12) {
+                if spaced { Spacer(minLength: 0) }
+                HStack(spacing: 24) {
+                    logo.frame(maxWidth: .infinity)
+                    VStack(spacing: 26) {
+                        buttons
+                        if !model.contentReady {
+                            ProgressView().tint(ZapTheme.voltYellow)
+                        }
+                    }
+                    .frame(maxWidth: 420)
+                    .frame(maxWidth: .infinity)
+                }
+                if spaced { Spacer(minLength: 0) }
+                footer
+            }
+            .padding(.vertical, spaced ? 0 : 20)
+        } else {
+            stackedMenu(spaced: spaced)
+        }
+    }
+
+    private func stackedMenu(spaced: Bool) -> some View {
         VStack(spacing: 26) {
             if spaced { Spacer(minLength: 24) }
             logo

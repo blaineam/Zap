@@ -17,6 +17,15 @@ Documentation: corrected the README to point to the current downloadable content
 ## [Unreleased]
 
 ### Added
+- **Wide-canvas layouts** (iPhone Duo unfolded, iPad landscape, phones on
+  their side). On a wide screen the trivia question sits in a left column with
+  the scores and the four answers become a 2x2 grid of larger buttons on the
+  right; the Press-your-luck screen puts the scoreboard, headline, round pot
+  and Lock on the left and a taller 3x3 card grid on the right; the main menu
+  puts the logo beside the buttons; the category list fills the width with an
+  adaptive grid; live matches get the same question/answers split. Decided from
+  the size the screen is given (`PlayLayout.isWide`, unit-tested on real device
+  sizes), not the size class. Portrait and tall layouts are unchanged.
 - **Functional UI tests** (`ZapUITests`, Soren suites `ui` + `ui-ipad`, both
   release gates): XCUITest coverage of the menu, Settings, category picker,
   solo playfield (answer reveal, card draw, Zap bust, skip, quit), full solo

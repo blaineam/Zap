@@ -19,11 +19,19 @@ struct CardDrawView: View {
     /// Fired the moment a card is flipped (slot index) — lets a live match
     /// broadcast each pick so the opponent can watch in real time.
     var onFlip: ((Int) -> Void)? = nil
+    /// Wide landscape canvas: headline, pot and Lock on the left, the 3x3 grid
+    /// on the right, sized to the height it is given. Stacked (false) is the
+    /// original phone layout, untouched.
+    var wide = false
+    /// Extra content above the headline in the wide left column (the scoreboard).
+    var sidebar: AnyView? = nil
 
     init(grid: CardGrid, accent: Color,
          onComplete: @escaping (_ slots: [Int], _ busted: Bool, _ pot: Int) -> Void,
          effects: ZapEffectsController? = nil, headline: LocalizedStringKey = "Press your luck",
-         onFlip: ((Int) -> Void)? = nil, preview: [Int]? = nil) {
+         onFlip: ((Int) -> Void)? = nil, wide: Bool = false, sidebar: AnyView? = nil,
+         preview: [Int]? = nil) {
+        self.wide = wide; self.sidebar = sidebar
         self.grid = grid; self.accent = accent; self.onComplete = onComplete
         self.effects = effects; self.headline = headline; self.onFlip = onFlip
         // Screenshot/preview: start with some safe cards already flipped.
@@ -60,14 +68,40 @@ struct CardDrawView: View {
     }
     private var safeRemaining: Int { CardGrid.safeCount - order.filter { !grid.card(at: $0).isZap }.count }
 
-    var body: some View {
-        VStack(spacing: 16) {
-            header
-            gridView
-                .modifier(Shake(animatableData: shake ? 1 : 0))
-            controls
+    @ViewBuilder var body: some View {
+        if wide {
+            wideBody
+        } else {
+            VStack(spacing: 16) {
+                header
+                gridView
+                    .modifier(Shake(animatableData: shake ? 1 : 0))
+                controls
+            }
+            .padding(.horizontal, 20)
         }
-        .padding(.horizontal, 20)
+    }
+
+    private var wideBody: some View {
+        GeometryReader { geo in
+            // Three rows of cards fill the height; cap so they stay card-shaped.
+            let rowHeight = min(170, max(70, (geo.size.height - 2 * 12) / 3))
+            HStack(spacing: 28) {
+                VStack(spacing: 16) {
+                    Spacer(minLength: 0)
+                    sidebar
+                    header
+                    controls
+                    Spacer(minLength: 0)
+                }
+                .frame(maxWidth: 300)
+                gridView(cardHeight: rowHeight)
+                    .modifier(Shake(animatableData: shake ? 1 : 0))
+                    .frame(maxWidth: 620)
+                    .frame(maxHeight: .infinity)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+        }
     }
 
     private var header: some View {
@@ -89,11 +123,13 @@ struct CardDrawView: View {
         }
     }
 
-    private var gridView: some View {
+    private var gridView: some View { gridView(cardHeight: 92) }
+
+    private func gridView(cardHeight: CGFloat) -> some View {
         ZStack {
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 3), spacing: 12) {
                 ForEach(0..<CardGrid.size, id: \.self) { slot in
-                    cardCell(slot)
+                    cardCell(slot, height: cardHeight)
                 }
             }
             // Rising "+N" point chips.
@@ -109,11 +145,11 @@ struct CardDrawView: View {
         .onPreferenceChange(CardFrameKey.self) { cardFrames = $0 }
     }
 
-    private func cardCell(_ slot: Int) -> some View {
+    private func cardCell(_ slot: Int, height: CGFloat) -> some View {
         let isUp = revealed.contains(slot)
         let card = grid.card(at: slot)
         return FlipCard(card: card, accent: accent, isUp: isUp)
-        .frame(height: 92)
+        .frame(height: height)
         .scaleEffect(grew == slot ? 1.18 : (isUp ? 0.96 : 1))
         .opacity(isUp && grew != slot ? 0.82 : 1)
         // Capture the cell's on-screen frame so the bolt can land on it.

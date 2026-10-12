@@ -43,20 +43,40 @@ struct GameView: View {
 
     /// The press-your-luck card phase, earned by a correct answer.
     private func drawfield(_ grid: CardGrid) -> some View {
-        VStack(spacing: 18) {
-            topBar
-            scoreboard
-            Spacer(minLength: 0)
-            CardDrawView(
-                grid: grid,
-                accent: categoryAccent,
-                onComplete: { slots, busted, pot in vm.completeDraw(slots: slots, busted: busted, pot: pot) },
-                effects: vm.effects
-            )
-            Spacer(minLength: 0)
+        GeometryReader { geo in
+            let wide = PlayLayout.isWide(geo.size)
+            if wide {
+                VStack(spacing: 10) {
+                    topBar
+                    CardDrawView(
+                        grid: grid,
+                        accent: categoryAccent,
+                        onComplete: { slots, busted, pot in vm.completeDraw(slots: slots, busted: busted, pot: pot) },
+                        effects: vm.effects,
+                        wide: true,
+                        sidebar: AnyView(scoreboard)
+                    )
+                    .frame(maxHeight: .infinity)
+                }
+                .padding(.horizontal, 20)
+                .padding(.vertical, 12)
+            } else {
+                VStack(spacing: 18) {
+                    topBar
+                    scoreboard
+                    Spacer(minLength: 0)
+                    CardDrawView(
+                        grid: grid,
+                        accent: categoryAccent,
+                        onComplete: { slots, busted, pot in vm.completeDraw(slots: slots, busted: busted, pot: pot) },
+                        effects: vm.effects
+                    )
+                    Spacer(minLength: 0)
+                }
+                .padding(.horizontal, 20)
+                .padding(.vertical, 12)
+            }
         }
-        .padding(.horizontal, 20)
-        .padding(.vertical, 12)
     }
 
     private var categoryAccent: Color {
@@ -65,13 +85,40 @@ struct GameView: View {
     }
 
     private var playfield: some View {
-        VStack(spacing: 18) {
+        GeometryReader { geo in
+            if PlayLayout.isWide(geo.size) {
+                widePlayfield
+            } else {
+                VStack(spacing: 18) {
+                    topBar
+                    scoreboard
+                    Spacer(minLength: 0)
+                    questionCard
+                    Spacer(minLength: 0)
+                    answers
+                }
+                .padding(.horizontal, 20)
+                .padding(.vertical, 12)
+            }
+        }
+    }
+
+    /// Wide canvas: round/timer bar across the top (the ring stays left of the
+    /// Duo's trailing clock column), then the question + scores on the left and
+    /// the four answers as a 2x2 grid of big buttons on the right.
+    private var widePlayfield: some View {
+        VStack(spacing: 12) {
             topBar
-            scoreboard
-            Spacer(minLength: 0)
-            questionCard
-            Spacer(minLength: 0)
-            answers
+            HStack(alignment: .center, spacing: 20) {
+                VStack(spacing: 14) {
+                    scoreboard
+                    questionCard(wide: true)
+                        .frame(maxHeight: .infinity)
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                answerGrid
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
         }
         .padding(.horizontal, 20)
         .padding(.vertical, 12)
@@ -149,15 +196,17 @@ struct GameView: View {
 
     // MARK: - Question
 
-    private var questionCard: some View {
+    private var questionCard: some View { questionCard(wide: false) }
+
+    private func questionCard(wide: Bool) -> some View {
         Text(vm.currentQuestion?.prompt ?? "")
-            .font(.system(size: 24, weight: .heavy, design: .rounded))
+            .font(.system(size: wide ? 26 : 24, weight: .heavy, design: .rounded))
             .foregroundStyle(ZapTheme.ink)
             .multilineTextAlignment(.center)
             .minimumScaleFactor(0.6)
             .accessibilityIdentifier("game.question")
             .padding(22)
-            .frame(maxWidth: .infinity)
+            .frame(maxWidth: .infinity, maxHeight: wide ? .infinity : nil)
             .background(
                 RoundedRectangle(cornerRadius: 24, style: .continuous)
                     .fill(Color.white.opacity(0.06))
@@ -175,7 +224,21 @@ struct GameView: View {
         }
     }
 
-    private func answerTile(index: Int, text: String) -> some View {
+    /// Wide canvas: the answers as a 2x2 grid of larger buttons.
+    private var answerGrid: some View {
+        let answers = Array((vm.currentQuestion?.answers ?? []).enumerated())
+        return VStack(spacing: 12) {
+            ForEach(Array(stride(from: 0, to: answers.count, by: 2)), id: \.self) { start in
+                HStack(spacing: 12) {
+                    ForEach(answers[start..<min(start + 2, answers.count)], id: \.offset) { index, text in
+                        answerTile(index: index, text: text, wide: true)
+                    }
+                }
+            }
+        }
+    }
+
+    private func answerTile(index: Int, text: String, wide: Bool = false) -> some View {
         let revealing = isRevealing
         let correctIndex = vm.currentQuestion?.correctIndex
         let isCorrect = revealing && index == correctIndex
@@ -188,15 +251,16 @@ struct GameView: View {
         } label: {
             HStack {
                 Text(text)
-                    .font(.system(size: 17, weight: .semibold, design: .rounded))
+                    .font(.system(size: wide ? 20 : 17, weight: .semibold, design: .rounded))
                     .foregroundStyle(ZapTheme.ink)
                     .multilineTextAlignment(.leading)
+                    .minimumScaleFactor(wide ? 0.7 : 1)
                 Spacer()
                 if isCorrect { Image(systemName: "bolt.fill").foregroundStyle(.white) }
                 if isWrongPick { Image(systemName: "xmark").foregroundStyle(.white) }
             }
             .padding(.horizontal, 18).padding(.vertical, 16)
-            .frame(maxWidth: .infinity)
+            .frame(maxWidth: .infinity, maxHeight: wide ? .infinity : nil)
             .background(
                 RoundedRectangle(cornerRadius: 16, style: .continuous)
                     .fill(fill)
