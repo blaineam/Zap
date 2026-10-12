@@ -1,0 +1,79 @@
+{
+  "version": 3,
+  "background": {
+    "type": "gradient",
+    "solidColor": "#0B1026",
+    "gradientCss": "radial-gradient(circle at 25% 18%, rgba(255,212,0,0.22) 0%, transparent 50%), radial-gradient(circle at 80% 24%, rgba(31,182,255,0.20) 0%, transparent 50%), radial-gradient(circle at 50% 80%, rgba(191,90,242,0.18) 0%, transparent 52%), linear-gradient(160deg, #0B1026 0%, #1A1340 60%, #2A1A5A 100%)",
+    "gradientName": "Zap Storm",
+    "imageUrl": ""
+  },
+  "canvasSize": {
+    "width": 2853,
+    "height": 2007,
+    "presetName": "iPhone Duo inner"
+  },
+  "padding": 0,
+  "exportConfig": {
+    "scale": 1,
+    "format": "png"
+  },
+  "textOverlay": {
+    "enabled": false,
+    "text": "Hello",
+    "fontSize": 48,
+    "color": "#ffffff",
+    "position": "above",
+    "fontWeight": 600,
+    "fontFamily": "Inter",
+    "textAlign": "center",
+    "letterSpacing": -0.5,
+    "lineHeight": 1.2,
+    "x": 60,
+    "y": 40,
+    "tiltX": 0,
+    "tiltY": 0,
+    "rotation": 0,
+    "shadow": {
+      "enabled": false,
+      "color": "rgba(0, 0, 0, 0.5)",
+      "blur": 10,
+      "offsetX": 0,
+      "offsetY": 4
+    },
+    "arcDegrees": 0,
+    "pathType": "arc"
+  },
+  "textBlocks": [],
+  "sceneObjects": [
+    {
+      "id": "obj-8",
+      "deviceId": "iphone-duo-inner-open",
+      "deviceColorId": "night-sky",
+      "screenshotUrl": null,
+      "screenshotFile": null,
+      "extraScreenshots": [],
+      "x": 50,
+      "y": 50,
+      "scale": 3.2,
+      "rotation": 90,
+      "tiltX": 0,
+      "tiltY": 0,
+      "shadow": {
+        "enabled": true,
+        "color": "rgba(0, 0, 0, 0.4)",
+        "blur": 60,
+        "spread": 0,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "frameStyle": "default",
+      "borderRadius": 16,
+      "glow": {
+        "enabled": false,
+        "color": "rgba(255,255,255,0.6)",
+        "blur": 20,
+        "spread": 2
+      }
+    }
+  ]
+}
