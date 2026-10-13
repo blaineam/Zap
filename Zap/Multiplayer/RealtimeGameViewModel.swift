@@ -407,7 +407,9 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     private func handle(_ message: RealtimeMessage) {
         switch message {
         case .config(let cat, let s, let rounds):
-            guard !isHost else { return }
+            // A repeated config (the host re-sends it if our hello raced the
+            // first) must not overwrite a game already under way.
+            guard !isHost, !gameBegun else { return }
             categoryID = cat; seed = s; totalRounds = rounds
             beginGame()
         case .answer(let round, let correct, _, let seconds):
