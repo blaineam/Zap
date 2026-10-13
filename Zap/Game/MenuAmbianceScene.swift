@@ -75,7 +75,7 @@ final class MenuAmbianceScene: SKScene {
     }
 
     /// A faint, quick lightning streak in the upper background.
-    private func distantBolt() {
+    func distantBolt() {
         let startX = CGFloat.random(in: 0...size.width)
         let path = CGMutablePath()
         var pt = CGPoint(x: startX, y: size.height + 10)
