@@ -18,15 +18,28 @@ struct CardDrawShowcase: View {
         return ZStack {
             SpriteView(scene: ambiance, options: [.allowsTransparency])
                 .ignoresSafeArea().allowsHitTesting(false)
-            VStack(spacing: 18) {
-                header
-                scoreboard(accent: accent)
-                Spacer(minLength: 0)
-                CardDrawView(grid: grid, accent: accent, onComplete: { _, _, _ in }, preview: reveal)
-                    .allowsHitTesting(false)
-                Spacer(minLength: 0)
+            GeometryReader { geo in
+                if PlayLayout.isWide(geo.size) {
+                    VStack(spacing: 10) {
+                        header
+                        CardDrawView(grid: grid, accent: accent, onComplete: { _, _, _ in },
+                                     wide: true, sidebar: AnyView(scoreboard(accent: accent)), preview: reveal)
+                            .frame(maxHeight: .infinity)
+                            .allowsHitTesting(false)
+                    }
+                    .padding(.horizontal, 20).padding(.vertical, 12)
+                } else {
+                    VStack(spacing: 18) {
+                        header
+                        scoreboard(accent: accent)
+                        Spacer(minLength: 0)
+                        CardDrawView(grid: grid, accent: accent, onComplete: { _, _, _ in }, preview: reveal)
+                            .allowsHitTesting(false)
+                        Spacer(minLength: 0)
+                    }
+                    .padding(.horizontal, 20).padding(.vertical, 12)
+                }
             }
-            .padding(.horizontal, 20).padding(.vertical, 12)
         }
     }
 
