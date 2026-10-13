@@ -125,10 +125,20 @@ targets:
     platform: iOS
     sources:
       - path: ZapTests
+      # The iMessage extension's Swift sources are compiled into the test
+      # bundle too, so its controller/views/image builder are unit-testable
+      # (the .appex itself can't be hosted). They `@testable import Zap` under
+      # ZAP_TESTS_HOST to reach Shared/ + the app's card views.
+      - path: ZapMessages
+        excludes:
+          - Info.plist
+          - ZapMessages.entitlements
+          - Assets.xcassets
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap.ZapTests
         GENERATE_INFOPLIST_FILE: YES
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) ZAP_TESTS_HOST"
     dependencies:
       - target: Zap
 

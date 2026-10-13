@@ -62,7 +62,7 @@ public enum IMessageScreenshotStub {
         return match
     }
 
-    /// Finished match: You win 980–760.
+    /// Finished match: You win 980–660.
     public static func syntheticGameOverMatch() -> Match {
         var match = Match(
             categoryID: "general", totalRounds: 7,

@@ -1,6 +1,10 @@
 import UIKit
 import ZapCore
 
+#if ZAP_TESTS_HOST
+@testable import Zap
+#endif
+
 /// Renders the image that rides in the Zap iMessage bubble — an electric
 /// scoreboard card so the thread shows the live match state at a glance.
 /// The top-left corner is kept clear because Messages overlays the app badge

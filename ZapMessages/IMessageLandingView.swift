@@ -2,6 +2,10 @@ import SwiftUI
 import SpriteKit
 import ZapCore
 
+#if ZAP_TESTS_HOST
+@testable import Zap
+#endif
+
 /// The landing UI shown in the iMessage drawer. Pure SwiftUI; the controller
 /// supplies the resolved state + action callbacks.
 struct IMessageLandingView: View {

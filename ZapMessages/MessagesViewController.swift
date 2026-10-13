@@ -3,6 +3,10 @@ import SwiftUI
 import Messages
 import ZapCore
 
+#if ZAP_TESTS_HOST
+@testable import Zap
+#endif
+
 /// iMessage entry point for Zap. Decodes a `Match` from the bubble URL, shows
 /// the landing UI, embeds a full in-bubble trivia turn, and sends the updated
 /// match back as a new bubble. Modeled on Pinline's MessagesViewController but
@@ -13,10 +17,12 @@ final class MessagesViewController: MSMessagesAppViewController {
     // the seeded question order agrees without shipping questions in the bubble.
     private let bank: QuestionBank = ContentStore.offlineBank(bundledPacksDirectory: nil)
 
-    private var currentMatch: Match?
-    private var isPlayingTurn = false
-    private var didJustSendTurn = false
+    // Internal (not private) so the unit tests can observe controller state.
+    var currentMatch: Match?
+    var isPlayingTurn = false
+    var didJustSendTurn = false
     private var childVC: UIViewController?
+    var embeddedViewController: UIViewController? { childVC }
 
     // MARK: - Lifecycle
 
@@ -61,7 +67,7 @@ final class MessagesViewController: MSMessagesAppViewController {
 
     // MARK: - Decode
 
-    private func decodeMatch(from message: MSMessage?) {
+    func decodeMatch(from message: MSMessage?) {
         guard let url = message?.url,
               let comps = URLComponents(url: url, resolvingAgainstBaseURL: false),
               let raw = comps.queryItems?.first(where: { $0.name == "zap_match" })?.value,
@@ -75,7 +81,7 @@ final class MessagesViewController: MSMessagesAppViewController {
 
     // MARK: - Landing
 
-    private func presentLanding(triggerMessage: MSMessage?) {
+    func presentLanding(triggerMessage: MSMessage?) {
         let state = landingState(triggerMessage: triggerMessage)
         let view = IMessageLandingView(
             state: state,
@@ -88,7 +94,7 @@ final class MessagesViewController: MSMessagesAppViewController {
         embed(UIHostingController(rootView: view))
     }
 
-    private func landingState(triggerMessage: MSMessage?) -> IMessageLandingView.State {
+    func landingState(triggerMessage: MSMessage?) -> IMessageLandingView.State {
         // A played-but-unsent turn takes priority — offer to (re)send it, never
         // to replay. It's cleared when actually sent (didStartSending) or when
         // the opponent's response arrives (didReceive). This is what makes
@@ -129,7 +135,7 @@ final class MessagesViewController: MSMessagesAppViewController {
 
     // MARK: - Actions
 
-    private func createMatch(categoryID: String) {
+    func createMatch(categoryID: String) {
         IMessageMatchBridge.clearPendingTurn() // fresh match — drop any stale pending
         let myId = activeConversation?.localParticipantIdentifier.uuidString ?? UUID().uuidString
         var me = Player(id: myId, displayName: "You", colorHex: "FFD400")
@@ -141,7 +147,7 @@ final class MessagesViewController: MSMessagesAppViewController {
         startTurn(match: match, slot: .one)
     }
 
-    private func rematch(prior: Match) {
+    func rematch(prior: Match) {
         IMessageMatchBridge.clearPendingTurn()
         let myId = activeConversation?.localParticipantIdentifier.uuidString ?? UUID().uuidString
         let id = UUID.deterministicRematchID(from: prior.id)
@@ -152,7 +158,7 @@ final class MessagesViewController: MSMessagesAppViewController {
         startTurn(match: match, slot: .one)
     }
 
-    private func startTurn(match: Match, slot: PlayerSlot) {
+    func startTurn(match: Match, slot: PlayerSlot) {
         isPlayingTurn = true
         requestPresentationStyle(.expanded)
         let view = InMessageTriviaView(match: match, bank: bank, localSlot: slot) { [weak self] updated in
@@ -161,7 +167,7 @@ final class MessagesViewController: MSMessagesAppViewController {
         embed(UIHostingController(rootView: view))
     }
 
-    private func completeTurn(_ match: Match) {
+    func completeTurn(_ match: Match) {
         isPlayingTurn = false
         currentMatch = match
         didJustSendTurn = true
@@ -176,7 +182,7 @@ final class MessagesViewController: MSMessagesAppViewController {
 
     /// Re-insert the played turn so the user can send it (e.g. after deleting the
     /// composed message). Never replays — the answer is already locked.
-    private func sendTurn(_ match: Match) {
+    func sendTurn(_ match: Match) {
         sendBubble(match)
         DispatchQueue.main.async { [weak self] in self?.requestPresentationStyle(.compact) }
     }
@@ -185,7 +191,13 @@ final class MessagesViewController: MSMessagesAppViewController {
 
     private func sendBubble(_ match: Match) {
         guard let conversation = activeConversation else { return }
-        let message = MSMessage(session: conversation.selectedMessage?.session ?? MSSession())
+        let message = Self.makeMessage(for: match, session: conversation.selectedMessage?.session ?? MSSession())
+        conversation.insert(message) { _ in }
+    }
+
+    /// The bubble for `match`: payload URL plus the template layout.
+    static func makeMessage(for match: Match, session: MSSession) -> MSMessage {
+        let message = MSMessage(session: session)
         var comps = URLComponents()
         comps.queryItems = [URLQueryItem(name: "zap_match", value: MatchPayloadCodec.encode(match))]
         message.url = comps.url
@@ -197,12 +209,12 @@ final class MessagesViewController: MSMessagesAppViewController {
         layout.trailingCaption = match.isComplete ? String(localized: "Tap for rematch") : String(localized: "Your turn!")
         message.layout = layout
         message.summaryText = String(localized: "Zap trivia turn")
-        conversation.insert(message) { _ in }
+        return message
     }
 
     // MARK: - Screenshot stub
 
-    private func applyScreenshotStubIfNeeded(_ conversation: MSConversation) -> Bool {
+    func applyScreenshotStubIfNeeded(_ conversation: MSConversation) -> Bool {
         guard let mode = IMessageScreenshotStub.current else { return false }
         switch mode {
         case .landingTakeTurn:

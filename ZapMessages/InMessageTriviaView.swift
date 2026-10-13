@@ -2,6 +2,10 @@ import SwiftUI
 import SpriteKit
 import ZapCore
 
+#if ZAP_TESTS_HOST
+@testable import Zap
+#endif
+
 /// Plays one player's turn inside the iMessage bubble: answer one question, then
 /// hand the updated match back via `onComplete`. Styled to match the main app —
 /// ambient electric field, procedural lightning + sparks on each answer, the
