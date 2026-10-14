@@ -37,12 +37,7 @@ quiz,trivia,multiplayer,gamecenter,imessage,cardgame,localization,brain,party,du
 Trivia meets press-your-luck — now in 9 languages. Win the race, flip cards to bank points, and don't draw a Zap. Duel friends on Game Center or in iMessage.
 
 ## whats_new
-
-
-Turn-based matches through Game Center are now more dependable. Zap responds when it's your turn, when an opponent moves and when a match ends, and every match's result is counted exactly once on each device, so your wins, losses and achievements stay accurate.
-
-• Category Master now asks you to play all 27 categories, and Game Center shows your progress toward it along the way.
-• Behind-the-scenes checks that keep the game, its downloadable content and the iMessage app working smoothly.
+Optimized for iPhone Duo. Open or folded, Zap now makes the most of the screen: on the unfolded inner display the question and scores sit on the left while the four answers fill a larger 2x2 grid on the right, and the card-draw screen gets a taller grid of cards beside the scoreboard. The main menu and category list use the extra width too. The same layouts work on an iPad held sideways.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

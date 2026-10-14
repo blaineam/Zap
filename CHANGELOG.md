@@ -16,7 +16,14 @@ Documentation: corrected the README to point to the current downloadable content
 
 ## [Unreleased]
 
+## [1.3.4] - 2026-10-14
+
+Optimized for iPhone Duo.
+
 ### Added
+- **Optimized for iPhone Duo.** Wide-canvas layouts for the opened Duo and iPad
+  landscape, plus iPhone Duo App Store screenshots in all nine listing
+  languages.
 - **Wide-canvas layouts** (iPhone Duo unfolded, iPad landscape, phones on
   their side). On a wide screen the trivia question sits in a left column with
   the scores and the four answers become a 2x2 grid of larger buttons on the
