@@ -16,6 +16,14 @@ Documentation: corrected the README to point to the current downloadable content
 
 ## [Unreleased]
 
+## [1.3.5] - 2026-10-15
+
+Optimized for iPhone Duo.
+
+### Changed
+- Refreshed App Store product page artwork (header and search banners, with
+  device bezels) in all nine listing languages. No app code changes.
+
 ## [1.3.4] - 2026-10-14
 
 Optimized for iPhone Duo.
