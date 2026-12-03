@@ -14,6 +14,8 @@ SpriteKit rebuild of a game first started in 2014.
 - **Pass N' Play** — local two-player with a privacy handoff between turns.
 - **Live** — real-time Game Center duels: both players answer the same question
   against a shared clock, in lockstep over `GKMatch`.
+- **Play with Friends** — invite by link: a friend on any device (Android, desktop)
+  joins from the browser for a live duel. See `docs/CROSSPLAY.md`.
 - **Turn-Based** — async Game Center matches at your own pace.
 - **iMessage** — one question per bubble, back and forth in the conversation.
 

@@ -182,6 +182,9 @@ struct MainMenuView: View {
             menuButton("Play Online", icon: "globe", tint: ZapTheme.voltPurple, index: 2, id: "menu.online") {
                 model.route = .online
             }
+            menuButton("Play with Friends", icon: "link", tint: ZapTheme.correct, index: 3, id: "menu.friends") {
+                model.route = .friends
+            }
         }
         .padding(.horizontal, 32)
         .disabled(!model.contentReady)

@@ -80,6 +80,8 @@ struct RootView: View {
                     .id(config.seed)
             case .online:
                 GameCenterLobbyView()
+            case .friends:
+                FriendsLobbyView()
             case .cardDraw:
                 CardDrawShowcase()
             case .results(let match):

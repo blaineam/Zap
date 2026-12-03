@@ -16,6 +16,12 @@ Documentation: corrected the README to point to the current downloadable content
 
 ## [Unreleased]
 
+### Added
+- **Play with Friends**: invite by link. Create a lobby, share the link or QR, and a
+  friend on any device (including Android) joins from the browser for a live Zap duel,
+  built on the TetherKit relay client. Reconnect handling, offline message, 9 languages.
+  Game Center and iMessage play are unchanged. See `docs/CROSSPLAY.md`.
+
 ## [1.3.5] - 2026-10-15
 
 Optimized for iPhone Duo.

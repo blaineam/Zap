@@ -85,8 +85,24 @@ struct RealtimeGameView: View {
                 DeviceEdgeBorder(color: vm.opponentColor)
             }
             ZapEffectsView(controller: vm.effects)
+            if vm.connectionLost {
+                VStack {
+                    Label("Reconnecting…", systemImage: "wifi.exclamationmark")
+                        .font(.footnote.weight(.bold)).foregroundStyle(ZapTheme.ink)
+                        .padding(.horizontal, 14).padding(.vertical, 8)
+                        .background(Capsule().fill(ZapTheme.wrong.opacity(0.85)))
+                        .accessibilityIdentifier("duel.reconnecting")
+                    Spacer()
+                }.padding(.top, 6).allowsHitTesting(false)
+            }
         }
     }
+
+    /// Friends-duel screens avoid the yellow accent; Game Center's keep it.
+    private var primaryTint: Color { vm.isRelay ? ZapTheme.voltPurple : ZapTheme.voltYellow }
+
+    /// A relay duel returns to the open invite; Game Center goes back to matchmaking.
+    private var newOpponentLabel: LocalizedStringKey { vm.isRelay ? "Back to Lobby" : "Find New Opponent" }
 
     private var connecting: some View {
         VStack(spacing: 16) {
@@ -293,8 +309,8 @@ struct RealtimeGameView: View {
         VStack(spacing: 12) {
             if vm.opponentDidLeave {
                 Text("\(vm.opponentDisplayName) left").font(.footnote.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
-                Button("Find New Opponent") { onExit() }
-                    .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow))
+                Button(newOpponentLabel) { onExit() }
+                    .buttonStyle(ZapButtonStyle(tint: primaryTint))
             } else if vm.localWantsRematch {
                 Label("Waiting for \(vm.opponentDisplayName) to accept…", systemImage: "hourglass")
                     .font(.footnote.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
@@ -307,12 +323,12 @@ struct RealtimeGameView: View {
                     .multilineTextAlignment(.center)
                 Button("Accept Rematch") { vm.requestRematch() }
                     .buttonStyle(ZapButtonStyle(tint: ZapTheme.correct))
-                Button("Find New Opponent") { vm.leaveAfterMatch(); onExit() }
+                Button(newOpponentLabel) { vm.leaveAfterMatch(); onExit() }
                     .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue))
             } else {
                 Button("Rematch \(vm.opponentDisplayName)") { vm.requestRematch() }
-                    .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow))
-                Button("Find New Opponent") { vm.leaveAfterMatch(); onExit() }
+                    .buttonStyle(ZapButtonStyle(tint: primaryTint))
+                Button(newOpponentLabel) { vm.leaveAfterMatch(); onExit() }
                     .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltBlue))
             }
         }
@@ -325,8 +341,8 @@ struct RealtimeGameView: View {
             Text("Opponent left").font(.title2.weight(.heavy)).foregroundStyle(ZapTheme.ink)
             Text("The match ended early. Your score: \(vm.localScore).")
                 .foregroundStyle(ZapTheme.inkDim).multilineTextAlignment(.center)
-            Button("Back to Menu", action: onExit)
-                .buttonStyle(ZapButtonStyle(tint: ZapTheme.voltYellow)).padding(.horizontal, 50)
+            Button(vm.isRelay ? "Back to Lobby" : "Back to Menu", action: onExit)
+                .buttonStyle(ZapButtonStyle(tint: primaryTint)).padding(.horizontal, 50)
         }.padding()
     }
 }

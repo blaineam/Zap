@@ -38,13 +38,23 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     @Published private(set) var localWantsRematch = false
     @Published private(set) var opponentWantsRematch = false
     @Published private(set) var opponentDidLeave = false   // disconnected (rematch impossible)
+    /// Relay duels only: our own connection dropped and is being retried.
+    @Published private(set) var connectionLost = false
+    /// True for a link-up with a friend over the relay (Android / web / other).
+    var isRelay: Bool { link != nil }
 
     let effects = ZapEffectsController()
 
     private let bank: QuestionBank
-    private let gkMatch: GKMatch
+    private let gkMatch: GKMatch?
+    /// Set for a cross-play duel over a Tether relay lobby (instead of `gkMatch`).
+    private let link: RealtimeLink?
     private let localPlayerId: String
-    private var opponentName = "Opponent"
+    private var storedOpponentName = "Opponent"
+    private var opponentName: String {
+        if let link, !link.opponentName.isEmpty { return link.opponentName }
+        return storedOpponentName
+    }
     private var opponentId = "opponent"
     private(set) var isHost = false
     private var didHandshake = false
@@ -79,13 +89,38 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     /// the inviter's pick.
     init(match: GKMatch, bank: QuestionBank, localPlayerId: String, preferredCategory: String, chose: Bool) {
         self.gkMatch = match
+        self.link = nil
         self.bank = bank
         self.localPlayerId = localPlayerId
         self.categoryID = preferredCategory
         self.chose = chose
         super.init()
-        gkMatch.delegate = self
+        match.delegate = self
         maybeStart()
+    }
+
+    /// Cross-play duel over a relay lobby. The lobby host is the duel host: it
+    /// picks the category + seed and sends `.config` immediately (the guest
+    /// has no category say), so there is no hello handshake to wait for.
+    init(link: RealtimeLink, bank: QuestionBank, localPlayerId: String, category: String) {
+        self.gkMatch = nil
+        self.link = link
+        self.bank = bank
+        self.localPlayerId = localPlayerId
+        self.categoryID = category
+        self.chose = true
+        super.init()
+        link.onMessage = { [weak self] in self?.handle($0) }
+        link.onEvent = { [weak self] in self?.handleLink($0) }
+        didHandshake = true
+        isHost = link.isHost
+        link.begin()
+        if isHost {
+            seed = UInt64.random(in: .min ... .max)
+            sendConfig()
+            beginGame()
+        }
+        // Guest stays on .connecting until the host's .config arrives.
     }
 
     /// Host election + the config handshake MUST wait until both players are
@@ -95,10 +130,10 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     /// early is dropped (so the other side is stuck on "Connecting"). Defer
     /// until `expectedPlayerCount == 0`.
     private func maybeStart() {
-        guard !didHandshake, gkMatch.expectedPlayerCount == 0 else { return }
+        guard let gkMatch, !didHandshake, gkMatch.expectedPlayerCount == 0 else { return }
         didHandshake = true
         let opp = gkMatch.players.first
-        opponentName = opp?.displayName ?? "Opponent"
+        storedOpponentName = opp?.displayName ?? "Opponent"
         opponentId = opp?.gamePlayerID ?? "opponent"
         isHost = Self.isHost(localId: localPlayerId, otherIds: gkMatch.players.map(\.gamePlayerID))
         send(.hello(name: GKLocalPlayer.local.displayName, category: categoryID, chose: chose))
@@ -306,6 +341,8 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         AchievementsManager.shared.recordCompletedMatch(localSlot: localSlot, match: match, isVersus: true)
         let won = (match.outcome == .player1Won && localSlot == .one)
                || (match.outcome == .player2Won && localSlot == .two)
+        // Cross-play duels with a friend on another platform stay out of Game Center.
+        guard link == nil else { return }
         Task {
             guard GKLocalPlayer.local.isAuthenticated, won else { return }
             try? await GKLeaderboard.submitScore(1, context: 0, player: GKLocalPlayer.local,
@@ -351,8 +388,9 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
 
     private func buildResultMatch() -> Match {
         Self.buildResultMatch(
-            isHost: isHost, localPlayerId: localPlayerId, localName: GKLocalPlayer.local.displayName,
-            opponentId: opponentId, opponentName: opponentName,
+            isHost: isHost, localPlayerId: localPlayerId,
+            localName: link?.localName ?? GKLocalPlayer.local.displayName,
+            opponentId: link?.opponentID ?? opponentId, opponentName: opponentName,
             categoryID: categoryID, totalRounds: totalRounds, seed: seed, questions: questions,
             localAnswers: localAnswers, remoteAnswers: remoteAnswers,
             localPoints: localPoints, remotePoints: remotePoints,
@@ -396,12 +434,47 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         return match
     }
 
-    func leave() { gkMatch.disconnect() }
+    func leave() {
+        gkMatch?.disconnect()
+        link?.disconnect()
+        stopTicker()
+    }
+
+    /// Relay link events: our own connection state and the opponent leaving.
+    func handleLink(_ event: RealtimeLinkEvent) {
+        switch event {
+        case .connectionLost:
+            connectionLost = true
+        case .connectionRestored:
+            connectionLost = false
+            resync()
+        case .opponentLeft:
+            connectionLost = false
+            opponentDidLeave = true
+            guard phase != .finished else { return }
+            stopTicker()
+            phase = .opponentLeft
+        }
+    }
+
+    /// After a reconnect, anything we sent while offline was lost: re-send what
+    /// the opponent needs for the current round. Every receiver is idempotent.
+    private func resync() {
+        guard gameBegun else { return }
+        // A guest that missed the config can start; once rounds are underway a
+        // repeat would restart a web guest's game, so only re-send before any answer.
+        if isHost, localAnswers.isEmpty, remoteAnswers.isEmpty, currentRound == 0 { sendConfig() }
+        let r = currentRound
+        if let a = localAnswers[r] { send(.answer(round: r, correct: a.correct, points: 0, seconds: a.seconds)) }
+        if let d = localDraws[r] { send(.draw(round: r, slots: d.slots, busted: d.busted, pot: localPoints[r] ?? 0)) }
+        if phase == .finished && localWantsRematch { send(.rematch) }
+    }
 
     // MARK: - Networking
 
     private func send(_ message: RealtimeMessage) {
-        try? gkMatch.sendData(toAllPlayers: message.encoded(), with: .reliable)
+        if let link { link.send(message); return }
+        try? gkMatch?.sendData(toAllPlayers: message.encoded(), with: .reliable)
     }
 
     private func handle(_ message: RealtimeMessage) {
@@ -450,7 +523,8 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
             // first one raced ahead of the connection).
             remoteCategory = category
             remoteChose = choseFlag
-            if isHost, didHandshake {
+            // Relay duels start without waiting for hello (the host just sent config).
+            if isHost, didHandshake, link == nil {
                 if gameBegun { sendConfig() } else { tryStartHost() }
             }
         case .rematch:

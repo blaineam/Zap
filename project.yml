@@ -35,6 +35,9 @@ packages:
     path: ../Libraries/MillerKit
   ZapCore:
     path: ZapCore
+  # Cross-play relay client (invite-by-link lobbies with web/Android guests).
+  TetherKit:
+    path: ../Tether/swift/TetherKit
 
 targets:
   Zap:
@@ -58,6 +61,7 @@ targets:
       - package: MillerKit
       - package: ZapCore
         product: ZapCore
+      - package: TetherKit
       - target: ZapMessages
     # Strip Finder xattrs (com.apple.provenance) from the built .app right
     # before codesign. iCloud / Documents tag every file with provenance
@@ -141,6 +145,7 @@ targets:
         SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) ZAP_TESTS_HOST"
     dependencies:
       - target: Zap
+      - package: TetherKit
 
   # UI test target that drives the app (and the Messages app) to capture
   # App Store screenshots. Each scene is selected by a launch argument /

@@ -22,6 +22,7 @@ final class AppModel: ObservableObject {
         case category(GameMode)
         case game(GameConfig)
         case online
+        case friends          // cross-play invite-by-link (Tether relay)
         case cardDraw         // screenshot/demo route — press-your-luck hero
         case results(Match)   // screenshot/demo route
     }
@@ -117,6 +118,7 @@ final class AppModel: ObservableObject {
                 route = .game(GameConfig(categoryID: first.id, mode: .solo, seed: 0xCAFE))
             }
         case "online": route = .online
+        case "friends": route = .friends
         case "draw": route = .cardDraw
         case "results": route = .results(Self.demoResultMatch(bank: bank))
         default: break
