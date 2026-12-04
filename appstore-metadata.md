@@ -37,7 +37,7 @@ quiz,trivia,multiplayer,gamecenter,imessage,cardgame,localization,brain,party,du
 Trivia meets press-your-luck — now in 9 languages. Win the race, flip cards to bank points, and don't draw a Zap. Duel friends on Game Center or in iMessage.
 
 ## whats_new
-Optimized for iPhone Duo. This update refreshes the App Store product page artwork and adds a few small improvements.
+New: Play with friends. Create a game from the menu and share the invite link or QR code. Your friend taps it and joins your live Zap duel right away, with no account needed. If someone loses their connection, they can jump back in. Solo play, Game Center matches and iMessage games work just like before.
 
 ## marketing_url
 https://wemiller.com/apps/zap/
