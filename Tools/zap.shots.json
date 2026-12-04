@@ -1,0 +1,731 @@
+{
+ "targets": [
+  {
+   "key": "iphone-6.9",
+   "device": "${DEVICE_IPHONE_6_9}",
+   "boot": true,
+   "appearance": "light",
+   "systemLanguage": true,
+   "baseArgs": "-AppleLanguages ({lang}) -AppleLocale {locale}",
+   "guard": {
+    "appName": "Zap",
+    "allow": "09:41",
+    "island": true
+   },
+   "content": true,
+   "seed": {
+    "zap.soundEnabled": false,
+    "zap.musicEnabled": false
+   },
+   "app": "com.blainemiller.zap",
+   "locales": "${HANK_APP_LOCALES}",
+   "base": ${HANK_APP_BASE},
+   "afterLanguage": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene menu"
+    },
+    {
+     "do": "wait",
+     "ms": 8000
+    }
+   ],
+   "scenes": [
+    {
+     "name": "menu",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene menu {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "categories",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene category {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "question",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene game {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "draw",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene draw {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "results",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene results {locale_args}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "imessage-iphone",
+   "device": "${DEVICE_IPHONE_6_9}",
+   "boot": true,
+   "appearance": "light",
+   "systemLanguage": true,
+   "baseArgs": "-AppleLanguages ({lang}) -AppleLocale {locale}",
+   "guard": {
+    "appName": "Zap",
+    "allow": "09:41",
+    "island": true
+   },
+   "content": true,
+   "app": "com.blainemiller.zap",
+   "locales": "${HANK_IM_LOCALES}",
+   "base": ${HANK_IM_BASE},
+   "scenes": [
+    {
+     "name": "challenge",
+     "seed": [
+      {
+       "domain": "com.blainemiller.zap.messages",
+       "key": "zapIMessageScreenshotMode",
+       "kind": "delete",
+       "value": ""
+      }
+     ],
+     "settleMs": 6000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "before": "pkill -9 -f \"Devices/$HANK_UDID/.*ZapMessages\\.appex\" >/dev/null 2>&1; true",
+     "steps": [
+      {
+       "do": "terminate",
+       "app": "com.blainemiller.zap"
+      },
+      {
+       "do": "terminate",
+       "app": "com.apple.MobileSMS"
+      },
+      {
+       "do": "wait",
+       "ms": 1000
+      }
+     ],
+     "background": {
+      "cmd": [
+       "xcodebuild",
+       "test-without-building",
+       "-project",
+       "${ZAP_HARNESS_PROJECT}",
+       "-scheme",
+       "ZapShotHarness",
+       "-destination",
+       "platform=iOS Simulator,id={udid}",
+       "-only-testing:ZapShotUITests/IMessageCaptureUITests/testOpenZapInMessages",
+       "-derivedDataPath",
+       "${ZAP_HARNESS_DD}",
+       "CODE_SIGNING_ALLOWED=NO"
+      ],
+      "ready": "ZAP-OPENED",
+      "timeoutS": 150
+     }
+    },
+    {
+     "name": "answer",
+     "seed": [
+      {
+       "domain": "com.blainemiller.zap.messages",
+       "key": "zapIMessageScreenshotMode",
+       "kind": "string",
+       "value": "expanded-question"
+      }
+     ],
+     "settleMs": 6000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "before": "pkill -9 -f \"Devices/$HANK_UDID/.*ZapMessages\\.appex\" >/dev/null 2>&1; true",
+     "steps": [
+      {
+       "do": "terminate",
+       "app": "com.blainemiller.zap"
+      },
+      {
+       "do": "terminate",
+       "app": "com.apple.MobileSMS"
+      },
+      {
+       "do": "wait",
+       "ms": 1000
+      }
+     ],
+     "background": {
+      "cmd": [
+       "xcodebuild",
+       "test-without-building",
+       "-project",
+       "${ZAP_HARNESS_PROJECT}",
+       "-scheme",
+       "ZapShotHarness",
+       "-destination",
+       "platform=iOS Simulator,id={udid}",
+       "-only-testing:ZapShotUITests/IMessageCaptureUITests/testOpenZapInMessages",
+       "-derivedDataPath",
+       "${ZAP_HARNESS_DD}",
+       "CODE_SIGNING_ALLOWED=NO"
+      ],
+      "ready": "ZAP-OPENED",
+      "timeoutS": 150
+     }
+    },
+    {
+     "name": "draw",
+     "seed": [
+      {
+       "domain": "com.blainemiller.zap.messages",
+       "key": "zapIMessageScreenshotMode",
+       "kind": "string",
+       "value": "expanded-draw"
+      }
+     ],
+     "settleMs": 6000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "before": "pkill -9 -f \"Devices/$HANK_UDID/.*ZapMessages\\.appex\" >/dev/null 2>&1; true",
+     "steps": [
+      {
+       "do": "terminate",
+       "app": "com.blainemiller.zap"
+      },
+      {
+       "do": "terminate",
+       "app": "com.apple.MobileSMS"
+      },
+      {
+       "do": "wait",
+       "ms": 1000
+      }
+     ],
+     "background": {
+      "cmd": [
+       "xcodebuild",
+       "test-without-building",
+       "-project",
+       "${ZAP_HARNESS_PROJECT}",
+       "-scheme",
+       "ZapShotHarness",
+       "-destination",
+       "platform=iOS Simulator,id={udid}",
+       "-only-testing:ZapShotUITests/IMessageCaptureUITests/testOpenZapInMessages",
+       "-derivedDataPath",
+       "${ZAP_HARNESS_DD}",
+       "CODE_SIGNING_ALLOWED=NO"
+      ],
+      "ready": "ZAP-OPENED",
+      "timeoutS": 150
+     }
+    },
+    {
+     "name": "turn",
+     "seed": [
+      {
+       "domain": "com.blainemiller.zap.messages",
+       "key": "zapIMessageScreenshotMode",
+       "kind": "string",
+       "value": "landing-take-turn"
+      }
+     ],
+     "settleMs": 6000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "before": "pkill -9 -f \"Devices/$HANK_UDID/.*ZapMessages\\.appex\" >/dev/null 2>&1; true",
+     "steps": [
+      {
+       "do": "terminate",
+       "app": "com.blainemiller.zap"
+      },
+      {
+       "do": "terminate",
+       "app": "com.apple.MobileSMS"
+      },
+      {
+       "do": "wait",
+       "ms": 1000
+      }
+     ],
+     "background": {
+      "cmd": [
+       "xcodebuild",
+       "test-without-building",
+       "-project",
+       "${ZAP_HARNESS_PROJECT}",
+       "-scheme",
+       "ZapShotHarness",
+       "-destination",
+       "platform=iOS Simulator,id={udid}",
+       "-only-testing:ZapShotUITests/IMessageCaptureUITests/testOpenZapInMessages",
+       "-derivedDataPath",
+       "${ZAP_HARNESS_DD}",
+       "CODE_SIGNING_ALLOWED=NO"
+      ],
+      "ready": "ZAP-OPENED",
+      "timeoutS": 150
+     }
+    }
+   ]
+  },
+  {
+   "key": "ipad-13",
+   "device": "${DEVICE_IPAD_13}",
+   "boot": true,
+   "appearance": "light",
+   "systemLanguage": true,
+   "baseArgs": "-AppleLanguages ({lang}) -AppleLocale {locale}",
+   "guard": {
+    "appName": "Zap",
+    "allow": "09:41"
+   },
+   "content": true,
+   "seed": {
+    "zap.soundEnabled": false,
+    "zap.musicEnabled": false
+   },
+   "app": "com.blainemiller.zap",
+   "locales": "${HANK_APP_LOCALES}",
+   "base": ${HANK_APP_BASE},
+   "afterLanguage": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene menu"
+    },
+    {
+     "do": "wait",
+     "ms": 8000
+    }
+   ],
+   "scenes": [
+    {
+     "name": "menu",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene menu {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "categories",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene category {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "question",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene game {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "draw",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene draw {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "results",
+     "settleMs": 4000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene results {locale_args}"
+      }
+     ]
+    }
+   ],
+   "guardLocales": false
+  },
+  {
+   "key": "imessage-ipad",
+   "device": "${DEVICE_IPAD_13}",
+   "boot": true,
+   "appearance": "light",
+   "systemLanguage": true,
+   "baseArgs": "-AppleLanguages ({lang}) -AppleLocale {locale}",
+   "guard": false,
+   "content": true,
+   "app": "com.blainemiller.zap",
+   "locales": "${HANK_IM_LOCALES}",
+   "base": ${HANK_IM_BASE},
+   "scenes": [
+    {
+     "name": "challenge",
+     "seed": [
+      {
+       "domain": "com.blainemiller.zap.messages",
+       "key": "zapIMessageScreenshotMode",
+       "kind": "delete",
+       "value": ""
+      }
+     ],
+     "settleMs": 6000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "before": "pkill -9 -f \"Devices/$HANK_UDID/.*ZapMessages\\.appex\" >/dev/null 2>&1; true",
+     "steps": [
+      {
+       "do": "terminate",
+       "app": "com.blainemiller.zap"
+      },
+      {
+       "do": "terminate",
+       "app": "com.apple.MobileSMS"
+      },
+      {
+       "do": "wait",
+       "ms": 1000
+      }
+     ],
+     "background": {
+      "cmd": [
+       "xcodebuild",
+       "test-without-building",
+       "-project",
+       "${ZAP_HARNESS_PROJECT}",
+       "-scheme",
+       "ZapShotHarness",
+       "-destination",
+       "platform=iOS Simulator,id={udid}",
+       "-only-testing:ZapShotUITests/IMessageCaptureUITests/testOpenZapInMessages",
+       "-derivedDataPath",
+       "${ZAP_HARNESS_DD}",
+       "CODE_SIGNING_ALLOWED=NO"
+      ],
+      "ready": "ZAP-OPENED",
+      "timeoutS": 150
+     }
+    },
+    {
+     "name": "answer",
+     "seed": [
+      {
+       "domain": "com.blainemiller.zap.messages",
+       "key": "zapIMessageScreenshotMode",
+       "kind": "string",
+       "value": "expanded-question"
+      }
+     ],
+     "settleMs": 6000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "before": "pkill -9 -f \"Devices/$HANK_UDID/.*ZapMessages\\.appex\" >/dev/null 2>&1; true",
+     "steps": [
+      {
+       "do": "terminate",
+       "app": "com.blainemiller.zap"
+      },
+      {
+       "do": "terminate",
+       "app": "com.apple.MobileSMS"
+      },
+      {
+       "do": "wait",
+       "ms": 1000
+      }
+     ],
+     "background": {
+      "cmd": [
+       "xcodebuild",
+       "test-without-building",
+       "-project",
+       "${ZAP_HARNESS_PROJECT}",
+       "-scheme",
+       "ZapShotHarness",
+       "-destination",
+       "platform=iOS Simulator,id={udid}",
+       "-only-testing:ZapShotUITests/IMessageCaptureUITests/testOpenZapInMessages",
+       "-derivedDataPath",
+       "${ZAP_HARNESS_DD}",
+       "CODE_SIGNING_ALLOWED=NO"
+      ],
+      "ready": "ZAP-OPENED",
+      "timeoutS": 150
+     }
+    },
+    {
+     "name": "draw",
+     "seed": [
+      {
+       "domain": "com.blainemiller.zap.messages",
+       "key": "zapIMessageScreenshotMode",
+       "kind": "string",
+       "value": "expanded-draw"
+      }
+     ],
+     "settleMs": 6000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "before": "pkill -9 -f \"Devices/$HANK_UDID/.*ZapMessages\\.appex\" >/dev/null 2>&1; true",
+     "steps": [
+      {
+       "do": "terminate",
+       "app": "com.blainemiller.zap"
+      },
+      {
+       "do": "terminate",
+       "app": "com.apple.MobileSMS"
+      },
+      {
+       "do": "wait",
+       "ms": 1000
+      }
+     ],
+     "background": {
+      "cmd": [
+       "xcodebuild",
+       "test-without-building",
+       "-project",
+       "${ZAP_HARNESS_PROJECT}",
+       "-scheme",
+       "ZapShotHarness",
+       "-destination",
+       "platform=iOS Simulator,id={udid}",
+       "-only-testing:ZapShotUITests/IMessageCaptureUITests/testOpenZapInMessages",
+       "-derivedDataPath",
+       "${ZAP_HARNESS_DD}",
+       "CODE_SIGNING_ALLOWED=NO"
+      ],
+      "ready": "ZAP-OPENED",
+      "timeoutS": 150
+     }
+    },
+    {
+     "name": "turn",
+     "seed": [
+      {
+       "domain": "com.blainemiller.zap.messages",
+       "key": "zapIMessageScreenshotMode",
+       "kind": "string",
+       "value": "landing-take-turn"
+      }
+     ],
+     "settleMs": 6000,
+     "settle": {
+      "maxChanged": 0.015
+     },
+     "burst": 5,
+     "content": true,
+     "before": "pkill -9 -f \"Devices/$HANK_UDID/.*ZapMessages\\.appex\" >/dev/null 2>&1; true",
+     "steps": [
+      {
+       "do": "terminate",
+       "app": "com.blainemiller.zap"
+      },
+      {
+       "do": "terminate",
+       "app": "com.apple.MobileSMS"
+      },
+      {
+       "do": "wait",
+       "ms": 1000
+      }
+     ],
+     "background": {
+      "cmd": [
+       "xcodebuild",
+       "test-without-building",
+       "-project",
+       "${ZAP_HARNESS_PROJECT}",
+       "-scheme",
+       "ZapShotHarness",
+       "-destination",
+       "platform=iOS Simulator,id={udid}",
+       "-only-testing:ZapShotUITests/IMessageCaptureUITests/testOpenZapInMessages",
+       "-derivedDataPath",
+       "${ZAP_HARNESS_DD}",
+       "CODE_SIGNING_ALLOWED=NO"
+      ],
+      "ready": "ZAP-OPENED",
+      "timeoutS": 150
+     }
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "name": "menu",
+   "settleMs": 4000,
+   "settle": {
+    "maxChanged": 0.015
+   },
+   "burst": 5,
+   "content": true,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene menu {locale_args}"
+    }
+   ]
+  },
+  {
+   "name": "categories",
+   "settleMs": 4000,
+   "settle": {
+    "maxChanged": 0.015
+   },
+   "burst": 5,
+   "content": true,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene category {locale_args}"
+    }
+   ]
+  },
+  {
+   "name": "question",
+   "settleMs": 4000,
+   "settle": {
+    "maxChanged": 0.015
+   },
+   "burst": 5,
+   "content": true,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene game {locale_args}"
+    }
+   ]
+  },
+  {
+   "name": "draw",
+   "settleMs": 4000,
+   "settle": {
+    "maxChanged": 0.015
+   },
+   "burst": 5,
+   "content": true,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene draw {locale_args}"
+    }
+   ]
+  },
+  {
+   "name": "results",
+   "settleMs": 4000,
+   "settle": {
+    "maxChanged": 0.015
+   },
+   "burst": 5,
+   "content": true,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene results {locale_args}"
+    }
+   ]
+  }
+ ]
+}

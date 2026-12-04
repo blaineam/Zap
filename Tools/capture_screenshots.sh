@@ -48,7 +48,7 @@ source "$SHARED/screenshots/capture-lib.sh"
 BUNDLE_ID="com.blainemiller.zap"
 EXT_BUNDLE="com.blainemiller.zap.messages"
 STUB_KEY="zapIMessageScreenshotMode"
-OUT="$ROOT/screenshots"
+OUT="${SHOTS_OUT:-$ROOT/screenshots}"
 WORK="${ZAP_SHOT_WORK:-${TMPDIR:-/tmp}/zap-shots}"   # outside iCloud
 APP_DD="$WORK/dd-app"
 HARNESS_DIR="$ROOT/Tools/iMessageHarness"
