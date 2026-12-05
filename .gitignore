@@ -32,3 +32,5 @@ node_modules/
 
 # local translation dashboard / runner state
 .progress/
+
+soren-artifacts/
