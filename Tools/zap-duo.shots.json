@@ -1,0 +1,232 @@
+{
+ "targets": [
+  {
+   "key": "iphone-duo-cover",
+   "device": "${DEVICE_DUO_COVER}",
+   "boot": false,
+   "prepare": true,
+   "appearance": "light",
+   "baseArgs": "-AppleLanguages ({lang}) -AppleLocale {locale}",
+   "guard": {
+    "appName": "Zap",
+    "strip": 0.032,
+    "allow": "09:41"
+   },
+   "content": true,
+   "app": "com.blainemiller.zap",
+   "locales": "${HANK_LOCALES}",
+   "base": ${HANK_BASE},
+   "scenes": [
+    {
+     "name": "menu",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene menu {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "categories",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene category {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "question",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene game {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "draw",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene draw {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "results",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene results {locale_args}"
+      }
+     ]
+    }
+   ],
+   "seed": {
+    "zap.soundEnabled": false,
+    "zap.musicEnabled": false
+   }
+  },
+  {
+   "key": "iphone-duo-inner",
+   "device": "${DEVICE_DUO_INNER}",
+   "boot": false,
+   "prepare": true,
+   "appearance": "light",
+   "baseArgs": "-AppleLanguages ({lang}) -AppleLocale {locale}",
+   "guard": {
+    "appName": "Zap",
+    "strip": 0.032,
+    "allow": "09:41"
+   },
+   "content": true,
+   "app": "com.blainemiller.zap",
+   "locales": "${HANK_LOCALES}",
+   "base": ${HANK_BASE},
+   "scenes": [
+    {
+     "name": "menu",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene menu {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "categories",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene category {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "question",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene game {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "draw",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene draw {locale_args}"
+      }
+     ]
+    },
+    {
+     "name": "results",
+     "settleMs": 4000,
+     "content": true,
+     "attempts": 3,
+     "steps": [
+      {
+       "do": "launch",
+       "app": "com.blainemiller.zap -zapScene results {locale_args}"
+      }
+     ]
+    }
+   ],
+   "seed": {
+    "zap.soundEnabled": false,
+    "zap.musicEnabled": false
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "name": "menu",
+   "settleMs": 4000,
+   "content": true,
+   "attempts": 3,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene menu {locale_args}"
+    }
+   ]
+  },
+  {
+   "name": "categories",
+   "settleMs": 4000,
+   "content": true,
+   "attempts": 3,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene category {locale_args}"
+    }
+   ]
+  },
+  {
+   "name": "question",
+   "settleMs": 4000,
+   "content": true,
+   "attempts": 3,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene game {locale_args}"
+    }
+   ]
+  },
+  {
+   "name": "draw",
+   "settleMs": 4000,
+   "content": true,
+   "attempts": 3,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene draw {locale_args}"
+    }
+   ]
+  },
+  {
+   "name": "results",
+   "settleMs": 4000,
+   "content": true,
+   "attempts": 3,
+   "steps": [
+    {
+     "do": "launch",
+     "app": "com.blainemiller.zap -zapScene results {locale_args}"
+    }
+   ]
+  }
+ ]
+}
