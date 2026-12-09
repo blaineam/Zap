@@ -238,3 +238,4 @@ First spark. Complete modern rebuild of the 2014 trivia game.
 - **Infra**: XcodeGen project, Xcode Cloud + local CI, automated screenshot
   capture, full App Store Connect listing kit, and a portfolio landing page.
 - **Core**: `ZapCore` Swift package with a full unit-test suite (15 tests).
+- Second audit pass (2026-12): downloaded content packs must now match the version the manifest advertised (and contain a playable question), so a hostile host cannot plant a pack that outranks every future update; a refresh downloads at most 64 MB; iMessage payloads over 128 KB and realtime frames over 4 KB are dropped before parsing; opponent names are length-bounded. Fixed the security regression-test fixtures, which used an undecodable match shape.

@@ -175,4 +175,13 @@ final class SecurityHardeningTests: XCTestCase {
         let bank = await store().refresh()
         XCTAssertEqual(bank.packsByCategory["science"]?.version, 2)
     }
+
+    func testOversizedRealtimeFrameIsDropped() {
+        let ok = RealtimeMessage.hello(name: "Riley", category: "science", chose: true).encoded()
+        XCTAssertNotNil(RealtimeMessage.decode(ok))
+        let big = RealtimeMessage.hello(name: String(repeating: "W", count: RealtimeMessage.maxFrameBytes), category: "x", chose: false).encoded()
+        XCTAssertNil(RealtimeMessage.decode(big))
+        let draw = RealtimeMessage.draw(round: 6, slots: Array(0..<9), busted: false, pot: 21).encoded()
+        XCTAssertNotNil(RealtimeMessage.decode(draw))
+    }
 }
