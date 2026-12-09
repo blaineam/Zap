@@ -14,7 +14,7 @@ Release process: added core-coverage, app-unit and content-test suites, and rele
 
 Documentation: corrected the README to point to the current downloadable content host.
 
-## [Unreleased]
+## [1.3.7] - 2026-12-09
 
 ### Security
 - Hardened handling of data from other people and from the content host (audit 2026-12): realtime/relay duel frames are range-checked (round count, rounds, card slots, pot, timings) so a hostile opponent can no longer crash the app; iMessage / Game Center match payloads that declare absurd round counts, scores or slot lists are rejected; over-the-air content downloads are HTTPS-only, size-capped, and category/language ids are restricted so a hostile manifest cannot write outside the cache folder; the cross-play relay URL must be HTTPS.
