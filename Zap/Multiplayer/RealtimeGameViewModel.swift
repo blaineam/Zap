@@ -52,8 +52,9 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     private let localPlayerId: String
     private var storedOpponentName = "Opponent"
     private var opponentName: String {
-        if let link, !link.opponentName.isEmpty { return link.opponentName }
-        return storedOpponentName
+        // Peer-authored (relay lobby name / Game Center alias): bound its length.
+        if let link, !link.opponentName.isEmpty { return String(link.opponentName.prefix(MatchLimits.maxDisplayNameLength)) }
+        return String(storedOpponentName.prefix(MatchLimits.maxDisplayNameLength))
     }
     private var opponentId = "opponent"
     private(set) var isHost = false

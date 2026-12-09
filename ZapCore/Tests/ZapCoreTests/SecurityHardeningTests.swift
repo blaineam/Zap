@@ -85,13 +85,16 @@ final class SecurityHardeningTests: XCTestCase {
 
     // MARK: - Peer-supplied match data
 
+    /// `answersByPlayer` is keyed by an enum, so Codable writes it as a flat
+    /// `[key, value, key, value]` array (NOT a JSON object) — the fixture must
+    /// match that wire shape or every decode in these tests fails for the wrong reason.
     private func matchJSON(rounds: Int, points: Int = 100, slots: [Int] = [], name: String = "A") -> Data {
         let json = """
         {"id":"\(UUID().uuidString)","categoryID":"science","rangeSeed":1,"totalRounds":\(rounds),
          "player1":{"id":"p1","displayName":"\(name)"},"player2":{"id":"p2","displayName":"B"},
          "currentResponder":"one","outcome":"inProgress",
-         "answersByPlayer":{"one":[{"questionID":"\(UUID().uuidString)","roundIndex":0,"chosenIndex":0,"correct":true,
-            "secondsTaken":1.0,"pointsAwarded":\(points),"drawnSlots":\(slots)}],"two":[]}}
+         "answersByPlayer":["one",[{"questionID":"\(UUID().uuidString)","roundIndex":0,"chosenIndex":0,"correct":true,
+            "secondsTaken":1.0,"pointsAwarded":\(points),"drawnSlots":\(slots)}],"two",[]]}
         """
         return Data(json.utf8)
     }
@@ -124,5 +127,52 @@ final class SecurityHardeningTests: XCTestCase {
         let grid = CardGrid(seed: 1)
         XCTAssertEqual(grid.card(at: -1), .points(0))
         XCTAssertEqual(grid.card(at: 999), .points(0))
+    }
+
+    // MARK: - Second-pass additions
+
+    func testPackSelfDeclaredVersionMustMatchManifest() async throws {
+        // A pack that claims a huge version would outrank every future update.
+        let poisoned = QuestionPack(category: pack("science").category, version: Int.max,
+                                    questions: pack("science").questions)
+        let d = try JSONEncoder().encode(poisoned)
+        let url = URL(string: "https://content.example.test/zap/p.json")!
+        StubURLProtocol.respond(url, body: d)
+        try serve([.init(categoryID: "science", version: 2, url: "p.json", sha256: sha(d), questionCount: 1)])
+        _ = await store().refresh()
+        let cached = (try? FileManager.default.contentsOfDirectory(atPath: cacheDir.path).filter { $0.hasSuffix(".json") }) ?? []
+        XCTAssertTrue(cached.isEmpty)
+    }
+
+    func testAbsurdManifestVersionIsNeverFetched() async throws {
+        let huge = QuestionPack(category: pack("science").category, version: ContentStore.maxPackVersion + 1,
+                                questions: pack("science").questions)
+        let d = try JSONEncoder().encode(huge)
+        let url = URL(string: "https://content.example.test/zap/p.json")!
+        StubURLProtocol.respond(url, body: d)
+        try serve([.init(categoryID: "science", version: ContentStore.maxPackVersion + 1, url: "p.json",
+                         sha256: sha(d), questionCount: 1)])
+        _ = await store().refresh()
+        XCTAssertEqual(StubURLProtocol.requestedURLs, [manifestURL])
+    }
+
+    func testPackWithNoPlayableQuestionsIsRejected() async throws {
+        let empty = QuestionPack(category: pack("science").category, version: 2, questions: [])
+        let d = try JSONEncoder().encode(empty)
+        let url = URL(string: "https://content.example.test/zap/p.json")!
+        StubURLProtocol.respond(url, body: d)
+        try serve([.init(categoryID: "science", version: 2, url: "p.json", sha256: sha(d), questionCount: 0)])
+        _ = await store().refresh()
+        let cached = (try? FileManager.default.contentsOfDirectory(atPath: cacheDir.path).filter { $0.hasSuffix(".json") }) ?? []
+        XCTAssertTrue(cached.isEmpty)
+    }
+
+    func testValidPackStillCaches() async throws {
+        let d = try JSONEncoder().encode(pack("science"))
+        let url = URL(string: "https://content.example.test/zap/p.json")!
+        StubURLProtocol.respond(url, body: d)
+        try serve([.init(categoryID: "science", version: 2, url: "p.json", sha256: sha(d), questionCount: 1)])
+        let bank = await store().refresh()
+        XCTAssertEqual(bank.packsByCategory["science"]?.version, 2)
     }
 }

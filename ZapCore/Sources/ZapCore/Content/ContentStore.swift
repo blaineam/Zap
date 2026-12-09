@@ -41,9 +41,17 @@ public actor ContentStore {
     public static let maxManifestBytes = 1_000_000
     public static let maxPackBytes = 5_000_000
     static let maxManifestPacks = 200
+    /// Total pack bytes one `refresh()` may pull (the shipped catalogue is ~13 MB
+    /// across every language; a hostile manifest must not be able to stream
+    /// hundreds of 5 MB packs onto the device).
+    static let maxRefreshBytes = 64_000_000
+    /// Pack versions are small counters; anything beyond this is a poisoning
+    /// attempt (a huge version would outrank every future legitimate pack).
+    static let maxPackVersion = 1_000_000
 
     private let config: Config
     private let session: URLSession
+    private var refreshBytesUsed = 0
 
     public init(config: Config, session: URLSession = .shared) {
         self.config = config
@@ -115,6 +123,7 @@ public actor ContentStore {
             let data = try await download(manifestURL, maxBytes: Self.maxManifestBytes)
             let manifest = try JSONDecoder().decode(ContentManifest.self, from: data)
             guard manifest.packs.count <= Self.maxManifestPacks else { return loadOfflineBank() }
+            refreshBytesUsed = 0
             try ensureCacheDirectory()
             // Version floor we already have available offline per
             // (category, language) — bundled ⊕ cache — so first launch doesn't
@@ -125,7 +134,7 @@ public actor ContentStore {
                 // Base (English) pack.
                 if (have["\(ref.categoryID)|en"] ?? -1) < ref.version {
                     await fetchPack(url: ref.url, sha256: ref.sha256, manifestURL: manifestURL,
-                                    categoryID: ref.categoryID, languageKey: "en")
+                                    categoryID: ref.categoryID, languageKey: "en", version: ref.version)
                 }
                 // The best-matching translated variant, if the manifest offers
                 // one for a language the user prefers over English.
@@ -137,7 +146,7 @@ public actor ContentStore {
                         guard let loc = byKey[language] else { continue }
                         if (have["\(ref.categoryID)|\(language)"] ?? -1) < ref.version {
                             await fetchPack(url: loc.url, sha256: loc.sha256, manifestURL: manifestURL,
-                                            categoryID: ref.categoryID, languageKey: language)
+                                            categoryID: ref.categoryID, languageKey: language, version: ref.version)
                         }
                         break
                     }
@@ -171,16 +180,23 @@ public actor ContentStore {
     /// language-suffixed filename ("general.de.json"; base packs keep
     /// "general.json"). Failures are silent — the offline bank stands.
     private func fetchPack(url raw: String, sha256: String, manifestURL: URL,
-                           categoryID: String, languageKey: String) async {
+                           categoryID: String, languageKey: String, version: Int) async {
         // The manifest is unsigned, so every identifier it supplies becomes part
         // of a cache filename only after passing a strict allow-list (no path
         // separators, no "..").
         guard Self.isSafeIdentifier(categoryID), Self.isSafeIdentifier(languageKey) else { return }
+        guard (0...Self.maxPackVersion).contains(version), refreshBytesUsed < Self.maxRefreshBytes else { return }
         guard let packURL = resolvePackURL(raw, manifestURL: manifestURL), Self.isHTTPS(packURL) else { return }
         guard let packData = try? await download(packURL, maxBytes: Self.maxPackBytes) else { return }
+        refreshBytesUsed += packData.count
         guard verifySHA256(packData, expected: sha256) else { return }
+        // The pack must be exactly what the manifest advertised and playable:
+        // its own `version` is what the cache compares on every later launch,
+        // so a self-declared huge version (or an empty pack) would otherwise
+        // stick and block every legitimate update.
         guard let pack = try? JSONDecoder().decode(QuestionPack.self, from: packData),
-              pack.category.id == categoryID, pack.languageKey == languageKey else { return }
+              pack.category.id == categoryID, pack.languageKey == languageKey,
+              pack.version == version, !pack.validQuestions.isEmpty else { return }
         let name = languageKey == "en" ? "\(categoryID).json" : "\(categoryID).\(languageKey).json"
         try? packData.write(to: config.cacheDirectory.appendingPathComponent(name), options: .atomic)
     }

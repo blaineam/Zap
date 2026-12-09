@@ -20,7 +20,13 @@ public enum MatchPayloadCodec {
         return json.base64EncodedString()
     }
 
+    /// A real match (25 rounds max, two players) is well under 20 KB encoded;
+    /// the payload arrives from another person, so refuse anything larger
+    /// before base64-decoding or inflating it.
+    static let maxEncodedBytes = 128_000
+
     public static func decode(_ string: String) -> Match? {
+        guard string.utf8.count <= maxEncodedBytes else { return nil }
         if string.hasPrefix(compressedPrefix) {
             let base64 = String(string.dropFirst(compressedPrefix.count))
             guard let compressed = Data(base64Encoded: base64),
