@@ -29,10 +29,16 @@ public struct Player: Codable, Sendable, Equatable, Identifiable {
     }
     public init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
-        self.id = try c.decode(String.self, forKey: .id)
-        self.displayName = try c.decode(String.self, forKey: .displayName)
-        self.avatarSymbol = (try? c.decode(String.self, forKey: .avatarSymbol)) ?? "person.crop.circle.fill"
-        self.colorHex = (try? c.decode(String.self, forKey: .colorHex)) ?? "FFD400"
+        let id = try c.decode(String.self, forKey: .id)
+        guard id.utf8.count <= MatchLimits.maxStringLength else {
+            throw DecodingError.dataCorruptedError(forKey: .id, in: c, debugDescription: "player id too long")
+        }
+        self.id = id
+        // Display strings are peer-authored: bound their length (a name is
+        // cosmetic, so truncate rather than reject the whole match).
+        self.displayName = String(try c.decode(String.self, forKey: .displayName).prefix(MatchLimits.maxDisplayNameLength))
+        self.avatarSymbol = String(((try? c.decode(String.self, forKey: .avatarSymbol)) ?? "person.crop.circle.fill").prefix(MatchLimits.maxDisplayNameLength))
+        self.colorHex = String(((try? c.decode(String.self, forKey: .colorHex)) ?? "FFD400").prefix(8))
     }
 
     /// Local device holder for Solo / Pass N' Play. Slot one.

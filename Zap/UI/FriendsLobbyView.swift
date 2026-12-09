@@ -9,7 +9,12 @@ enum TetherConfig {
 
     static var relayURL: URL {
         let raw = Bundle.main.object(forInfoDictionaryKey: "ZapTetherRelayURL") as? String
-        return URL(string: raw?.isEmpty == false ? raw! : defaultRelay) ?? URL(string: defaultRelay)!
+        // The relay carries live duel traffic: a configured URL that is not
+        // https falls back to the default rather than going out in cleartext.
+        if let raw, !raw.isEmpty, let url = URL(string: raw), url.scheme?.lowercased() == "https", url.host?.isEmpty == false {
+            return url
+        }
+        return URL(string: defaultRelay)!
     }
 
     /// `https://<relay>/zap.html?c=CODE` — opens the browser guest straight into the lobby.

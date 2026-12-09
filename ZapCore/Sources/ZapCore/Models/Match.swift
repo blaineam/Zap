@@ -12,6 +12,20 @@ public enum PlayerSlot: String, Codable, Sendable, CaseIterable {
     public var opponent: PlayerSlot { self == .one ? .two : .one }
 }
 
+/// Sanity bounds for match data that arrives from another person (iMessage
+/// bubble, Game Center turn data, realtime/relay frames). Anything outside
+/// these is rejected so a hostile peer cannot crash, hang or exhaust memory.
+public enum MatchLimits {
+    /// Most rounds a match may declare (the app plays 7).
+    public static let maxRounds = 25
+    /// Largest plausible banked pot for one round (7 safe cards x 3 points) with headroom.
+    public static let maxPot = 1_000
+    /// Largest plausible per-answer award in any shipped version.
+    public static let maxPointsAwarded = 10_000
+    public static let maxStringLength = 256
+    public static let maxDisplayNameLength = 64
+}
+
 /// Turn-based trivia match state. Both players answer the *same* questions in
 /// the *same* order — derived deterministically from `categoryID` + `rangeSeed`
 /// via `QuestionBank.questionOrder(for:)` — so neither client needs to ship the
@@ -68,13 +82,25 @@ public struct Match: Codable, Sendable, Equatable, Identifiable {
         self.id = try c.decode(UUID.self, forKey: .id)
         self.categoryID = try c.decode(String.self, forKey: .categoryID)
         self.rangeSeed = try c.decode(UInt64.self, forKey: .rangeSeed)
-        self.totalRounds = (try? c.decode(Int.self, forKey: .totalRounds)) ?? 7
+        let rounds = (try? c.decode(Int.self, forKey: .totalRounds)) ?? 7
+        guard (1...MatchLimits.maxRounds).contains(rounds) else {
+            throw DecodingError.dataCorruptedError(forKey: .totalRounds, in: c,
+                                                   debugDescription: "totalRounds out of range")
+        }
+        self.totalRounds = rounds
         self.player1 = try c.decode(Player.self, forKey: .player1)
         self.player2 = try c.decode(Player.self, forKey: .player2)
         self.currentResponder = try c.decode(PlayerSlot.self, forKey: .currentResponder)
         self.answersByPlayer = try c.decode([PlayerSlot: [AnsweredQuestion]].self, forKey: .answersByPlayer)
         self.outcome = try c.decode(MatchOutcome.self, forKey: .outcome)
         self.iMessageOriginatorId = try c.decodeIfPresent(String.self, forKey: .iMessageOriginatorId)
+        guard categoryID.utf8.count <= MatchLimits.maxStringLength,
+              (iMessageOriginatorId?.utf8.count ?? 0) <= MatchLimits.maxStringLength,
+              answersByPlayer.count <= PlayerSlot.allCases.count,
+              answersByPlayer.values.allSatisfy({ $0.count <= MatchLimits.maxRounds }) else {
+            throw DecodingError.dataCorruptedError(forKey: .answersByPlayer, in: c,
+                                                   debugDescription: "match payload exceeds sanity bounds")
+        }
     }
 
     // MARK: - Accessors

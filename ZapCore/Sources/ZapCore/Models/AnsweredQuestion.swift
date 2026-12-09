@@ -60,5 +60,13 @@ public struct AnsweredQuestion: Codable, Sendable, Equatable, Identifiable {
         pointsAwarded = try c.decode(Int.self, forKey: .pointsAwarded)
         drawSeed = try c.decodeIfPresent(UInt64.self, forKey: .drawSeed)
         drawnSlots = (try? c.decodeIfPresent([Int].self, forKey: .drawnSlots)) ?? []
+        // Peer-supplied: keep every number inside a range the game can produce
+        // so score sums cannot overflow and slot/length abuse cannot reach views.
+        guard secondsTaken.isFinite,
+              (0...MatchLimits.maxPointsAwarded).contains(pointsAwarded),
+              drawnSlots.count <= CardGrid.size else {
+            throw DecodingError.dataCorruptedError(forKey: .pointsAwarded, in: c,
+                                                   debugDescription: "answer outside sanity bounds")
+        }
     }
 }

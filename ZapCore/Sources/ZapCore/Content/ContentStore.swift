@@ -36,6 +36,12 @@ public actor ContentStore {
         }
     }
 
+    /// Hard caps on what the (unsigned-manifest) content host can make us
+    /// buffer or write. The largest shipped pack is ~0.4 MB.
+    public static let maxManifestBytes = 1_000_000
+    public static let maxPackBytes = 5_000_000
+    static let maxManifestPacks = 200
+
     private let config: Config
     private let session: URLSession
 
@@ -104,13 +110,11 @@ public actor ContentStore {
     /// On any network failure, returns the current offline bank unchanged.
     @discardableResult
     public func refresh() async -> QuestionBank {
-        guard let manifestURL = config.manifestURL else { return loadOfflineBank() }
+        guard let manifestURL = config.manifestURL, Self.isHTTPS(manifestURL) else { return loadOfflineBank() }
         do {
-            let (data, response) = try await session.data(from: manifestURL)
-            guard (response as? HTTPURLResponse).map({ (200..<300).contains($0.statusCode) }) ?? true else {
-                return loadOfflineBank()
-            }
+            let data = try await download(manifestURL, maxBytes: Self.maxManifestBytes)
             let manifest = try JSONDecoder().decode(ContentManifest.self, from: data)
+            guard manifest.packs.count <= Self.maxManifestPacks else { return loadOfflineBank() }
             try ensureCacheDirectory()
             // Version floor we already have available offline per
             // (category, language) — bundled ⊕ cache — so first launch doesn't
@@ -168,8 +172,12 @@ public actor ContentStore {
     /// "general.json"). Failures are silent — the offline bank stands.
     private func fetchPack(url raw: String, sha256: String, manifestURL: URL,
                            categoryID: String, languageKey: String) async {
-        guard let packURL = resolvePackURL(raw, manifestURL: manifestURL) else { return }
-        guard let packData = try? await download(packURL) else { return }
+        // The manifest is unsigned, so every identifier it supplies becomes part
+        // of a cache filename only after passing a strict allow-list (no path
+        // separators, no "..").
+        guard Self.isSafeIdentifier(categoryID), Self.isSafeIdentifier(languageKey) else { return }
+        guard let packURL = resolvePackURL(raw, manifestURL: manifestURL), Self.isHTTPS(packURL) else { return }
+        guard let packData = try? await download(packURL, maxBytes: Self.maxPackBytes) else { return }
         guard verifySHA256(packData, expected: sha256) else { return }
         guard let pack = try? JSONDecoder().decode(QuestionPack.self, from: packData),
               pack.category.id == categoryID, pack.languageKey == languageKey else { return }
@@ -194,14 +202,36 @@ public actor ContentStore {
     }
 
     private func resolvePackURL(_ raw: String, manifestURL: URL) -> URL? {
-        if raw.hasPrefix("http://") || raw.hasPrefix("https://") { return URL(string: raw) }
+        if raw.lowercased().hasPrefix("https://") { return URL(string: raw) }
+        // Anything else carrying a scheme (http:, file:, data:, ...) is refused;
+        // only scheme-less relative references resolve against the manifest.
+        if raw.contains(":") { return nil }
         return URL(string: raw, relativeTo: manifestURL.deletingLastPathComponent())?.absoluteURL
     }
 
-    private func download(_ url: URL) async throws -> Data {
-        let (data, response) = try await session.data(from: url)
+    static func isHTTPS(_ url: URL) -> Bool {
+        url.scheme?.lowercased() == "https" && (url.host?.isEmpty == false)
+    }
+
+    /// Category ids / language keys become cache filenames: lowercase
+    /// alphanumerics, "-" and "_" only, bounded length.
+    static func isSafeIdentifier(_ s: String) -> Bool {
+        guard (1...64).contains(s.utf8.count) else { return false }
+        return s.utf8.allSatisfy { ($0 >= 0x61 && $0 <= 0x7A) || ($0 >= 0x30 && $0 <= 0x39) || $0 == 0x2D || $0 == 0x5F }
+    }
+
+    /// Streamed download that aborts as soon as `maxBytes` is exceeded, so a
+    /// hostile host cannot make us buffer an unbounded body.
+    private func download(_ url: URL, maxBytes: Int) async throws -> Data {
+        let (bytes, response) = try await session.bytes(from: url)
         if let http = response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
             throw URLError(.badServerResponse)
+        }
+        if response.expectedContentLength > Int64(maxBytes) { throw URLError(.dataLengthExceedsMaximum) }
+        var data = Data()
+        for try await byte in bytes {
+            data.append(byte)
+            if data.count > maxBytes { throw URLError(.dataLengthExceedsMaximum) }
         }
         return data
     }
