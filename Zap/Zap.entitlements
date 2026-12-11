@@ -11,6 +11,16 @@
          developer.apple.com and re-issue the provisioning profiles before
          the first signed build, or temporarily remove this block to sign
          with cached development profiles. -->
+    <!-- Optional category packs: the one free pack claim is mirrored in iCloud
+         key-value storage so it survives reinstall and follows the player. -->
+    <key>com.apple.developer.ubiquity-kvstore-identifier</key>
+    <string>$(TeamIdentifierPrefix)$(CFBundleIdentifier)</string>
+    <!-- Player Won: the signed subscription receipt is shared with the other
+         Player Won games on this device through this keychain group. -->
+    <key>keychain-access-groups</key>
+    <array>
+        <string>$(AppIdentifierPrefix)com.blainemiller.suite</string>
+    </array>
     <key>com.apple.security.application-groups</key>
     <array>
         <string>group.com.blainemiller.zap</string>

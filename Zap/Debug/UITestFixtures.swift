@@ -24,6 +24,12 @@ enum UITestFixtures {
     ]
     static let questionsPerCategory = 10
 
+    /// One fixture pack that locks `ui-sports`, so the paywall is testable with
+    /// `-ZapUITestFree 1` (the app is otherwise hermetically unlocked).
+    static let packCatalog = PackCatalog(packs: [
+        CategoryPack(slug: "teamsports", categoryIDs: ["ui-sports"], symbol: "sportscourt.fill"),
+    ])
+
     /// Reset persisted state before any manager reads it. Called from
     /// `ZapApp.init`, ahead of the lazily-built `@StateObject`s.
     static func prepare() {

@@ -31,6 +31,7 @@ struct ZapApp: App {
                 .preferredColorScheme(.dark)
                 .uiTestDisablesAnimations()
                 .task { rating.recordLaunch() }
+                .task { PackWiring.start() }
                 .task {
                     await model.bootstrap()
                     #if DEBUG
@@ -50,7 +51,9 @@ struct ZapApp: App {
                     // another app) and resume on return — never play in the
                     // background.
                     switch phase {
-                    case .active: sound.startMusic()
+                    case .active:
+                        sound.startMusic()
+                        PackWiring.refresh()
                     case .inactive, .background: sound.stopMusic()
                     @unknown default: sound.stopMusic()
                     }

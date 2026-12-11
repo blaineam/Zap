@@ -75,6 +75,7 @@ export default {
     //    `-only-testing:ZapTests` keeps the ZapScreenshotUITests capture rig
     //    (also in the scheme's test action) out of the gate.
     'app-unit': {
+      coverageExclude: ['MillerSuite'], // the shared Player Won package: its own repo tests it (_shared/MillerSuite/Tests)
       coverageFloor: 79, // measured 2026-10-13: soren line coverage just above this
       type: 'xcodebuild-test',
       project: 'Zap.xcodeproj',

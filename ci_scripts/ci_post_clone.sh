@@ -67,6 +67,26 @@ if [ ! -f "$MILLERKIT_PATH/Package.swift" ]; then
 else
     echo "→ MillerKit already present at $MILLERKIT_PATH"
 fi
+
+# MillerSuite (Player Won) is a local path package too: ../_shared/MillerSuite.
+# It lives in the open-source ark monorepo; fetch just that folder.
+SUITE_PATH="$(cd .. && pwd)/_shared/MillerSuite"
+SUITE_URL="${MILLERSUITE_GIT_URL:-https://github.com/blaineam/ark.git}"
+SUITE_REF="${MILLERSUITE_GIT_REF:-main}"
+if [ ! -f "$SUITE_PATH/Package.swift" ]; then
+    echo "→ fetching MillerSuite into $SUITE_PATH (ref: $SUITE_REF)"
+    SUITE_TMP="$(mktemp -d)"
+    if ! git clone --depth 1 --filter=blob:none --sparse --branch "$SUITE_REF" "$SUITE_URL" "$SUITE_TMP"; then
+        echo "✗ failed to clone $SUITE_URL (MillerSuite must be pushed there first)"
+        exit 1
+    fi
+    git -C "$SUITE_TMP" sparse-checkout set MillerSuite
+    mkdir -p "$(dirname "$SUITE_PATH")"
+    rm -rf "$SUITE_PATH"
+    mv "$SUITE_TMP/MillerSuite" "$SUITE_PATH"
+else
+    echo "→ MillerSuite already present at $SUITE_PATH"
+fi
 # ---- end sibling local packages --------------------------------------------
 
 echo "→ generating Zap.xcodeproj from project.yml"

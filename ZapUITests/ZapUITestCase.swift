@@ -38,7 +38,7 @@ class ZapUITestCase: XCTestCase {
 
     @discardableResult
     func launch(gameCenter: GameCenter = .signedOut, scene: String? = nil,
-                reveals: Reveals = .normal) -> XCUIApplication {
+                reveals: Reveals = .normal, free: Bool = false) -> XCUIApplication {
         let app = XCUIApplication()
         app.launchArguments = [
             "-UITestMode", "YES",
@@ -52,6 +52,8 @@ class ZapUITestCase: XCTestCase {
         case .fast: app.launchArguments += ["-UITestRevealSeconds", "0.2"]
         }
         if let scene { app.launchArguments += ["-zapScene", scene] }
+        // The hermetic app runs with every pack unlocked; `free` shows the free app (ui-sports is in a pack).
+        if free { app.launchArguments += ["-ZapUITestFree", "1"] }
         app.launch()
         self.app = app
         return app
@@ -59,8 +61,8 @@ class ZapUITestCase: XCTestCase {
 
     /// Launch and wait until the fixture bank has loaded into the menu.
     @discardableResult
-    func launchToMenu(gameCenter: GameCenter = .signedOut, reveals: Reveals = .normal) -> XCUIApplication {
-        let app = launch(gameCenter: gameCenter, reveals: reveals)
+    func launchToMenu(gameCenter: GameCenter = .signedOut, reveals: Reveals = .normal, free: Bool = false) -> XCUIApplication {
+        let app = launch(gameCenter: gameCenter, reveals: reveals, free: free)
         assertMenuShown()
         return app
     }

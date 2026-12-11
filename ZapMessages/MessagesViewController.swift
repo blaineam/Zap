@@ -89,7 +89,8 @@ final class MessagesViewController: MSMessagesAppViewController {
             onCreate: { [weak self] in self?.createMatch(categoryID: $0) },
             onTakeTurn: { [weak self] in self?.startTurn(match: $0, slot: $1) },
             onSendTurn: { [weak self] in self?.sendTurn($0) },
-            onRematch: { [weak self] in self?.rematch(prior: $0) }
+            onRematch: { [weak self] in self?.rematch(prior: $0) },
+            lockedCategoryIDs: PackAccessMirror.lockedCategoryIDs(in: bank.categories.map(\.id), catalog: .live)
         )
         embed(UIHostingController(rootView: view))
     }
