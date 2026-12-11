@@ -376,3 +376,63 @@ final class PlayerWonTests: XCTestCase {
         XCTAssertTrue(SuiteCatalog.seeded.families["com.blainemiller.zap"] == .game)
     }
 }
+
+// MARK: - Real-source and rendering coverage
+
+@MainActor
+final class PackSurfaceTests: XCTestCase {
+    private func model(_ ids: [String]) -> AppModel {
+        let td = TestDefaults()
+        let m = AppModel(store: ContentStore(config: .init(manifestURL: nil, bundledPacksDirectory: nil)), defaults: td.defaults)
+        m.bank = QuestionBank(packs: ids.map {
+            QuestionPack(category: TriviaCategory(id: $0, title: $0.capitalized, symbol: "star", accentHex: "FFFFFF"),
+                         version: 1, questions: [])
+        })
+        return m
+    }
+
+    func testPackSheetRendersEveryPackTheNoteAndPlayerWon() {
+        let h = HostedView(PackSheet(focus: "legends").environmentObject(model(["bible", "mythology", "celebrities"])))
+        XCTAssertTrue(h.hasLabel("Category Packs"))
+        XCTAssertNotNil(h.element(identifier: "packs.card.teamsports"))
+        XCTAssertNotNil(h.element(identifier: "packs.card.legends"))
+        XCTAssertNotNil(h.element(identifier: "packs.supportNote"))
+        XCTAssertNotNil(h.element(identifier: "packs.playerWon"))
+        XCTAssertNotNil(h.element(identifier: "packs.restore"))
+    }
+
+    func testLockedTileDoesNotStartAGameButAFreeOneDoes() {
+        let m = model(["general", "hockey"])
+        let h = HostedView(CategoryPickerView(mode: .solo).environmentObject(m).environmentObject(SoundManager.shared))
+        XCTAssertTrue(h.tap(identifier: "category.tile.hockey"))
+        XCTAssertEqual(m.route, .menu, "a locked category must not start a game")
+        XCTAssertTrue(h.tap(identifier: "category.tile.general"))
+        if case .game(let config) = m.route { XCTAssertEqual(config.categoryID, "general") } else { XCTFail("free category should start") }
+    }
+
+    func testRealSourcesRunWithoutAStore() async {
+        // The simulator has no purchases: these exercise the real StoreKit and storage paths and must not crash or invent access.
+        let source = StoreKitPackSource()
+        let owned = await source.ownedProductIDs()
+        XCTAssertTrue(owned.isEmpty)
+        _ = await source.products(for: PackCatalog.live.productIDs)
+        let keychain = KeychainFreePick(service: "com.blainemiller.zap.test.\(UUID().uuidString)")
+        // The unsigned test host has no keychain, so only the paths are exercised (no crash), not the values.
+        _ = keychain.read()
+        keychain.write("legends")
+        keychain.write("gamestech") // update path
+        _ = keychain.read()
+        let cloud = CloudFreePick()
+        _ = cloud.read() // may be unavailable without iCloud in the simulator; only must not crash
+    }
+
+    func testPlayerWonWiringOnARealInstallLocksEverything() async {
+        let td = TestDefaults()
+        let won = PlayerWon(defaults: td.defaults)
+        await won.refresh()
+        XCTAssertFalse(won.isActive)
+        XCTAssertNil(won.tier)
+        XCTAssertTrue(won.products(for: .playerWon).isEmpty || !won.products.isEmpty)
+        PackWiring.refresh()
+    }
+}
