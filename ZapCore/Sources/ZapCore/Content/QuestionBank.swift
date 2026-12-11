@@ -58,8 +58,11 @@ public struct QuestionBank: Sendable, Equatable {
         count: Int,
         excluding recentlySeenIDs: Set<UUID> = []
     ) -> [Question] {
+        // Defence in depth: `count` can originate from a peer. Never allocate
+        // or trap on a negative / absurd value.
+        let count = max(0, min(count, 1_000))
         let ordered = questionOrder(categoryID: categoryID, seed: seed)
-        guard !ordered.isEmpty else { return [] }
+        guard !ordered.isEmpty, count > 0 else { return [] }
         // Shuffle each question's ANSWERS deterministically too, so the correct
         // option isn't stuck in a predictable slot (some packs were authored
         // correct-answer-first). The per-question seed mixes the match seed with

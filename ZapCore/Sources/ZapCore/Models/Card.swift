@@ -54,7 +54,9 @@ public struct CardGrid: Codable, Sendable, Equatable {
         return deck.seededShuffled(using: &rng)
     }
 
-    public func card(at slot: Int) -> Card { cards[slot] }
+    /// Out-of-range slots (only reachable from a hostile peer's frame) read as
+    /// a harmless 0-point card instead of trapping on the array subscript.
+    public func card(at slot: Int) -> Card { cards.indices.contains(slot) ? cards[slot] : .points(0) }
 
     /// Resolve a press-your-luck draw: the ordered `slots` a player flipped.
     /// Walk them in order, banking points until a Zap busts the round.

@@ -56,6 +56,12 @@ final class MatchPayloadCodecTests: XCTestCase {
         XCTAssertNil(MatchPayloadCodec.decode(Data(#"{"id":"x"}"#.utf8).base64EncodedString()))
         XCTAssertNil(MatchPayloadCodec.decode(String(good.prefix(good.count / 2))), "A truncated bubble must not decode")
     }
+
+    func testOversizedPayloadIsRefusedBeforeDecoding() {
+        let huge = String(repeating: "A", count: MatchPayloadCodec.maxEncodedBytes + 1)
+        XCTAssertNil(MatchPayloadCodec.decode(huge))
+        XCTAssertNil(MatchPayloadCodec.decode("z." + huge))
+    }
 }
 
 // MARK: - Anti-tamper bridge

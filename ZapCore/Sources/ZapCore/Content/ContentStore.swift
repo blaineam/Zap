@@ -36,8 +36,22 @@ public actor ContentStore {
         }
     }
 
+    /// Hard caps on what the (unsigned-manifest) content host can make us
+    /// buffer or write. The largest shipped pack is ~0.4 MB.
+    public static let maxManifestBytes = 1_000_000
+    public static let maxPackBytes = 5_000_000
+    static let maxManifestPacks = 200
+    /// Total pack bytes one `refresh()` may pull (the shipped catalogue is ~13 MB
+    /// across every language; a hostile manifest must not be able to stream
+    /// hundreds of 5 MB packs onto the device).
+    static let maxRefreshBytes = 64_000_000
+    /// Pack versions are small counters; anything beyond this is a poisoning
+    /// attempt (a huge version would outrank every future legitimate pack).
+    static let maxPackVersion = 1_000_000
+
     private let config: Config
     private let session: URLSession
+    private var refreshBytesUsed = 0
 
     public init(config: Config, session: URLSession = .shared) {
         self.config = config
@@ -104,13 +118,12 @@ public actor ContentStore {
     /// On any network failure, returns the current offline bank unchanged.
     @discardableResult
     public func refresh() async -> QuestionBank {
-        guard let manifestURL = config.manifestURL else { return loadOfflineBank() }
+        guard let manifestURL = config.manifestURL, Self.isHTTPS(manifestURL) else { return loadOfflineBank() }
         do {
-            let (data, response) = try await session.data(from: manifestURL)
-            guard (response as? HTTPURLResponse).map({ (200..<300).contains($0.statusCode) }) ?? true else {
-                return loadOfflineBank()
-            }
+            let data = try await download(manifestURL, maxBytes: Self.maxManifestBytes)
             let manifest = try JSONDecoder().decode(ContentManifest.self, from: data)
+            guard manifest.packs.count <= Self.maxManifestPacks else { return loadOfflineBank() }
+            refreshBytesUsed = 0
             try ensureCacheDirectory()
             // Version floor we already have available offline per
             // (category, language) — bundled ⊕ cache — so first launch doesn't
@@ -121,7 +134,7 @@ public actor ContentStore {
                 // Base (English) pack.
                 if (have["\(ref.categoryID)|en"] ?? -1) < ref.version {
                     await fetchPack(url: ref.url, sha256: ref.sha256, manifestURL: manifestURL,
-                                    categoryID: ref.categoryID, languageKey: "en")
+                                    categoryID: ref.categoryID, languageKey: "en", version: ref.version)
                 }
                 // The best-matching translated variant, if the manifest offers
                 // one for a language the user prefers over English.
@@ -133,7 +146,7 @@ public actor ContentStore {
                         guard let loc = byKey[language] else { continue }
                         if (have["\(ref.categoryID)|\(language)"] ?? -1) < ref.version {
                             await fetchPack(url: loc.url, sha256: loc.sha256, manifestURL: manifestURL,
-                                            categoryID: ref.categoryID, languageKey: language)
+                                            categoryID: ref.categoryID, languageKey: language, version: ref.version)
                         }
                         break
                     }
@@ -167,12 +180,23 @@ public actor ContentStore {
     /// language-suffixed filename ("general.de.json"; base packs keep
     /// "general.json"). Failures are silent — the offline bank stands.
     private func fetchPack(url raw: String, sha256: String, manifestURL: URL,
-                           categoryID: String, languageKey: String) async {
-        guard let packURL = resolvePackURL(raw, manifestURL: manifestURL) else { return }
-        guard let packData = try? await download(packURL) else { return }
+                           categoryID: String, languageKey: String, version: Int) async {
+        // The manifest is unsigned, so every identifier it supplies becomes part
+        // of a cache filename only after passing a strict allow-list (no path
+        // separators, no "..").
+        guard Self.isSafeIdentifier(categoryID), Self.isSafeIdentifier(languageKey) else { return }
+        guard (0...Self.maxPackVersion).contains(version), refreshBytesUsed < Self.maxRefreshBytes else { return }
+        guard let packURL = resolvePackURL(raw, manifestURL: manifestURL), Self.isHTTPS(packURL) else { return }
+        guard let packData = try? await download(packURL, maxBytes: Self.maxPackBytes) else { return }
+        refreshBytesUsed += packData.count
         guard verifySHA256(packData, expected: sha256) else { return }
+        // The pack must be exactly what the manifest advertised and playable:
+        // its own `version` is what the cache compares on every later launch,
+        // so a self-declared huge version (or an empty pack) would otherwise
+        // stick and block every legitimate update.
         guard let pack = try? JSONDecoder().decode(QuestionPack.self, from: packData),
-              pack.category.id == categoryID, pack.languageKey == languageKey else { return }
+              pack.category.id == categoryID, pack.languageKey == languageKey,
+              pack.version == version, !pack.validQuestions.isEmpty else { return }
         let name = languageKey == "en" ? "\(categoryID).json" : "\(categoryID).\(languageKey).json"
         try? packData.write(to: config.cacheDirectory.appendingPathComponent(name), options: .atomic)
     }
@@ -194,14 +218,36 @@ public actor ContentStore {
     }
 
     private func resolvePackURL(_ raw: String, manifestURL: URL) -> URL? {
-        if raw.hasPrefix("http://") || raw.hasPrefix("https://") { return URL(string: raw) }
+        if raw.lowercased().hasPrefix("https://") { return URL(string: raw) }
+        // Anything else carrying a scheme (http:, file:, data:, ...) is refused;
+        // only scheme-less relative references resolve against the manifest.
+        if raw.contains(":") { return nil }
         return URL(string: raw, relativeTo: manifestURL.deletingLastPathComponent())?.absoluteURL
     }
 
-    private func download(_ url: URL) async throws -> Data {
-        let (data, response) = try await session.data(from: url)
+    static func isHTTPS(_ url: URL) -> Bool {
+        url.scheme?.lowercased() == "https" && (url.host?.isEmpty == false)
+    }
+
+    /// Category ids / language keys become cache filenames: lowercase
+    /// alphanumerics, "-" and "_" only, bounded length.
+    static func isSafeIdentifier(_ s: String) -> Bool {
+        guard (1...64).contains(s.utf8.count) else { return false }
+        return s.utf8.allSatisfy { ($0 >= 0x61 && $0 <= 0x7A) || ($0 >= 0x30 && $0 <= 0x39) || $0 == 0x2D || $0 == 0x5F }
+    }
+
+    /// Streamed download that aborts as soon as `maxBytes` is exceeded, so a
+    /// hostile host cannot make us buffer an unbounded body.
+    private func download(_ url: URL, maxBytes: Int) async throws -> Data {
+        let (bytes, response) = try await session.bytes(from: url)
         if let http = response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
             throw URLError(.badServerResponse)
+        }
+        if response.expectedContentLength > Int64(maxBytes) { throw URLError(.dataLengthExceedsMaximum) }
+        var data = Data()
+        for try await byte in bytes {
+            data.append(byte)
+            if data.count > maxBytes { throw URLError(.dataLengthExceedsMaximum) }
         }
         return data
     }

@@ -26,7 +26,13 @@ public enum RealtimeMessage: Codable, Sendable, Equatable {
         (try? JSONEncoder().encode(self)) ?? Data()
     }
 
+    /// Largest frame accepted from the peer. The biggest real message (a `.draw`
+    /// with nine slots, or a `.config` with a long category id) is a few hundred
+    /// bytes; anything bigger is hostile and is dropped before it is parsed.
+    public static let maxFrameBytes = 4_096
+
     public static func decode(_ data: Data) -> RealtimeMessage? {
-        try? JSONDecoder().decode(RealtimeMessage.self, from: data)
+        guard data.count <= maxFrameBytes else { return nil }
+        return try? JSONDecoder().decode(RealtimeMessage.self, from: data)
     }
 }

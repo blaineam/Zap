@@ -52,8 +52,9 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
     private let localPlayerId: String
     private var storedOpponentName = "Opponent"
     private var opponentName: String {
-        if let link, !link.opponentName.isEmpty { return link.opponentName }
-        return storedOpponentName
+        // Peer-authored (relay lobby name / Game Center alias): bound its length.
+        if let link, !link.opponentName.isEmpty { return String(link.opponentName.prefix(MatchLimits.maxDisplayNameLength)) }
+        return String(storedOpponentName.prefix(MatchLimits.maxDisplayNameLength))
     }
     private var opponentId = "opponent"
     private(set) var isHost = false
@@ -477,15 +478,24 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
         try? gkMatch?.sendData(toAllPlayers: message.encoded(), with: .reliable)
     }
 
+    /// The peer is untrusted: its frames are range-checked before they touch
+    /// any state, array subscript, sum or allocation. Out-of-range frames are dropped.
+    private func isPlausibleRound(_ round: Int) -> Bool { round >= 0 && round < totalRounds }
+
     private func handle(_ message: RealtimeMessage) {
         switch message {
         case .config(let cat, let s, let rounds):
             // A repeated config (the host re-sends it if our hello raced the
             // first) must not overwrite a game already under way.
             guard !isHost, !gameBegun else { return }
+            // `rounds` sizes the question list and loops; a hostile host could
+            // send negative or enormous values.
+            guard (1...MatchLimits.maxRounds).contains(rounds), cat.utf8.count <= MatchLimits.maxStringLength else { return }
             categoryID = cat; seed = s; totalRounds = rounds
             beginGame()
-        case .answer(let round, let correct, _, let seconds):
+        case .answer(let round, let correct, _, let rawSeconds):
+            guard isPlausibleRound(round) else { return }
+            let seconds = rawSeconds.isFinite ? max(0, min(Scoring.answerWindowSeconds, rawSeconds)) : Scoring.answerWindowSeconds
             remoteAnswers[round] = (correct, seconds)
             if round == currentRound { opponentAnsweredThisRound = true }
             if localAnswers[round] != nil {
@@ -500,10 +510,16 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
             }
         case .flip(let round, let slot):
             // Live: reveal the opponent's pick as they make it.
+            guard (0..<CardGrid.size).contains(slot) else { return }
             if round == currentRound, !liveOpponentDraw.contains(slot) {
                 liveOpponentDraw.append(slot)
             }
-        case .draw(let round, let slots, let busted, let pot):
+        case .draw(let round, let rawSlots, let busted, let rawPot):
+            guard isPlausibleRound(round) else { return }
+            // Valid, distinct slots only; pot bounded so the running sum cannot overflow.
+            var seen = Set<Int>()
+            let slots = rawSlots.filter { (0..<CardGrid.size).contains($0) && seen.insert($0).inserted }
+            let pot = max(0, min(MatchLimits.maxPot, rawPot))
             remotePoints[round] = pot
             remoteDraws[round] = (slots, busted)
             opponentScore = remotePoints.values.reduce(0, +)
@@ -521,6 +537,7 @@ final class RealtimeGameViewModel: NSObject, ObservableObject {
             // Record the opponent's category preference; the host now has what it
             // needs to agree on the category and start (or re-send config if its
             // first one raced ahead of the connection).
+            guard category.utf8.count <= MatchLimits.maxStringLength else { return }
             remoteCategory = category
             remoteChose = choseFlag
             // Relay duels start without waiting for hello (the host just sent config).
