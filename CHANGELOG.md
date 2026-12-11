@@ -17,6 +17,20 @@ Documentation: corrected the README to point to the current downloadable content
 ## [Unreleased]
 
 ### Added
+- **Optional category packs.** The core stays free: nine categories (General Knowledge,
+  Science & Nature, History, Geography, Music, Film & TV, Animals, Books, Mathematics),
+  every mode, every score and every leaderboard. The other 18 categories come in five
+  themed packs (Team Sports, Sports & Wheels, Pop Culture, Games & Tech, Legends & Lore),
+  each a one-time $1.99 purchase, no consumables, no timers, no ads. Every player also
+  picks ONE pack free, once (kept in the keychain and iCloud, so it survives reinstall).
+- **Player Won** (subscription, no lifetime) unlocks every pack while subscribed, shared
+  with the other Player Won games through the MillerSuite package.
+- Paid packs are checked only when a game is created: whoever picks the category needs the
+  pack; an invited player (Game Center, Play with Friends, iMessage reply) always joins free.
+- Zap is a free app, so nothing is grandfathered. Tiles for locked packs show a lock and open
+  the pack sheet; the iMessage extension points to the app. Support note in nine languages.
+
+### Added
 - **Play with Friends**: invite by link. Create a lobby, share the link or QR, and a
   friend on any device (including Android) joins from the browser for a live Zap duel,
   built on the TetherKit relay client. Reconnect handling, offline message, 9 languages.

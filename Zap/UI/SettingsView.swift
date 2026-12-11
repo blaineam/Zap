@@ -8,6 +8,7 @@ struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var refreshing = false
     @State private var lastRefreshNote: String?
+    @State private var packRequest: PackSheetRequest?
 
     var body: some View {
         NavigationStack {
@@ -24,6 +25,18 @@ struct SettingsView: View {
 
                     LoveThisAppSection(app: .zap)
                         .listRowBackground(Color.white.opacity(0.06))
+
+                    Section("Category Packs") {
+                        Button { packRequest = PackSheetRequest(slug: nil) } label: {
+                            HStack {
+                                Text("Category Packs"); Spacer()
+                                Text(packSummary).foregroundStyle(ZapTheme.inkDim)
+                                Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
+                            }
+                        }
+                        .accessibilityIdentifier("settings.packs")
+                    }
+                    .listRowBackground(Color.white.opacity(0.06))
 
                     Section("Content") {
                         HStack {
@@ -95,6 +108,7 @@ struct SettingsView: View {
                 .scrollContentBackground(.hidden)
                 .foregroundStyle(ZapTheme.ink)
             }
+            .packSheet($packRequest)
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -122,6 +136,12 @@ struct SettingsView: View {
         let after = bank.categories.reduce(0) { $0 + bank.questions(in: $1.id).count }
         refreshing = false
         lastRefreshNote = after > before ? String(localized: "Added \(after - before) new questions.") : String(localized: "You're up to date.")
+    }
+
+    private var packSummary: String {
+        let store = PackStore.shared
+        let unlocked = store.catalog.packs.filter { store.isUnlocked($0) }.count
+        return "\(unlocked)/\(store.catalog.packs.count)"
     }
 
     private var totalQuestions: Int {

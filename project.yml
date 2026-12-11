@@ -38,6 +38,10 @@ packages:
   # Cross-play relay client (invite-by-link lobbies with web/Android guests).
   TetherKit:
     path: ../Tether/swift/TetherKit
+  # Player Won (subscription that unlocks every game's packs): shared with the
+  # other Player Won games. See _shared/docs/MILLER-SUITE-DESIGN.md.
+  MillerSuite:
+    path: ../_shared/MillerSuite
 
 targets:
   Zap:
@@ -62,6 +66,7 @@ targets:
       - package: ZapCore
         product: ZapCore
       - package: TetherKit
+      - package: MillerSuite
       - target: ZapMessages
     # Strip Finder xattrs (com.apple.provenance) from the built .app right
     # before codesign. iCloud / Documents tag every file with provenance
@@ -88,6 +93,9 @@ targets:
       # Share the app's juice into the in-bubble game: procedural lightning +
       # spark effects, the ambient particle field, and the original SFX so the
       # iMessage turn feels exactly like the main app.
+      # The pack catalog (pure) so the extension can lock pack categories from
+      # the App Group mirror; it never sells or checks purchases itself.
+      - path: Zap/Store/PackCatalog.swift
       - path: Zap/Game/ZapEffectsScene.swift
       - path: Zap/Game/ZapEffectsView.swift
       - path: Zap/Game/MenuAmbianceScene.swift
@@ -146,6 +154,7 @@ targets:
     dependencies:
       - target: Zap
       - package: TetherKit
+      - package: MillerSuite
 
   # UI test target that drives the app (and the Messages app) to capture
   # App Store screenshots. Each scene is selected by a launch argument /

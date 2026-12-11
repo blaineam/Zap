@@ -31,6 +31,8 @@ struct FriendsLobbyView: View {
     @State private var lobby: Lobby?
     @State private var channel: GameChannel<ZapRelayMsg>?
     @State private var selectedCategory: String?
+    @State private var packRequest: PackSheetRequest?
+    private let packs = PackStore.shared
     @State private var creating = false
     @State private var failed = false
     @State private var vm: RealtimeGameViewModel?
@@ -45,7 +47,8 @@ struct FriendsLobbyView: View {
                 content
             }
         }
-        .onAppear { if selectedCategory == nil { selectedCategory = model.bank.categories.first?.id } }
+        .onAppear { if selectedCategory == nil { selectedCategory = packs.defaultCategoryID(in: model.bank.categories) } }
+        .packSheet($packRequest)
     }
 
     private var content: some View {
@@ -174,15 +177,24 @@ struct FriendsLobbyView: View {
             ForEach(model.bank.categories) { cat in
                 let selected = selectedCategory == cat.id
                 let accent = Color(hex: cat.accentHex)
-                Button { sound.tap(); selectedCategory = cat.id } label: {
+                let locked = !packs.isUnlocked(category: cat.id)
+                Button {
+                    sound.tap()
+                    // The host picks the category; only the host needs the pack.
+                    if locked { packRequest = PackSheetRequest(slug: packs.catalog.pack(containing: cat.id)?.slug) }
+                    else { selectedCategory = cat.id }
+                } label: {
                     HStack {
                         Image(systemName: cat.symbol).foregroundStyle(accent)
                         Text(cat.title).font(.footnote.weight(.bold)).foregroundStyle(ZapTheme.ink).lineLimit(1)
+                        if locked { Image(systemName: "lock.fill").font(.caption2).foregroundStyle(ZapTheme.inkDim) }
                     }
+                    .opacity(locked ? 0.55 : 1)
                     .frame(maxWidth: .infinity).padding(.vertical, 14)
                     .background(RoundedRectangle(cornerRadius: 14).fill(Color.white.opacity(selected ? 0.14 : 0.05))
                         .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(accent.opacity(selected ? 0.9 : 0), lineWidth: 2)))
                 }.buttonStyle(.plain)
+                .accessibilityValue(locked ? Text("Locked") : Text(verbatim: ""))
                 .accessibilityIdentifier("friends.category.\(cat.id)")
             }
         }.padding(.horizontal, 20)

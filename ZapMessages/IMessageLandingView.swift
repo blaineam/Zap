@@ -24,6 +24,11 @@ struct IMessageLandingView: View {
     let onTakeTurn: (Match, PlayerSlot) -> Void
     let onSendTurn: (Match) -> Void
     let onRematch: (Match) -> Void
+    /// Categories behind a pack this player has not unlocked. The extension
+    /// cannot sell anything; it points at the app. Never applied to taking a turn.
+    var lockedCategoryIDs: Set<String> = []
+
+    @State private var lockedHint = false
 
     private let ambiance = MenuAmbianceScene(size: CGSize(width: 360, height: 760))
     @StateObject private var effects = ZapEffectsController()
@@ -77,17 +82,27 @@ struct IMessageLandingView: View {
                 LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 10) {
                     ForEach(categories) { cat in
                         let accent = Color(hex: cat.accentHex)
-                        Button { onCreate(cat.id) } label: {
+                        let locked = lockedCategoryIDs.contains(cat.id)
+                        Button { if locked { lockedHint = true } else { onCreate(cat.id) } } label: {
                             HStack {
                                 Image(systemName: cat.symbol).foregroundStyle(accent)
                                 Text(cat.title).font(.caption.weight(.bold)).foregroundStyle(ZapTheme.ink).lineLimit(1)
+                                if locked { Image(systemName: "lock.fill").font(.caption2).foregroundStyle(ZapTheme.inkDim) }
                             }
+                            .opacity(locked ? 0.55 : 1)
                             .frame(maxWidth: .infinity).padding(.vertical, 12)
                             .background(RoundedRectangle(cornerRadius: 12).fill(Color.white.opacity(0.07))
                                 .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(accent.opacity(0.5), lineWidth: 1)))
                         }.buttonStyle(.plain)
+                        .accessibilityValue(locked ? Text("Locked") : Text(verbatim: ""))
+                        .accessibilityIdentifier("imessage.category.\(cat.id)")
                     }
                 }.padding(.horizontal, 14)
+            }
+            if lockedHint {
+                Text("Open Zap to unlock this pack.")
+                    .font(.footnote.weight(.semibold)).foregroundStyle(ZapTheme.voltYellow)
+                    .accessibilityIdentifier("imessage.lockedHint")
             }
         }.padding(.vertical, 12)
     }

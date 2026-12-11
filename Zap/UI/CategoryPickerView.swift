@@ -5,6 +5,8 @@ struct CategoryPickerView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var sound: SoundManager
     let mode: GameMode
+    @State private var packRequest: PackSheetRequest?
+    private let packs = PackStore.shared
 
     private let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
     /// Wide canvases fit as many tiles per row as the width allows.
@@ -30,6 +32,7 @@ struct CategoryPickerView: View {
             }
         }
         .padding(.top, 8)
+        .packSheet($packRequest)
     }
 
     private var header: some View {
@@ -53,8 +56,14 @@ struct CategoryPickerView: View {
     private func categoryTile(_ category: TriviaCategory) -> some View {
         let accent = Color(hex: category.accentHex)
         let count = model.bank.questions(in: category.id).count
+        let locked = !packs.isUnlocked(category: category.id)
         return Button {
             sound.tap()
+            // Paid packs are checked only here, when the game is created.
+            if locked {
+                packRequest = PackSheetRequest(slug: packs.catalog.pack(containing: category.id)?.slug)
+                return
+            }
             sound.play(.click)
             model.route = .game(GameConfig(categoryID: category.id, mode: mode))
         } label: {
@@ -83,8 +92,16 @@ struct CategoryPickerView: View {
                             .strokeBorder(accent.opacity(0.5), lineWidth: 1.5)
                     )
             )
+            .opacity(locked ? 0.55 : 1)
+            .overlay(alignment: .topTrailing) {
+                if locked {
+                    Image(systemName: "lock.fill").font(.footnote.weight(.bold))
+                        .foregroundStyle(ZapTheme.inkDim).padding(12)
+                }
+            }
         }
         .buttonStyle(.plain)
+        .accessibilityValue(locked ? Text("Locked") : Text(verbatim: ""))
         .accessibilityIdentifier("category.tile.\(category.id)")
     }
 }

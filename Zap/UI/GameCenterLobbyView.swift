@@ -19,6 +19,8 @@ struct GameCenterLobbyView: View {
 
     @State private var mode: Mode = .live
     @State private var selectedCategory: String?
+    @State private var packRequest: PackSheetRequest?
+    private let packs = PackStore.shared
     @State private var showMatchmaker = false
     @State private var showRealtimeMatchmaker = false
     @State private var online: OnlineGameViewModel?
@@ -38,11 +40,12 @@ struct GameCenterLobbyView: View {
                 lobby
             }
         }
+        .packSheet($packRequest)
         // An accepted invite resolved into a live match — start it. We're the
         // JOINER, so defer the category to the inviter (chose: false).
         .onReceive(model.gameCenter.$pendingRealtimeMatch.compactMap { $0 }) { gkMatch in
             guard realtime == nil, let local = model.gameCenter.localPlayer else { return }
-            let category = selectedCategory ?? model.bank.categories.first?.id ?? "general"
+            let category = selectedCategory ?? packs.defaultCategoryID(in: model.bank.categories) ?? "general"
             realtime = RealtimeGameViewModel(match: gkMatch, bank: model.bank,
                                              localPlayerId: local.id, preferredCategory: category, chose: false)
             model.gameCenter.pendingRealtimeMatch = nil
@@ -53,7 +56,7 @@ struct GameCenterLobbyView: View {
             guard let gkMatch = handle as? GKTurnBasedMatch else { return }
             if let online, online.matchID == gkMatch.matchID { return }   // already showing it (the update refreshes it)
             guard online == nil, realtime == nil else { return }          // don't yank the player out of a game
-            openTurnMatch(gkMatch, categoryID: selectedCategory ?? model.bank.categories.first?.id ?? "general")
+            openTurnMatch(gkMatch, categoryID: selectedCategory ?? packs.defaultCategoryID(in: model.bank.categories) ?? "general")
         }
         // The opponent played / the match ended → refresh the open match.
         .onReceive(model.turnEvents.$latestUpdate.compactMap { $0 }) { update in
@@ -166,20 +169,26 @@ struct GameCenterLobbyView: View {
                 ForEach(model.bank.categories) { cat in
                     let selected = selectedCategory == cat.id
                     let accent = Color(hex: cat.accentHex)
+                    let locked = !packs.isUnlocked(category: cat.id)
                     Button {
-                        sound.tap(); selectedCategory = cat.id
+                        sound.tap()
+                        // Checked when this player picks it; an invited player never picks, so never needs a pack.
+                        if locked { packRequest = PackSheetRequest(slug: packs.catalog.pack(containing: cat.id)?.slug) }
+                        else { selectedCategory = cat.id }
                     } label: {
                         HStack {
                             Image(systemName: cat.symbol).foregroundStyle(accent)
                             Text(cat.title).font(.footnote.weight(.bold)).foregroundStyle(ZapTheme.ink)
                                 .lineLimit(1)
+                            if locked { Image(systemName: "lock.fill").font(.caption2).foregroundStyle(ZapTheme.inkDim) }
                         }
+                        .opacity(locked ? 0.55 : 1)
                         .frame(maxWidth: .infinity).padding(.vertical, 14)
                         .background(RoundedRectangle(cornerRadius: 14).fill(Color.white.opacity(selected ? 0.14 : 0.05))
                             .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(accent.opacity(selected ? 0.9 : 0), lineWidth: 2)))
                     }.buttonStyle(.plain)
                     .accessibilityIdentifier("lobby.category.\(cat.id)")
-                    .uiTestValue(selected ? "selected" : "")
+                    .uiTestValue(locked ? "locked" : (selected ? "selected" : ""))
                 }
             }.padding(.horizontal, 20)
         }
