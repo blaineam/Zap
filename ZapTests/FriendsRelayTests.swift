@@ -37,6 +37,26 @@ final class FakeRelayTransport: Transport, @unchecked Sendable {
     }
 }
 
+/// A relay transport whose first connection works and whose later opens fail (or reconnect),
+/// so the link's connection-lost / gave-up paths run without a network.
+final class FlakyRelayTransport: Transport, @unchecked Sendable {
+    private let lock = NSLock()
+    private var opens = 0
+    private let failuresAfterFirst: Int
+    private(set) var firstConn: FakeRelayConn?
+    init(failuresAfterFirst: Int) { self.failuresAfterFirst = failuresAfterFirst }
+    func open(_ endpoint: URL) async throws -> TransportConnection {
+        let n = lock.withLock { opens += 1; return opens }
+        if n > 1 && n - 1 <= failuresAfterFirst { throw TetherError.notConnected }
+        let c = FakeRelayConn()
+        c.push(["t": "welcome", "id": 0, "host": 0,
+                "peers": [["id": 0, "name": "Host"], ["id": 1, "name": "Web Friend"]]])
+        if n == 1 { lock.withLock { firstConn = c } }
+        return c
+    }
+    var first: FakeRelayConn? { lock.lock(); defer { lock.unlock() }; return firstConn }
+}
+
 /// Stand-in for the relay link so the duel can be driven without a network.
 @MainActor
 final class FakeLink: RealtimeLink {
@@ -254,5 +274,150 @@ final class FriendsRelayTests: XCTestCase {
         transport.conn.push(["t": "leave", "id": 1, "host": 0])
         await fulfillment(of: [left], timeout: 20)
         link.disconnect()
+    }
+
+    // MARK: Link error and close paths
+
+    private func openLink(_ transport: Transport, policy: ReconnectPolicy = ReconnectPolicy())
+        async -> (Lobby, TetherRealtimeLink) {
+        let lobby = Lobby(baseURL: URL(string: "https://relay.test")!, displayName: "Host",
+                          transport: transport, policy: policy)
+        let channel: GameChannel<ZapRelayMsg> = lobby.channel()
+        _ = await lobby.join(code: "ABCD")
+        for _ in 0..<20 { await Task.yield() }
+        return (lobby, TetherRealtimeLink(lobby: lobby, channel: channel))
+    }
+
+    private func fastPolicy(maxAttempts: Int) -> ReconnectPolicy {
+        var p = ReconnectPolicy()
+        p.base = 0.05; p.cap = 0.05; p.jitter = 0; p.maxAttempts = maxAttempts
+        return p
+    }
+
+    func testLinkBeforeBeginHasNoOpponentAndBeginIsIdempotent() async {
+        let (lobby, link) = await openLink(FakeRelayTransport())
+        XCTAssertEqual(link.opponentName, "")
+        XCTAssertEqual(link.opponentID, "tether--1")
+        XCTAssertEqual(link.localName, "Host")
+        link.begin()
+        link.begin()   // a second begin must not restart the pump
+        XCTAssertEqual(link.opponentID, "tether-1")
+        XCTAssertEqual(link.opponentName, "Web Friend")
+        link.disconnect()
+        await lobby.leave()
+    }
+
+    func testLinkLocalNameFallsBackToDisplayNameWhenNotInTheRoster() {
+        let lobby = Lobby(baseURL: URL(string: "https://relay.test")!, displayName: "Solo",
+                          transport: FakeRelayTransport())
+        let link = TetherRealtimeLink(lobby: lobby, channel: lobby.channel())
+        XCTAssertEqual(link.localName, "Solo")
+        XCTAssertFalse(link.isHost)
+    }
+
+    func testLinkDisconnectStopsDeliveryAndDropsCallbacks() async throws {
+        let transport = FakeRelayTransport()
+        let (lobby, link) = await openLink(transport)
+        var got: [RealtimeMessage] = []
+        link.onMessage = { got.append($0) }
+        link.begin()
+        let inner = try JSONSerialization.jsonObject(with: JSONEncoder().encode(ZapRelayMsg(.rematch)))
+        transport.conn.push(["t": "msg", "from": 1, "data": inner])
+        for _ in 0..<30 { await Task.yield() }
+        XCTAssertEqual(got, [.rematch])
+        link.disconnect()
+        XCTAssertNil(link.onMessage)
+        XCTAssertNil(link.onEvent)
+        transport.conn.push(["t": "msg", "from": 1, "data": inner])
+        for _ in 0..<30 { await Task.yield() }
+        XCTAssertEqual(got, [.rematch], "nothing is delivered after disconnect")
+        await lobby.leave()
+    }
+
+    func testLinkReportsOpponentLeftWhenTheLobbyIsClosed() async {
+        let (lobby, link) = await openLink(FakeRelayTransport())
+        let left = expectation(description: "left")
+        link.onEvent = { if $0 == .opponentLeft { left.fulfill() } }
+        link.begin()
+        await lobby.leave()
+        await fulfillment(of: [left], timeout: 5)
+        link.disconnect()
+    }
+
+    func testLinkReportsConnectionLostThenRestored() async {
+        let transport = FlakyRelayTransport(failuresAfterFirst: 0)
+        let (lobby, link) = await openLink(transport, policy: fastPolicy(maxAttempts: 5))
+        var events: [RealtimeLinkEvent] = []
+        let restored = expectation(description: "restored")
+        link.onEvent = { events.append($0); if $0 == .connectionRestored { restored.fulfill() } }
+        link.begin()
+        transport.first?.close()   // the socket drops; the client reconnects with a fresh welcome
+        await fulfillment(of: [restored], timeout: 5)
+        XCTAssertEqual(events.first, .connectionLost)
+        XCTAssertEqual(events.last, .connectionRestored)
+        link.disconnect()
+        await lobby.leave()
+    }
+
+    func testLinkReportsOpponentLeftWhenReconnectGivesUp() async {
+        let transport = FlakyRelayTransport(failuresAfterFirst: 100)
+        let (lobby, link) = await openLink(transport, policy: fastPolicy(maxAttempts: 2))
+        var events: [RealtimeLinkEvent] = []
+        let left = expectation(description: "left")
+        link.onEvent = { events.append($0); if $0 == .opponentLeft { left.fulfill() } }
+        link.begin()
+        transport.first?.close()
+        await fulfillment(of: [left], timeout: 5)
+        XCTAssertEqual(events.last, .opponentLeft)
+        link.disconnect()
+        await lobby.leave()
+    }
+
+    func testLinkFollowsTheOpponentWhoRejoinsUnderANewPeerID() async {
+        let transport = FakeRelayTransport()
+        let (lobby, link) = await openLink(transport)
+        let back = expectation(description: "restored")
+        link.onEvent = { if $0 == .connectionRestored { back.fulfill() } }
+        link.begin()
+        transport.conn.push(["t": "leave", "id": 1, "host": 0])
+        transport.conn.push(["t": "join", "peer": ["id": 2, "name": "Returned"]])
+        await fulfillment(of: [back], timeout: 5)
+        XCTAssertEqual(link.opponentID, "tether-2")
+        XCTAssertEqual(link.opponentName, "Returned")
+        link.disconnect()
+        await lobby.leave()
+    }
+
+    // MARK: Duel as the web guest's counterpart
+
+    func testRelayGuestWaitsForConfigThenPlaysAndRematchesOverTheLink() async {
+        let link = FakeLink()
+        link.isHost = false
+        let vm = RealtimeGameViewModel(link: link, bank: Fixtures.bank(["science"]),
+                                       localPlayerId: "tether-guest", category: "science")
+        XCTAssertEqual(vm.phase, .connecting)
+        XCTAssertTrue(link.sent.isEmpty, "a guest never sends config")
+        XCTAssertEqual(vm.localSlot, .two)
+        link.onMessage?(.config(categoryID: "science", seed: 9, totalRounds: 1))
+        XCTAssertEqual(vm.phase, .answering)
+        // A repeated config must not restart a game that is under way.
+        vm.answer(index: vm.currentQuestion!.correctIndex)
+        link.onMessage?(.config(categoryID: "science", seed: 10, totalRounds: 5))
+        XCTAssertEqual(vm.roundLabel, "1 / 1")
+        // The friend's rematch offer before the result is ignored.
+        link.onMessage?(.rematch)
+        XCTAssertFalse(vm.opponentWantsRematch)
+    }
+
+    func testLinkEventsAreIgnoredByTheOpponentLeftScreenAfterTheResult() {
+        let link = FakeLink()
+        let vm = makeVM(link)
+        link.onEvent?(.connectionLost)
+        link.onEvent?(.opponentLeft)
+        XCTAssertFalse(vm.connectionLost, "leaving clears the reconnecting banner")
+        XCTAssertEqual(vm.phase, .opponentLeft)
+        // Restoring afterwards must not resurrect the duel or resend anything harmful.
+        link.onEvent?(.connectionRestored)
+        XCTAssertEqual(vm.phase, .opponentLeft)
     }
 }
