@@ -51,6 +51,20 @@ final class PlayerWon {
     /// Zap's bundle id; Player Won product ids are `<this>.suite.<tier>.<period>`.
     static let bundleID = "com.blainemiller.zap"
     static let keychainGroup = "8ZVSPZYSVF.com.blainemiller.suite"
+    /// Keychain service of the shared entitlement item (now explicit in MillerSuite).
+    static let keychainService = "com.blainemiller.suite.entitlement"
+    /// The private app registry, copied into Zap/Resources by scripts/sync-suite-registry.sh.
+    /// Never committed (see .gitignore): the public package no longer lists the apps.
+    static let registryResource = "miller-suite-registry"
+
+    /// The suite catalog from the bundled registry. A missing or unreadable registry gives an
+    /// empty catalog, so the verifier allows no bundle and Player Won never unlocks (fail closed).
+    static func loadCatalog(bundle: Bundle = .main) -> SuiteCatalog {
+        guard let url = bundle.url(forResource: registryResource, withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let catalog = try? SuiteCatalog(registryJSON: data) else { return SuiteCatalog() }
+        return catalog
+    }
 
     let bundle: PlayerWonBundle
     private(set) var tier: SuiteTier?
@@ -93,12 +107,13 @@ final class PlayerWon {
         #if DEBUG
         envs.formUnion([.sandbox, .xcode])
         #endif
-        let verifier = SuiteVerifier(trust: trust, allowedBundleIDs: SuiteCatalog.seeded.sellingBundleIDs,
+        let catalog = loadCatalog()
+        let verifier = SuiteVerifier(trust: trust, allowedBundleIDs: catalog.sellingBundleIDs,
                                      acceptedEnvironments: envs)
         return SuiteAccess(verifier: verifier,
-                           stores: [KeychainEntitlementStore(accessGroup: keychainGroup)],
+                           stores: [KeychainEntitlementStore(accessGroup: keychainGroup, service: keychainService)],
                            own: StoreKitSuiteSource(bundleID: bundleID),
-                           catalog: .seeded)
+                           catalog: catalog)
     }
 
     var isActive: Bool { bundle.isActive }

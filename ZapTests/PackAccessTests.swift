@@ -270,6 +270,12 @@ private struct StubTrust: SuiteTrust {
     func leafKey(chain: [Data], at date: Date) throws -> P256.Signing.PublicKey { key }
 }
 
+/// A stand-in registry with made-up bundle ids: the real app list is private and never in tests.
+enum StubSuite {
+    static let registryJSON = Data(#"{"games":["com.blainemiller.zap","com.example.othergame"],"utilities":["com.example.utility"]}"#.utf8)
+    static let catalog = try! SuiteCatalog(registryJSON: registryJSON)
+}
+
 private struct FakeOwn: SuiteOwnSource {
     var pairs: [SuiteJWSPair] = []
     func currentTransactions() async -> [SuiteJWSPair] { pairs }
@@ -296,10 +302,10 @@ private struct Signer {
     }
 
     func access(_ tx: String?, envs: Set<SuiteEnvironment> = [.production]) -> SuiteAccess {
-        let verifier = SuiteVerifier(trust: StubTrust(key: key.publicKey), allowedBundleIDs: SuiteCatalog.seeded.sellingBundleIDs,
+        let verifier = SuiteVerifier(trust: StubTrust(key: key.publicKey), allowedBundleIDs: StubSuite.catalog.sellingBundleIDs,
                                      acceptedEnvironments: envs)
         let own = FakeOwn(pairs: tx.map { [SuiteJWSPair(transaction: $0, renewal: nil)] } ?? [])
-        return SuiteAccess(verifier: verifier, stores: [InMemoryEntitlementStore()], own: own, catalog: .seeded)
+        return SuiteAccess(verifier: verifier, stores: [InMemoryEntitlementStore()], own: own, catalog: StubSuite.catalog)
     }
 }
 
@@ -331,21 +337,21 @@ final class PlayerWonTests: XCTestCase {
 
     func testPlayerWonBoughtInAnotherGameUnlocksZap() async {
         let s = Signer()
-        let (won, store) = wire(s.access(s.transaction(bundle: "com.blainemiller.Tilebreak", tier: "playerwon")))
+        let (won, store) = wire(s.access(s.transaction(bundle: "com.example.othergame", tier: "playerwon")))
         await won.refresh()
         XCTAssertTrue(store.isUnlocked(category: "bible"))
     }
 
     func testUltimateUnlocksZap() async {
         let s = Signer()
-        let (won, store) = wire(s.access(s.transaction(bundle: "com.blainemiller.Deepsi", tier: "ultimate")))
+        let (won, store) = wire(s.access(s.transaction(bundle: "com.example.utility", tier: "ultimate")))
         await won.refresh()
         XCTAssertTrue(store.isUnlocked(category: "bible"))
     }
 
     func testUtilitySuiteDoesNotUnlockAGame() async {
         let s = Signer()
-        let (won, store) = wire(s.access(s.transaction(bundle: "com.blainemiller.Deepsi", tier: "suite")))
+        let (won, store) = wire(s.access(s.transaction(bundle: "com.example.utility", tier: "suite")))
         await won.refresh()
         XCTAssertFalse(won.isActive)
         XCTAssertFalse(store.isUnlocked(category: "bible"))
@@ -371,9 +377,23 @@ final class PlayerWonTests: XCTestCase {
         XCTAssertFalse(PlayerWonBundle(defaults: defaults).isActive)
     }
 
+    func testMissingRegistryFailsClosed() {
+        // The test bundle carries no registry file: an empty catalog covers nothing.
+        let catalog = PlayerWon.loadCatalog(bundle: Bundle(for: PackAccessTestsAnchor.self))
+        XCTAssertTrue(catalog.sellingBundleIDs.isEmpty)
+        XCTAssertNil(catalog.family(of: "com.blainemiller.zap"))
+    }
+
+    func testRegistryJSONBuildsTheCatalog() throws {
+        let c = try SuiteCatalog(registryJSON: StubSuite.registryJSON)
+        XCTAssertEqual(c.family(of: "com.blainemiller.zap"), .game)
+        XCTAssertEqual(c.family(of: "com.example.utility"), .utility)
+        XCTAssertThrowsError(try SuiteCatalog(registryJSON: Data("nope".utf8)))
+    }
+
     func testPlayerWonIsSubscriptionOnlyAndSellsGameTiers() {
         XCTAssertEqual(Set(PlayerWon.sellableTiers), [.playerWon, .ultimate])
-        XCTAssertTrue(SuiteCatalog.seeded.families["com.blainemiller.zap"] == .game)
+        XCTAssertTrue(StubSuite.catalog.families["com.blainemiller.zap"] == .game)
     }
 }
 
@@ -436,3 +456,5 @@ final class PackSurfaceTests: XCTestCase {
         PackWiring.refresh()
     }
 }
+
+private final class PackAccessTestsAnchor {}

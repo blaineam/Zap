@@ -72,14 +72,15 @@ fi
 # It lives in the open-source ark monorepo; fetch just that folder.
 SUITE_PATH="$(cd .. && pwd)/_shared/MillerSuite"
 SUITE_URL="${MILLERSUITE_GIT_URL:-https://github.com/blaineam/ark.git}"
-SUITE_REF="${MILLERSUITE_GIT_REF:-main}"
+SUITE_REF="${MILLERSUITE_GIT_REF:-b6173937e465727ecb4b59e66a88b1eeea8d0b12}" # pinned: the registry-injection API
 if [ ! -f "$SUITE_PATH/Package.swift" ]; then
     echo "→ fetching MillerSuite into $SUITE_PATH (ref: $SUITE_REF)"
     SUITE_TMP="$(mktemp -d)"
-    if ! git clone --depth 1 --filter=blob:none --sparse --branch "$SUITE_REF" "$SUITE_URL" "$SUITE_TMP"; then
+    if ! git clone --filter=blob:none --sparse "$SUITE_URL" "$SUITE_TMP"; then
         echo "✗ failed to clone $SUITE_URL (MillerSuite must be pushed there first)"
         exit 1
     fi
+    git -C "$SUITE_TMP" checkout -q "$SUITE_REF"
     git -C "$SUITE_TMP" sparse-checkout set MillerSuite
     mkdir -p "$(dirname "$SUITE_PATH")"
     rm -rf "$SUITE_PATH"
@@ -87,6 +88,9 @@ if [ ! -f "$SUITE_PATH/Package.swift" ]; then
 else
     echo "→ MillerSuite already present at $SUITE_PATH"
 fi
+# The private suite registry (the public package no longer lists the apps): supplied as the
+# MILLER_SUITE_REGISTRY_B64 Xcode Cloud secret, never committed.
+bash "$CI_PRIMARY_REPOSITORY_PATH/scripts/sync-suite-registry.sh" || true
 # ---- end sibling local packages --------------------------------------------
 
 echo "→ generating Zap.xcodeproj from project.yml"
