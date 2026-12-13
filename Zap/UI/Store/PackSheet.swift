@@ -28,30 +28,27 @@ struct PackSheet: View {
     var focus: String?
     @EnvironmentObject private var model: AppModel
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     private let store = PackStore.shared
     private let playerWon = PlayerWon.shared
     @State private var confirming: CategoryPack?
+    @State private var glow = false
+    @State private var gridWidth: CGFloat = 0
 
     var body: some View {
         NavigationStack {
             ZStack {
-                ZapTheme.background.ignoresSafeArea()
+                backdrop
                 ScrollViewReader { proxy in
                     ScrollView {
-                        VStack(alignment: .leading, spacing: 16) {
-                            Text("Category Packs")
-                                .font(.system(size: 28, weight: .heavy, design: .rounded))
-                                .foregroundStyle(ZapTheme.ink)
-                                .accessibilityIdentifier("packs.title")
-                            Text("Zap's core is free: \(PackCatalog.freeCategoryIDs.count) categories, every mode and every leaderboard. Packs are optional extras.")
-                                .font(.subheadline).foregroundStyle(ZapTheme.inkDim)
+                        VStack(alignment: .leading, spacing: 18) {
+                            hero
                             freePickBanner
-                            ForEach(store.catalog.packs) { pack in
-                                packCard(pack).id(pack.slug)
-                            }
+                            packGrid
                             Text("One purchase per pack, yours on every device signed in to your Apple Account. No subscription.")
                                 .font(.footnote).foregroundStyle(ZapTheme.inkDim)
                             playerWonSection
+                                .frame(maxWidth: 640).frame(maxWidth: .infinity)
                             Button("Restore Purchases") { Task { await store.restore() } }
                                 .frame(maxWidth: .infinity)
                                 .disabled(store.isWorking)
@@ -64,6 +61,8 @@ struct PackSheet: View {
                                 .accessibilityIdentifier("packs.supportNote")
                         }
                         .padding()
+                        .frame(maxWidth: 980)
+                        .frame(maxWidth: .infinity)
                     }
                     .onAppear {
                         if let focus { withAnimation { proxy.scrollTo(focus, anchor: .center) } }
@@ -78,7 +77,13 @@ struct PackSheet: View {
             .navigationBarTitleDisplayMode(.inline)
         }
         .preferredColorScheme(.dark)
+        .modifier(PageSizing())
         .task { await store.refresh(); await playerWon.refresh() }
+        .onAppear {
+            if zapMotionAllowed(reduceMotion: reduceMotion) {
+                withAnimation(.easeInOut(duration: 2.4).repeatForever(autoreverses: true)) { glow = true }
+            }
+        }
         .alert(confirming.map { String(localized: "Make \($0.title) your free pack?") } ?? "",
                isPresented: Binding(get: { confirming != nil }, set: { if !$0 { confirming = nil } })) {
             Button("Choose") {
@@ -93,57 +98,160 @@ struct PackSheet: View {
 
     // MARK: Pieces
 
-    @ViewBuilder private var freePickBanner: some View {
-        if let slug = store.freePickSlug, let pack = store.catalog.pack(slug: slug) {
-            Label("Your free pack: \(pack.title)", systemImage: "gift.fill")
-                .font(.subheadline.weight(.semibold)).foregroundStyle(ZapTheme.voltYellow)
-                .accessibilityIdentifier("packs.freePickBanner")
-        } else {
-            Label("Choose one pack to unlock free. You can only choose once.", systemImage: "gift")
-                .font(.subheadline.weight(.semibold)).foregroundStyle(ZapTheme.voltYellow)
-                .accessibilityIdentifier("packs.freePickBanner")
+    private var backdrop: some View {
+        ZStack {
+            ZapTheme.background
+            RadialGradient(colors: [ZapTheme.voltBlue.opacity(glow ? 0.30 : 0.18), .clear],
+                           center: .topLeading, startRadius: 10, endRadius: 520)
+            RadialGradient(colors: [ZapTheme.voltPurple.opacity(glow ? 0.18 : 0.30), .clear],
+                           center: .bottomTrailing, startRadius: 10, endRadius: 560)
         }
+        .ignoresSafeArea()
+    }
+
+    private var hero: some View {
+        HStack(alignment: .top, spacing: 14) {
+            Image(systemName: "bolt.fill")
+                .font(.system(size: 30, weight: .black))
+                .foregroundStyle(.white)
+                .frame(width: 60, height: 60)
+                .background(Circle().fill(LinearGradient(colors: [ZapTheme.voltBlue, ZapTheme.voltPurple],
+                                                         startPoint: .topLeading, endPoint: .bottomTrailing)))
+                .shadow(color: ZapTheme.voltBlue.opacity(glow ? 0.8 : 0.35), radius: glow ? 18 : 8)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 4) {
+                Text("Category Packs")
+                    .font(.system(size: 30, weight: .heavy, design: .rounded))
+                    .foregroundStyle(ZapTheme.ink)
+                    .accessibilityIdentifier("packs.title")
+                    .accessibilityAddTraits(.isHeader)
+                Text("Zap's core is free: \(PackCatalog.freeCategoryIDs.count) categories, every mode and every leaderboard. Packs are optional extras.")
+                    .font(.subheadline).foregroundStyle(ZapTheme.inkDim)
+            }
+        }
+    }
+
+    @ViewBuilder private var packGrid: some View {
+        let packs = store.catalog.packs
+        Group {
+            if gridWidth >= 700 {
+                HStack(alignment: .top, spacing: 14) {
+                    VStack(spacing: 14) { ForEach(packs.enumerated().filter { $0.offset % 2 == 0 }.map(\.element)) { packCard($0).id($0.slug) } }
+                    VStack(spacing: 14) { ForEach(packs.enumerated().filter { $0.offset % 2 == 1 }.map(\.element)) { packCard($0).id($0.slug) } }
+                }
+            } else {
+                VStack(spacing: 14) { ForEach(packs) { packCard($0).id($0.slug) } }
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .background(GeometryReader { g in
+            Color.clear
+                .onAppear { gridWidth = g.size.width }
+                .onChange(of: g.size.width) { _, w in gridWidth = w }
+        })
+    }
+
+    @ViewBuilder private var freePickBanner: some View {
+        let text: Text = {
+            if let slug = store.freePickSlug, let pack = store.catalog.pack(slug: slug) {
+                return Text("Your free pack: \(pack.title)")
+            }
+            return Text("Choose one pack to unlock free. You can only choose once.")
+        }()
+        HStack(spacing: 10) {
+            Image(systemName: "gift.fill").foregroundStyle(.white)
+            text.font(.subheadline.weight(.bold)).foregroundStyle(.white)
+            Spacer(minLength: 0)
+        }
+        .padding(.horizontal, 14).padding(.vertical, 12)
+        .background(Capsule().fill(LinearGradient(colors: [ZapTheme.voltPurple.opacity(0.85), ZapTheme.voltBlue.opacity(0.85)],
+                                                  startPoint: .leading, endPoint: .trailing)))
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("packs.freePickBanner")
+    }
+
+    private func questionCount(_ pack: CategoryPack) -> Int {
+        pack.categoryIDs.reduce(0) { $0 + model.bank.questions(in: $1).count }
+    }
+
+    /// Up to three short real questions, one from each of the pack's categories.
+    private func samples(_ pack: CategoryPack) -> [Question] {
+        pack.categoryIDs.compactMap { id in
+            model.bank.questions(in: id).first { $0.prompt.count <= 90 && $0.answers.count <= 4 && $0.answers.allSatisfy { $0.count <= 28 } }
+        }.prefix(3).map { $0 }
     }
 
     private func packCard(_ pack: CategoryPack) -> some View {
         let unlocked = store.isUnlocked(pack)
-        return VStack(alignment: .leading, spacing: 10) {
+        return VStack(alignment: .leading, spacing: 12) {
             HStack(spacing: 12) {
-                Image(systemName: pack.symbol).font(.title2).frame(width: 34).foregroundStyle(ZapTheme.voltBlue)
+                Image(systemName: pack.symbol)
+                    .font(.title2.weight(.bold)).foregroundStyle(.white)
+                    .frame(width: 48, height: 48)
+                    .background(RoundedRectangle(cornerRadius: 13, style: .continuous).fill(pack.gradient))
+                    .shadow(color: pack.accent.opacity(0.5), radius: 8)
+                    .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(pack.title).font(.headline).foregroundStyle(ZapTheme.ink)
-                    Text(categoryNames(pack)).font(.caption).foregroundStyle(ZapTheme.inkDim)
+                    Text(pack.title).font(.title3.weight(.heavy)).foregroundStyle(ZapTheme.ink)
+                    Text("\(questionCount(pack)) questions · \(pack.categoryIDs.count) categories")
+                        .font(.caption.weight(.semibold)).foregroundStyle(pack.accent)
                 }
                 Spacer(minLength: 0)
             }
+            ChipFlow(spacing: 6) {
+                ForEach(pack.categoryIDs, id: \.self) { id in
+                    Text(verbatim: model.bank.category(id)?.title ?? id)
+                        .font(.caption.weight(.semibold)).foregroundStyle(ZapTheme.ink)
+                        .padding(.horizontal, 10).padding(.vertical, 5)
+                        .background(Capsule().fill(pack.accent.opacity(0.22)))
+                }
+            }
+            PackTeaser(questions: samples(pack), accent: pack.accent)
             if unlocked {
                 Label(unlockedNote(pack), systemImage: "checkmark.circle.fill")
-                    .font(.subheadline.weight(.semibold)).foregroundStyle(ZapTheme.correct)
+                    .font(.subheadline.weight(.bold)).foregroundStyle(ZapTheme.correct)
                     .accessibilityIdentifier("packs.unlocked.\(pack.slug)")
             } else {
-                HStack(spacing: 10) {
-                    Button {
-                        Task { await store.buy(pack) }
-                    } label: {
-                        Text(buyTitle(pack)).frame(maxWidth: .infinity).padding(.vertical, 4)
-                    }
-                    .buttonStyle(.borderedProminent)
-                    .disabled(store.isWorking || store.price(for: pack) == nil)
-                    .accessibilityIdentifier("packs.buy.\(pack.slug)")
-                    if store.canClaimFreePick {
-                        Button("Take it free") { confirming = pack }
-                            .buttonStyle(.bordered)
-                            .accessibilityIdentifier("packs.free.\(pack.slug)")
-                    }
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 10) { buyButton(pack); freeButton(pack) }
+                    VStack(spacing: 10) { buyButton(pack); freeButton(pack) }
                 }
             }
         }
-        .padding(14)
-        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(0.06))
-            .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous)
-                .strokeBorder(Color.white.opacity(focus == pack.slug ? 0.5 : 0.1), lineWidth: 1.5)))
+        .padding(16)
+        .background(
+            RoundedRectangle(cornerRadius: 20, style: .continuous)
+                .fill(LinearGradient(colors: [pack.accent.opacity(0.20), Color.white.opacity(0.05)],
+                                     startPoint: .topLeading, endPoint: .bottomTrailing))
+                .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous)
+                    .strokeBorder(pack.accent.opacity(focus == pack.slug ? 0.95 : 0.4), lineWidth: focus == pack.slug ? 2.5 : 1.5)))
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("packs.card.\(pack.slug)")
+    }
+
+    private func buyButton(_ pack: CategoryPack) -> some View {
+        Button {
+            Task { await store.buy(pack) }
+        } label: {
+            Text(buyTitle(pack)).font(.headline.weight(.heavy)).foregroundStyle(.white)
+                .frame(maxWidth: .infinity).padding(.vertical, 12)
+                .background(Capsule().fill(pack.gradient))
+        }
+        .buttonStyle(.plain)
+        .disabled(store.isWorking || store.price(for: pack) == nil)
+        .accessibilityIdentifier("packs.buy.\(pack.slug)")
+    }
+
+    @ViewBuilder private func freeButton(_ pack: CategoryPack) -> some View {
+        if store.canClaimFreePick {
+            Button { confirming = pack } label: {
+                Text("Take it free").font(.subheadline.weight(.bold)).foregroundStyle(ZapTheme.ink)
+                    .padding(.horizontal, 16).padding(.vertical, 12)
+                    .background(Capsule().strokeBorder(pack.accent, lineWidth: 1.5))
+            }
+            .buttonStyle(.plain)
+            .accessibilityIdentifier("packs.free.\(pack.slug)")
+        }
     }
 
     private func unlockedNote(_ pack: CategoryPack) -> String {
@@ -157,45 +265,32 @@ struct PackSheet: View {
         return String(localized: "Unlock")
     }
 
-    private func categoryNames(_ pack: CategoryPack) -> String {
-        pack.categoryIDs.map { model.bank.category($0)?.title ?? $0 }.joined(separator: " · ")
-    }
-
     @ViewBuilder private var playerWonSection: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text(verbatim: "Player Won").font(.headline).foregroundStyle(ZapTheme.ink)
-            if playerWon.isActive {
+        if playerWon.isActive {
+            VStack(alignment: .leading, spacing: 10) {
+                Text(verbatim: "Player Won").font(.headline).foregroundStyle(ZapTheme.ink)
                 Label("Player Won is active. Every pack is unlocked.", systemImage: "checkmark.seal.fill")
                     .font(.subheadline.weight(.semibold)).foregroundStyle(ZapTheme.correct)
                     .accessibilityIdentifier("packs.playerWonActive")
-            } else {
-                Text("Unlocks every pack in Zap and in the other Player Won games while you subscribe.")
-                    .font(.subheadline).foregroundStyle(ZapTheme.inkDim)
-                ForEach(PlayerWon.sellableTiers, id: \.self) { tier in
-                    ForEach(playerWon.products(for: tier), id: \.id) { product in
-                        Button {
-                            Task { await playerWon.buy(product) }
-                        } label: {
-                            Text(verbatim: "\(product.displayName) · \(product.displayPrice)")
-                                .frame(maxWidth: .infinity).padding(.vertical, 4)
-                        }
-                        .buttonStyle(.bordered)
-                        .disabled(playerWon.isWorking)
-                        .accessibilityIdentifier("packs.playerWon.\(product.id)")
-                    }
-                }
-                Text(localizedSuite(SuiteCopy.subscriptionOnly))
-                    .font(.footnote).foregroundStyle(ZapTheme.inkDim)
             }
+            .padding(14)
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(0.04)))
+            .accessibilityElement(children: .contain)
+            .accessibilityIdentifier("packs.playerWon")
+        } else {
+            PlayerWonOffer(playerWon: playerWon)
         }
-        .padding(14)
-        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(0.04)))
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("packs.playerWon")
     }
 
     /// The suite's English copy is the catalog key, translated in Localizable.xcstrings.
     private func localizedSuite(_ english: String) -> String {
         String(localized: String.LocalizationValue(english))
+    }
+}
+
+/// iPad / Mac: a roomy page-sized sheet instead of the narrow form sheet.
+private struct PageSizing: ViewModifier {
+    func body(content: Content) -> some View {
+        if #available(iOS 18.0, *) { content.presentationSizing(.page) } else { content }
     }
 }

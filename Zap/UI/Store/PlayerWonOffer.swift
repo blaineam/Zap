@@ -1,0 +1,192 @@
+//
+//  PlayerWonOffer.swift
+//  Zap
+//
+//  The Player Won pitch inside the pack sheet: what it gets you, a Yearly /
+//  Monthly choice with the real saving and the real free trial (both read from
+//  the store products, never hard-coded), one clear button. Still optional and
+//  honest: subscription only, cancel any time, the free game stays free.
+//
+
+import SwiftUI
+import StoreKit
+import MillerSuite
+import ZapCore
+
+struct PlayerWonOffer: View {
+    let playerWon: PlayerWon
+    @State private var tier: SuiteTier = .playerWon
+    @State private var period: SuitePeriod = .yearly
+
+    private var tiers: [SuiteTier] { PlayerWon.sellableTiers }
+
+    private func product(_ tier: SuiteTier, _ period: SuitePeriod) -> Product? {
+        playerWon.products(for: tier).first { SuiteProductID.parse($0.id)?.period == period }
+    }
+
+    private var selected: Product? { product(tier, period) }
+
+    /// "Save 30%" for the yearly plan against twelve months, or nil.
+    private func saving(_ tier: SuiteTier) -> String? {
+        guard let m = product(tier, .monthly), let y = product(tier, .yearly), m.price > 0 else { return nil }
+        let ratio = NSDecimalNumber(decimal: y.price / (m.price * 12)).doubleValue
+        let pct = Int(((1 - ratio) * 100).rounded())
+        return pct >= 5 ? String(localized: "Save \(pct)%") : nil
+    }
+
+    private func trialDays(_ p: Product) -> Int? {
+        guard let offer = p.subscription?.introductoryOffer, offer.paymentMode == .freeTrial else { return nil }
+        let n = offer.period.value
+        switch offer.period.unit {
+        case .day: return n
+        case .week: return n * 7
+        case .month: return n * 30
+        case .year: return n * 365
+        @unknown default: return nil
+        }
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            header
+            VStack(alignment: .leading, spacing: 10) {
+                benefit("square.grid.2x2.fill", "Every pack in Zap, unlocked")
+                benefit("gamecontroller.fill", "Every other Player Won game too")
+                benefit("hand.thumbsup.fill", "Cancel any time. The free game stays free.")
+            }
+            if !playerWon.products.isEmpty {
+                periodPicker
+                if tiers.count > 1 { tierPicker }
+                subscribeButton
+            }
+            Text(String(localized: String.LocalizationValue(SuiteCopy.subscriptionOnly)))
+                .font(.footnote).foregroundStyle(ZapTheme.inkDim)
+        }
+        .padding(18)
+        .background(
+            RoundedRectangle(cornerRadius: 22, style: .continuous)
+                .fill(LinearGradient(colors: [ZapTheme.voltPurple.opacity(0.32), ZapTheme.voltBlue.opacity(0.18)],
+                                     startPoint: .topLeading, endPoint: .bottomTrailing))
+                .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous)
+                    .strokeBorder(LinearGradient(colors: [ZapTheme.voltBlue.opacity(0.9), ZapTheme.voltPurple.opacity(0.6)],
+                                                 startPoint: .top, endPoint: .bottom), lineWidth: 1.5)))
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("packs.playerWon")
+    }
+
+    private var header: some View {
+        HStack(spacing: 12) {
+            Image(systemName: "crown.fill")
+                .font(.title).foregroundStyle(ZapTheme.voltPurple)
+                .frame(width: 52, height: 52)
+                .background(Circle().fill(ZapTheme.voltPurple.opacity(0.22)))
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(verbatim: "Player Won")
+                    .font(.system(size: 26, weight: .heavy, design: .rounded)).foregroundStyle(ZapTheme.ink)
+                Text("Every pack. Every Player Won game.")
+                    .font(.subheadline.weight(.semibold)).foregroundStyle(ZapTheme.voltBlue)
+            }
+        }
+    }
+
+    private func benefit(_ symbol: String, _ text: LocalizedStringKey) -> some View {
+        HStack(spacing: 12) {
+            Image(systemName: symbol).foregroundStyle(ZapTheme.voltBlue).frame(width: 24)
+                .accessibilityHidden(true)
+            Text(text).font(.subheadline).foregroundStyle(ZapTheme.ink)
+        }
+    }
+
+    private var periodPicker: some View {
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 10) { planChip(.yearly, title: "Yearly"); planChip(.monthly, title: "Monthly") }
+            VStack(spacing: 10) { planChip(.yearly, title: "Yearly"); planChip(.monthly, title: "Monthly") }
+        }
+        .padding(.top, 8)
+    }
+
+    private func planChip(_ p: SuitePeriod, title: LocalizedStringKey) -> some View {
+        let on = period == p
+        let prod = product(tier, p)
+        return Button { period = p } label: {
+            VStack(spacing: 3) {
+                Text(title).font(.subheadline.weight(.bold))
+                if let prod {
+                    Text(verbatim: prod.displayPrice).font(.title3.weight(.heavy).monospacedDigit())
+                }
+                if p == .yearly, let prod {
+                    Text("\((prod.price / 12).formatted(prod.priceFormatStyle)) a month")
+                        .font(.caption).foregroundStyle(ZapTheme.inkDim)
+                } else {
+                    Text(verbatim: " ").font(.caption)
+                }
+            }
+            .foregroundStyle(ZapTheme.ink)
+            .frame(maxWidth: .infinity).padding(.vertical, 12)
+            .overlay(alignment: .top) {
+                if p == .yearly, let s = saving(tier) {
+                    Text(s).font(.caption2.weight(.heavy)).foregroundStyle(.white)
+                        .padding(.horizontal, 8).padding(.vertical, 3)
+                        .background(Capsule().fill(ZapTheme.voltPurple))
+                        .offset(y: -10)
+                }
+            }
+            .background(RoundedRectangle(cornerRadius: 14, style: .continuous)
+                .fill(on ? ZapTheme.voltBlue.opacity(0.28) : Color.white.opacity(0.06))
+                .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
+                    .strokeBorder(on ? ZapTheme.voltBlue : Color.white.opacity(0.12), lineWidth: on ? 2 : 1)))
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(on ? .isSelected : [])
+        .accessibilityIdentifier("packs.playerWon.period.\(p.rawValue)")
+    }
+
+    private var tierPicker: some View {
+        HStack(spacing: 8) {
+            ForEach(tiers, id: \.self) { t in
+                Button { tier = t } label: {
+                    VStack(spacing: 2) {
+                        Text(verbatim: t == .ultimate ? "Ultimate" : "Player Won").font(.footnote.weight(.bold))
+                        Text(t == .ultimate ? "Games and utility apps" : "All games")
+                            .font(.caption2).foregroundStyle(ZapTheme.inkDim)
+                    }
+                    .foregroundStyle(ZapTheme.ink)
+                    .frame(maxWidth: .infinity).padding(.vertical, 8)
+                    .background(Capsule().fill(tier == t ? ZapTheme.voltBlue.opacity(0.28) : Color.white.opacity(0.05)))
+                    .overlay(Capsule().strokeBorder(tier == t ? ZapTheme.voltBlue : Color.clear, lineWidth: 2))
+                }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(tier == t ? .isSelected : [])
+                .accessibilityIdentifier("packs.playerWon.tier.\(t.rawValue)")
+            }
+        }
+    }
+
+    @ViewBuilder private var subscribeButton: some View {
+        if let p = selected {
+            Button {
+                Task { await playerWon.buy(p) }
+            } label: {
+                VStack(spacing: 2) {
+                    Text(buttonTitle(p)).font(.headline.weight(.heavy))
+                    if trialDays(p) != nil {
+                        Text("Then \(p.displayPrice) / \(period == .yearly ? String(localized: "year") : String(localized: "month"))")
+                            .font(.caption)
+                    }
+                }
+                .foregroundStyle(.white)
+                .frame(maxWidth: .infinity).padding(.vertical, 14)
+                .background(Capsule().fill(LinearGradient(colors: [ZapTheme.voltBlue, ZapTheme.voltPurple], startPoint: .leading, endPoint: .trailing)))
+            }
+            .buttonStyle(.plain)
+            .disabled(playerWon.isWorking)
+            .accessibilityIdentifier("packs.playerWon.\(p.id)")
+        }
+    }
+
+    private func buttonTitle(_ p: Product) -> String {
+        if let days = trialDays(p) { return String(localized: "Try \(days) days free") }
+        return String(localized: "Subscribe for \(p.displayPrice)")
+    }
+}
