@@ -68,6 +68,17 @@ else
     echo "→ MillerKit already present at $MILLERKIT_PATH"
 fi
 
+# TetherKit (cross-play relay client) is a local path package too: ../Tether/swift/TetherKit.
+# A clean Xcode Cloud clone has no sibling Tether checkout, so fetch it pinned for reproducible
+# builds. Bump the pin deliberately when Zap needs a newer TetherKit.
+TETHER_REF="${TETHER_GIT_REF:-aed5599feb1ecf245f0068e6895514286bcea0d4}"
+__SIBLINGS="$(cd "${CI_PRIMARY_REPOSITORY_PATH:-$(pwd)}/.." && pwd)"
+rm -rf "$__SIBLINGS/Tether"
+git clone --quiet "${TETHER_GIT_URL:-https://github.com/blaineam/Tether.git}" "$__SIBLINGS/Tether"
+git -C "$__SIBLINGS/Tether" checkout --quiet "$TETHER_REF"
+test -f "$__SIBLINGS/Tether/swift/TetherKit/Package.swift" || { echo "✗ TetherKit missing from Tether@$TETHER_REF"; exit 1; }
+echo "→ TetherKit ready at $__SIBLINGS/Tether (ref: $TETHER_REF)"
+
 # MillerSuite (Player Won) is a local path package too: ../_shared/MillerSuite.
 # It lives in the open-source ark monorepo; fetch just that folder.
 SUITE_PATH="$(cd .. && pwd)/_shared/MillerSuite"
