@@ -10,6 +10,8 @@ final class AppModel: ObservableObject {
     @Published var bank = QuestionBank(packs: [])
     @Published var contentReady = false
     @Published var route: Route = .menu
+    /// Screenshot scene `packs`: the category screen opens the pack sheet once on appear.
+    var pendingPackSheet = false
 
     let store: ContentStore
     let gameCenter: GameCenterManager
@@ -117,6 +119,12 @@ final class AppModel: ObservableObject {
             if let first = bank.categories.first {
                 route = .game(GameConfig(categoryID: first.id, mode: .solo, seed: 0xCAFE))
             }
+        case "packs":
+            #if DEBUG
+            PackStore.shared.enablePricePreview()
+            pendingPackSheet = true
+            #endif
+            route = .category(.solo)
         case "online": route = .online
         case "friends": route = .friends
         case "draw": route = .cardDraw

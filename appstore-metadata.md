@@ -37,7 +37,7 @@ quiz,trivia,multiplayer,gamecenter,imessage,cardgame,localization,brain,party,du
 Trivia meets press-your-luck — now in 9 languages. Win the race, flip cards to bank points, and don't draw a Zap. Duel friends on Game Center or in iMessage.
 
 ## whats_new
-Security and stability: Zap now safely rejects damaged or oversized game data from Messages, links, Play with friends and content updates, so a bad match or download can no longer crash the game or hang it.
+New: optional Category Packs. Zap stays free to play: 9 categories, every mode and every leaderboard. 18 more categories come in five optional in-app packs (one-time $1.99 each), and you choose one pack free. An optional Player Won subscription unlocks every pack. Friends you invite always join free.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

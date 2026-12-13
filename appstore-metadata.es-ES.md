@@ -43,7 +43,7 @@ quiz,trivia,multijugador,gamecenter,imessage,juegocartas,localización,cerebro,f
 Trivia y azar en 9 idiomas. Gana la carrera, voltea cartas y evita el Zap. Duelos en Game Center o iMessage.
 
 ## whats_new
-Seguridad y estabilidad: Zap ahora rechaza de forma segura los datos de partida dañados o demasiado grandes que llegan desde Mensajes, enlaces, Jugar con amigos y actualizaciones de contenido, así que una partida o una descarga defectuosa ya no puede cerrar ni bloquear el juego.
+Novedad: paquetes de categorías opcionales. Zap sigue siendo gratis: 9 categorías, todos los modos y todas las clasificaciones. Otras 18 categorías vienen en cinco paquetes opcionales dentro de la app (pago único de 1,99 $ cada uno) y puedes elegir uno gratis. Una suscripción opcional Player Won desbloquea todos los paquetes. Los amigos que inviten siempre juegan gratis.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

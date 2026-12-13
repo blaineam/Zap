@@ -43,7 +43,7 @@ quiz,trivia,multiplayer,gamecenter,imessage,jogocartas,localização,cérebro,fe
 Trivia encontra o risco — agora em 9 idiomas. Vence a corrida, vire cartas para guardar pontos e não tire um Zap. Desafie amigos no Game Center ou no iMessage.
 
 ## whats_new
-Segurança e estabilidade: o Zap agora rejeita com segurança dados de jogo danificados ou grandes demais vindos do Mensagens, de links, do Jogar com amigos e de atualizações de conteúdo, então uma partida ou um download defeituoso não pode mais travar o jogo.
+Novidade: pacotes de categorias opcionais. O Zap continua gratuito: 9 categorias, todos os modos e todos os rankings. Mais 18 categorias vêm em cinco pacotes opcionais dentro do app (compra única de US$ 1,99 cada), e você escolhe um de graça. Uma assinatura opcional Player Won libera todos os pacotes. Amigos convidados sempre jogam de graça.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

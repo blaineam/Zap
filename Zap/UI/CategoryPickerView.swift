@@ -33,6 +33,12 @@ struct CategoryPickerView: View {
         }
         .padding(.top, 8)
         .packSheet($packRequest)
+        .onAppear {
+            if model.pendingPackSheet {
+                model.pendingPackSheet = false
+                packRequest = PackSheetRequest(slug: nil)
+            }
+        }
     }
 
     private var header: some View {

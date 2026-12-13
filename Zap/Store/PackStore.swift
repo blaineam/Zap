@@ -123,7 +123,21 @@ final class PackStore {
 
     var canClaimFreePick: Bool { freePickSlug == nil }
 
-    func price(for pack: CategoryPack) -> String? { products[pack.productID]?.displayPrice }
+    func price(for pack: CategoryPack) -> String? {
+        #if DEBUG
+        if let preview = previewPrices[pack.productID] { return preview }
+        #endif
+        return products[pack.productID]?.displayPrice
+    }
+
+    #if DEBUG
+    /// Store-screenshot scene only (`-zapScene packs`): the products are not loadable in a simulator
+    /// before App Review approves them, so the paywall is photographed with the real list prices.
+    var previewPrices: [String: String] = [:]
+    func enablePricePreview() {
+        previewPrices = Dictionary(uniqueKeysWithValues: catalog.packs.map { ($0.productID, "$1.99") })
+    }
+    #endif
 
     // MARK: Lifecycle
 
