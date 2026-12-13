@@ -37,3 +37,11 @@ Hermetic UI mode runs unlocked; `-ZapUITestFree 1` shows the free app (fixture p
   `com.blainemiller.suite` (Player Won sharing). Cross-device Player Won via CloudKit is not
   wired (needs the shared container registered).
 - Create the 5 IAPs and 4 subscriptions in ASC; label paid features in store copy (2.3.2).
+
+## Release checklist: App ID capabilities
+
+Before pushing a build, run `node scripts/check-app-id-capabilities.mjs`. It
+fails if an entitlement in `Zap.entitlements` / `ZapMessages.entitlements`
+(iCloud KVS, App Groups, Game Center, ...) isn't enabled on the matching App ID.
+Xcode Cloud cannot add capabilities itself; the export step fails with
+"Automatic signing cannot update bundle identifier ... to enable iCloud".
