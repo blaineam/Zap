@@ -22,6 +22,7 @@ final class PackReviewShotTests: XCTestCase {
         app.swipeUp(velocity: .fast)
         app.swipeUp(velocity: .fast)
         _ = app.descendants(matching: .any)["packs.playerWon"].waitForExistence(timeout: 5)
+        XCTAssertTrue(app.descendants(matching: .any)["packs.playerWon.billingNote"].exists, "3.1.2(c): trial length, billed price and auto-renew wording must sit by the subscribe button")
         shot("playerwon")
         app.terminate()
     }

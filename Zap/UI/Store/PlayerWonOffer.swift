@@ -58,6 +58,7 @@ struct PlayerWonOffer: View {
                 periodPicker
                 if tiers.count > 1 { tierPicker }
                 subscribeButton
+                if let p = selected { billingNote(p) }
             }
             Text(String(localized: String.LocalizationValue(SuiteCopy.subscriptionOnly)))
                 .font(.footnote).foregroundStyle(ZapTheme.inkDim)
@@ -190,6 +191,18 @@ struct PlayerWonOffer: View {
             .disabled(playerWon.isWorking)
             .accessibilityIdentifier("packs.playerWon.\(p.id)")
         }
+    }
+
+    /// App Review 3.1.2(c): trial length, what is billed after it, and automatic renewal, all from StoreKit.
+    private func billingNote(_ p: Product) -> some View {
+        let per = period == .yearly ? String(localized: "per year") : String(localized: "per month")
+        let text = trialDays(p).map {
+            String(localized: "\($0)-day free trial, then \(p.displayPrice) \(per). Renews automatically until you cancel in your Apple Account settings.")
+        } ?? String(localized: "\(p.displayPrice) \(per). Renews automatically until you cancel in your Apple Account settings.")
+        return Text(text)
+            .font(.footnote).foregroundStyle(ZapTheme.inkDim)
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityIdentifier("packs.playerWon.billingNote")
     }
 
     private func buttonTitle(_ p: Product) -> String {
