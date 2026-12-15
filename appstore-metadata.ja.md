@@ -36,6 +36,9 @@ Zapは一味違うトリビア。素早く答えてレースに勝ち、カー�
 
 一部のトリビア問題はOpen Trivia Database（opentdb.com）提供で、CC BY-SA 4.0ライセンスに基づきます。
 
+利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+プライバシーポリシー: https://wemiller.com/privacy/
+
 ## keywords
 クイズ,トリビア,マルチプレイヤー,ゲームセンター,iMessage,カードゲーム,脳トレ,パーティー,対戦
 
@@ -43,7 +46,7 @@ Zapは一味違うトリビア。素早く答えてレースに勝ち、カー�
 Trivia meets press-your-luck — 9言語対応。カードをめくってポイントを貯め、Zapを引かないよう注意。Game CenterやiMessageで友達と対戦。
 
 ## whats_new
-新機能：オプションのカテゴリパック。Zap は引き続き無料で遊べます（9カテゴリ、全モード、全リーダーボード）。さらに18カテゴリが、5つのアプリ内パック（各1.99ドル・買い切り）として登場し、1つは無料で選べます。オプションのPlayer Won定期購読ですべてのパックを解放できます。招待された友だちは常に無料で参加できます。
+新機能：オプションのカテゴリパック。Zap は引き続き無料で遊べます（9カテゴリ、全モード、全リーダーボード）。さらに18カテゴリが、5つのアプリ内パック（各・買い切り）として登場し、1つは無料で選べます。オプションのPlayer Won定期購読ですべてのパックを解放できます。招待された友だちは常に無料で参加できます。
 
 ## marketing_url
 https://wemiller.com/apps/zap/

@@ -36,6 +36,9 @@ Zap 是一款趣味问答游戏：快答抢先赢，再在卡牌阵中搏一搏�
 
 部分题目来自 Open Trivia Database (opentdb.com)，遵循 CC BY-SA 4.0 许可。
 
+使用条款 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+隐私政策: https://wemiller.com/privacy/
+
 ## keywords
 问答,知识竞赛,多人游戏,游戏中心,iMessage,卡牌,本地化,脑力,派对,对战
 
@@ -43,7 +46,7 @@ Zap 是一款趣味问答游戏：快答抢先赢，再在卡牌阵中搏一搏�
 趣味问答加运气挑战，现已支持9种语言。赢取比赛、翻牌存分，别抽到Zap。可在Game Center或iMessage与好友对战。
 
 ## whats_new
-新功能：可选的分类包。Zap 依然免费畅玩：9 个分类、所有模式和所有排行榜。另有 18 个分类以五个可选的应用内分类包提供（每个一次性 1.99 美元），并可免费任选一个。可选的 Player Won 订阅可解锁全部分类包。受邀的好友始终可免费加入。
+新功能：可选的分类包。Zap 依然免费畅玩：9 个分类、所有模式和所有排行榜。另有 18 个分类以五个可选的应用内分类包提供（每个一次性购买），并可免费任选一个。可选的 Player Won 订阅可解锁全部分类包。受邀的好友始终可免费加入。
 
 ## marketing_url
 https://wemiller.com/apps/zap/

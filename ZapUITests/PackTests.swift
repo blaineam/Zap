@@ -27,6 +27,8 @@ final class PackTests: ZapUITestCase {
         XCTAssertTrue(element("packs.supportNote").exists)
         XCTAssertTrue(element("packs.freePickBanner").exists)
         XCTAssertTrue(element("packs.playerWon").exists)
+        XCTAssertTrue(element("packs.terms").exists, "Terms of Use link is required next to subscriptions")
+        XCTAssertTrue(element("packs.privacy").exists)
         tap(app.buttons["packs.done"])
         waitForGone(element("packs.title"))
     }

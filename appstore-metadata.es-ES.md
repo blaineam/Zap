@@ -36,6 +36,9 @@ Ambos jugadores reciben las mismas preguntas y la misma cuadrícula barajada, as
 
 Algunas preguntas proceden de la Open Trivia Database (opentdb.com), bajo licencia CC BY-SA 4.0.
 
+Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Política de privacidad: https://wemiller.com/privacy/
+
 ## keywords
 quiz,trivia,multijugador,gamecenter,imessage,juegocartas,localización,cerebro,fiesta,duelo
 
@@ -43,7 +46,7 @@ quiz,trivia,multijugador,gamecenter,imessage,juegocartas,localización,cerebro,f
 Trivia y azar en 9 idiomas. Gana la carrera, voltea cartas y evita el Zap. Duelos en Game Center o iMessage.
 
 ## whats_new
-Novedad: paquetes de categorías opcionales. Zap sigue siendo gratis: 9 categorías, todos los modos y todas las clasificaciones. Otras 18 categorías vienen en cinco paquetes opcionales dentro de la app (pago único de 1,99 $ cada uno) y puedes elegir uno gratis. Una suscripción opcional Player Won desbloquea todos los paquetes. Los amigos que inviten siempre juegan gratis.
+Novedad: paquetes de categorías opcionales. Zap sigue siendo gratis: 9 categorías, todos los modos y todas las clasificaciones. Otras 18 categorías vienen en cinco paquetes opcionales dentro de la app (pago único cada uno) y puedes elegir uno gratis. Una suscripción opcional Player Won desbloquea todos los paquetes. Los amigos que inviten siempre juegan gratis.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

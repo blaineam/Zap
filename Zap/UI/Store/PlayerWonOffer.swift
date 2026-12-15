@@ -61,6 +61,13 @@ struct PlayerWonOffer: View {
             }
             Text(String(localized: String.LocalizationValue(SuiteCopy.subscriptionOnly)))
                 .font(.footnote).foregroundStyle(ZapTheme.inkDim)
+            HStack(spacing: 16) {
+                Link("Terms of Use", destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!)
+                    .accessibilityIdentifier("packs.terms")
+                Link("Privacy Policy", destination: URL(string: "https://wemiller.com/privacy/")!)
+                    .accessibilityIdentifier("packs.privacy")
+            }
+            .font(.footnote.weight(.semibold))
         }
         .padding(18)
         .background(

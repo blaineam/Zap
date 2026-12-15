@@ -36,6 +36,9 @@ Beide Spieler bekommen dieselben Fragen und dasselbe gemischte Raster, deshalb e
 
 Einige Quizfragen stammen aus der Open Trivia Database (opentdb.com), lizenziert unter CC BY-SA 4.0.
 
+Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Datenschutzerklärung: https://wemiller.com/privacy/
+
 ## keywords
 quiz,trivia,mehrspieler,gamecenter,imessage,kartenspiel,übersetzung,gehirn,party,duell
 
@@ -43,7 +46,7 @@ quiz,trivia,mehrspieler,gamecenter,imessage,kartenspiel,übersetzung,gehirn,part
 Trivia trifft auf Risiko – jetzt in 9 Sprachen. Punkte sichern, Karten umdrehen, kein Zap ziehen. Duelle in Game Center oder iMessage.
 
 ## whats_new
-Neu: optionale Kategoriepakete. Zap bleibt kostenlos spielbar: 9 Kategorien, alle Modi und alle Bestenlisten. 18 weitere Kategorien gibt es in fünf optionalen In-App-Paketen (einmalig je 1,99 $); ein Paket deiner Wahl bekommst du gratis. Ein optionales Player-Won-Abo schaltet alle Pakete frei. Eingeladene Freunde spielen immer kostenlos mit.
+Neu: optionale Kategoriepakete. Zap bleibt kostenlos spielbar: 9 Kategorien, alle Modi und alle Bestenlisten. 18 weitere Kategorien gibt es in fünf optionalen In-App-Paketen (jeweils einmaliger Kauf); ein Paket deiner Wahl bekommst du gratis. Ein optionales Player-Won-Abo schaltet alle Pakete frei. Eingeladene Freunde spielen immer kostenlos mit.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

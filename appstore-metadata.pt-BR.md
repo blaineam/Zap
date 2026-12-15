@@ -36,6 +36,9 @@ Ambos os jogadores recebem as mesmas perguntas e o mesmo tabuleiro embaralhado, 
 
 Algumas perguntas são fornecidas pelo Open Trivia Database (opentdb.com), licenciado sob CC BY-SA 4.0.
 
+Termos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Política de Privacidade: https://wemiller.com/privacy/
+
 ## keywords
 quiz,trivia,multiplayer,gamecenter,imessage,jogocartas,localização,cérebro,festa,duelo
 
@@ -43,7 +46,7 @@ quiz,trivia,multiplayer,gamecenter,imessage,jogocartas,localização,cérebro,fe
 Trivia encontra o risco — agora em 9 idiomas. Vence a corrida, vire cartas para guardar pontos e não tire um Zap. Desafie amigos no Game Center ou no iMessage.
 
 ## whats_new
-Novidade: pacotes de categorias opcionais. O Zap continua gratuito: 9 categorias, todos os modos e todos os rankings. Mais 18 categorias vêm em cinco pacotes opcionais dentro do app (compra única de US$ 1,99 cada), e você escolhe um de graça. Uma assinatura opcional Player Won libera todos os pacotes. Amigos convidados sempre jogam de graça.
+Novidade: pacotes de categorias opcionais. O Zap continua gratuito: 9 categorias, todos os modos e todos os rankings. Mais 18 categorias vêm em cinco pacotes opcionais dentro do app (compra única cada), e você escolhe um de graça. Uma assinatura opcional Player Won libera todos os pacotes. Amigos convidados sempre jogam de graça.
 
 ## marketing_url
 https://wemiller.com/apps/zap/

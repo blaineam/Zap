@@ -30,6 +30,9 @@ Both players get the same questions and the same shuffled grid, so every duel co
 
 Some trivia questions are provided by the Open Trivia Database (opentdb.com), licensed under CC BY-SA 4.0.
 
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://wemiller.com/privacy/
+
 ## keywords
 quiz,trivia,multiplayer,gamecenter,imessage,cardgame,localization,brain,party,duel
 
@@ -37,7 +40,7 @@ quiz,trivia,multiplayer,gamecenter,imessage,cardgame,localization,brain,party,du
 Trivia meets press-your-luck — now in 9 languages. Win the race, flip cards to bank points, and don't draw a Zap. Duel friends on Game Center or in iMessage.
 
 ## whats_new
-New: optional Category Packs. Zap stays free to play: 9 categories, every mode and every leaderboard. 18 more categories come in five optional in-app packs (one-time $1.99 each), and you choose one pack free. An optional Player Won subscription unlocks every pack. Friends you invite always join free.
+New: optional Category Packs. Zap stays free to play: 9 categories, every mode and every leaderboard. 18 more categories come in five optional in-app packs (one-time purchase each), and you choose one pack free. An optional Player Won subscription unlocks every pack. Friends you invite always join free.
 
 ## marketing_url
 https://wemiller.com/apps/zap/
