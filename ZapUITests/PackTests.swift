@@ -29,6 +29,9 @@ final class PackTests: ZapUITestCase {
         XCTAssertTrue(element("packs.playerWon").exists)
         XCTAssertTrue(element("packs.terms").exists, "Terms of Use link is required next to subscriptions")
         XCTAssertTrue(element("packs.privacy").exists)
+        // UI-test mode has no store products: the offer must say so and offer a retry, never an empty card.
+        XCTAssertTrue(element("packs.playerWon.unavailable").exists, "prices-unavailable message")
+        XCTAssertTrue(element("packs.playerWon.retry").exists, "retry button")
         tap(app.buttons["packs.done"])
         waitForGone(element("packs.title"))
     }

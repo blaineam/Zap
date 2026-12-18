@@ -70,6 +70,7 @@ final class PlayerWon {
     private(set) var tier: SuiteTier?
     private(set) var products: [Product] = []
     private(set) var isWorking = false
+    private(set) var isLoadingProducts = false
     var message: String?
     private(set) var needsRefreshHint = false
     /// Called after every refresh so `PackStore` re-reads the cached bundle answer.
@@ -141,6 +142,8 @@ final class PlayerWon {
     }
 
     func loadProducts() async {
+        isLoadingProducts = true
+        defer { isLoadingProducts = false }
         let ids = StoreKitSuiteSource.productIDs(bundleID: Self.bundleID, family: .game)
         let found = (try? await Product.products(for: ids)) ?? []
         products = found.sorted { $0.price < $1.price }

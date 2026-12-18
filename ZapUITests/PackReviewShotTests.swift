@@ -23,6 +23,9 @@ final class PackReviewShotTests: XCTestCase {
         app.swipeUp(velocity: .fast)
         _ = app.descendants(matching: .any)["packs.playerWon"].waitForExistence(timeout: 5)
         XCTAssertTrue(app.descendants(matching: .any)["packs.playerWon.billingNote"].exists, "3.1.2(c): trial length, billed price and auto-renew wording must sit by the subscribe button")
+        for t in ["playerwon", "ultimate"] { for per in ["yearly", "monthly"] {
+            XCTAssertTrue(app.descendants(matching: .any)["packs.playerWon.plan.\(t).\(per)"].exists, "2.1(b): \(t) \(per) plan must be visible without any extra tap")
+        } }
         shot("playerwon")
         app.terminate()
     }

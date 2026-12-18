@@ -55,10 +55,12 @@ struct PlayerWonOffer: View {
                 benefit("hand.thumbsup.fill", "Cancel any time. The free game stays free.")
             }
             if !playerWon.products.isEmpty {
-                periodPicker
-                if tiers.count > 1 { tierPicker }
+                // Every plan is on screen at once: Player Won and Ultimate, each yearly and monthly.
+                ForEach(tiers, id: \.self) { tierCard($0) }
                 subscribeButton
                 if let p = selected { billingNote(p) }
+            } else {
+                unavailable
             }
             Text(String(localized: String.LocalizationValue(SuiteCopy.subscriptionOnly)))
                 .font(.footnote).foregroundStyle(ZapTheme.inkDim)
@@ -106,18 +108,54 @@ struct PlayerWonOffer: View {
         }
     }
 
-    private var periodPicker: some View {
-        ViewThatFits(in: .horizontal) {
-            HStack(spacing: 10) { planChip(.yearly, title: "Yearly"); planChip(.monthly, title: "Monthly") }
-            VStack(spacing: 10) { planChip(.yearly, title: "Yearly"); planChip(.monthly, title: "Monthly") }
+    private func tierCard(_ t: SuiteTier) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(verbatim: t == .ultimate ? "Ultimate" : "Player Won").font(.headline.weight(.heavy))
+                    .foregroundStyle(ZapTheme.ink)
+                Text(t == .ultimate ? "Games and utility apps" : "All games")
+                    .font(.caption).foregroundStyle(ZapTheme.inkDim)
+            }
+            .accessibilityElement(children: .combine)
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 10) { planChip(t, .yearly, title: "Yearly"); planChip(t, .monthly, title: "Monthly") }
+                VStack(spacing: 10) { planChip(t, .yearly, title: "Yearly"); planChip(t, .monthly, title: "Monthly") }
+            }
         }
-        .padding(.top, 8)
+        .padding(.top, 6)
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("packs.playerWon.tier.\(t.rawValue)")
     }
 
-    private func planChip(_ p: SuitePeriod, title: LocalizedStringKey) -> some View {
-        let on = period == p
-        let prod = product(tier, p)
-        return Button { period = p } label: {
+    /// No products came back (offline, store down, or not yet loaded): say so and let the player retry.
+    private var unavailable: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            if playerWon.isLoadingProducts {
+                HStack(spacing: 10) {
+                    ProgressView()
+                    Text("Loading prices…").font(.subheadline).foregroundStyle(ZapTheme.inkDim)
+                }
+            } else {
+                Text("Prices are unavailable right now. Check your connection and try again.")
+                    .font(.subheadline).foregroundStyle(ZapTheme.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier("packs.playerWon.unavailable")
+                Button { Task { await playerWon.loadProducts() } } label: {
+                    Text("Try Again").font(.headline.weight(.heavy)).foregroundStyle(.white)
+                        .frame(maxWidth: .infinity).padding(.vertical, 12)
+                        .background(Capsule().fill(LinearGradient(colors: [ZapTheme.voltBlue, ZapTheme.voltPurple], startPoint: .leading, endPoint: .trailing)))
+                }
+                .buttonStyle(.plain)
+                .accessibilityIdentifier("packs.playerWon.retry")
+            }
+        }
+        .padding(.top, 6)
+    }
+
+    private func planChip(_ t: SuiteTier, _ p: SuitePeriod, title: LocalizedStringKey) -> some View {
+        let on = tier == t && period == p
+        let prod = product(t, p)
+        return Button { tier = t; period = p } label: {
             VStack(spacing: 3) {
                 Text(title).font(.subheadline.weight(.bold))
                 if let prod {
@@ -133,7 +171,7 @@ struct PlayerWonOffer: View {
             .foregroundStyle(ZapTheme.ink)
             .frame(maxWidth: .infinity).padding(.vertical, 12)
             .overlay(alignment: .top) {
-                if p == .yearly, let s = saving(tier) {
+                if p == .yearly, let s = saving(t) {
                     Text(s).font(.caption2.weight(.heavy)).foregroundStyle(.white)
                         .padding(.horizontal, 8).padding(.vertical, 3)
                         .background(Capsule().fill(ZapTheme.voltPurple))
@@ -147,28 +185,7 @@ struct PlayerWonOffer: View {
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(on ? .isSelected : [])
-        .accessibilityIdentifier("packs.playerWon.period.\(p.rawValue)")
-    }
-
-    private var tierPicker: some View {
-        HStack(spacing: 8) {
-            ForEach(tiers, id: \.self) { t in
-                Button { tier = t } label: {
-                    VStack(spacing: 2) {
-                        Text(verbatim: t == .ultimate ? "Ultimate" : "Player Won").font(.footnote.weight(.bold))
-                        Text(t == .ultimate ? "Games and utility apps" : "All games")
-                            .font(.caption2).foregroundStyle(ZapTheme.inkDim)
-                    }
-                    .foregroundStyle(ZapTheme.ink)
-                    .frame(maxWidth: .infinity).padding(.vertical, 8)
-                    .background(Capsule().fill(tier == t ? ZapTheme.voltBlue.opacity(0.28) : Color.white.opacity(0.05)))
-                    .overlay(Capsule().strokeBorder(tier == t ? ZapTheme.voltBlue : Color.clear, lineWidth: 2))
-                }
-                .buttonStyle(.plain)
-                .accessibilityAddTraits(tier == t ? .isSelected : [])
-                .accessibilityIdentifier("packs.playerWon.tier.\(t.rawValue)")
-            }
-        }
+        .accessibilityIdentifier("packs.playerWon.plan.\(t.rawValue).\(p.rawValue)")
     }
 
     @ViewBuilder private var subscribeButton: some View {
