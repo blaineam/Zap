@@ -89,6 +89,21 @@ export default {
       tags: ['regression'],
     },
 
+    // ── Ultimate Lifetime + Redeem offer code: the ids that must match App Store Connect, the Ultimate-only rule, the card
+    //    staying hidden until the store returns the product, and the nine-language copy. Fast; also part of `app-unit`.
+    lifetime: {
+      type: 'xcodebuild-test',
+      project: 'Zap.xcodeproj',
+      scheme: 'Zap',
+      destination: 'platform=iOS Simulator,name=iPhone 17 Pro',
+      platform: 'ios',
+      xcodegen: true,
+      derivedDataPath: DERIVED_DATA,
+      extraArgs: ['-only-testing:ZapTests/LifetimeUnlockTests', '-collect-test-diagnostics', 'never'],
+      description: 'Ultimate Lifetime card + offer-code plumbing (LifetimeUnlockTests)',
+      tags: ['regression'],
+    },
+
     // ── iOS: a BUILD gate, deliberately not a test gate.
     //
     //    Kept alongside `app-unit` because it builds the whole scheme,
@@ -199,5 +214,5 @@ export default {
     // Capture with scripts/ instead.
   },
 
-  release: { requireGreen: ['core', 'core-coverage', 'app-unit', 'ios', 'ui', 'ui-ipad', 'content-tools', 'content-tests'] },
+  release: { requireGreen: ['core', 'core-coverage', 'app-unit', 'lifetime', 'ios', 'ui', 'ui-ipad', 'content-tools', 'content-tests'] },
 };
