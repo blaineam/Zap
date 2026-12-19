@@ -213,6 +213,21 @@ schemes:
     archive:
       config: Release
 
+  # App Review screenshots of the purchases: the real pack sheet against the local StoreKit configuration.
+  ZapReview:
+    build:
+      targets:
+        Zap: all
+        ZapUITests: [test]
+    run:
+      config: Debug
+      storeKitConfiguration: Zap.storekit
+    test:
+      config: Debug
+      storeKitConfiguration: Zap.storekit
+      targets:
+        - ZapUITests
+
   # UI tests only (the Zap scheme keeps ZapTests + the screenshot rig).
   ZapUITests:
     build:

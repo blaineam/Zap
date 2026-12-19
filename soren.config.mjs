@@ -169,6 +169,16 @@ export default {
     //      xcrun simctl create "Zap UI iPad Pro 13-inch (M5)" \
     //        com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB \
     //        com.apple.CoreSimulator.SimRuntime.iOS-27-0
+    'review-shot': {
+      type: 'xcodebuild-test',
+      project: 'Zap.xcodeproj',
+      scheme: 'ZapReview',
+      destination: 'platform=iOS Simulator,name=Zap UI iPhone 17 Pro Max',
+      platform: 'ios',
+      xcodegen: true,
+      description: 'App Review screenshot of the Ultimate Lifetime purchase, from the StoreKit configuration',
+      extraArgs: ['-collect-test-diagnostics', 'never', '-only-testing:ZapUITests/ReviewShotUITests'],
+    },
     'ui-ipad': {
       coverageExclude: ['TetherKit'], // the vendored cross-play package: its own repo tests it
       coverageFloor: 48, // lowered 2026-12-09 (measured 48.6%): online and realtime screens have no UI-test fixture; their logic is unit-tested in app-unit
