@@ -59,11 +59,13 @@ struct PlayerWonOffer: View {
                 ForEach(tiers, id: \.self) { tierCard($0) }
                 subscribeButton
                 if let p = selected { billingNote(p) }
+                lifetimeCard
             } else {
                 unavailable
             }
             Text(String(localized: String.LocalizationValue(SuiteCopy.subscriptionOnly)))
                 .font(.footnote).foregroundStyle(ZapTheme.inkDim)
+            redeemButton
             HStack(spacing: 16) {
                 Link("Terms of Use", destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!)
                     .accessibilityIdentifier("packs.terms")
@@ -220,6 +222,45 @@ struct PlayerWonOffer: View {
             .font(.footnote).foregroundStyle(ZapTheme.inkDim)
             .fixedSize(horizontal: false, vertical: true)
             .accessibilityIdentifier("packs.playerWon.billingNote")
+    }
+
+    /// Ultimate Lifetime: one payment, no subscription. Shown only once the store returns the product.
+    @ViewBuilder private var lifetimeCard: some View {
+        if let p = playerWon.lifetimeProduct {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("Ultimate Lifetime").font(.headline.weight(.heavy)).foregroundStyle(ZapTheme.ink)
+                Text("One payment. Every app and game, for good.")
+                    .font(.subheadline).foregroundStyle(ZapTheme.voltBlue)
+                Text(String(localized: String.LocalizationValue(SuiteCopy.lifetimeNote)))
+                    .font(.footnote).foregroundStyle(ZapTheme.inkDim)
+                    .fixedSize(horizontal: false, vertical: true)
+                Button { Task { await playerWon.buy(p) } } label: {
+                    Text("Buy for \(p.displayPrice)").font(.headline.weight(.heavy)).foregroundStyle(.white)
+                        .frame(maxWidth: .infinity).padding(.vertical, 14)
+                        .background(Capsule().fill(LinearGradient(colors: [ZapTheme.voltPurple, ZapTheme.voltBlue], startPoint: .leading, endPoint: .trailing)))
+                }
+                .buttonStyle(.plain)
+                .disabled(playerWon.isWorking)
+                .accessibilityIdentifier("packs.playerWon.\(p.id)")
+            }
+            .padding(14)
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(0.06))
+                .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous).strokeBorder(Color.white.opacity(0.14), lineWidth: 1)))
+            .accessibilityElement(children: .contain)
+            .accessibilityIdentifier("packs.playerWon.lifetime")
+        }
+    }
+
+    /// Apple's own redeem sheet: how a gifted offer code is claimed. The purchase arrives through Transaction.updates.
+    @ViewBuilder private var redeemButton: some View {
+        if SuiteOfferCode.isSupported {
+            Button { Task { await SuiteOfferCode.present() } } label: {
+                Label("Redeem offer code", systemImage: "gift")
+                    .font(.subheadline.weight(.semibold)).foregroundStyle(ZapTheme.voltBlue)
+            }
+            .buttonStyle(.plain)
+            .accessibilityIdentifier("packs.playerWon.redeem")
+        }
     }
 
     private func buttonTitle(_ p: Product) -> String {

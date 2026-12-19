@@ -153,6 +153,11 @@ final class PlayerWon {
         products.filter { SuiteProductID.parse($0.id)?.tier == tier }
     }
 
+    /// The one-time Ultimate Lifetime product, once the store returns it.
+    var lifetimeProduct: Product? {
+        products.first { SuiteProductID.parse($0.id)?.period == .lifetime }
+    }
+
     func buy(_ product: Product) async {
         isWorking = true
         defer { isWorking = false }
