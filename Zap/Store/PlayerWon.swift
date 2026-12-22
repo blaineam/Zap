@@ -205,7 +205,9 @@ enum PackWiring {
 /// A finished match is the win; the menu is the calm moment, so it can never land on a match or a result.
 @MainActor
 enum PlansOffer {
-    static let center: SuiteOfferCenter = {
+    static let center = makeCenter()
+
+    private static func makeCenter() -> SuiteOfferCenter {
         let center = SuiteOfferCenter(
             policy: SuiteOfferPolicy(appID: PlayerWon.bundleID, rules: .game),
             productIDs: StoreKitSuiteSource.productIDs(bundleID: PlayerWon.bundleID, family: .game) + PackStore.shared.catalog.productIDs,
@@ -218,7 +220,7 @@ enum PlansOffer {
         center.isEnabled = !UITestMode.isActive
         #endif
         return center
-    }()
+    }
 }
 
 extension PackStore {
