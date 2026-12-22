@@ -1,4 +1,5 @@
 import Combine
+import MillerSuite
 import SwiftUI
 import SpriteKit
 import ZapCore
@@ -54,7 +55,10 @@ struct MainMenuView: View {
                 .accessibilityIdentifier("menu.trophy")
             }
         }
+        .suiteOffer(PlansOffer.center) { PackSheet() }
+        .onDisappear { PlansOffer.center.startedSomething() }
         .onAppear {
+            PlansOffer.center.calmMoment()
             boltPulse = true
             withAnimation(.linear(duration: 2.6).repeatForever(autoreverses: false)) { shimmer = true }
             withAnimation(.spring(response: 0.6, dampingFraction: 0.7).delay(0.15)) { appear = true }
