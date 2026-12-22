@@ -212,11 +212,16 @@ enum PlansOffer {
             ownership: {
                 await PackStore.shared.refresh()
                 await PlayerWon.shared.refresh()
-                return await .check(alreadyPaid: PlayerWon.shared.isActive || !PackStore.shared.ownedSlugs.isEmpty)
+                return await .check(alreadyPaid: PlayerWon.shared.isActive || PackStore.shared.hasPaid)
             })
         #if DEBUG
         center.isEnabled = !UITestMode.isActive
         #endif
         return center
     }()
+}
+
+extension PackStore {
+    /// Whether anything was ever paid for here: the game while it had a price, a pack or a plan. The free pack is not a purchase.
+    var hasPaid: Bool { bundleActive || !ownedSlugs.isEmpty }
 }
