@@ -4,6 +4,9 @@ All notable changes to Zap are documented here.
 
 ## Unreleased
 
+### Fixed
+- Paywall support note no longer says "in his spare time" (matches the shared wording).
+
 Ultimate Lifetime and offer codes in the Player Won sheet: when the store returns the one-time Ultimate Lifetime product, a card offers it (one payment, no subscription, unlocks every app and game in the Miller Suite and Player Won), and a Redeem offer code button opens Apple's own sheet so a gifted code can be claimed. Nothing changes for anyone who does not use them; the lifetime card stays hidden until the product exists in the store.
 
 App Review screenshot of the Ultimate Lifetime purchase is captured by a Soren suite (`review-shot`) from a StoreKit configuration or the DEBUG capture scene, and attached to the product in App Store Connect.
