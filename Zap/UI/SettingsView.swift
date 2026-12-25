@@ -29,7 +29,7 @@ struct SettingsView: View {
                     Section("Category Packs") {
                         Button { packRequest = PackSheetRequest(slug: nil) } label: {
                             HStack {
-                                Text("Category Packs"); Spacer()
+                                Text("Packs and plans"); Spacer()
                                 Text(packSummary).foregroundStyle(ZapTheme.inkDim)
                                 Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(ZapTheme.inkDim)
                             }

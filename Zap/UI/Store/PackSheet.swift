@@ -36,6 +36,10 @@ struct PackSheet: View {
     @State private var gridWidth: CGFloat = 0
 
     var body: some View {
+        page.onAppear { PlansOffer.center.plansOpened() }
+    }
+
+    private var page: some View {
         NavigationStack {
             ZStack {
                 backdrop

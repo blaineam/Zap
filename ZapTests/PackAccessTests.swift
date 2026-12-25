@@ -177,6 +177,18 @@ final class PackStoreTests: XCTestCase {
         XCTAssertTrue(store.isOwned(PackCatalog.live.pack(slug: "popculture")!))
     }
 
+    /// Who is never offered the plans: a pack or a plan counts, the free pick does not.
+    func testBuyersAreNeverOfferedThePlans() async {
+        let fresh = make(pick: [MemoryFreePick("teamsports")])
+        await fresh.refresh()
+        XCTAssertFalse(fresh.hasPaid)
+        let owner = make(FakeSource(owned: ["com.blainemiller.zap.pack.popculture"]))
+        await owner.refresh()
+        XCTAssertTrue(owner.hasPaid)
+        fresh.bundles = [ActiveBundle()]
+        XCTAssertTrue(fresh.hasPaid)
+    }
+
     func testBuyUnlocksAndCachesForOffline() async {
         let store = make()
         await store.buy(PackCatalog.live.pack(slug: "legends")!)

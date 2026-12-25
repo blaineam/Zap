@@ -1,3 +1,4 @@
+import MillerSuite
 import SwiftUI
 import ZapCore
 import MillerKit
@@ -40,9 +41,10 @@ struct ResultsView: View {
             // Reaching the results screen means a match was played to the end —
             // the completed outcome this app exists to produce.
             rating.recordSignificantAction()
+            PlansOffer.center.finishedSomething()
         }
         // The ask rides the same appearance, so it can only land on the results
         // screen and never mid-question.
-        .requestReviewAfterSuccess(rating, when: appear)
+        .requestReviewAfterSuccess(rating, when: appear && PlansOffer.center.mayAskForReview)
     }
 }

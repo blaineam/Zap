@@ -198,3 +198,32 @@ enum PackWiring {
         Task { await PackStore.shared.refresh(); await PlayerWon.shared.refresh() }
     }
 }
+
+// MARK: - Offering the plans
+
+/// Shows the packs and plans on its own, rarely, to someone who keeps playing and has bought nothing (the shared rule: MillerSuite, SuiteOffer.swift).
+/// A finished match is the win; the menu is the calm moment, so it can never land on a match or a result.
+@MainActor
+enum PlansOffer {
+    static let center = makeCenter()
+
+    private static func makeCenter() -> SuiteOfferCenter {
+        let center = SuiteOfferCenter(
+            policy: SuiteOfferPolicy(appID: PlayerWon.bundleID, rules: .game),
+            productIDs: StoreKitSuiteSource.productIDs(bundleID: PlayerWon.bundleID, family: .game) + PackStore.shared.catalog.productIDs,
+            ownership: {
+                await PackStore.shared.refresh()
+                await PlayerWon.shared.refresh()
+                return await .check(alreadyPaid: PlayerWon.shared.isActive || PackStore.shared.hasPaid)
+            })
+        #if DEBUG
+        center.isEnabled = !UITestMode.isActive
+        #endif
+        return center
+    }
+}
+
+extension PackStore {
+    /// Whether anything was ever paid for here: the game while it had a price, a pack or a plan. The free pack is not a purchase.
+    var hasPaid: Bool { bundleActive || !ownedSlugs.isEmpty }
+}
