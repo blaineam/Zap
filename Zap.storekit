@@ -1,123 +1,208 @@
 {
-  "identifier": "Z4P00001",
-  "nonRenewingSubscriptions": [],
-  "products": [
+  "identifier" : "Z4P00001",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
     {
-      "displayPrice": "499.99",
-      "familyShareable": false,
-      "internalID": "ZAP_SUITE_ULTIMATE_LIFETIME",
-      "localizations": [
+      "displayPrice" : "499.99",
+      "familyShareable" : false,
+      "internalID" : "ZAP_SUITE_ULTIMATE_LIFETIME",
+      "localizations" : [
         {
-          "description": "Unlocks every app and game for good",
-          "displayName": "Ultimate Lifetime",
-          "locale": "en_US"
+          "description" : "Unlocks every app and game for good",
+          "displayName" : "Ultimate Lifetime",
+          "locale" : "en_US"
         }
       ],
-      "productID": "com.blainemiller.zap.suite.ultimate.lifetime",
-      "referenceName": "Ultimate Lifetime",
-      "type": "NonConsumable"
+      "productID" : "com.blainemiller.zap.suite.ultimate.lifetime",
+      "referenceName" : "Ultimate Lifetime",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : true,
+      "internalID" : "ZAP_TEAMSPORTS",
+      "localizations" : [
+        {
+          "description" : "Team Sports",
+          "displayName" : "Team Sports",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.blainemiller.zap.pack.teamsports",
+      "referenceName" : "Team Sports",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : true,
+      "internalID" : "ZAP_SPORTSWHEELS",
+      "localizations" : [
+        {
+          "description" : "Sports & Wheels",
+          "displayName" : "Sports & Wheels",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.blainemiller.zap.pack.sportswheels",
+      "referenceName" : "Sports & Wheels",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : true,
+      "internalID" : "ZAP_POPCULTURE",
+      "localizations" : [
+        {
+          "description" : "Pop Culture",
+          "displayName" : "Pop Culture",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.blainemiller.zap.pack.popculture",
+      "referenceName" : "Pop Culture",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : true,
+      "internalID" : "ZAP_GAMESTECH",
+      "localizations" : [
+        {
+          "description" : "Games & Tech",
+          "displayName" : "Games & Tech",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.blainemiller.zap.pack.gamestech",
+      "referenceName" : "Games & Tech",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : true,
+      "internalID" : "ZAP_LEGENDS",
+      "localizations" : [
+        {
+          "description" : "Legends & Lore",
+          "displayName" : "Legends & Lore",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.blainemiller.zap.pack.legends",
+      "referenceName" : "Legends & Lore",
+      "type" : "NonConsumable"
     }
   ],
-  "settings": {},
-  "subscriptionGroups": [
+  "settings" : {},
+  "subscriptionGroups" : [
     {
-      "id": "A1B2C3D4",
-      "localizations": [],
-      "name": "Player Won",
-      "subscriptions": [
+      "id" : "A1B2C3D4",
+      "localizations" : [],
+      "name" : "Player Won",
+      "subscriptions" : [
         {
-          "adHocOffers": [],
-          "codeOffers": [],
-          "displayPrice": "4.99",
-          "familyShareable": false,
-          "groupNumber": 1,
-          "internalID": "ZAP_SUITE_PLAYERWON_MONTHLY",
-          "introductoryOffer": null,
-          "localizations": [
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "5.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "ZAP_SUITE_PLAYERWON_MONTHLY",
+          "introductoryOffer" : null,
+          "localizations" : [
             {
-              "description": "Unlocks every Player Won game",
-              "displayName": "Player Won monthly",
-              "locale": "en_US"
+              "description" : "Unlocks every Player Won game",
+              "displayName" : "Player Won monthly",
+              "locale" : "en_US"
             }
           ],
-          "productID": "com.blainemiller.zap.suite.playerwon.monthly",
-          "recurringSubscriptionPeriod": "P1M",
-          "referenceName": "playerwon monthly",
-          "subscriptionGroupID": "A1B2C3D4",
-          "type": "RecurringSubscription",
-          "winbackOffers": []
+          "productID" : "com.blainemiller.zap.suite.playerwon.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "playerwon monthly",
+          "subscriptionGroupID" : "A1B2C3D4",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
         },
         {
-          "adHocOffers": [],
-          "codeOffers": [],
-          "displayPrice": "39.99",
-          "familyShareable": false,
-          "groupNumber": 1,
-          "internalID": "ZAP_SUITE_PLAYERWON_YEARLY",
-          "introductoryOffer": null,
-          "localizations": [
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "49.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "ZAP_SUITE_PLAYERWON_YEARLY",
+          "introductoryOffer" : {
+            "internalID" : "TRIAL_PLAYERWON_YEARLY",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
             {
-              "description": "Unlocks every Player Won game",
-              "displayName": "Player Won yearly",
-              "locale": "en_US"
+              "description" : "Unlocks every Player Won game",
+              "displayName" : "Player Won yearly",
+              "locale" : "en_US"
             }
           ],
-          "productID": "com.blainemiller.zap.suite.playerwon.yearly",
-          "recurringSubscriptionPeriod": "P1Y",
-          "referenceName": "playerwon yearly",
-          "subscriptionGroupID": "A1B2C3D4",
-          "type": "RecurringSubscription",
-          "winbackOffers": []
+          "productID" : "com.blainemiller.zap.suite.playerwon.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "playerwon yearly",
+          "subscriptionGroupID" : "A1B2C3D4",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
         },
         {
-          "adHocOffers": [],
-          "codeOffers": [],
-          "displayPrice": "9.99",
-          "familyShareable": false,
-          "groupNumber": 1,
-          "internalID": "ZAP_SUITE_ULTIMATE_MONTHLY",
-          "introductoryOffer": null,
-          "localizations": [
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "17.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "ZAP_SUITE_ULTIMATE_MONTHLY",
+          "introductoryOffer" : null,
+          "localizations" : [
             {
-              "description": "Unlocks every Player Won game",
-              "displayName": "Ultimate monthly",
-              "locale": "en_US"
+              "description" : "Unlocks every Player Won game",
+              "displayName" : "Ultimate monthly",
+              "locale" : "en_US"
             }
           ],
-          "productID": "com.blainemiller.zap.suite.ultimate.monthly",
-          "recurringSubscriptionPeriod": "P1M",
-          "referenceName": "ultimate monthly",
-          "subscriptionGroupID": "A1B2C3D4",
-          "type": "RecurringSubscription",
-          "winbackOffers": []
+          "productID" : "com.blainemiller.zap.suite.ultimate.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "ultimate monthly",
+          "subscriptionGroupID" : "A1B2C3D4",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
         },
         {
-          "adHocOffers": [],
-          "codeOffers": [],
-          "displayPrice": "79.99",
-          "familyShareable": false,
-          "groupNumber": 1,
-          "internalID": "ZAP_SUITE_ULTIMATE_YEARLY",
-          "introductoryOffer": null,
-          "localizations": [
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "149.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "ZAP_SUITE_ULTIMATE_YEARLY",
+          "introductoryOffer" : {
+            "internalID" : "TRIAL_ULTIMATE_YEARLY",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
             {
-              "description": "Unlocks every Player Won game",
-              "displayName": "Ultimate yearly",
-              "locale": "en_US"
+              "description" : "Unlocks every Player Won game",
+              "displayName" : "Ultimate yearly",
+              "locale" : "en_US"
             }
           ],
-          "productID": "com.blainemiller.zap.suite.ultimate.yearly",
-          "recurringSubscriptionPeriod": "P1Y",
-          "referenceName": "ultimate yearly",
-          "subscriptionGroupID": "A1B2C3D4",
-          "type": "RecurringSubscription",
-          "winbackOffers": []
+          "productID" : "com.blainemiller.zap.suite.ultimate.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "ultimate yearly",
+          "subscriptionGroupID" : "A1B2C3D4",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
         }
       ]
     }
   ],
-  "version": {
-    "major": 4,
-    "minor": 0
+  "version" : {
+    "major" : 4,
+    "minor" : 0
   }
 }

@@ -4,6 +4,9 @@ All notable changes to Zap are documented here.
 
 ## Unreleased
 
+### Changed
+- **A new screen for packs and plans**, drawn with the game's own pictures: the packs, the free pick, and Player Won or Ultimate with the price, terms, Restore and legal links always in view. The plans are offered by themselves after the first finished game, never over a result.
+
 ### Fixed
 - Paywall support note no longer says "in his spare time" (matches the shared wording).
 

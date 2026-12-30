@@ -424,13 +424,14 @@ final class PackSurfaceTests: XCTestCase {
     }
 
     func testPackSheetRendersEveryPackTheNoteAndPlayerWon() {
-        let h = HostedView(PackSheet(focus: "legends").environmentObject(model(["bible", "mythology", "celebrities"])))
-        XCTAssertTrue(h.hasLabel("Category Packs"))
-        XCTAssertNotNil(h.element(identifier: "packs.card.teamsports"))
-        XCTAssertNotNil(h.element(identifier: "packs.card.legends"))
-        XCTAssertNotNil(h.element(identifier: "packs.supportNote"))
-        XCTAssertNotNil(h.element(identifier: "packs.playerWon"))
-        XCTAssertNotNil(h.element(identifier: "packs.restore"))
+        let h = HostedView(PackSheet(focus: "legends").environmentObject(model(["bible", "mythology", "celebrities"])),
+                           size: CGSize(width: 390, height: 4000)) // tall, so the lazy pack grid is all laid out
+        XCTAssertNotNil(h.element(identifier: "SuiteShowcaseHeadline"))
+        XCTAssertNotNil(h.element(identifier: "SuitePack.com.blainemiller.zap.pack.teamsports"))
+        XCTAssertNotNil(h.element(identifier: "SuitePack.com.blainemiller.zap.pack.legends"))
+        XCTAssertNotNil(h.element(identifier: "SuiteSupportNote"))
+        XCTAssertNotNil(h.element(identifier: "SuiteShowcaseRestore"))
+        XCTAssertEqual(SuiteShowcaseContent.zap().bundles.map(\.tier), [.playerWon, .ultimate])
     }
 
     func testLockedTileDoesNotStartAGameButAFreeOneDoes() {

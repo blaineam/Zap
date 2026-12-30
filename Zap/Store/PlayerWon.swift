@@ -68,6 +68,8 @@ final class PlayerWon {
 
     let bundle: PlayerWonBundle
     private(set) var tier: SuiteTier?
+    /// Ultimate Lifetime is owned: there is no plan left to sell this person.
+    private(set) var ownsForGood = false
     private(set) var products: [Product] = []
     private(set) var isWorking = false
     private(set) var isLoadingProducts = false
@@ -136,6 +138,7 @@ final class PlayerWon {
         let covered = await access.covers(bundleID: Self.bundleID)
         bundle.set(covered)
         tier = covered ? entitlement?.tier : nil
+        ownsForGood = covered && entitlement?.isLifetime == true
         needsRefreshHint = covered ? await access.shouldSuggestRefresh() : false
         onChange?()
         if products.isEmpty { await loadProducts() }
@@ -209,7 +212,7 @@ enum PlansOffer {
 
     private static func makeCenter() -> SuiteOfferCenter {
         let center = SuiteOfferCenter(
-            policy: SuiteOfferPolicy(appID: PlayerWon.bundleID, rules: .game),
+            policy: SuiteOfferPolicy(appID: PlayerWon.bundleID, rules: SuiteOfferRules(daysOfUse: 1, wins: 1, repeats: [.init(days: 30, wins: 20), .init(days: 90, wins: 20)])),
             productIDs: StoreKitSuiteSource.productIDs(bundleID: PlayerWon.bundleID, family: .game) + PackStore.shared.catalog.productIDs,
             ownership: {
                 await PackStore.shared.refresh()

@@ -126,6 +126,8 @@ final class PackStore {
     func price(for pack: CategoryPack) -> String? {
         #if DEBUG
         if let preview = previewPrices[pack.productID] { return preview }
+        // UI-test mode has no App Store: the free app sells each pack at the list price.
+        if UITestMode.isActive { return "$1.99" }
         #endif
         return products[pack.productID]?.displayPrice
     }

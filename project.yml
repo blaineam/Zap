@@ -17,7 +17,7 @@ settings:
     # Must exceed the last uploaded CFBundleVersion (build 32 was rejected on
     # closed train 1.1.3). Marketing version must exceed the last approved
     # CFBundleShortVersionString (1.1.3 READY_FOR_SALE).
-    CURRENT_PROJECT_VERSION: "54"
+    CURRENT_PROJECT_VERSION: "55"
     DEVELOPMENT_TEAM: "8ZVSPZYSVF"
     CODE_SIGN_STYLE: Automatic
     # Treat warnings as errors so they don't slip back in. Covers Swift
@@ -236,6 +236,8 @@ schemes:
         ZapUITests: [test]
     test:
       config: Debug
+      # The paywall shows real purchase rows, so the UI suite loads the local StoreKit configuration.
+      storeKitConfiguration: Zap.storekit
       # Coverage over every target (Zap, ZapCore, ZapMessages) — the same
       # set the Zap scheme reports, so app-unit and ui figures compare.
       gatherCoverageData: true

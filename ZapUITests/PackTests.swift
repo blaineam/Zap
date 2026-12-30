@@ -13,6 +13,16 @@ final class PackTests: ZapUITestCase {
         XCTAssertEqual(sports.value as? String, "")
     }
 
+    private let teamsports = "com.blainemiller.zap.pack.teamsports"
+
+    /// Scrolls the paywall until the element sits clear of the buy panel.
+    private func reveal(_ e: XCUIElement) {
+        for _ in 0..<14 {
+            if e.exists && e.isHittable { return }
+            element("SuiteShowcasePage").swipeUp(velocity: .slow)
+        }
+    }
+
     func testLockedCategoryOpensThePackSheetInsteadOfStarting() {
         launchToMenu(free: true)
         tap(app.buttons["menu.solo"])
@@ -21,32 +31,39 @@ final class PackTests: ZapUITestCase {
         XCTAssertEqual(sports.value as? String, "Locked")
         XCTAssertEqual(app.buttons["category.tile.ui-science"].value as? String, "", "free categories stay free")
         tap(sports)
-        waitForExists(element("packs.title"))
+        waitForExists(element("SuiteShowcaseHeadline"))
         XCTAssertFalse(element("game.round").exists, "a locked category must not start a game")
-        // The honest note and the free pick are on the paywall.
-        XCTAssertTrue(element("packs.supportNote").exists)
-        XCTAssertTrue(element("packs.freePickBanner").exists)
-        XCTAssertTrue(element("packs.playerWon").exists)
-        XCTAssertTrue(element("packs.terms").exists, "Terms of Use link is required next to subscriptions")
-        XCTAssertTrue(element("packs.privacy").exists)
-        // UI-test mode has no store products: the offer must say so and offer a retry, never an empty card.
-        XCTAssertTrue(element("packs.playerWon.unavailable").exists, "prices-unavailable message")
-        XCTAssertTrue(element("packs.playerWon.retry").exists, "retry button")
-        tap(app.buttons["packs.done"])
-        waitForGone(element("packs.title"))
+        // The tapped pack is the one offered, and the free pick is on the paywall.
+        XCTAssertTrue(element("SuiteOffer.\(teamsports)").waitForExistence(timeout: 10))
+        XCTAssertTrue(element("SuiteOffer.\(teamsports)").isSelected)
+        XCTAssertTrue(element("SuiteShowcaseFreePick").exists)
+        XCTAssertTrue(element("SuiteShowcaseRestore").exists)
+        XCTAssertTrue(element("SuiteShowcaseTerms").exists, "Terms of Use link is required next to subscriptions")
+        XCTAssertTrue(element("SuiteShowcasePrivacy").exists)
+        XCTAssertTrue(element("SuiteRenewalLine").exists)
+        reveal(element("SuiteBundle.playerWon"))
+        XCTAssertTrue(element("SuiteBundle.playerWon").exists, "Player Won is offered")
+        reveal(element("SuiteSupportNote"))
+        XCTAssertTrue(element("SuiteSupportNote").exists, "the honest note")
+        tap(app.buttons["SuiteShowcaseClose"])
+        waitForGone(element("SuiteShowcaseHeadline"))
     }
 
     func testFreePickUnlocksThePackOnceAndTheTileStarts() {
         launchToMenu(free: true)
         tap(app.buttons["menu.solo"])
         tap(app.buttons["category.tile.ui-sports"])
-        waitForExists(element("packs.title"))
-        tap(app.buttons["packs.free.teamsports"])
-        tap(app.alerts.buttons["Choose"])
-        waitForExists(element("packs.unlocked.teamsports"))
-        XCTAssertFalse(app.buttons["packs.free.teamsports"].exists)
-        tap(app.buttons["packs.done"])
-        waitForGone(element("packs.title"))
+        waitForExists(element("SuiteShowcaseHeadline"))
+        tap(app.buttons["SuiteShowcaseFreePick"])
+        tap(app.buttons["SuiteShowcaseFreePickConfirm"])
+        waitForGone(element("SuiteShowcaseFreePickNote"))
+        XCTAssertFalse(app.buttons["SuiteShowcaseFreePick"].exists)
+        let pack = element("SuitePack.\(teamsports)")
+        reveal(pack)
+        XCTAssertTrue(pack.label.contains("Yours"), pack.label)
+        XCTAssertFalse(pack.isEnabled)
+        tap(app.buttons["SuiteShowcaseClose"])
+        waitForGone(element("SuiteShowcaseHeadline"))
         XCTAssertEqual(app.buttons["category.tile.ui-sports"].value as? String, "")
         tap(app.buttons["category.tile.ui-sports"])
         waitForRound(1)
@@ -58,8 +75,10 @@ final class PackTests: ZapUITestCase {
         let row = app.buttons["settings.packs"]
         waitForExists(row)
         tap(row)
-        waitForExists(element("packs.title"))
-        XCTAssertTrue(element("packs.card.teamsports").exists)
+        waitForExists(element("SuiteShowcaseHeadline"))
+        let pack = element("SuitePack.\(teamsports)")
+        reveal(pack)
+        XCTAssertTrue(pack.exists)
     }
 
     func testPlayOnlineLobbyLocksThePickAndNeverSelectsIt() {
@@ -69,8 +88,8 @@ final class PackTests: ZapUITestCase {
         waitForExists(sports)
         XCTAssertEqual(sports.value as? String, "locked")
         tap(sports)
-        waitForExists(element("packs.title"))
-        tap(app.buttons["packs.done"])
+        waitForExists(element("SuiteShowcaseHeadline"))
+        tap(app.buttons["SuiteShowcaseClose"])
         XCTAssertEqual(sports.value as? String, "locked", "tapping a locked category never selects it")
     }
 }
