@@ -61,7 +61,7 @@ struct PackSheet: View {
 final class PackShowcaseStore: SuiteShowcaseStore {
     private let packs: PackStore
 
-    init(packs: PackStore = .shared) { self.packs = packs }
+    init(packs: PackStore? = nil) { self.packs = packs ?? .shared }
 
     static func combined() -> SuiteCombinedShowcaseStore {
         let model = SuitePaywallModel(bundleID: PlayerWon.bundleID, family: .game)
