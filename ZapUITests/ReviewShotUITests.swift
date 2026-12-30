@@ -24,8 +24,6 @@ final class ReviewShotUITests: XCTestCase {
             app.launch()
             let tile = app.descendants(matching: .any)["SuiteOffer.\(id)"]
             XCTAssertTrue(tile.waitForExistence(timeout: 40), "\(id) must be on the paywall, loaded from the StoreKit configuration")
-            // The shared screen moves a bundle back to its yearly plan when offers update, so a plan is tapped, as a person would.
-            if id.contains(".suite.") { tile.tap() }
             XCTAssertTrue(tile.isSelected, "\(id) must be the selected purchase")
             // App Review 3.1.2(c): what is billed, and whether it renews, stays beside the button.
             XCTAssertTrue(app.descendants(matching: .any)["SuiteRenewalLine"].exists, "\(id) has no terms line")
