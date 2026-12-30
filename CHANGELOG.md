@@ -5,6 +5,7 @@ All notable changes to Zap are documented here.
 ## Unreleased
 
 ### Fixed
+- Settings has a Feedback & Support row for reporting a problem, separate from the rating row.
 - Paywall support note no longer says "in his spare time" (matches the shared wording).
 
 One Icon Composer file is now the app icon, so the icon is rounded and layered on iPhone and in dark mode. People who bought nothing now see the optional plans after they have played a lot; the Ultimate Lifetime card sits on its own.

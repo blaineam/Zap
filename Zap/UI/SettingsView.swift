@@ -104,6 +104,10 @@ struct SettingsView: View {
                             .accessibilityIdentifier("settings.version")
                     }
                     .listRowBackground(Color.white.opacity(0.06))
+
+                    // A row of its own, last: always here, for anyone, and well away from the rating row.
+                    Section { SupportDisclosure(app: .zap, surface: .feedback).accessibilityIdentifier("settings.reportProblem") }
+                        .listRowBackground(Color.white.opacity(0.06))
                 }
                 .scrollContentBackground(.hidden)
                 .foregroundStyle(ZapTheme.ink)
