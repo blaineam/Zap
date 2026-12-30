@@ -8,6 +8,7 @@ All notable changes to Zap are documented here.
 - **A new screen for packs and plans**, drawn with the game's own pictures: the packs, the free pick, and Player Won or Ultimate with the price, terms, Restore and legal links always in view. The plans are offered by themselves after the first finished game, never over a result.
 
 ### Fixed
+- Settings has a Feedback & Support row for reporting a problem, separate from the rating row.
 - Paywall support note no longer says "in his spare time" (matches the shared wording).
 
 One Icon Composer file is now the app icon, so the icon is rounded and layered on iPhone and in dark mode. People who bought nothing now see the optional plans after they have played a lot; the Ultimate Lifetime card sits on its own.
