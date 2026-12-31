@@ -19,7 +19,7 @@ extension SuiteShowcaseContent {
     ///   - freePick: only for an app that gives one pack away, and only until it is used.
     @MainActor static func zap(thanks: String? = nil, freePick: FreePick? = nil) -> SuiteShowcaseContent {
         func picture(_ name: String, from: CGFloat = 520) -> AnyViewBox { AnyViewBox(PaywallPicture(narrow: "Paywall-\(name)", wide: "Paywall-\(name)-wide", from: from)) }
-        func pack(_ id: String, _ title: String, _ picture: String) -> Pack { Pack(productID: id, title: title, art: AnyViewBox(SuiteFill(Image("Paywall-\(picture)")))) }
+        func pack(_ id: String, _ title: String, _ picture: String) -> Pack { Pack(productID: id, title: title, art: AnyViewBox(SuiteFill(Image("Paywall-\(picture)")).overlay { PaywallEmojiLayer(picture: "Paywall-\(picture)") })) }
         return SuiteShowcaseContent(
             appName: "Zap!",
             headline: String(localized: "Eighteen more\nways to win"),

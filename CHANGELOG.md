@@ -5,6 +5,7 @@ All notable changes to Zap are documented here.
 ## Unreleased
 
 ### Changed
+- The pictures on the plans screen are no longer cut off at the edges.
 - The gem that opens plans and packs now shows on every screen, and the note about optional paid features is translated again.
 - **Packs and plans is one tap from the main screen.** Once you own something it becomes a small quiet icon in the same place.
 - **The plans screen no longer waits forever** when the App Store does not answer: after a moment it says so and offers **Try again**, Restore stays usable, and prices are asked for before anything else.

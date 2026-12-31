@@ -29,6 +29,11 @@
       "os": "iOS",
       "type": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB",
       "name": "Zap UI iPad Pro 13-inch (M5)"
+    },
+    {
+      "os": "iOS",
+      "type": "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro",
+      "name": "iPhone 17 Pro"
     }
   ],
   "lint": "string catalogs are checked by the app unit tests",
