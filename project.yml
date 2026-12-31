@@ -148,6 +148,9 @@ targets:
           - Assets.xcassets
     settings:
       base:
+        # StoreKitTest's own header uses a deprecated StoreKit type; without this its module will not build under
+        # warnings-as-errors. Swift warnings are still errors.
+        OTHER_SWIFT_FLAGS: "$(inherited) -Xcc -Wno-error=deprecated-declarations"
         PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap.ZapTests
         GENERATE_INFOPLIST_FILE: YES
         SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) ZAP_TESTS_HOST"
