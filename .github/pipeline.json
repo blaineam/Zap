@@ -49,6 +49,7 @@
     {
       "name": "app",
       "suites": [
+        "storekit-prime",
         "app-unit",
         "lifetime",
         "ios"

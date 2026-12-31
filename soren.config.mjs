@@ -76,6 +76,16 @@ export default {
     //    binary and logic, so one iPhone destination covers both.
     //    `-only-testing:ZapTests` keeps the ZapScreenshotUITests capture rig
     //    (also in the scheme's test action) out of the gate.
+    // Run before app-unit: a new simulator's first StoreKit test process cannot buy. Its own build folder, so the unit
+    // suite's coverage report is not changed by it.
+    'storekit-prime': {
+      type: 'xcodebuild-test', project: 'Zap.xcodeproj', scheme: 'Zap',
+      destination: 'platform=iOS Simulator,name=iPhone 17 Pro', xcodegen: true,
+      derivedDataPath: `${process.env.HOME}/Library/Developer/Xcode/DerivedData/soren-zap-prime`,
+      extraArgs: ['-only-testing:ZapTests/StoreKitPrimeTests', '-collect-test-diagnostics', 'never'],
+      description: 'Opens the local StoreKit store once on a new simulator',
+    },
+
     'app-unit': {
       coverageExclude: ['MillerSuite'], // the shared Player Won package: its own repo tests it (_shared/MillerSuite/Tests)
       coverageFloor: 78, // lowered 2026-12-11 (measured 78.9%): pack purchase UI and the Player Won buy path need a real App Store; pack rules, store, free pick and Suite verification are unit-tested
