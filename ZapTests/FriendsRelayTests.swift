@@ -284,7 +284,8 @@ final class FriendsRelayTests: XCTestCase {
                           transport: transport, policy: policy)
         let channel: GameChannel<ZapRelayMsg> = lobby.channel()
         _ = await lobby.join(code: "ABCD")
-        for _ in 0..<20 { await Task.yield() }
+        // The welcome is read on another task: wait for the roster itself, a fixed number of yields can lose the race.
+        for _ in 0..<500 where lobby.peers.count < 2 { try? await Task.sleep(for: .milliseconds(10)) }
         return (lobby, TetherRealtimeLink(lobby: lobby, channel: channel))
     }
 
