@@ -146,3 +146,10 @@ See `AppStore/listing.md` (metadata) and `AppStore/release-checklist.md`.
   question packs in `content/` are distributed under CC BY-SA 4.0 — see
   [`content/ATTRIBUTION.md`](content/ATTRIBUTION.md). This applies to the
   question content only, not the app source code.
+
+## License
+
+Zap is free software under the [GNU AGPL, version 3 or later](LICENSE). Copyright (C) Blaine Miller.
+The name, icon and artwork are not part of that license: see [TRADEMARKS.md](TRADEMARKS.md).
+Third-party parts keep their own licenses: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Outside contributions need the [contributor agreement](CLA.md).

@@ -170,6 +170,79 @@ final class ScreenRenderTests: XCTestCase {
         assertRendered(host(RealtimeGameView(vm: vm, category: nil, onExit: {})), "waiting for accept")
     }
 
+    // MARK: Friends (relay) screens
+
+    private func friends(_ model: AppModel) -> some View {
+        FriendsLobbyView().environmentObject(model).environmentObject(SoundManager.shared)
+    }
+
+    /// The lobby's relay state is private to the view, and an invite needs the real network,
+    /// so this covers the offline-first screen (explainer, create-invite panel, category grid)
+    /// signed in and out; the invite/joined/ready panels are covered by the duel screens below
+    /// and the relay link tests.
+    func testFriendsLobbyRendersEveryPhase() {
+        assertRendered(host(friends(lobbyModel(signedIn: true))), "idle/signed in")
+        assertRendered(host(friends(lobbyModel(signedIn: false))), "idle/signed out")
+    }
+
+    func testFriendsLobbyWideLayout() {
+        assertRendered(host(friends(lobbyModel(signedIn: true)), size: Self.wide), "idle/wide")
+    }
+
+    func testRelayDuelScreenRendersGuestHostAndLeaveStates() async {
+        // Guest: connecting until the host's config arrives.
+        let link = FakeLink()
+        link.isHost = false
+        let vm = RealtimeGameViewModel(link: link, bank: Fixtures.bank(["science"]),
+                                       localPlayerId: "tether-guest", category: "science")
+        XCTAssertEqual(vm.phase, .connecting)
+        XCTAssertTrue(vm.isRelay)
+        let view = RealtimeGameView(vm: vm, category: science(), onExit: {})
+        assertRendered(host(view), "relay/connecting")
+
+        link.onMessage?(.config(categoryID: "science", seed: 42, totalRounds: 1))
+        XCTAssertEqual(vm.phase, .answering)
+        assertRendered(host(view), "relay/answering")
+        assertRendered(host(view, size: Self.wide), "relay/answering/wide")
+
+        // Our connection drops and returns.
+        link.onEvent?(.connectionLost)
+        XCTAssertTrue(vm.connectionLost)
+        assertRendered(host(view), "relay/reconnecting")
+        link.onEvent?(.connectionRestored)
+        XCTAssertFalse(vm.connectionLost)
+
+        // Play the single round out to the results screen.
+        vm.answer(index: -1)
+        link.onMessage?(.answer(round: 0, correct: false, points: 0, seconds: 1))
+        let exp = expectation(description: "finished")
+        let sub = vm.$phase.sink { if $0 == .finished { exp.fulfill() } }
+        await fulfillment(of: [exp], timeout: 8)
+        sub.cancel()
+        assertRendered(host(view), "relay/results")
+        assertRendered(host(view, size: Self.wide), "relay/results/wide")
+
+        vm.requestRematch()
+        XCTAssertTrue(link.sent.contains(.rematch))
+        assertRendered(host(view), "relay/waiting on rematch")
+
+        // The friend leaves after the result: the screen stays on the result with a way back.
+        link.onEvent?(.opponentLeft)
+        XCTAssertEqual(vm.phase, .finished)
+        XCTAssertTrue(vm.opponentDidLeave)
+        assertRendered(host(view), "relay/results/opponent left")
+
+        // Mid-duel departure as the host.
+        let hostLink = FakeLink()
+        let hostVM = RealtimeGameViewModel(link: hostLink, bank: Fixtures.bank(["science"]),
+                                           localPlayerId: "tether-host", category: "science")
+        let hostView = RealtimeGameView(vm: hostVM, category: science(), onExit: {})
+        assertRendered(host(hostView), "relay/host answering")
+        hostLink.onEvent?(.opponentLeft)
+        XCTAssertEqual(hostVM.phase, .opponentLeft)
+        assertRendered(host(hostView), "relay/opponent left")
+    }
+
     // MARK: Turn-based screen
 
     func testOnlineScreenRendersItsPhases() async {
