@@ -1,155 +1,78 @@
-# Zap — Electric Trivia ⚡
+<p align="center">
+  <a href="https://wemiller.com/apps/zap/"><img src="docs/readme/icon.png" width="128" height="128" alt="Zap's app icon"></a>
+</p>
 
-Fast, electric trivia duels for iPhone & iPad — freely resizable on iPadOS
-(Split View, Stage Manager, windowing). Answer quickly to bank bigger
-points, fire lightning on every correct answer, and challenge friends over
-**Game Center** or right inside **iMessage**. 27 categories and 5,000+ questions,
-updated over the air. The whole game — UI, iMessage app, and every trivia pack —
-plays in nine languages (English plus German, Spanish, French, Italian, Japanese,
-Korean, Brazilian Portuguese, and Simplified Chinese). A modern SwiftUI +
-SpriteKit rebuild of a game first started in 2014.
+<h1 align="center">Zap</h1>
 
-## Play modes
-- **Solo** — sharpen up across 27 categories (5,000+ questions).
-- **Pass N' Play** — local two-player with a privacy handoff between turns.
-- **Live** — real-time Game Center duels: both players answer the same question
-  against a shared clock, in lockstep over `GKMatch`.
-- **Play with Friends** — invite by link: a friend on any device (Android, desktop)
-  joins from the browser for a live duel. See `docs/CROSSPLAY.md`.
-- **Turn-Based** — async Game Center matches at your own pace.
-- **iMessage** — one question per bubble, back and forth in the conversation.
+<p align="center"><b>Race to answer. Press your luck.</b></p>
 
-Plus Game Center **leaderboards** (wins, best score, streak) and **12
-achievements** (`AchievementEngine` in `ZapCore`, reported by `AchievementsManager`).
+<p align="center">
+  <a href="https://apps.apple.com/app/id6776907420"><img src="docs/readme/app-store.png" height="44" alt="Get Zap on the App Store"></a>&nbsp;
+  <a href="https://wemiller.com/apps/zap/"><img src="docs/readme/website.png" height="44" alt="See more on the website"></a>
+</p>
 
-## Architecture
-```
-ZapCore/         Swift package — pure game logic (no UI)
-  Models/        Question, Category, Match, Player, AnsweredQuestion, Scoring, SeededRNG
-  Content/       QuestionBank, ContentStore (bundled + OTA), ContentManifest
-  Game/          GameSession (shared turn driver)
-Zap/             SwiftUI app
-  UI/            Menu, CategoryPicker, Game, Results, Settings, GameCenterLobby
-  Game/          ZapEffectsScene (procedural lightning), GameViewModel
-  Audio/         SoundManager (original 2014 SFX + music)
-  Multiplayer/   GameCenterManager, OnlineGameViewModel
-ZapMessages/     iMessage app extension (in-bubble trivia turns)
-Shared/          Theme, MatchPayloadCodec, IMessageMatchBridge, IMessageScreenshotStub
-content/         Curated category packs (source of truth) + manifest
-Tools/           Content pipeline + icon generation + screenshot capture
-```
+<p align="center">
+  <img src="docs/readme/hero.webp" width="100%" alt="Five Zap screens on an iPhone: the category list, a question against the clock, the menu, the card grid with a pot of six points, and a winner">
+</p>
 
-The project is generated from `project.yml` with **XcodeGen** (the `.xcodeproj`
-is gitignored). Game state is a `Codable` `Match`; both clients derive the same
-question order from a shared seed (`SeededRNG`), so online/iMessage duels are
-fair without shipping questions across the wire.
+You know that friend who shouts the answer before the question is finished? Zap was made for beating them.
 
-## Layout
+You both get the same question on the same clock. Be right and be first, and you win a turn at the cards. Now comes the hard part: knowing when to stop.
 
-Phones and tall canvases use single-column stacks. On a wide landscape canvas
-(`PlayLayout.isWide`, decided from the size a screen is given, not the size
-class) the screens split in two: question and scores left, a 2x2 answer grid
-(or the 3x3 card grid) right. The iPhone Duo reserves a trailing safe-area
-column for the OS clock, so content never ignores the trailing safe area.
+## How a round goes wrong
 
-## Build & test
+- **Press your luck.** Flip cards worth 1, 2 or 3 points, then lock in your pot or go again. Two Zaps hide among the nine cards, and one is enough to wipe out your round.
+- **27 categories, over 5,000 questions.** Science, history, anime, the Bible, six sports and plenty more. New questions arrive by themselves, with no app update.
+- **Duels anywhere.** Pass the phone across the couch, take turns in iMessage, or play on Game Center, live or whenever you both have a minute.
+- **Friends join by link.** Send one, and they play right in their browser.
+- **Nine languages, one duel.** The questions are translated too, in the same order, so you can each play in your own language.
+- **Solo works offline.** So does Pass N' Play. Handy in a tent.
+
+## Free, and a few extras
+
+Nine categories, every mode and every leaderboard are free, with no ads and no tracking.
+
+The other 18 categories come in five optional packs. You buy a pack once, and you can pick one to keep for free. An optional Player Won subscription opens all of them while you're subscribed. Friends you invite always join free, whatever you picked.
+
+## Get it
+
+[Download Zap from the App Store](https://apps.apple.com/app/id6776907420). It runs on iPhone and iPad with iOS or iPadOS 17 or later.
+
+## Build it yourself
+
+You need a Mac with a current version of Xcode, and [XcodeGen](https://github.com/yonaskolb/XcodeGen) to make the project file. Zap expects three other projects next to it, in these exact folders:
+
 ```sh
-cd ZapCore && swift test          # pure-logic unit tests
-xcodegen generate                 # produce Zap.xcodeproj
-xcodebuild build -scheme Zap -destination 'platform=iOS Simulator,name=iPhone 17 Pro'
-xcodebuild test -scheme Zap -destination 'platform=iOS Simulator,name=iPhone 17 Pro' \
-  -only-testing:ZapTests          # app + Shared/ iMessage logic unit tests
-xcodebuild test -scheme ZapUITests \
-  -destination 'platform=iOS Simulator,name=Zap UI iPhone 17 Pro Max'  # functional UI tests
-node --test 'Tools/tests/*.test.mjs'  # content pipeline + committed content integrity
-scripts/coverage-check.sh         # ZapCore line-coverage ratchet
+mkdir quiznight && cd quiznight
+git clone https://github.com/blaineam/MillerKit.git Libraries/MillerKit
+git clone https://github.com/blaineam/Tether.git
+git clone https://github.com/blaineam/ark.git _shared
+git clone https://github.com/blaineam/Zap.git
+cd Zap
+brew install xcodegen
+xcodegen generate
+open Zap.xcodeproj
 ```
-All of these run as Soren suites (`soren.config.mjs`: core, core-coverage,
-app-unit, ios, ui, ui-ipad, content-tools, content-tests). Soren keeps its build
-output under `~/Library` (DerivedData `soren-zap`, SwiftPM
-`~/Library/Caches/soren`), not `/tmp`, so incremental builds survive a reboot.
 
-**UI tests** (`ZapUITests/`, scheme `ZapUITests`, iPhone + iPad) launch the app
-with `-UITestMode YES`, a DEBUG-only mode compiled out of Release
-(`Shared/UITestHooks.swift`, `Zap/Debug/UITestFixtures.swift`): a fixture bank
-of 3 categories × 10 questions (the right answer is always "Right n"), no
-network, a stub Game Center player (`-UITestGameCenter signedIn|signedOut`),
-wiped defaults, audio and animations off, and a fixed match seed
-(`-UITestSeed`, default `0xCAFE`) so the tests compute each card grid with
-ZapCore. `-UITestRevealSeconds <s>` changes how long the answer reveal and the
-Zap bust hold (longer to assert them, shorter to play whole matches quickly). Views carry `accessibilityIdentifier`s
-(`menu.*`, `settings.*`, `category.*`, `game.*`, `draw.*`, `handoff.*`,
-`results.*`, `lobby.*`). The online/realtime match screens, the GameKit sheets
-and the iMessage extension UI need real Game Center matches or Messages.app,
-so they are covered by unit tests rather than UI tests. `ZapScreenshotUITests`
-remains a capture rig, not a gate. The suites run on dedicated simulators
-("Zap UI iPhone 17 Pro Max", "Zap UI iPad Pro 13-inch (M5)", iOS 27) so another
-project's UI run can't steal focus mid-test; `soren.config.mjs` has the
-`simctl create` lines.
+Choose your own team under Signing, then press Run. [How Zap works](docs/HOW-IT-WORKS.md) explains the code, the tests, and how new questions reach the app.
 
-## Content (over-the-air)
-**The simple path — one command** pulls fresh questions from the Open Trivia
-Database and ships them:
-```sh
-node Tools/update_content.mjs            # pull from OpenTDB, merge, compile everything
-```
-That fetches questions per category, merges them into `content/<category>.json`
-(de-duplicated, keeping anything already there), bumps changed pack versions,
-then compiles packs + `manifest.json` + the bundled offline snapshot. Flags:
-`--amount 50` (more per category), `--fresh` (replace instead of merge),
-`--category music` (just one), `--base-url <url>` (OTA host).
+## Got a spark?
 
-**Want to hand-tweak instead?** `content/<category>.json` is a plain, editable
-file (`{ "version", "questions": [{ "prompt", "answers", "correct", "difficulty" }] }`
-— `correct` is the index *or* the answer text). Edit it and run:
-```sh
-node Tools/build_content.mjs             # compile only, no OpenTDB
-```
-Either way the compiler stamps deterministic UUIDs, computes sha256 per pack,
-and refreshes the bundled snapshot in `ZapCore` + `Zap/Resources`. Host
-`content/` at the OTA base (`wemiller.com/apps/zap/content/`); the app fetches newer
-packs and verifies sha256. **Updating content needs no App Store release.**
+Bugs, ideas and pull requests are all welcome. [Open an issue](https://github.com/blaineam/Zap/issues), or read [how to contribute](CONTRIBUTING.md) first. We keep things friendly here, and the [code of conduct](CODE_OF_CONDUCT.md) says how. For a security problem, please use **Report a vulnerability** on the Security tab.
 
-### Local OpenTDB mirror (offline / disaster-proof)
-`opentdb-mirror/` holds a **complete local copy of the Open Trivia Database** in
-its native format (CC BY-SA 4.0 — see `opentdb-mirror/README.md`), so the whole
-pipeline survives OpenTDB going away.
-```sh
-node Tools/mirror_opentdb.mjs               # refresh the full mirror (all categories)
-node Tools/update_content.mjs --from-mirror # rebuild Zap's packs OFFLINE from the mirror
-```
-The full chain — **mirror → build packs → host at wemiller.com/apps/zap/content/ →
-app OTA** — is entirely self-hostable.
+## The people behind the lightning
 
-## CI & screenshots
-- **Xcode Cloud** — `ci_scripts/ci_post_clone.sh` installs XcodeGen + generates the project.
-- **Local CI** — `../_shared/local-ci-archive.sh` (config in `.local-ci.conf`).
-- **Screenshots** — `Tools/capture_screenshots.sh` captures every listing locale
-  (en-US + the Big 8) on dedicated iPhone 18 Pro Max / iPad Pro 13" (M5)
-  simulators, switching the simulator's system language per locale, for both the
-  app and the iMessage extension (driven by the `Tools/iMessageHarness` UI-test
-  harness + `IMessageScreenshotStub` modes). Then `../_shared/update-screenshots.sh`
-  frames with Monkr and uploads each `screenshots/<device>/<locale>/` as that
-  locale's complete set.
+Zap is a rebuild of a game first started in 2014.
 
-## App Store
-See `AppStore/listing.md` (metadata) and `AppStore/release-checklist.md`.
-
-## Credits & licensing
-- **Branding** — Marty Buck.
-- **Sound design & original inspiration** — Austin Buck (including the original
-  2014 Zap sound effects, preserved in this rebuild).
-- **Development & theme music** — Blaine Miller.
-- A large portion of the trivia questions are from the **Open Trivia Database**
-  (https://opentdb.com), licensed **CC BY-SA 4.0**. Attribution appears in-app
-  (Settings → Credits) and on the app's web page. Because of ShareAlike, the
-  question packs in `content/` are distributed under CC BY-SA 4.0 — see
-  [`content/ATTRIBUTION.md`](content/ATTRIBUTION.md). This applies to the
-  question content only, not the app source code.
+- **Marty Buck** made the branding.
+- **Austin Buck** did the sound design and gave the game its original spark. The 2014 sound effects are still in here. They belong to Austin and aren't part of the open-source license.
+- **Blaine Miller** wrote the code and the theme music.
+- Many of the questions come from the [Open Trivia Database](https://opentdb.com). The question packs are shared under [CC BY-SA 4.0](content/ATTRIBUTION.md).
 
 ## License
 
-Zap is free software under the [GNU AGPL, version 3 or later](LICENSE). Copyright (C) Blaine Miller.
-The name, icon and artwork are not part of that license: see [TRADEMARKS.md](TRADEMARKS.md).
-Third-party parts keep their own licenses: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
-Outside contributions need the [contributor agreement](CLA.md).
+Zap's code is free software under the [GNU AGPL, version 3 or later](LICENSE). Read it, learn from it, change it and share it, as long as you pass the same freedoms on.
+
+The name, icon and artwork stay with Zap, and [TRADEMARKS.md](TRADEMARKS.md) explains what that means for a fork. Parts made by other people keep [their own licenses](THIRD-PARTY-NOTICES.md).
+
+<p align="center"><sub>Made by <a href="https://wemiller.com">Blaine Miller</a>, along with <a href="https://wemiller.com/apps/">a whole family of apps</a>.</sub></p>
