@@ -1,4 +1,5 @@
 import XCTest
+import StoreKitTest
 import ZapCore
 
 /// Base class for the functional UI suite. Every test launches the app in
@@ -9,6 +10,19 @@ import ZapCore
 ///
 /// No sleeps: every wait is a predicate expectation on visible state.
 class ZapUITestCase: XCTestCase {
+
+    /// The scheme's StoreKit configuration applies to Run only, so each UI test opens the local store itself.
+    private var store: SKTestSession?
+
+    private func openStore() {
+        do {
+            let session = try SKTestSession(configurationFileNamed: "Zap")
+            session.resetToDefaultState()
+            session.disableDialogs = true
+            session.clearTransactions()
+            store = session
+        } catch { XCTFail("the local store did not open: \(error)") }
+    }
     var app: XCUIApplication!
 
     /// Match seed passed to the app; Play Again uses seed + 1.
@@ -23,6 +37,7 @@ class ZapUITestCase: XCTestCase {
     enum GameCenter: String { case signedIn, signedOut }
 
     override func setUpWithError() throws {
+        openStore()
         continueAfterFailure = false
     }
 

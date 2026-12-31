@@ -189,8 +189,12 @@ targets:
     platform: iOS
     sources:
       - path: ZapUITests
+      - path: Zap.storekit
+        buildPhase: resources
     settings:
       base:
+        # StoreKitTest's own header uses a deprecated StoreKit type (see the unit tests). Swift warnings are still errors.
+        OTHER_SWIFT_FLAGS: "$(inherited) -Xcc -Wno-error=deprecated-declarations"
         PRODUCT_BUNDLE_IDENTIFIER: com.blainemiller.zap.UITests
         TEST_TARGET_NAME: Zap
         GENERATE_INFOPLIST_FILE: YES
@@ -229,7 +233,6 @@ schemes:
       storeKitConfiguration: Zap.storekit
     test:
       config: Debug
-      storeKitConfiguration: Zap.storekit
       targets:
         - ZapUITests
 
@@ -241,8 +244,6 @@ schemes:
         ZapUITests: [test]
     test:
       config: Debug
-      # The paywall shows real purchase rows, so the UI suite loads the local StoreKit configuration.
-      storeKitConfiguration: Zap.storekit
       # Coverage over every target (Zap, ZapCore, ZapMessages) — the same
       # set the Zap scheme reports, so app-unit and ui figures compare.
       gatherCoverageData: true
