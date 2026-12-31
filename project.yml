@@ -1,5 +1,7 @@
 name: Zap
 options:
+  preGenCommand: |
+    if [ -n "${GITHUB_ACTIONS:-}" ] && [ ! -f Zap/Resources/miller-suite-registry.json ]; then echo '{"games":["com.blainemiller.zap"],"utilities":[]}' > Zap/Resources/miller-suite-registry.json; fi
   bundleIdPrefix: com.blainemiller
   deploymentTarget:
     iOS: "17.0"

@@ -26,7 +26,9 @@ const NO_DIAGNOSTICS = ['-collect-test-diagnostics', 'never'];
 
 export default {
   name: 'Zap',
+  github: { repo: 'blaineam/Zap', workflow: 'pipeline.yml' },
   suites: {
+    'wave-upgrade': { type: 'cmd', cmd: 'scripts/upgrade-check.sh', description: 'Opens over the data of the build before this change' },
     // Store screenshots through Hank (iPhone, English): Hank boots/queues the simulator, pins the status bar, and rejects
     // leaked status bars, unsettled frames and blank frames. Any failed frame fails the suite.
     screenshots: { type: 'cmd', cmd: 'Tools/capture_screenshots_hank.sh', env: { ONLY_LOCALES: 'en-US', CAP_DEVICES: 'iphone-6.9', CAP_LOCALES: '', HANK_SHOTS_OUT: 'soren-artifacts/hank-shots', KERN_SHOTS_OUT: 'soren-artifacts/hank-shots', SHOTS_DIR: 'soren-artifacts/hank-shots' }, description: 'Hank-driven iPhone store screenshots with capture guards', tags: ['screenshots'] },

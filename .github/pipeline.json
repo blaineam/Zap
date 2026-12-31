@@ -1,0 +1,87 @@
+{
+  "app": "Zap",
+  "xcodegen": true,
+  "siblings": [
+    {
+      "repo": "blaineam/Tether",
+      "ref": "aed5599feb1ecf245f0068e6895514286bcea0d4",
+      "path": "Tether"
+    },
+    {
+      "repo": "blaineam/ark",
+      "ref": "5d426d79653c21cfe52cf46d2134ff34ffe3e562",
+      "path": "_shared/MillerSuite",
+      "from": "MillerSuite"
+    },
+    {
+      "repo": "blaineam/MillerKit",
+      "ref": "022e105031aadf39592580234863668091b46492",
+      "path": "Libraries/MillerKit"
+    }
+  ],
+  "simulators": [
+    {
+      "os": "iOS",
+      "type": "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro-Max",
+      "name": "Zap UI iPhone 17 Pro Max"
+    },
+    {
+      "os": "iOS",
+      "type": "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M5-12GB",
+      "name": "Zap UI iPad Pro 13-inch (M5)"
+    }
+  ],
+  "lint": "string catalogs are checked by the app unit tests",
+  "unit": [
+    {
+      "name": "engine",
+      "suites": [
+        "core",
+        "core-coverage"
+      ],
+      "timeout": 90
+    },
+    {
+      "name": "app",
+      "suites": [
+        "app-unit",
+        "lifetime",
+        "ios"
+      ],
+      "timeout": 90
+    }
+  ],
+  "qa": [
+    {
+      "name": "upgrade",
+      "suites": [
+        "wave-upgrade"
+      ],
+      "timeout": 60
+    },
+    {
+      "name": "content",
+      "suites": [
+        "content-tools",
+        "content-tests"
+      ]
+    }
+  ],
+  "e2e": [
+    {
+      "name": "iphone",
+      "suites": [
+        "ui"
+      ],
+      "timeout": 120
+    },
+    {
+      "name": "ipad",
+      "suites": [
+        "ui-ipad"
+      ],
+      "timeout": 120
+    }
+  ],
+  "cross-device": "needs two signed-in devices; nothing between devices changed"
+}
