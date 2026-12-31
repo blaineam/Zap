@@ -30,7 +30,12 @@ final class HostedView<Content: View> {
         settle()
     }
 
-    deinit { MainActor.assumeIsolated { window.isHidden = true } }
+    /// A wait predicate's closure can hold the last reference and be released off the main thread.
+    deinit {
+        let window = window
+        if Thread.isMainThread { MainActor.assumeIsolated { window.isHidden = true } }
+        else { DispatchQueue.main.async { window.isHidden = true } }
+    }
 
     func settle() {
         controller.view.setNeedsLayout()
