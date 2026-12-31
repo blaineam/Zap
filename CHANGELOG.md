@@ -6,6 +6,7 @@ All notable changes to Zap are documented here.
 
 ### Changed
 - **A new screen for packs and plans**, drawn with the game's own pictures: the packs, the free pick, and Player Won or Ultimate with the price, terms, Restore and legal links always in view. The plans are offered by themselves after the first finished game, never over a result.
+- **A Player Won or Ultimate plan bought in another of the apps now follows you** to your other devices through your own iCloud.
 
 ### Fixed
 - Settings has a Feedback & Support row for reporting a problem, separate from the rating row.

@@ -17,6 +17,15 @@
     <string>$(TeamIdentifierPrefix)$(CFBundleIdentifier)</string>
     <!-- Player Won: the signed subscription receipt is shared with the other
          Player Won games on this device through this keychain group. -->
+    <!-- Plans bought in another of the apps, on this or another device. -->
+    <key>com.apple.developer.icloud-container-identifiers</key>
+    <array>
+        <string>iCloud.com.blainemiller.suite</string>
+    </array>
+    <key>com.apple.developer.icloud-services</key>
+    <array>
+        <string>CloudKit</string>
+    </array>
     <key>keychain-access-groups</key>
     <array>
         <string>$(AppIdentifierPrefix)com.blainemiller.suite</string>

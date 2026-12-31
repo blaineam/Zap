@@ -114,7 +114,8 @@ final class PlayerWon {
         let verifier = SuiteVerifier(trust: trust, allowedBundleIDs: catalog.sellingBundleIDs,
                                      acceptedEnvironments: envs)
         return SuiteAccess(verifier: verifier,
-                           stores: [KeychainEntitlementStore(accessGroup: keychainGroup, service: keychainService)],
+                           stores: [KeychainEntitlementStore(accessGroup: keychainGroup, service: keychainService),
+                                    CloudKitEntitlementStore(containerID: "iCloud.com.blainemiller.suite")],
                            own: StoreKitSuiteSource(bundleID: bundleID),
                            catalog: catalog)
     }
