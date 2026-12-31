@@ -157,8 +157,14 @@ final class PackStore {
     func refresh() async {
         freePickSlug = freePick.current()
         if hermeticUnlocked { applyBundles(); return }
+        // Prices are asked for at once: reading what is owned may not hold them back.
+        async let prices: Void = loadMissingProducts()
         let ids = await source.ownedProductIDs()
         setOwned(Set(ids.compactMap { catalog.pack(productID: $0)?.slug }))
+        await prices
+    }
+
+    private func loadMissingProducts() async {
         if products.isEmpty {
             let found = await source.products(for: catalog.productIDs)
             products = Dictionary(uniqueKeysWithValues: found.map { ($0.id, $0) })

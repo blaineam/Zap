@@ -8,6 +8,8 @@ struct MainMenuView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var sound: SoundManager
     @State private var showSettings = false
+    @State private var showPacks = false
+    private let packs = PackStore.shared
     @State private var boltPulse = false
     @State private var shimmer = false
     @State private var appear = false
@@ -47,14 +49,22 @@ struct MainMenuView: View {
             .accessibilityIdentifier("menu.settings")
         }
         .overlay(alignment: .topLeading) {
-            if model.gameCenter.isAuthenticated {
-                Button { sound.tap(); AchievementsManager.shared.showDashboard() } label: {
-                    Image(systemName: "trophy.fill").font(.title2)
-                        .foregroundStyle(ZapTheme.voltYellow).padding()
+            HStack(spacing: 0) {
+                SuitePlansButton(owned: packs.bundleActive || !packs.ownedSlugs.isEmpty, colors: [ZapTheme.voltBlue, ZapTheme.voltPurple]) {
+                    sound.tap(); showPacks = true
                 }
-                .accessibilityIdentifier("menu.trophy")
+                .padding(.leading, 12)
+                if model.gameCenter.isAuthenticated {
+                    Button { sound.tap(); AchievementsManager.shared.showDashboard() } label: {
+                        Image(systemName: "trophy.fill").font(.title2)
+                            .foregroundStyle(ZapTheme.voltYellow).padding()
+                    }
+                    .accessibilityIdentifier("menu.trophy")
+                }
             }
+            .frame(minHeight: 56)
         }
+        .sheet(isPresented: $showPacks) { PackSheet() }
         .suiteOffer(PlansOffer.center) { PackSheet() }
         .onDisappear { PlansOffer.center.startedSomething() }
         .onAppear {

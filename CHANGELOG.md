@@ -5,6 +5,8 @@ All notable changes to Zap are documented here.
 ## Unreleased
 
 ### Changed
+- **Packs and plans is one tap from the main screen.** Once you own something it becomes a small quiet icon in the same place.
+- **The plans screen no longer waits forever** when the App Store does not answer: after a moment it says so and offers **Try again**, Restore stays usable, and prices are asked for before anything else.
 - **A new screen for packs and plans**, drawn with the game's own pictures: the packs, the free pick, and Player Won or Ultimate with the price, terms, Restore and legal links always in view. The plans are offered by themselves after the first finished game, never over a result.
 - **A Player Won or Ultimate plan bought in another of the apps now follows you** to your other devices through your own iCloud.
 
