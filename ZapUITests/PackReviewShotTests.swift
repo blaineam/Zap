@@ -26,7 +26,7 @@ final class PackReviewShotTests: XCTestCase {
         shot("packs")
         // 2.1(b): every plan is reachable from the bundle's card, each with its terms beside the button (3.1.2(c)).
         for tier in ["playerwon", "ultimate"] {
-            let bundle = element(app, "SuiteBundle.\(tier == "playerwon" ? "playerWon" : tier)")
+            let bundle = element(app, "SuiteBundle.\(tier)")
             for _ in 0..<14 where !(bundle.exists && bundle.isHittable) { element(app, "SuiteShowcasePage").swipeUp(velocity: .slow) }
             if !bundle.exists { XCTAssertTrue(bundle.waitForExistence(timeout: 10), "\(tier) bundle must be offered") }
             bundle.tap()
