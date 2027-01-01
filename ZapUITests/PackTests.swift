@@ -68,7 +68,8 @@ final class PackTests: ZapUITestCase {
         tap(app.buttons["category.tile.ui-sports"])
         waitForExists(element("SuiteShowcaseHeadline"))
         tap(app.buttons["SuiteShowcaseFreePick"])
-        tap(app.buttons["SuiteShowcaseFreePickConfirm"])
+        // The system dialog lists its button twice, one inside the other.
+        tap(app.buttons.matching(identifier: "SuiteShowcaseFreePickConfirm").firstMatch)
         waitForGone(element("SuiteShowcaseFreePickNote"))
         XCTAssertFalse(app.buttons["SuiteShowcaseFreePick"].exists)
         let pack = element("SuitePack.\(teamsports)")
