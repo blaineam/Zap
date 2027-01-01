@@ -4,6 +4,10 @@ All notable changes to Zap are documented here.
 
 ## Unreleased
 
+### Security
+- The app ships Apple's privacy manifest.
+- Refunded plans and packs are recognised, and purchases are checked more strictly.
+
 ### Changed
 - The pictures on the plans screen are no longer cut off at the edges.
 - The gem that opens plans and packs now shows on every screen, and the note about optional paid features is translated again.

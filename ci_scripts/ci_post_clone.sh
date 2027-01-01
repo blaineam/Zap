@@ -88,7 +88,7 @@ echo "→ TetherKit ready at $__SIBLINGS/Tether (ref: $TETHER_REF)"
 # It lives in the open-source ark monorepo; fetch just that folder.
 SUITE_PATH="$(cd .. && pwd)/_shared/MillerSuite"
 SUITE_URL="${MILLERSUITE_GIT_URL:-https://github.com/blaineam/ark.git}"
-SUITE_REF="${MILLERSUITE_GIT_REF:-509b98de5b1749081ad9b46d47b4c30c074ee0a9}" # pinned: the registry-injection API
+SUITE_REF="${MILLERSUITE_GIT_REF:-83c054b7d2e47a4b03a3d2505ac0de498fe6a555}" # pinned: the registry-injection API
 if [ ! -f "$SUITE_PATH/Package.swift" ]; then
     echo "→ fetching MillerSuite into $SUITE_PATH (ref: $SUITE_REF)"
     SUITE_TMP="$(mktemp -d)"
