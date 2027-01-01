@@ -16,8 +16,11 @@ final class SettingsTests: ZapUITestCase {
         let e = element(id)
         let list = app.collectionViews.firstMatch
         var swipes = 0
-        while !(e.exists && e.isHittable) && swipes < 8 {
-            list.swipeUp()
+        while !(e.exists && e.isHittable) && swipes < 16 {
+            // A short held drag: a fling can carry a lazy row past the top before it is seen.
+            list.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6))
+                .press(forDuration: 0.05, thenDragTo: list.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.35)),
+                       withVelocity: .slow, thenHoldForDuration: 0.1)
             swipes += 1
         }
         waitForExists(e, file: file, line: line)
