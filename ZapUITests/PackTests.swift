@@ -17,9 +17,14 @@ final class PackTests: ZapUITestCase {
 
     /// Scrolls the paywall until the element sits clear of the buy panel.
     private func reveal(_ e: XCUIElement) {
+        // Drag inside the sheet: on iPad a swipe on the whole app can miss the form sheet.
+        let page = app.scrollViews["SuiteShowcasePage"].firstMatch
         for _ in 0..<14 {
             if e.exists && e.isHittable { return }
-            app.swipeUp(velocity: .slow)
+            guard page.exists else { app.swipeUp(velocity: .slow); continue }
+            page.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.45))
+                .press(forDuration: 0.05, thenDragTo: page.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.08)),
+                       withVelocity: .slow, thenHoldForDuration: 0.1)
         }
     }
 
