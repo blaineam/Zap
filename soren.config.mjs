@@ -26,6 +26,8 @@ const NO_DIAGNOSTICS = ['-collect-test-diagnostics', 'never'];
 
 export default {
   name: 'Zap',
+  // GitHub's Macs run the same suites (.github/pipeline.json); `soren pull` brings the results to the QA page.
+  github: { repo: 'blaineam/Zap', workflow: 'pipeline.yml' },
   suites: {
     // Store screenshots through Hank (iPhone, English): Hank boots/queues the simulator, pins the status bar, and rejects
     // leaked status bars, unsettled frames and blank frames. Any failed frame fails the suite.

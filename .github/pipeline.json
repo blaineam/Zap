@@ -1,0 +1,30 @@
+{
+  "app": "Zap",
+  "xcodegen": true,
+  "siblings": [
+    {"repo": "blaineam/Tether", "ref": "aed5599feb1ecf245f0068e6895514286bcea0d4", "path": "Tether"},
+    {"repo": "blaineam/MillerKit", "ref": "022e105031aadf39592580234863668091b46492", "path": "Libraries/MillerKit"},
+    {"repo": "blaineam/ark", "ref": "8c3a9e041f8a1995e2ce4170df8eb086270ab933", "path": "_shared/MillerSuite", "from": "MillerSuite"}
+  ],
+  "lint": [
+    {"name": "content", "suites": ["content-tools", "content-tests"], "on": "linux", "timeout": 15}
+  ],
+  "unit": [
+    {"name": "engine", "suites": ["core", "core-coverage"]},
+    {"name": "app", "suites": ["ios", "app-unit"]}
+  ],
+  "qa": [
+    {"name": "purchases", "suites": ["lifetime", "review-shot"]}
+  ],
+  "e2e": [
+    {"name": "iphone", "suites": ["ui"], "timeout": 150},
+    {"name": "ipad", "suites": ["ui-ipad"], "timeout": 150}
+  ],
+  "cross-device": "not yet: a match between two devices needs two signed-in players. Its rules are in the unit stage",
+  "changes": [
+    {"paths": ["*.md", "LICENSE", "docs/**", "appstore-creative/**", "AppStore/**", "screenshots/**", ".local-ci.conf", ".local-screenshots.conf", "knox.config.mjs", ".github/workflows/semgrep.yml", ".github/dependabot.yml"], "jobs": []},
+    {"paths": ["ZapUITests/**"], "jobs": ["e2e/*", "qa/purchases"]},
+    {"paths": ["ZapTests/**"], "jobs": ["unit/app", "qa/purchases"]},
+    {"paths": ["ZapCore/Tests/**"], "jobs": ["unit/engine"]}
+  ]
+}
